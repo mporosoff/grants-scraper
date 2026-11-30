@@ -1,33 +1,17 @@
 {
-  "run_id": "44593967977",
-  "run_attempt": "3",
+  "run_id": "46519787427",
+  "run_attempt": "1",
   "generation_requested": true,
-  "started_at": "2026-11-23T18:09:35.086941+00:00",
+  "started_at": "2026-11-30T21:56:37.762687+00:00",
   "response_contract": "team-response-1",
-  "input_generation": "f10cce69489ee8f12a6bbf2d3889b0a4824ee5d52017bf232a990f06fb8f3b88",
+  "input_generation": "acefab9c05bbde2117f753b4044aa5baa48dd37ace5503be419f0d603719a972",
   "mode": "maintenance",
   "queue_counts": {
-    "maintenance": 973,
+    "maintenance": 967,
     "backfill": 335
   },
   "queue_reasons": {
-    "364154": "retryable_maintenance_failure",
-    "359169": "retryable_maintenance_failure",
-    "361817": "retryable_maintenance_failure",
-    "359168": "retryable_maintenance_failure",
-    "358090": "retryable_maintenance_failure",
-    "364048": "retryable_maintenance_failure",
-    "364062": "retryable_maintenance_failure",
-    "nyserda:PON6121": "retryable_maintenance_failure",
-    "351124": "retryable_maintenance_failure",
-    "364155": "retryable_maintenance_failure",
-    "364162": "retryable_maintenance_failure",
-    "364158": "retryable_maintenance_failure",
-    "364159": "retryable_maintenance_failure",
-    "364161": "retryable_maintenance_failure",
-    "364063": "retryable_maintenance_failure",
-    "364167": "retryable_maintenance_failure",
-    "364166": "retryable_maintenance_failure",
+    "364043": "new_since_accepted_snapshot",
     "362014": "retryable_maintenance_failure",
     "364184": "retryable_maintenance_failure",
     "364187": "retryable_maintenance_failure",
@@ -40,10 +24,8 @@
     "364180": "retryable_maintenance_failure",
     "364177": "retryable_maintenance_failure",
     "364182": "retryable_maintenance_failure",
-    "364275": "retryable_maintenance_failure",
     "363992": "retryable_maintenance_failure",
-    "nyserda:RFP6224": "retryable_maintenance_failure",
-    "364139": "retryable_maintenance_failure",
+    "364139": "source_changed",
     "364140": "retryable_maintenance_failure",
     "364138": "retryable_maintenance_failure",
     "363815": "retryable_maintenance_failure",
@@ -94,14 +76,14 @@
     "362977": "historical_unassessed_backfill",
     "363804": "historical_unassessed_backfill",
     "362982": "retryable_maintenance_failure",
+    "nyserda:RFP6224": "retryable_maintenance_failure",
     "364222": "retryable_maintenance_failure",
     "364026": "retryable_maintenance_failure",
     "nyserda:PON5437": "retryable_maintenance_failure",
     "364163": "retryable_maintenance_failure",
-    "356163": "retryable_maintenance_failure",
     "360753": "retryable_maintenance_failure",
     "361418": "historical_unassessed_backfill",
-    "364297": "new_since_accepted_snapshot",
+    "364297": "retryable_maintenance_failure",
     "363054": "historical_unassessed_backfill",
     "363752": "retryable_maintenance_failure",
     "363880": "retryable_maintenance_failure",
@@ -253,16 +235,16 @@
     "361526:b-21": "retryable_maintenance_failure",
     "361526:c-21": "retryable_maintenance_failure",
     "364008": "retryable_maintenance_failure",
-    "364288": "new_since_accepted_snapshot",
+    "364288": "retryable_maintenance_failure",
     "363413": "historical_unassessed_backfill",
-    "364293": "new_since_accepted_snapshot",
+    "364293": "retryable_maintenance_failure",
     "363693": "historical_unassessed_backfill",
     "364194": "retryable_maintenance_failure",
     "364263": "retryable_maintenance_failure",
-    "364171": "source_changed",
+    "364171": "retryable_maintenance_failure",
     "364134": "retryable_maintenance_failure",
     "363419": "historical_unassessed_backfill",
-    "364299": "new_since_accepted_snapshot",
+    "364299": "retryable_maintenance_failure",
     "363420": "historical_unassessed_backfill",
     "354620": "retryable_maintenance_failure",
     "darpa-iarpa:darpa-darpapa260201": "retryable_maintenance_failure",
@@ -292,6 +274,7 @@
     "362349": "retryable_maintenance_failure",
     "364006": "retryable_maintenance_failure",
     "364231": "retryable_maintenance_failure",
+    "356163": "source_changed",
     "363861": "retryable_maintenance_failure",
     "361994": "retryable_maintenance_failure",
     "362577": "historical_unassessed_backfill",
@@ -303,17 +286,17 @@
     "357524": "retryable_maintenance_failure",
     "357074": "retryable_maintenance_failure",
     "357136": "retryable_maintenance_failure",
+    "364301": "new_since_accepted_snapshot",
     "358375": "retryable_maintenance_failure",
     "358373": "retryable_maintenance_failure",
     "356690": "retryable_maintenance_failure",
     "357202": "retryable_maintenance_failure",
     "357203": "retryable_maintenance_failure",
-    "364214": "retryable_maintenance_failure",
-    "364215": "retryable_maintenance_failure",
     "357075": "retryable_maintenance_failure",
     "357273": "stale_published_team",
     "357021": "retryable_maintenance_failure",
     "357376": "retryable_maintenance_failure",
+    "364305": "new_since_accepted_snapshot",
     "363421": "historical_unassessed_backfill",
     "363777": "historical_unassessed_backfill",
     "358960": "retryable_maintenance_failure",
@@ -333,6 +316,7 @@
     "364129": "retryable_maintenance_failure",
     "348260": "retryable_maintenance_failure",
     "364245": "retryable_maintenance_failure",
+    "364303": "new_since_accepted_snapshot",
     "357826": "retryable_maintenance_failure",
     "349724": "retryable_maintenance_failure",
     "356659": "retryable_maintenance_failure",
@@ -343,16 +327,17 @@
     "363167": "historical_unassessed_backfill",
     "vpr-email:infoready-2024058": "retryable_maintenance_failure",
     "348058": "retryable_maintenance_failure",
-    "364298": "new_since_accepted_snapshot",
+    "364298": "retryable_maintenance_failure",
     "355219": "retryable_maintenance_failure",
-    "364291": "new_since_accepted_snapshot",
+    "364291": "retryable_maintenance_failure",
     "nyserda:RFP3928-Rd7": "retryable_maintenance_failure",
+    "nyserda:PON6121": "retryable_maintenance_failure",
     "358004": "retryable_maintenance_failure",
     "363533": "retryable_maintenance_failure",
     "344124": "retryable_maintenance_failure",
     "363410": "historical_unassessed_backfill",
     "363411": "historical_unassessed_backfill",
-    "364290": "new_since_accepted_snapshot",
+    "364290": "retryable_maintenance_failure",
     "363414": "historical_unassessed_backfill",
     "364199": "retryable_maintenance_failure",
     "364200": "retryable_maintenance_failure",
@@ -410,7 +395,7 @@
     "362954": "stale_published_team",
     "363036": "historical_unassessed_backfill",
     "363039": "historical_unassessed_backfill",
-    "358100": "source_changed",
+    "358100": "retryable_maintenance_failure",
     "363833": "retryable_maintenance_failure",
     "363715": "historical_unassessed_backfill",
     "344001": "retryable_maintenance_failure",
@@ -443,6 +428,8 @@
     "343285": "retryable_maintenance_failure",
     "363113": "historical_unassessed_backfill",
     "363878": "retryable_maintenance_failure",
+    "364214": "source_changed",
+    "364215": "source_changed",
     "357542": "retryable_maintenance_failure",
     "357543": "retryable_maintenance_failure",
     "360149": "retryable_maintenance_failure",
@@ -493,7 +480,7 @@
     "362666": "historical_unassessed_backfill",
     "363148": "historical_unassessed_backfill",
     "364265": "retryable_maintenance_failure",
-    "364280:d-11": "new_since_accepted_snapshot",
+    "364280:d-11": "retryable_maintenance_failure",
     "362952": "retryable_maintenance_failure",
     "353633": "retryable_maintenance_failure",
     "364165": "retryable_maintenance_failure",
@@ -502,7 +489,7 @@
     "363523": "historical_unassessed_backfill",
     "nyserda:PON6201": "retryable_maintenance_failure",
     "364124": "retryable_maintenance_failure",
-    "364206": "new_since_accepted_snapshot",
+    "364206": "retryable_maintenance_failure",
     "363369": "historical_unassessed_backfill",
     "357744": "retryable_maintenance_failure",
     "361104": "historical_unassessed_backfill",
@@ -510,6 +497,8 @@
     "363107": "historical_unassessed_backfill",
     "341086": "retryable_maintenance_failure",
     "363653": "historical_unassessed_backfill",
+    "364312": "new_since_accepted_snapshot",
+    "364313": "new_since_accepted_snapshot",
     "363940": "retryable_maintenance_failure",
     "357498": "retryable_maintenance_failure",
     "361333": "retryable_maintenance_failure",
@@ -537,16 +526,17 @@
     "362983": "retryable_maintenance_failure",
     "363986": "retryable_maintenance_failure",
     "363112": "historical_unassessed_backfill",
-    "361821": "source_changed",
-    "361820": "source_changed",
-    "361815": "source_changed",
-    "361816": "source_changed",
+    "361821": "retryable_maintenance_failure",
+    "361820": "retryable_maintenance_failure",
+    "361815": "retryable_maintenance_failure",
+    "361816": "retryable_maintenance_failure",
     "360626": "historical_unassessed_backfill",
     "363751": "historical_unassessed_backfill",
     "363686": "historical_unassessed_backfill",
     "363454": "historical_unassessed_backfill",
     "364022": "retryable_maintenance_failure",
-    "364270": "retryable_maintenance_failure",
+    "364314": "new_since_accepted_snapshot",
+    "364270": "source_changed",
     "364153": "retryable_maintenance_failure",
     "363969": "retryable_maintenance_failure",
     "363389": "historical_unassessed_backfill",
@@ -642,6 +632,8 @@
     "363634": "historical_unassessed_backfill",
     "363330": "historical_unassessed_backfill",
     "363683": "historical_unassessed_backfill",
+    "364310": "new_since_accepted_snapshot",
+    "364309": "new_since_accepted_snapshot",
     "357378": "retryable_maintenance_failure",
     "357377": "retryable_maintenance_failure",
     "352635": "retryable_maintenance_failure",
@@ -713,7 +705,7 @@
     "363680": "historical_unassessed_backfill",
     "363875": "retryable_maintenance_failure",
     "362947": "historical_unassessed_backfill",
-    "364279": "new_since_accepted_snapshot",
+    "364279": "retryable_maintenance_failure",
     "363350": "historical_unassessed_backfill",
     "363942": "retryable_maintenance_failure",
     "358934": "retryable_maintenance_failure",
@@ -722,7 +714,7 @@
     "359274": "historical_unassessed_backfill",
     "363848": "retryable_maintenance_failure",
     "363557": "retryable_maintenance_failure",
-    "nasa-roses:25-B.9-b72c625ed1:b-9": "new_since_accepted_snapshot",
+    "364302:b-9": "new_since_accepted_snapshot",
     "nyserda:PON6037-PhaseI": "retryable_maintenance_failure",
     "nyserda:PON6037-PhaseII": "retryable_maintenance_failure",
     "364152": "retryable_maintenance_failure",
@@ -744,15 +736,17 @@
     "364116": "retryable_maintenance_failure",
     "363623": "retryable_maintenance_failure",
     "361915": "retryable_maintenance_failure",
-    "339594": "source_changed",
+    "339594": "retryable_maintenance_failure",
     "363991": "retryable_maintenance_failure",
     "357724": "retryable_maintenance_failure",
     "357941": "retryable_maintenance_failure",
+    "364307": "new_since_accepted_snapshot",
     "356610": "historical_unassessed_backfill",
     "348985": "retryable_maintenance_failure",
     "363799": "historical_unassessed_backfill",
     "362396": "retryable_maintenance_failure",
     "362395": "retryable_maintenance_failure",
+    "364311": "new_since_accepted_snapshot",
     "363446": "retryable_maintenance_failure",
     "363802": "historical_unassessed_backfill",
     "357186": "stale_published_team",
@@ -1231,8 +1225,8 @@
     "103313": "retryable_maintenance_failure",
     "361008": "stale_published_team",
     "356055": "retryable_maintenance_failure",
-    "363615": "source_changed",
-    "308873": "source_changed",
+    "363615": "retryable_maintenance_failure",
+    "308873": "retryable_maintenance_failure",
     "353475": "retryable_maintenance_failure",
     "332126": "retryable_maintenance_failure",
     "364217": "retryable_maintenance_failure",
@@ -1253,7 +1247,7 @@
     "364173": "retryable_maintenance_failure",
     "364223": "retryable_maintenance_failure",
     "324369": "retryable_maintenance_failure",
-    "364294": "new_since_accepted_snapshot",
+    "364294": "retryable_maintenance_failure",
     "334079": "retryable_maintenance_failure",
     "347414": "retryable_maintenance_failure",
     "346815": "historical_unassessed_backfill",
@@ -1517,9 +1511,9 @@
     "max_seconds": 900,
     "max_provider_requests": 300
   },
-  "eligible_scopes": 1320,
-  "pending_scopes": 1308,
-  "due_scopes": 973,
+  "eligible_scopes": 1314,
+  "pending_scopes": 1302,
+  "due_scopes": 967,
   "eligibility": [
     {
       "scope_id": "vpr-email:vpr-779bd2ee55b34b8e",
@@ -1698,6 +1692,14 @@
       "retry_eligible": true
     },
     {
+      "scope_id": "364304:e-3",
+      "parent_id": "364304",
+      "stage": "source_eligibility",
+      "state": "skipped",
+      "reason_code": "missing_source_text",
+      "retry_eligible": true
+    },
+    {
       "scope_id": "325932",
       "parent_id": "325932",
       "stage": "source_eligibility",
@@ -1748,14 +1750,6 @@
     {
       "scope_id": "362364",
       "parent_id": "362364",
-      "stage": "source_eligibility",
-      "state": "skipped",
-      "reason_code": "missing_bounded_topics",
-      "retry_eligible": true
-    },
-    {
-      "scope_id": "sam-gov:f727147c651f4d63b6ebb629d3feb37a",
-      "parent_id": "sam-gov:f727147c651f4d63b6ebb629d3feb37a",
       "stage": "source_eligibility",
       "state": "skipped",
       "reason_code": "missing_bounded_topics",
@@ -1884,14 +1878,6 @@
     {
       "scope_id": "sam-gov:3dc0d137a9404adab1b8623c4e279f31",
       "parent_id": "sam-gov:3dc0d137a9404adab1b8623c4e279f31",
-      "stage": "source_eligibility",
-      "state": "skipped",
-      "reason_code": "missing_bounded_topics",
-      "retry_eligible": true
-    },
-    {
-      "scope_id": "sam-gov:e2a7a0592bfc4d43a0ab18d0c39147d3",
-      "parent_id": "sam-gov:e2a7a0592bfc4d43a0ab18d0c39147d3",
       "stage": "source_eligibility",
       "state": "skipped",
       "reason_code": "missing_bounded_topics",
@@ -2904,7 +2890,7 @@
       }
     ],
     "recovery_only": false,
-    "selected_pending_scopes": 973
+    "selected_pending_scopes": 967
   },
   "coverage_before": {
     "scopes": 12,
@@ -2927,16 +2913,11 @@
   },
   "embedding_reuse_permitted": true,
   "llm_usage": {
-    "logical_id": "offline-44593967977",
+    "logical_id": "offline-46519787427",
     "limit_usd": 2.0,
     "charged_usd": 0.0,
     "by_provider_model_stage": {},
     "events": [
-      {
-        "kind": "service_stop",
-        "reason": "quality_gate_pending",
-        "service": "teams"
-      },
       {
         "kind": "service_stop",
         "reason": "quality_gate_pending",
@@ -2955,157 +2936,13 @@
     "parent_calls": 12,
     "team_combinations": 32
   },
-  "pending_after": 1308,
+  "pending_after": 1302,
   "deferred": [
     {
-      "scope_id": "364154",
-      "parent_id": "364154",
+      "scope_id": "364043",
+      "parent_id": "364043",
       "stage": "queue",
-      "input_fingerprint": "a7a72215b7b889618f8ea2c84c9c2735435bab6bcf9a59824bfa498a3ca8d88f",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "359169",
-      "parent_id": "359169",
-      "stage": "queue",
-      "input_fingerprint": "7bad675c05d87915152ed5757df412f303401ca1a3b355c8ecf68d161eb3d60e",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "361817",
-      "parent_id": "361817",
-      "stage": "queue",
-      "input_fingerprint": "27faaccd4dbb808538807d29ca1f4a6ab7330ce5b0921582c3e1fca58b5aea85",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "359168",
-      "parent_id": "359168",
-      "stage": "queue",
-      "input_fingerprint": "a1fb325d6a6b96fa8c1730f1934cf9a2b01e2c0b93bc03bac294ce0735c4664b",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "358090",
-      "parent_id": "358090",
-      "stage": "queue",
-      "input_fingerprint": "cbc13710366ef15c1bf543b863f858602859f986e404c970439f22fbcdbe4cf7",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364048",
-      "parent_id": "364048",
-      "stage": "queue",
-      "input_fingerprint": "6797856639f299f2ebd569df9acfd0accf26ca188302cd18aa53a6b0ae75d631",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364062",
-      "parent_id": "364062",
-      "stage": "queue",
-      "input_fingerprint": "c9c4e061140288f82d95430648169d33423de3c5c86f367ab9d084146e176838",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "nyserda:PON6121",
-      "parent_id": "nyserda:PON6121",
-      "stage": "queue",
-      "input_fingerprint": "18d3b68ee034cb50b9df0870b5eecd8e9bae5713eb4380545872263d09a35c17",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "351124",
-      "parent_id": "351124",
-      "stage": "queue",
-      "input_fingerprint": "540489f06f657dd7bb080122dd724f0b80ab46bd5c4169452c95e1684bded952",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364155",
-      "parent_id": "364155",
-      "stage": "queue",
-      "input_fingerprint": "a2959c72032e3f521be4ba34a0079c9fb5f477a267a20fbd17214193012c2849",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364162",
-      "parent_id": "364162",
-      "stage": "queue",
-      "input_fingerprint": "e00c64104da56eb9b6446347b7c179c15e531c3cca8639285e1f5ca69ca8e95b",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364158",
-      "parent_id": "364158",
-      "stage": "queue",
-      "input_fingerprint": "7f8340fde2dfe55fed0d677892d3de5ebd4552f92d0b50dd5df6791f5e700efb",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364159",
-      "parent_id": "364159",
-      "stage": "queue",
-      "input_fingerprint": "0217359826c8b98eac5cbb49b95d7b99f2e93fcee8200d424b3babb33b39aa32",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364161",
-      "parent_id": "364161",
-      "stage": "queue",
-      "input_fingerprint": "ec8fd99b3e4a3a96cf584e9d580b52b1e908f2dca5f1de1321ae0ae9e9a7fec6",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364063",
-      "parent_id": "364063",
-      "stage": "queue",
-      "input_fingerprint": "1d6c55a15482c9450a4a6accfe36a6589299c4e3ceeddb4bec8a021216bfcb8a",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364167",
-      "parent_id": "364167",
-      "stage": "queue",
-      "input_fingerprint": "4dd8c46b64f13f9bc6a6b7add0be3fcfea3a766de3540d40110532bed210f352",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364166",
-      "parent_id": "364166",
-      "stage": "queue",
-      "input_fingerprint": "a446059323628a739b42e96c65ed4b1dd99c3aeeb43d72be044ec85d9356385e",
+      "input_fingerprint": "a5f24ab282b1714ed01201b80241e03ef5943938ed1519898be27105c352bedc",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -3219,15 +3056,6 @@
       "reason_code": "pending_work"
     },
     {
-      "scope_id": "364275",
-      "parent_id": "364275",
-      "stage": "queue",
-      "input_fingerprint": "7ba9b752b212aa2d6670d2ba8be291155567963e757e5b3d1505429780bdc74d",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
       "scope_id": "363992",
       "parent_id": "363992",
       "stage": "queue",
@@ -3237,19 +3065,10 @@
       "reason_code": "pending_work"
     },
     {
-      "scope_id": "nyserda:RFP6224",
-      "parent_id": "nyserda:RFP6224",
-      "stage": "queue",
-      "input_fingerprint": "8f71f946f00ec0f72bbfd1618a9e34eaa02fda63b580ef61e50b393fadc01e61",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
       "scope_id": "364139",
       "parent_id": "364139",
       "stage": "queue",
-      "input_fingerprint": "be6d8f1b13c6695db7d24daca32c8d686cb19caa1189ccbdf5c4620d9dad9d7a",
+      "input_fingerprint": "996bcd862ed60b9975405bdae6968d3fe23eae75a5014069ed38aa7da410778a",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -3705,6 +3524,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "nyserda:RFP6224",
+      "parent_id": "nyserda:RFP6224",
+      "stage": "queue",
+      "input_fingerprint": "8f71f946f00ec0f72bbfd1618a9e34eaa02fda63b580ef61e50b393fadc01e61",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "364222",
       "parent_id": "364222",
       "stage": "queue",
@@ -3736,15 +3564,6 @@
       "parent_id": "364163",
       "stage": "queue",
       "input_fingerprint": "5de7d7a25df9b2000093ae1efe9daa835246082876143f6a29691221e6167b4f",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "356163",
-      "parent_id": "356163",
-      "stage": "queue",
-      "input_fingerprint": "de88196ac6464771d50477198a278205c2e99c684a6534bea4b61d73bb664c98",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5487,6 +5306,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "356163",
+      "parent_id": "356163",
+      "stage": "queue",
+      "input_fingerprint": "bdd7abbe981b4f4b04998d5a190747fea8d44f787a8769eff567862289a07b3e",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "363861",
       "parent_id": "363861",
       "stage": "queue",
@@ -5586,6 +5414,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364301",
+      "parent_id": "364301",
+      "stage": "queue",
+      "input_fingerprint": "faa84fba091556ffa32b5b5b4abbf774fdfd0a68fa48c1e1c084ff1c47938df8",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "358375",
       "parent_id": "358375",
       "stage": "queue",
@@ -5631,24 +5468,6 @@
       "reason_code": "pending_work"
     },
     {
-      "scope_id": "364214",
-      "parent_id": "364214",
-      "stage": "queue",
-      "input_fingerprint": "48e0609cb5b7906a3063541a40f52fa23907557d8922a7fd52b0053399e86887",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364215",
-      "parent_id": "364215",
-      "stage": "queue",
-      "input_fingerprint": "7b8a6625182dae81f1ef7142ab5a03e1b00ba79fcc1f6b331ce57cce30c93eab",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
       "scope_id": "357075",
       "parent_id": "357075",
       "stage": "queue",
@@ -5680,6 +5499,15 @@
       "parent_id": "357376",
       "stage": "queue",
       "input_fingerprint": "b8dfa3dd8ddbdb892dc905ade2a4e064bf213f1e7b2a9e95111282d6299aa3d5",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364305",
+      "parent_id": "364305",
+      "stage": "queue",
+      "input_fingerprint": "4b94c0478f0accdd1cae37e3e4f976cbca44c2c4e4b93b84e558ed3cc545a4cd",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5856,6 +5684,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364303",
+      "parent_id": "364303",
+      "stage": "queue",
+      "input_fingerprint": "076000636b2b3494d11f0d5a95095fda6a1a07fddaa99f21a5990cc9e5966f6c",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "357826",
       "parent_id": "357826",
       "stage": "queue",
@@ -5977,6 +5814,15 @@
       "parent_id": "nyserda:RFP3928-Rd7",
       "stage": "queue",
       "input_fingerprint": "9e7e8fca0941084e22859611b3af678ec4a0f833f4f164cdaa690feba4e29d37",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "nyserda:PON6121",
+      "parent_id": "nyserda:PON6121",
+      "stage": "queue",
+      "input_fingerprint": "18d3b68ee034cb50b9df0870b5eecd8e9bae5713eb4380545872263d09a35c17",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6846,6 +6692,24 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364214",
+      "parent_id": "364214",
+      "stage": "queue",
+      "input_fingerprint": "544e5f5090a3d387a490ef233ecdfab54a5863d4cc7b8d8ddbf168af0a4369b3",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364215",
+      "parent_id": "364215",
+      "stage": "queue",
+      "input_fingerprint": "1c59c6a99579eae84fb46ab6aebb5b35b8a2dbd66aae646d814a2de15578d2b3",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "357542",
       "parent_id": "357542",
       "stage": "queue",
@@ -7449,6 +7313,24 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364312",
+      "parent_id": "364312",
+      "stage": "queue",
+      "input_fingerprint": "ae5df54fff30538ae83628129cc6fb6bcfda442aab1c8b8c0ab772339ebc8d4a",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364313",
+      "parent_id": "364313",
+      "stage": "queue",
+      "input_fingerprint": "0f29b508b2897d359226104a02d80af0fd2b04798f2223a0ae1f2f6f7fa54702",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "363940",
       "parent_id": "363940",
       "stage": "queue",
@@ -7773,10 +7655,19 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364314",
+      "parent_id": "364314",
+      "stage": "queue",
+      "input_fingerprint": "778f92f59f6105a12defa6b786a1fe6001c8a9833bbfbf6ab8af083d49ce2f50",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "364270",
       "parent_id": "364270",
       "stage": "queue",
-      "input_fingerprint": "2b958af5bb4cedc96be9d6319a5574298529479173dffc5e458eef5e5391618c",
+      "input_fingerprint": "00bd1a423d71cdd0ee0d419a8b2466867160b1d502e48f906843bdcc2ce29dd9",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8637,6 +8528,24 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364310",
+      "parent_id": "364310",
+      "stage": "queue",
+      "input_fingerprint": "66185215f1f4cf2eab2be89dbe2017865e279958991afde21f93d3598fa1143f",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364309",
+      "parent_id": "364309",
+      "stage": "queue",
+      "input_fingerprint": "5dc08b7651a5c79cd3c1c888c3113632e8a342367bf4e6e3b22cb7b5e3d3be48",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "357378",
       "parent_id": "357378",
       "stage": "queue",
@@ -9357,10 +9266,10 @@
       "reason_code": "pending_work"
     },
     {
-      "scope_id": "nasa-roses:25-B.9-b72c625ed1:b-9",
-      "parent_id": "nasa-roses:25-B.9-b72c625ed1",
+      "scope_id": "364302:b-9",
+      "parent_id": "364302",
       "stage": "queue",
-      "input_fingerprint": "4a2a2996c93c9ded899c77c4786249225fe7db3cb2f223fa38122a30afdb02fd",
+      "input_fingerprint": "a83c6ffd6604e7d9ed570d25bdc54d2ee3b647cf3c45a9dd9b8083576aa6de95",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -9591,6 +9500,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364307",
+      "parent_id": "364307",
+      "stage": "queue",
+      "input_fingerprint": "10e1c9ac026972ee83654d6d291c0c747491037e6647590d45b07197d60ff9eb",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "356610",
       "parent_id": "356610",
       "stage": "queue",
@@ -9631,6 +9549,15 @@
       "parent_id": "362395",
       "stage": "queue",
       "input_fingerprint": "ac397fa8e82e900c41efaff6f52ebea96d8dc2257bb502adfa37d46cf8ba5dd2",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364311",
+      "parent_id": "364311",
+      "stage": "queue",
+      "input_fingerprint": "930f5f3f99879d0c20ff05bca3b25ea65a3d657e1d475a1e93e35aa16d7d1410",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -14732,6 +14659,6 @@
   ],
   "assessed_scopes": 0,
   "outcomes": {},
-  "elapsed_seconds": 3.343,
+  "elapsed_seconds": 2.505,
   "status": "completed"
 }

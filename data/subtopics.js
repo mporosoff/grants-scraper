@@ -11,8 +11,8 @@ globalThis.SUBTOPIC_CATALOG={
   "frame_evidence_cache_sha256": "2e5196fceba24921b486dce76a29f5759f642ce207fa65fc9bb9a11632a1a71c",
   "top_level_fetch_failure_count": 51
  },
- "parent_count": 29,
- "record_count": 467,
+ "parent_count": 30,
+ "record_count": 468,
  "records": {
   "103313": {
    "segmentation_method": null,
@@ -12841,13 +12841,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "351124": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "351404": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -15690,13 +15683,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "358090": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "358100": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -16097,20 +16083,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "359161": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "359168": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "359169": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -26539,13 +26511,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "361816": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "361817": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39405,7 +39370,7 @@ globalThis.SUBTOPIC_CATALOG={
     }
    ]
   },
-  "364048": {
+  "364043": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39413,20 +39378,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "364055": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364062": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364063": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39727,20 +39678,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364154": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364155": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364156": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -39748,35 +39685,7 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364158": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364159": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364160": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364161": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364162": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39798,20 +39707,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "364165": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364166": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364167": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -40375,13 +40270,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364275": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364276": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -40533,6 +40421,185 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "364301": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364302": {
+   "segmentation_method": "nasa_roses_table",
+   "subtopic_count": 1,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopics": [
+    {
+     "amended": true,
+     "child_source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-HFORT",
+     "child_type": "subject",
+     "confidence": "high",
+     "division": "B",
+     "evidence_anchor": null,
+     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+     "first_seen": "2026-11-30",
+     "last_verified": "2026-11-30",
+     "native_deadline_text": "01/21/2027 (Step-1) | 06/25/2027 (Step-2)",
+     "native_status": "dated",
+     "opportunity_id": "364302:b-9",
+     "ordinal_label": "B.9",
+     "own_deadline": null,
+     "own_deadline_is_advisory": true,
+     "page_end": null,
+     "page_start": null,
+     "parent_id": "364302",
+     "parent_opportunity_number": "NNH25ZDA001N-HFORT",
+     "pattern_family": null,
+     "program_area_labels": [],
+     "publication_reason": "high_confidence",
+     "publication_state": "publishable",
+     "record_type": "subtopic",
+     "segmentation_method": null,
+     "source_document_hash": "bf5077627a7bb61d21ff68590584ba13edc4a6c0a3810b853bd10b2220f94bbf",
+     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 84.html",
+     "source_role": "authoritative_announcement",
+     "source_version": {
+      "amendment": 84,
+      "year": 2025
+     },
+     "status": "posted",
+     "subtopic_code": "B.9",
+     "subtopic_code_norm": "b-9",
+     "subtopic_id": "364302:b-9",
+     "subtopic_ordinal": 26,
+     "subtopic_source": "native",
+     "summary": "NASA ROSES program element B.9: Heliophysics Flight Opportunities in Research and Technology.",
+     "term_display": {
+      "01": "01",
+      "06": "06",
+      "2027": "2027",
+      "21": "21",
+      "25": "25",
+      "division": "division",
+      "flight": "Flight",
+      "heliophysic": "Heliophysics",
+      "rose": "ROSES",
+      "step-1": "Step-1",
+      "step-2": "Step-2",
+      "technology": "Technology"
+     },
+     "title": "Heliophysics Flight Opportunities in Research and Technology",
+     "title_fingerprint": "8865da26",
+     "topic_areas": []
+    }
+   ]
+  },
+  "364303": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364304": {
+   "segmentation_method": "nasa_roses_table",
+   "subtopic_count": 1,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopics": [
+    {
+     "amended": true,
+     "child_source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={68D1D33B-89DC-AA9F-6561-52F1DB70E80B}&path=&method=init",
+     "child_type": "subject",
+     "confidence": "high",
+     "division": "E",
+     "evidence_anchor": null,
+     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+     "first_seen": "2026-11-30",
+     "last_verified": "2026-11-30",
+     "native_deadline_text": "01/08/2027 (Step-1) | 03/19/2027 (Step-2)",
+     "native_status": "dated",
+     "opportunity_id": "364304:e-3",
+     "ordinal_label": "E.3",
+     "own_deadline": null,
+     "own_deadline_is_advisory": true,
+     "page_end": null,
+     "page_start": null,
+     "parent_id": "364304",
+     "parent_opportunity_number": "NNH25ZDA001N-SBR",
+     "pattern_family": null,
+     "program_area_labels": [],
+     "publication_reason": "high_confidence",
+     "publication_state": "publishable",
+     "record_type": "subtopic",
+     "segmentation_method": null,
+     "source_document_hash": "bf5077627a7bb61d21ff68590584ba13edc4a6c0a3810b853bd10b2220f94bbf",
+     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 84.html",
+     "source_role": "authoritative_announcement",
+     "source_version": {
+      "amendment": 84,
+      "year": 2025
+     },
+     "status": "posted",
+     "subtopic_code": "E.3",
+     "subtopic_code_norm": "e-3",
+     "subtopic_id": "364304:e-3",
+     "subtopic_ordinal": 59,
+     "subtopic_source": "native",
+     "summary": "NASA ROSES program element E.3: Space Biology: Research Studies.",
+     "term_display": {
+      "01": "01",
+      "03": "03",
+      "08": "08",
+      "19": "19",
+      "2027": "2027",
+      "biology": "Biology",
+      "division": "division",
+      "rose": "ROSES",
+      "space": "Space",
+      "step-1": "Step-1",
+      "step-2": "Step-2",
+      "study": "Studies"
+     },
+     "title": "Space Biology: Research Studies",
+     "title_fingerprint": "73d1fe36",
+     "topic_areas": []
+    }
+   ]
+  },
+  "364305": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364307": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364309": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364310": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364314": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "39841": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -40623,71 +40690,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
-  },
-  "nasa-roses:25-B.9-b72c625ed1": {
-   "segmentation_method": "nasa_roses_table",
-   "subtopic_count": 1,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopics": [
-    {
-     "amended": true,
-     "child_source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-HFORT",
-     "child_type": "subject",
-     "confidence": "high",
-     "division": "B",
-     "evidence_anchor": null,
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-11-23",
-     "last_verified": "2026-11-23",
-     "native_deadline_text": "01/21/2027 (Step-1) | 06/25/2027 (Step-2)",
-     "native_status": "dated",
-     "opportunity_id": "nasa-roses:25-B.9-b72c625ed1:b-9",
-     "ordinal_label": "B.9",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": null,
-     "page_start": null,
-     "parent_id": "nasa-roses:25-B.9-b72c625ed1",
-     "parent_opportunity_number": "NNH25ZDA001N-HFORT",
-     "pattern_family": null,
-     "program_area_labels": [],
-     "publication_reason": "high_confidence",
-     "publication_state": "publishable",
-     "record_type": "subtopic",
-     "segmentation_method": null,
-     "source_document_hash": "a7c052e89b4ea5a7741873211ef3dedf5fd268c61b08248cd034ba85c25cecee",
-     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 83.html",
-     "source_role": "authoritative_announcement",
-     "source_version": {
-      "amendment": 83,
-      "year": 2025
-     },
-     "status": "posted",
-     "subtopic_code": "B.9",
-     "subtopic_code_norm": "b-9",
-     "subtopic_id": "nasa-roses:25-B.9-b72c625ed1:b-9",
-     "subtopic_ordinal": 26,
-     "subtopic_source": "native",
-     "summary": "NASA ROSES program element B.9: Heliophysics Flight Opportunities in Research and Technology.",
-     "term_display": {
-      "01": "01",
-      "06": "06",
-      "2027": "2027",
-      "21": "21",
-      "25": "25",
-      "division": "division",
-      "flight": "Flight",
-      "heliophysic": "Heliophysics",
-      "rose": "ROSES",
-      "step-1": "Step-1",
-      "step-2": "Step-2",
-      "technology": "Technology"
-     },
-     "title": "Heliophysics Flight Opportunities in Research and Technology",
-     "title_fingerprint": "8865da26",
-     "topic_areas": []
-    }
-   ]
   },
   "nasa-roses:25-D.3F-a0947606d9": {
    "segmentation_method": null,
@@ -41173,13 +41175,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "sam-gov:d76bdb7bdda443e3b42e4214118cc746": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "sam-gov:e2a7a0592bfc4d43a0ab18d0c39147d3": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -42143,13 +42138,6 @@ globalThis.SUBTOPIC_CATALOG={
     }
    ]
   },
-  "sam-gov:f727147c651f4d63b6ebb629d3feb37a": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "sam-gov:fac0dcbe5eff43ab92e3dadb319daed1": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -42244,8 +42232,8 @@ globalThis.SUBTOPIC_CATALOG={
  },
  "schema_version": 1,
  "search_index": {
-  "average_document_length": 140.97787610619469,
-  "document_count": 226,
+  "average_document_length": 140.41409691629957,
+  "document_count": 227,
   "document_lengths": [
    836,
    401,
@@ -42472,6 +42460,7 @@ globalThis.SUBTOPIC_CATALOG={
    14,
    7,
    15,
+   13,
    13
   ],
   "postings": {
@@ -42487,6 +42476,8 @@ globalThis.SUBTOPIC_CATALOG={
     220,
     1,
     225,
+    1,
+    226,
     1
    ],
    "02": [
@@ -42505,6 +42496,8 @@ globalThis.SUBTOPIC_CATALOG={
     221,
     1,
     223,
+    1,
+    226,
     1
    ],
    "04": [
@@ -42523,6 +42516,8 @@ globalThis.SUBTOPIC_CATALOG={
     216,
     1,
     219,
+    1,
+    226,
     1
    ],
    "09": [
@@ -43061,7 +43056,9 @@ globalThis.SUBTOPIC_CATALOG={
    ],
    "19": [
     6,
-    2
+    2,
+    226,
+    1
    ],
    "1930": [
     85,
@@ -43289,6 +43286,8 @@ globalThis.SUBTOPIC_CATALOG={
     224,
     1,
     225,
+    2,
+    226,
     2
    ],
    "21": [
@@ -49729,7 +49728,9 @@ globalThis.SUBTOPIC_CATALOG={
     13,
     2,
     19,
-    2
+    2,
+    226,
+    1
    ],
    "biomaterial": [
     2,
@@ -57301,6 +57302,8 @@ globalThis.SUBTOPIC_CATALOG={
     224,
     1,
     225,
+    1,
+    226,
     1
    ],
    "dmitry": [
@@ -80473,6 +80476,8 @@ globalThis.SUBTOPIC_CATALOG={
     224,
     1,
     225,
+    1,
+    226,
     1
    ],
    "rotary-w": [
@@ -82785,6 +82790,8 @@ globalThis.SUBTOPIC_CATALOG={
     94,
     1,
     221,
+    1,
+    226,
     1
    ],
    "spaceflight": [
@@ -83391,6 +83398,8 @@ globalThis.SUBTOPIC_CATALOG={
     222,
     1,
     225,
+    1,
+    226,
     1
    ],
    "step-2": [
@@ -83401,6 +83410,8 @@ globalThis.SUBTOPIC_CATALOG={
     222,
     1,
     225,
+    1,
+    226,
     1
    ],
    "stephanie": [
@@ -83879,6 +83890,8 @@ globalThis.SUBTOPIC_CATALOG={
     63,
     1,
     90,
+    1,
+    226,
     1
    ],
    "sub": [
@@ -90126,8 +90139,9 @@ globalThis.SUBTOPIC_CATALOG={
    "364039:b-8",
    "364221:d-10",
    "364280:d-11",
-   "nasa-roses:25-B.9-b72c625ed1:b-9"
+   "364302:b-9",
+   "364304:e-3"
   ]
  },
- "searchable_record_count": 226
+ "searchable_record_count": 227
 };
