@@ -158,6 +158,44 @@ def parse_dates(cell: str):
     return found
 
 
+def preliminary_deadlines(element: dict) -> list[dict]:
+    """Retain a dated first stage paired with one later full-submission cell.
+
+    A Step-1 label declares a stage, not whether it is mandatory. Only NASA's
+    explicit Mandatory/Optional NOI wording establishes that obligation.
+    """
+    cells = element.get("due_date_cells") or []
+    if len(cells) != 2:
+        return []
+    first = re.fullmatch(
+        r"\s*" + _DATE_RE.pattern
+        + r"\s*\(\s*(?P<label>Step[ -]1|(?:(?:Mandatory|Optional)\s+)?NOI)\s*\)\s*",
+        cells[0], re.IGNORECASE,
+    )
+    full = re.fullmatch(
+        r"\s*" + _DATE_RE.pattern + r"\s*(?:\(\s*Step[ -]2\s*\))?\s*",
+        cells[1], re.IGNORECASE,
+    )
+    first_dates, full_dates = parse_dates(cells[0]), parse_dates(cells[1])
+    if (not first or not full or len(first_dates) != 1 or len(full_dates) != 1
+            or first_dates[0] >= full_dates[0]):
+        return []
+    label = first["label"].casefold()
+    kind = "letter_of_intent" if "noi" in label else "preproposal"
+    required = True if label.startswith("mandatory") else False if label.startswith("optional") else None
+    citation = {"source_field": "source listing", "source_url": element.get("element_url"),
+                "quote": cells[0]}
+    return [{
+        "kind": kind, "stage": kind, "date": first_dates[0].isoformat(),
+        "required": required,
+        "obligation": "required" if required is True else "optional" if required is False else "unknown",
+        "date_status": "known", "note": cells[0], "source": "NASA ROSES",
+        "source_url": element.get("element_url"), "source_field": "source listing",
+        "confidence": "source_listed", "citation": citation,
+        **({"requirement_citation": dict(citation)} if required is not None else {}),
+    }]
+
+
 def _counts(values) -> dict:
     """Deterministic {value: count}, sorted, for diagnostics."""
     tally: dict = {}
@@ -549,6 +587,7 @@ class NasaRosesAdapter(SourceAdapter):
             agency="NASA Headquarters",
             status="posted",
             close_date=close_date,
+            additional_deadlines=preliminary_deadlines(element),
             # NASA's own wording, qualifiers intact: "(Step-1)", "(Mandatory NOI)",
             # "(Phase-1 via ARK RPS)", "No Due Date [3]".
             deadline_note=element["native_deadline_text"] or None,

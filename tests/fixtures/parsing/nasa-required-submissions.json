@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-30",
+  "retained_candidate": "9d7a00cada36b495e2633b9c1de2ab55409bcbff95e6a3ff1e3d2caf44ab4ab1",
+  "fresh_e3_payload_sha256": "409e27d4efffef21ac302234a4f1128fa1bfac6f4fd5d7c48d2da1c47351056a",
+  "fixture_scope": "Actual source opening clauses and canonical fields; generic ROSES boilerplate omitted.",
+  "cases": [
+    {
+      "name": "ROSES 2025: D.4 Theoretical and Computational Astrophysics Networks",
+      "record": {
+        "opportunity_id": "363747",
+        "title": "ROSES 2025: D.4 Theoretical and Computational Astrophysics Networks",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/363747",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-TCAN",
+        "primary_document_url": null,
+        "description": "PLEASE NOTE: this program has MANDATORY Notices of Intent, which are due via NSPIRES by October 15, 2026. See the full posting on NSPIRES for details. NOTICE: September 18, 2026. The instructions regarding biographical sketches and Current and Pending Support in Table D.4-2 have been improved. New text is in bold and deleted text is struck through. NOTICE: Amended August 31, 2026. This amendment releases the final text for this program element, which was previously TBD. Mandatory NOIs are due October 15, 2026, and proposals are due December 3, 2026. There are several major changes since the prior (2022) opportunity, so proposers please read carefully. This program will evaluate proposals using an enhanced dual-anonymous peer review, see Section 5 and the associated \"Guidelines for Proposers to ROSES DAPR Programs\" document under \"Other Documents\" on the right side of this NSPIRES page.",
+        "close_date": "2026-12-03",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-03",
+            "time": "11:59:59 PM",
+            "timezone": "EST",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363747",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-24T22:19:08.778383Z",
+            "document_evidence_id": "evidence-363747-e5f82bc233bb",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": true,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-24T22:21:02.223886Z",
+            "last_seen_at": "2026-10-24T22:21:02.223886Z",
+            "name": null,
+            "sha256": "1860682b58533b4865925373bc0e16ca81ec9a3e3927b2e7e4077b1a98df9d0d",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-TCAN",
+            "version": 2
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "letter_of_intent",
+        "preliminary_date": "2026-10-15",
+        "full_date": "2026-12-03",
+        "next_date": "2026-12-03",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: A.17 Hydrosphere",
+      "record": {
+        "opportunity_id": "363789",
+        "title": "ROSES 2025: A.17 Hydrosphere",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/363789",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-HYDRO",
+        "primary_document_url": null,
+        "description": "The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is October 8, 2026. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. ﻿NOTICE: September 18, 2026. Several corrections have been made: (1) Information about the 2027–2028 winter field campaign has been updated in Section 5, (2) Details on the redacted and anonymized budget requirements have been added to Table A.17-1, and (3) Text on Biographical Sketches and Current and Pending Support in Table A.17-2 has been improved. New text is in bold and deleted text is struck through NOTICE: Amended September 2, 2026. This amendment adds this new program element to ROSES-2025. Step-1 proposals are due October 8, 2026, and Step-2 proposals are due January 28, 2027. Any proposal not preceded by an on-time compliant Step-1 proposal will be returned without review. A briefing for potential proposers to this program element will occur Monday, September 14, from 2-3 PM Eastern Time. Connection information will be posted under \"other documents\" on the NSPIRES page for this program element. Proposals submitted to this program will be evaluated using dual anonymous peer review, see Section 8.2 of this program element. The Scientific/Technical/Management section of proposals is limited to 10 pages. Proposers to this program element are strongly encouraged to use the optional Earth Science Division template for the required summary table of work effort at https://science.nasa.gov/researchers/templates-for-earth-science-division-appendix-a-roses-proposals.",
+        "close_date": "2027-01-28",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-28",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363789",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-09-23T15:03:20.342299Z",
+            "document_evidence_id": "evidence-363789-034c9356cf97",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-16T16:56:01.088916Z",
+            "last_seen_at": "2026-10-16T16:56:01.088916Z",
+            "name": null,
+            "sha256": "be92f0bf307e362e05e6f589e4a00221a760cea670e94b77cbf43c07df1d68a0",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-HYDRO",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "preproposal",
+        "preliminary_date": "2026-10-08",
+        "full_date": "2027-01-28",
+        "next_date": "2027-01-28",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: B.8 Heliophysics Spaceflight Science Foundations",
+      "record": {
+        "opportunity_id": "364039",
+        "title": "ROSES 2025: B.8 Heliophysics Spaceflight Science Foundations",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364039",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-SSF",
+        "primary_document_url": null,
+        "description": "The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is November 20, 2026. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. ﻿NOTICE: Amended October 8, 2026. This amendment adds this new program element to ROSES-2025. A virtual telecon for potential proposers will be held October 26 at noon Eastern Time. Connect information will be posted on the right of this NSPIRES page under \"Other documents\". Step-1 proposals are due by November 20, 2026, and Step-2 proposals are due February 5, 2027, see Section 3.1. An individual may be the Principal Investigator (PI) of one and only one proposal to this program element unless they are serving as the Institutional PI for a proposal with a Co-I/Science PI who has not been granted PI status at the submitting institution. There is no limit on the number of times an individual may serve as the Institutional PI. The rules regarding interagency awards described in Section 1.1.1 of B.1 Heliophysics Research Program Overview and Section 4 apply to this program element. Proposals submitted to this program will be evaluated using a dual-anonymous review process. Proposals must be prepared according to the guidelines in Section 3.2 and in the associated \"Guidelines for Proposers to ROSES DAPR Programs\" document under \"Other Documents\" on the NSPIRES page for this program element. All proposers are strongly encouraged to use the standard SMD template for the Open Science Data Management Plan see https://science.nasa.gov/researchers/sara/faqs/OSDMP",
+        "close_date": "2027-02-05",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-02-05",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364039",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-17T13:51:21.718795Z",
+            "last_seen_at": "2026-10-17T13:51:21.718795Z",
+            "name": null,
+            "sha256": "9b402c9cc057f2298b893c47fecedfa230b86f18ebc7d954989144b7ffa19863",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-SSF",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "preproposal",
+        "preliminary_date": "2026-11-20",
+        "full_date": "2027-02-05",
+        "next_date": "2027-02-05",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
+      "record": {
+        "opportunity_id": "364280",
+        "title": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364280",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-USCAPS",
+        "primary_document_url": null,
+        "description": "Please note that this program requests optional Notices of Intent, which are due via NSPIRES by January 4th 2027. See the full posting on NSPIRES for details. ﻿NOTICE: Amended November 18, 2026. This amendment presents a new program element in ROSES-2025. Mandatory NOIs (see Section 3.1) are due by January 4, 2027, and full proposals are due by February 18, 2027. A videoconference for prospective proposers to this program element will be held at noon Eastern Time on December 11, 2026. The connection information will be posted under \"Other Documents\" on the NSPIRES page for this program element well in advance of the December 11 telecon. The page limits and contents of the Main Proposal Document are not standard. The required Science Justification, Technical Approach, and Management Plan subsections each have its own page limit, see Section 3.2.1. This program element requires the submission of a Notice of Intent (NOI). Proposals that are not preceded by the mandatory NOI will be returned without review. No feedback will be provided in response to the NOI. See Section 3.1 for further information. Proposals submitted to this program element will be evaluated using dual-anonymous peer review (DAPR). Proposals must be prepared according to the guidelines in Section 3.3 and in the associated \"Guidelines for Proposers to ROSES DAPR Programs\" posted under other documents on the NSPIRES page for this program element.",
+        "close_date": "2027-02-18",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-02-18",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364280",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-23T18:04:55.814269Z"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-USCAPS",
+            "name": null,
+            "source_kind": "agency_notice",
+            "content_type": "text/html;charset=UTF-8",
+            "sha256": "def17423fb063cee219954f396ea5010628ad22c22762ff0935d0a91a8e871b6",
+            "version": 1,
+            "first_seen_at": "2026-11-23T17:35:39.397275Z",
+            "last_seen_at": "2026-11-23T17:35:39.397275Z",
+            "changed_since_previous": false
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "letter_of_intent",
+        "preliminary_date": "2027-01-04",
+        "full_date": "2027-02-18",
+        "next_date": "2027-01-04",
+        "access": "open"
+      }
+    },
+    {
+      "name": "ROSES 2025: B.7 The Heliophysics Low-Cost Access to Space",
+      "record": {
+        "opportunity_id": "364032",
+        "title": "ROSES 2025: B.7 The Heliophysics Low-Cost Access to Space",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364032",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-LCAS",
+        "primary_document_url": null,
+        "description": "The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is November 20, 2026. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. NOTICE: Corrected October 16, 2026: In the first paragraph of the introduction a vestigial reference to cubesats was replaced with \"airborne platforms\". New text is in bold and deleted text is struck through. NOTICE: Amended October 7, 2026. This amendment adds this new program element to ROSES-2025. Step-1 proposals are due by November 20, 2026, and Step-2 proposals are due March 16, 2027. The page limit for the anonymized central Science-Technical-Management (S/T/M) section of proposals is 20 pages. Proposers must provide a separately uploaded Payload Reference Document (PRD) to allow NASA to best match the research payload needs with multiple compatible flight platforms and identify the greatest suborbital research capabilities and launch flexibilities possible. See Section 1.3.1. New: Proposals must include a “Rideshare Opportunity” section that describes the availability of resources for a rideshare instrument to be included with the flight. See Section 4.4. New: Proposals self-identified as \"science-enabling-only\" must include an Application of Traceability Matrix, see 4.2.3. New: Proposals will be submitted via a binding two-step submission process, see Section 3. New: Proposals will be evaluated using dual anonymous peer review, so the technical proposal must be anonymized, see Section 5.1. All proposers are strongly encouraged to use the standard SMD template for the Open Science Data Management Plan see https://science.nasa.gov/researchers/sara/faqs/OSDMP",
+        "close_date": "2027-03-16",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-03-16",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364032",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-17T13:49:52.118374Z",
+            "document_evidence_id": "evidence-364032-e2fbd98ad288",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-17T13:51:21.718795Z",
+            "last_seen_at": "2026-10-17T13:51:21.718795Z",
+            "name": null,
+            "sha256": "bf828b347b3c4727b8acbb41bc84b9658c5a3091e9d24bb6f563f6e6aa40af81",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-LCAS",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": [
+            {
+              "citation": {
+                "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-LCAS",
+                "document_name": null,
+                "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-LCAS",
+                "extracted_at": "2026-10-17T13:51:21.718795Z",
+                "location": "section “Notices”",
+                "page": null,
+                "quote": "…Section 1.3.1. New: Proposals must include a \"Rideshare Opportunity\" section that describes the availability of resources for a rideshare instrument to be included with the flight. See Section 4.4. New: Proposals self-identified as \"science-enabling-only\" must include an Application of Traceability Matrix, see 4.2.3. New: Proposals will be submitted via a…",
+                "section": "Notices",
+                "sha256": "bf828b347b3c4727b8acbb41bc84b9658c5a3091e9d24bb6f563f6e6aa40af81",
+                "structural_reference": {
+                  "block_id": "html-24",
+                  "heading_path": [
+                    "Misconduct Policy",
+                    "B.7 The Heliophysics Low-Cost Access to SpaceClose",
+                    "Notices"
+                  ],
+                  "kind": "list_item",
+                  "source_position": [
+                    393,
+                    7
+                  ]
+                }
+              },
+              "confidence": "machine_extracted_needs_verification",
+              "display_value": "Data management plan (required)",
+              "fact_contract": "typed-notice-facts-1",
+              "id": "evidence-364032-0445c12c3e56",
+              "label": "Data management plan",
+              "obligation": "required",
+              "parser_version": "component-owner-3",
+              "source_authority": "machine_extracted_official_document",
+              "stage": "application",
+              "subject": "Data management plan",
+              "type": "application_component",
+              "value": "Data management plan"
+            }
+          ]
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "preproposal",
+        "preliminary_date": "2026-11-20",
+        "full_date": "2027-03-16",
+        "next_date": "2027-03-16",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology",
+      "record": {
+        "opportunity_id": "364302",
+        "title": "ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364302",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-HFORT",
+        "primary_document_url": null,
+        "description": "The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is 01/22/2027. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. ﻿NOTICE: Amended November 23, 2026. This amendment adds this new program element to ROSES-2025. Step-1 proposals are due by January 22, 2027, and Step-2 proposals are due June 25, 2027. The page limit for the central Science/Technical/Management section of proposals is 30 pages. Proposals to this program element have required components that are not standard for ROSES, e.g., a Science Traceability Matrix and, for some proposals, a Technology Traceability Matrix, please read carefully. All proposers are strongly encouraged to use the standard SMD template for the Open Science Data Management Plan see https://science.nasa.gov/researchers/sara/faqs/OSDMP. New: H-FORT is implementing Dual Anonymous Peer Review, see Section 5.2. New: H-FORT will be utilizing a binding two-step submission process, see Section 6. In addition to the science and science-enabling investigations described in Section 1, a special topic on Space Working Environment is solicited this year for demonstration of technologies to characterize small space debris and dusty plasmas in the LEO environment.",
+        "close_date": "2027-06-25",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-06-25",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364302",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-24T20:47:01.326659Z",
+            "document_evidence_id": "evidence-364302-438f0160ce46",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-HFORT",
+            "name": null,
+            "source_kind": "agency_notice",
+            "content_type": "text/html;charset=UTF-8",
+            "sha256": "a9ca3c9e936cbafa867cd452a9d6b22aede1097d65c808d78aac921a35f7b0d3",
+            "version": 1,
+            "first_seen_at": "2026-11-24T20:48:13.499243Z",
+            "last_seen_at": "2026-11-24T20:48:13.499243Z",
+            "changed_since_previous": false
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Environmental science",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Environmental science",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "preproposal",
+        "preliminary_date": "2027-01-22",
+        "full_date": "2027-06-25",
+        "next_date": "2027-01-22",
+        "access": "open"
+      }
+    },
+    {
+      "name": "ROSES 2025: E.3 Space Biology: Research Studies",
+      "record": {
+        "opportunity_id": "364304",
+        "title": "ROSES 2025: E.3 Space Biology: Research Studies",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364304",
+        "opportunity_number": "NNH25ZDA001N-SBR",
+        "description": "The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is January 8, 2027 . Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted.\nNOTICE: Amended November 24, 2026. This amendment releases final text for this program element, which was previously TBD. Step-1 proposals are due January 8, 2027, and Step-2 proposals are due March 19, 2027.\nA pre-proposer’s townhall for potential applicants will be held virtually on December 10, at 3 pm Eastern Time. Connect information for the townhall will appear \"Other Documents\" on the right side of this NSPIRES page.\nThis program will use dual-anonymous peer review, see Section 3.2.1 .",
+        "close_date": "2027-03-19",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-03-19",
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364304",
+            "source_field": "CloseDate",
+            "confidence": "official_structured"
+          }
+        ],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "not_fetched",
+        "document_evidence": null
+      },
+      "expected": {
+        "kind": "preproposal",
+        "preliminary_date": "2027-01-08",
+        "full_date": "2027-03-19",
+        "next_date": "2027-01-08",
+        "access": "open"
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "ROSES 2025: D.10 Astrophysics Theory",
+      "record": {
+        "opportunity_id": "364221",
+        "title": "ROSES 2025: D.10 Astrophysics Theory",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364221",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-ATP",
+        "primary_document_url": null,
+        "description": "NOTICE: Amended November 5, 2026. This amendment presents a new program element in ROSES-2025. Neither NOIs nor Step-1 Proposals are requested. Proposals are due February 3, 2027. Proposals submitted to this program will be evaluated using dual-anonymous peer review (DAPR). Proposals must be prepared according to the guidelines in Section 5 and in the associated \"Guidelines for Anonymous Proposals\" document under \"Other Documents\" on the NSPIRES page for this program element. The \"Open Science and Data Management Plan\" shall be a separate section of the proposal of up to 2 pages immediately following the references and citations for the Science Technical Management section, see Section 2.2.",
+        "close_date": "2027-02-03",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-02-03",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364221",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-06T17:35:05.562396Z",
+            "document_evidence_id": "evidence-364221-8fd092be6344",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-11-06T17:36:44.254523Z",
+            "last_seen_at": "2026-11-06T17:36:44.254523Z",
+            "name": null,
+            "sha256": "1719083860bc2fde5314dd69f6e1bb453351625ca3b7685ee23407120a6c87e7",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-ATP",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      }
+    },
+    {
+      "name": "Home Study and Post-Release Services for Unaccompanied Alien Children​​",
+      "record": {
+        "opportunity_id": "361822",
+        "title": "Home Study and Post-Release Services for Unaccompanied Alien Children​​",
+        "agency": "Administration for Children and Families - ORR",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/361822",
+        "funding_opportunity_url": "https://www.acf.hhs.gov/orr/grants/ucb",
+        "primary_document_url": null,
+        "description": "This NOFO is modified. Changes are made to Step 1: Review the Opportunity. The Office of Refugee Resettlement (ORR) provides temporary housing and care for children who arrive in the United States alone. These are children who are under 18 years old, don't have legal permission to be in the U.S., and don't have a parent or legal guardian in the U.S. who can take care of them. ORR runs the Home Study and Post-Release Services Program to help these children. Before placing a child with a sponsor, ORR carefully checks potential homes to make sure they're safe and appropriate. After placement, ORR provides ongoing support to help children and their sponsors succeed. This support helps children adjust to living with their sponsor, connect with their community, stay safe and healthy, and navigate the immigration court process. The goal is to make sure children are placed in safe homes and have the support they need to thrive while their immigration cases move forward.",
+        "close_date": "2027-10-01",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-10-01",
+            "time": "11:59 pm",
+            "timezone": "Eastern Standard Time",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 pm Eastern Standard Time on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/361822",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-08-04T12:19:23.490111Z"
+          }
+        ],
+        "submission_requirements": null,
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "failed",
+        "document_evidence": null,
+        "eligibility_text": "Current RecipientsCurrent recipients in the final year of their project period must check when their project period ends",
+        "award_floor": 1000000,
+        "award_ceiling": 100000000,
+        "topic_areas": []
+      }
+    },
+    {
+      "name": "ROSES25: D.3F NuSTAR Cycle 13, Fermi Cycle 20, Swift Cycle 23, and TESS Cycle 10",
+      "record": {
+        "opportunity_id": "nasa-roses:25-D.3F-a0947606d9",
+        "title": "ROSES25: D.3F NuSTAR Cycle 13, Fermi Cycle 20, Swift Cycle 23, and TESS Cycle 10",
+        "agency": "NASA Headquarters",
+        "source": "NASA ROSES",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+        "funding_opportunity_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+        "primary_document_url": null,
+        "description": "NASA ROSES-2025 program element D.3F, appendix division D. Published status: dated; due dates as printed: N/A | 01/28/2027 (Phase-1 via ARK RPS). Source: ROSES Table 3 (SOLICITED RESEARCH PROGRAMS).",
+        "close_date": "2027-01-28",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-28",
+            "time": null,
+            "timezone": null,
+            "note": "N/A | 01/28/2027 (Phase-1 via ARK RPS)",
+            "estimated": false,
+            "source": "NASA ROSES",
+            "source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-20T15:28:21.723067Z",
+            "last_seen_at": "2026-10-20T15:28:21.723067Z",
+            "name": null,
+            "sha256": "9ac97ffe15e1b2f21210761b6fad2bf1f9e18cd8096f1a779b7800e1a472ed08",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": [
+            {
+              "citation": {
+                "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+                "document_name": null,
+                "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={A952E51B-7AD4-B180-2F8C-4E8A79AFFAED}&path=&method=init",
+                "extracted_at": "2026-10-20T15:28:21.723067Z",
+                "location": "section “Notices”",
+                "page": null,
+                "quote": "…bservations with IXPE have been removed, see Section 9. Deleted text is struck through. The due date for IXPE Phase-1 Proposals (submitted via ARK RPS) remains September 17, 2026. NOTICE: Amended July 27, 2026. The work plan previously included in the anonymized scientific justification Section of Phase-1 proposals must now be provided in the Expertise and…",
+                "section": "Notices",
+                "sha256": "9ac97ffe15e1b2f21210761b6fad2bf1f9e18cd8096f1a779b7800e1a472ed08",
+                "structural_reference": {
+                  "block_id": "html-33",
+                  "heading_path": [
+                    "Misconduct Policy",
+                    "D.3 Combined General Investigator General Observer ProgramClose",
+                    "Notices"
+                  ],
+                  "kind": "list_item",
+                  "source_position": [
+                    496,
+                    7
+                  ]
+                }
+              },
+              "confidence": "machine_extracted_needs_verification",
+              "display_value": "Work plan (required)",
+              "fact_contract": "typed-notice-facts-1",
+              "id": "evidence-nasa-roses:25-D.3F-a0947606d9-f2fb86e6c76f",
+              "label": "Work plan",
+              "obligation": "required",
+              "parser_version": "component-owner-3",
+              "source_authority": "machine_extracted_official_document",
+              "stage": "application",
+              "subject": "Work plan",
+              "type": "application_component",
+              "value": "Work plan"
+            }
+          ]
+        },
+        "eligibility_text": null,
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Space and aeronautics"
+        ]
+      }
+    },
+    {
+      "name": "ROSES25: E.3 Space Biology: Research Studies",
+      "record": {
+        "opportunity_id": "nasa-roses:25-E.3-cba8eb9e1d",
+        "title": "ROSES25: E.3 Space Biology: Research Studies",
+        "agency": "NASA Headquarters",
+        "source": "NASA ROSES",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={68D1D33B-89DC-AA9F-6561-52F1DB70E80B}&path=&method=init",
+        "funding_opportunity_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={68D1D33B-89DC-AA9F-6561-52F1DB70E80B}&path=&method=init",
+        "primary_document_url": null,
+        "description": "NASA ROSES-2025 program element E.3, appendix division E. Published status: dated; due dates as printed: 01/08/2027 (Step-1) | 03/19/2027 (Step-2). Source: ROSES Table 3 (SOLICITED RESEARCH PROGRAMS).",
+        "close_date": "2027-03-19",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-03-19",
+            "time": null,
+            "timezone": null,
+            "note": "01/08/2027 (Step-1) | 03/19/2027 (Step-2)",
+            "estimated": false,
+            "source": "NASA ROSES",
+            "source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={68D1D33B-89DC-AA9F-6561-52F1DB70E80B}&path=&method=init",
+            "source_field": "source listing",
+            "confidence": "source_listed",
+            "document_evidence_id": "evidence-nasa-roses:25-E.3-cba8eb9e1d-8a0653defd92",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={68D1D33B-89DC-AA9F-6561-52F1DB70E80B}&path=&method=init",
+            "name": null,
+            "source_kind": "agency_notice",
+            "content_type": "text/html;charset=UTF-8",
+            "sha256": "fc1f43b70dbaad1e6f0f346f778995d65ddc95f180111b7b1ececbba9f448f72",
+            "version": 1,
+            "first_seen_at": "2026-11-24T20:48:13.499243Z",
+            "last_seen_at": "2026-11-24T20:48:13.499243Z",
+            "changed_since_previous": false
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Biology and biotechnology",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": null,
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Biology and biotechnology",
+          "Space and aeronautics"
+        ]
+      }
+    }
+  ]
+}

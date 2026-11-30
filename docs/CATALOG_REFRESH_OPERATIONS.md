@@ -99,6 +99,37 @@ also repairs the same missing infectious-disease label on related retained
 records, while generic uses of "aids" remain unrelated. This is a deterministic
 projection repair; it does not claim another source collection.
 
+## November 24 prerequisite review hold
+
+Run `45483444447` persisted candidate
+`9d7a00cada36b495e2633b9c1de2ab55409bcbff95e6a3ff1e3d2caf44ab4ab1`
+and passed its seven gates. Publication PR #436 then received a terminal finding:
+NASA E.3 exposed the March 19, 2027 full-proposal deadline without making the
+mandatory January 8 Step-1 deadline actionable. Publication stopped before any
+serving mutation. Eleven later refreshes held that rejected candidate; they did
+not repeat collection or provider work. Source-transport recovery correctly
+declined to retry a terminal data-review finding.
+
+The affected source family includes explicit NASA Step-1 and mandatory-NOI
+prerequisites in official synopses, and labeled preliminary dates in NASA's
+Table 3. Preserve the full-proposal close date and the source citations. A bare
+Step-1 label establishes a dated stage, but not that it is mandatory; keep its
+obligation unknown unless the source explicitly establishes it. A passed
+mandatory gate must qualify access for new proposers instead of displaying the
+later full-proposal date as unrestricted. An ordinary Phase-1-only call or a
+section heading is not evidence of a preliminary submission.
+
+On November 30 the retained source clock is six days old. Keep its immutable
+candidate, original ledger, and receipts for reproduction. After the bounded
+source-parser repair passes exact-head review and protected merge, the current
+daily source window requires a normal protected `generate` run. Preserve valid
+native document, structure, team, and vector caches under their existing input
+contracts. The November 24 ledger is not reset or relabeled, and a correction
+audit timestamp cannot establish a November 30 source collection. Close the
+rejected parent only after its replacement has passed review, publication, and
+exact live verification; require the natural freshness monitor to observe the
+replacement before calling the incident recovered.
+
 ## Independent public freshness check
 
 The Alerts Worker observes the public Pages marker, publication receipt, and exact catalog metadata once per hour on its existing Cloudflare retry schedule. Its read-only `/catalog-health` endpoint reports public publication availability, source freshness, and the age of the observation independently of Alerts delivery health. The source clock must fall in the current day's 10:17 UTC window by 6 p.m. Eastern. Before 6 p.m. the previous daily window is acceptable.
