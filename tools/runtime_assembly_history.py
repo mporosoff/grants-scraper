@@ -132,7 +132,7 @@ def no_generation_allowance(root, repository, run, artifacts, *, api=None):
     identifier = manifest['candidate_id']; producers = []
     for number in range(1, run['run_attempt'] + 1):
         meta = history.authenticate_attempt(repository, run, number, api=api)
-        jobs = history._jobs(run, meta, api=api, full=number == 1)
+        jobs = history.executed_jobs(repository, run, meta, api=api, full=number == 1)
         if any(job['conclusion'] != 'skipped' for name, job in jobs.items()
                if name in history.PRODUCERS - {'assemble'} or name == 'sam-preflight'):
             return False

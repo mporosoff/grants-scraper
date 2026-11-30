@@ -789,7 +789,7 @@ def _require_reconciliation_restore_history(repository, run, producers, restores
                                 'head_sha': meta['head_sha'], 'event': meta['event'], 'path': meta['path']}:
                     raise ValueError('Reconciliation producer changed')
             elif any(job['conclusion'] != 'skipped' and name not in history.DOWNSTREAM
-                     for name, job in history._jobs(run, meta, api=read, full=False).items()):
+                     for name, job in history.executed_jobs(repository, run, meta, api=read, full=False).items()):
                 raise ValueError('Later generation or correction work started')
     except (ValueError, KeyError, TypeError, OSError, subprocess.SubprocessError) as error:
         raise Hold('Later release attempts do not authenticate completed reconciliation restore: ' + str(error), run['id']) from error
