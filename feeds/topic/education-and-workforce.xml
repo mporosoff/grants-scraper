@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-11-23T18:07:22Z</updated>
+  <updated>2026-11-30T21:54:19Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -360,6 +360,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-18 | The Institutional Development Award program develops biomedical research capacity in states that have historically received low levels of NIH funding (IDeA states). The IDeA Networks of Biomedical Research Excellence (INBRE) Notice of Funding Opportunity will support statewide networks in IDeA states made up of one or more research intensive institution and multiple primarily undergraduate institu…</summary>
   </entry>
   <entry>
+    <title>Curriculum Development: Western Civilization</title>
+    <link href="https://www.grants.gov/search-results-detail/364310"/>
+    <id>urn:funding-finder:grants-gov:364310</id>
+    <updated>2027-02-17T00:00:00Z</updated>
+    <author><name>National Endowment for the Humanities</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <summary>National Endowment for the Humanities | Estimated Application 2027-05-05 | The purpose of this program is to support formal education by strengthening the teaching and study of the humanities at institutions of higher education. Projects must be focused on Western civilization, American history, American government and civics, and/or the Great Books tradition.</summary>
+  </entry>
+  <entry>
     <title>Continuation of the Exceptional Longevity Data Management and Coordinating Center (EL DMCC) (U24 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363945"/>
     <id>urn:funding-finder:grants-gov:363945</id>
@@ -524,6 +534,17 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
   </entry>
   <entry>
+    <title>Strengthening U.S. Public Health Infrastructure Through Tailored Support</title>
+    <link href="https://www.grants.gov/search-results-detail/364314"/>
+    <id>urn:funding-finder:grants-gov:364314</id>
+    <updated>2027-01-10T00:00:00Z</updated>
+    <author><name>Centers for Disease Control-PHIC</name></author>
+    <category term="Data science"/>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
+  </entry>
+  <entry>
     <title>Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems</title>
     <link href="https://www.grants.gov/search-results-detail/364270"/>
     <id>urn:funding-finder:grants-gov:364270</id>
@@ -589,26 +610,5 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Education and workforce"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-02-03 | The Children’s Hospitals Graduate Medical Education (CHGME) Payment Program funds freestanding, children's hospitals. The money helps their graduate medical education (GME) programs train resident physicians and dentists.</summary>
-  </entry>
-  <entry>
-    <title>Bridge2AI Network for AI Health Science</title>
-    <link href="https://www.grants.gov/search-results-detail/363107"/>
-    <id>urn:funding-finder:grants-gov:363107</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
-  </entry>
-  <entry>
-    <title>Zero Suicide Initiative</title>
-    <link href="https://www.grants.gov/search-results-detail/363653"/>
-    <id>urn:funding-finder:grants-gov:363653</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <author><name>Indian Health Service</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <summary>Indian Health Service | Estimated Application 2027-03-01 | The purpose of this program is to strengthen suicide prevention in Indian health systems by implementing the Zero Suicide framework through a comprehensive, culturally informed approach. The program supports Tribal health systems in building leadership, workforce capacity, systematic suicide risk identification, timely engagement and evidence-based treatment, continuity of care, and quality improv…</summary>
   </entry>
 </feed>
