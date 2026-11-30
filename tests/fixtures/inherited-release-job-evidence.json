@@ -1,0 +1,883 @@
+{
+  "scope": "Native publish-only rerun 46531478492; complete program-area producer step evidence retained, other job steps omitted.",
+  "metadata": [
+    {
+      "id": 46531478492,
+      "run_attempt": 1,
+      "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+      "head_branch": "main",
+      "path": ".github/workflows/refresh-opportunities.yml",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-30T22:53:23Z",
+      "run_started_at": "2026-11-30T22:53:23Z",
+      "updated_at": "2026-11-30T23:21:19Z"
+    },
+    {
+      "id": 46531478492,
+      "run_attempt": 2,
+      "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+      "head_branch": "main",
+      "path": ".github/workflows/refresh-opportunities.yml",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-30T23:24:16Z",
+      "run_started_at": "2026-11-30T23:24:14Z",
+      "updated_at": "2026-11-30T23:26:47Z"
+    }
+  ],
+  "jobs": [
+    [
+      {
+        "id": 142249072358,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "plan",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T22:58:39Z",
+        "started_at": "2026-11-30T22:58:41Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249359536,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "program-area-revalidation",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:14Z",
+        "completed_at": "2026-11-30T23:01:45Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-30T22:59:15Z",
+            "completed_at": "2026-11-30T22:59:15Z"
+          },
+          {
+            "name": "Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-30T22:59:15Z",
+            "completed_at": "2026-11-30T22:59:39Z"
+          },
+          {
+            "name": "Run ./.github/actions/release-setup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-30T22:59:39Z",
+            "completed_at": "2026-11-30T22:59:54Z"
+          },
+          {
+            "name": "Restore this run's completed immutable correction",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 4,
+            "started_at": "2026-11-30T22:59:54Z",
+            "completed_at": "2026-11-30T22:59:54Z"
+          },
+          {
+            "name": "Load the exact original catalog candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-11-30T22:59:54Z",
+            "completed_at": "2026-11-30T23:00:04Z"
+          },
+          {
+            "name": "Authenticate original accounting and revalidate the selected saved evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-30T23:00:04Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Restore an already completed coherent vector pass",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 7,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Prepare one durable correction reservation before any vector request",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 8,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Persist the immutable correction reservation before provider dispatch",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 9,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Rebuild only the corrected corpus under unchanged vector limits",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 10,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Verify and checkpoint the complete coherent vector result",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 11,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Retain complete vector bytes before package or publication work",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 12,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Persist the modern correction identity before vector dispatch",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:57Z"
+          },
+          {
+            "name": "Rebuild the corrected corpus inside its original durable logical allowance",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 14,
+            "started_at": "2026-11-30T23:00:57Z",
+            "completed_at": "2026-11-30T23:00:57Z"
+          },
+          {
+            "name": "Verify the modern projection and sealed vector completion",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-11-30T23:00:57Z",
+            "completed_at": "2026-11-30T23:01:00Z"
+          },
+          {
+            "name": "Update public catalog and retained team references without generation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16,
+            "started_at": "2026-11-30T23:01:00Z",
+            "completed_at": "2026-11-30T23:01:00Z"
+          },
+          {
+            "name": "Assemble the corrected search package against the published corpus",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17,
+            "started_at": "2026-11-30T23:01:00Z",
+            "completed_at": "2026-11-30T23:01:02Z"
+          },
+          {
+            "name": "Persist a derived candidate with original source and spend provenance",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18,
+            "started_at": "2026-11-30T23:01:02Z",
+            "completed_at": "2026-11-30T23:01:35Z"
+          },
+          {
+            "name": "Preserve modern completed and partial work after every vector outcome",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19,
+            "started_at": "2026-11-30T23:01:35Z",
+            "completed_at": "2026-11-30T23:01:40Z"
+          },
+          {
+            "name": "Retain the immutable corrected catalog before ordinary protected validation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20,
+            "started_at": "2026-11-30T23:01:40Z",
+            "completed_at": "2026-11-30T23:01:42Z"
+          },
+          {
+            "name": "Post Run ./.github/actions/release-setup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 39,
+            "started_at": "2026-11-30T23:01:42Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 40,
+            "started_at": "2026-11-30T23:01:43Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 41,
+            "started_at": "2026-11-30T23:01:43Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          }
+        ]
+      },
+      {
+        "id": 142249361546,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-reconcile",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249361679,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "sam-preflight",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249361840,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-access-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249361959,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249362125,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-url-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249362451,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "assemble",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249362545,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-source-recovery",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249362694,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "catalog-identity-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142249363201,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "generate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T22:59:12Z",
+        "started_at": "2026-11-30T22:59:12Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142250761597,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "candidate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:01:45Z",
+        "started_at": "2026-11-30T23:01:47Z",
+        "completed_at": "2026-11-30T23:01:49Z",
+        "steps": []
+      },
+      {
+        "id": 142250805222,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "validate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:01:50Z",
+        "started_at": "2026-11-30T23:01:51Z",
+        "completed_at": "2026-11-30T23:10:42Z",
+        "steps": []
+      },
+      {
+        "id": 142255709195,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "publish",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2026-11-30T23:10:42Z",
+        "started_at": "2026-11-30T23:10:44Z",
+        "completed_at": "2026-11-30T23:21:11Z",
+        "steps": []
+      },
+      {
+        "id": 142261391513,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "closeout",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:21:11Z",
+        "started_at": "2026-11-30T23:21:13Z",
+        "completed_at": "2026-11-30T23:21:18Z",
+        "steps": []
+      },
+      {
+        "id": 142261392749,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "pages",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:21:12Z",
+        "started_at": "2026-11-30T23:21:12Z",
+        "completed_at": "2026-11-30T23:21:11Z",
+        "steps": []
+      },
+      {
+        "id": 142261393314,
+        "run_id": 46531478492,
+        "run_attempt": 1,
+        "name": "verify-live",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:21:12Z",
+        "started_at": "2026-11-30T23:21:12Z",
+        "completed_at": "2026-11-30T23:21:11Z",
+        "steps": []
+      }
+    ],
+    [
+      {
+        "id": 142263024146,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "plan",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T22:58:41Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263024570,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-identity-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:24:17Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263024603,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "publish",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:24:19Z",
+        "completed_at": "2026-11-30T23:26:40Z",
+        "steps": []
+      },
+      {
+        "id": 142263024843,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "program-area-revalidation",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T22:59:14Z",
+        "completed_at": "2026-11-30T23:01:45Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-30T22:59:15Z",
+            "completed_at": "2026-11-30T22:59:15Z"
+          },
+          {
+            "name": "Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-30T22:59:15Z",
+            "completed_at": "2026-11-30T22:59:39Z"
+          },
+          {
+            "name": "Run ./.github/actions/release-setup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-30T22:59:39Z",
+            "completed_at": "2026-11-30T22:59:54Z"
+          },
+          {
+            "name": "Restore this run's completed immutable correction",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 4,
+            "started_at": "2026-11-30T22:59:54Z",
+            "completed_at": "2026-11-30T22:59:54Z"
+          },
+          {
+            "name": "Load the exact original catalog candidate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-11-30T22:59:54Z",
+            "completed_at": "2026-11-30T23:00:04Z"
+          },
+          {
+            "name": "Authenticate original accounting and revalidate the selected saved evidence",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-30T23:00:04Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Restore an already completed coherent vector pass",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 7,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Prepare one durable correction reservation before any vector request",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 8,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Persist the immutable correction reservation before provider dispatch",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 9,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Rebuild only the corrected corpus under unchanged vector limits",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 10,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Verify and checkpoint the complete coherent vector result",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 11,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Retain complete vector bytes before package or publication work",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 12,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:56Z"
+          },
+          {
+            "name": "Persist the modern correction identity before vector dispatch",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-30T23:00:56Z",
+            "completed_at": "2026-11-30T23:00:57Z"
+          },
+          {
+            "name": "Rebuild the corrected corpus inside its original durable logical allowance",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 14,
+            "started_at": "2026-11-30T23:00:57Z",
+            "completed_at": "2026-11-30T23:00:57Z"
+          },
+          {
+            "name": "Verify the modern projection and sealed vector completion",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-11-30T23:00:57Z",
+            "completed_at": "2026-11-30T23:01:00Z"
+          },
+          {
+            "name": "Update public catalog and retained team references without generation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16,
+            "started_at": "2026-11-30T23:01:00Z",
+            "completed_at": "2026-11-30T23:01:00Z"
+          },
+          {
+            "name": "Assemble the corrected search package against the published corpus",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17,
+            "started_at": "2026-11-30T23:01:00Z",
+            "completed_at": "2026-11-30T23:01:02Z"
+          },
+          {
+            "name": "Persist a derived candidate with original source and spend provenance",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18,
+            "started_at": "2026-11-30T23:01:02Z",
+            "completed_at": "2026-11-30T23:01:35Z"
+          },
+          {
+            "name": "Preserve modern completed and partial work after every vector outcome",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19,
+            "started_at": "2026-11-30T23:01:35Z",
+            "completed_at": "2026-11-30T23:01:40Z"
+          },
+          {
+            "name": "Retain the immutable corrected catalog before ordinary protected validation",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20,
+            "started_at": "2026-11-30T23:01:40Z",
+            "completed_at": "2026-11-30T23:01:42Z"
+          },
+          {
+            "name": "Post Run ./.github/actions/release-setup",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 39,
+            "started_at": "2026-11-30T23:01:42Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v6",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 40,
+            "started_at": "2026-11-30T23:01:43Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 41,
+            "started_at": "2026-11-30T23:01:43Z",
+            "completed_at": "2026-11-30T23:01:43Z"
+          }
+        ]
+      },
+      {
+        "id": 142263025124,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "assemble",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:24:17Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263025351,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-reconcile",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:24:17Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263025573,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "generate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:24:17Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263026595,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "candidate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:01:47Z",
+        "completed_at": "2026-11-30T23:01:49Z",
+        "steps": []
+      },
+      {
+        "id": 142263026899,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "validate",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:24:17Z",
+        "started_at": "2026-11-30T23:01:51Z",
+        "completed_at": "2026-11-30T23:10:42Z",
+        "steps": []
+      },
+      {
+        "id": 142263077862,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "sam-preflight",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:23Z",
+        "started_at": "2026-11-30T23:24:23Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263079751,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-url-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:23Z",
+        "started_at": "2026-11-30T23:24:23Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263080256,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:24Z",
+        "started_at": "2026-11-30T23:24:24Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263097100,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-access-correction",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:25Z",
+        "started_at": "2026-11-30T23:24:25Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142263102667,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "catalog-source-recovery",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:24:26Z",
+        "started_at": "2026-11-30T23:24:26Z",
+        "completed_at": "2026-11-30T22:59:12Z",
+        "steps": []
+      },
+      {
+        "id": 142264280174,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "closeout",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-30T23:26:41Z",
+        "started_at": "2026-11-30T23:26:43Z",
+        "completed_at": "2026-11-30T23:26:46Z",
+        "steps": []
+      },
+      {
+        "id": 142264280401,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "pages",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:26:41Z",
+        "started_at": "2026-11-30T23:26:41Z",
+        "completed_at": "2026-11-30T23:26:40Z",
+        "steps": []
+      },
+      {
+        "id": 142264281213,
+        "run_id": 46531478492,
+        "run_attempt": 2,
+        "name": "verify-live",
+        "head_sha": "35d1c34a1d2b1725705cae622cd651e5fe534120",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "skipped",
+        "created_at": "2026-11-30T23:26:41Z",
+        "started_at": "2026-11-30T23:26:41Z",
+        "completed_at": "2026-11-30T23:26:40Z",
+        "steps": []
+      }
+    ]
+  ]
+}

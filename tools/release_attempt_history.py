@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+from datetime import datetime
 
 import yaml
 
@@ -105,6 +106,73 @@ def _jobs(run_meta, attempt_meta, *, api, full):
         ids.add(job['id'])
     require(not full or set(result) == expected, 'missing declared workflow jobs')
     require(bool(result) or attempt_meta['conclusion'] == 'cancelled', 'empty noncancelled attempt')
+    return result
+
+
+def _execution_time(value):
+    try:
+        result = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        return result if result.tzinfo is not None else None
+    except (AttributeError, TypeError, ValueError):
+        return None
+
+
+def _execution_trace(job):
+    steps = job.get('steps')
+    if not isinstance(steps, list) or not 1 <= len(steps) <= 150:
+        return None
+    names, numbers = set(), set()
+    for step in steps:
+        if (not isinstance(step, dict) or not isinstance(step.get('name'), str)
+                or not step['name'] or step['name'] in names
+                or type(step.get('number')) is not int or step['number'] <= 0 or step['number'] in numbers
+                or step.get('status') != 'completed' or step.get('conclusion') not in TERMINAL
+                or not {'started_at', 'completed_at'} <= step.keys()):
+            return None
+        if step['conclusion'] != 'skipped' and (
+                _execution_time(step['started_at']) is None or _execution_time(step['completed_at']) is None):
+            return None
+        names.add(step['name']); numbers.add(step['number'])
+    return {key: job.get(key) for key in ('name', 'status', 'conclusion', 'started_at', 'completed_at', 'steps')}
+
+
+def executed_jobs(repository, run_meta, attempt_meta, *, api, full=False):
+    """Exclude only authenticated inherited producer/preflight executions.
+
+    GitHub gives a cached upstream result a new job ID and run_attempt when a
+    downstream job is rerun. Keep downstream results and the complete raw job
+    reader intact; absence-of-new-work guards need the actual execution view.
+    """
+    jobs = _jobs(run_meta, attempt_meta, api=api, full=full)
+    boundary = _execution_time(attempt_meta.get('run_started_at'))
+    if attempt_meta['run_attempt'] == 1 or boundary is None:
+        return jobs
+    prior = {}
+    result = dict(jobs)
+    for name, job in jobs.items():
+        if name in DOWNSTREAM or job['conclusion'] == 'skipped':
+            continue
+        started, completed, created = (_execution_time(job.get(key))
+            for key in ('started_at', 'completed_at', 'created_at'))
+        trace = _execution_trace(job)
+        if (trace is None or started is None or completed is None or created is None
+                or not started <= completed < boundary <= created):
+            continue
+        origins = []
+        for number in range(1, attempt_meta['run_attempt']):
+            if number not in prior:
+                meta = authenticate_attempt(repository, run_meta, number, api=api)
+                prior[number] = (meta, _jobs(run_meta, meta, api=api, full=False))
+            meta, earlier = prior[number]
+            old = earlier.get(name)
+            begin, end = _execution_time(meta.get('run_started_at')), _execution_time(meta.get('updated_at'))
+            original_created = _execution_time(old.get('created_at')) if old is not None else None
+            if (old is not None and begin is not None and end is not None and original_created is not None
+                    and begin <= original_created <= started <= completed <= end
+                    and _execution_trace(old) == trace):
+                origins.append((number, old['id']))
+        if len(origins) == 1:
+            del result[name]
     return result
 
 
@@ -369,7 +437,7 @@ def require_downstream_only(repository, run_meta, producer_attempt, artifacts, *
                     'later or unknown allowance/task accounting')
     for number in range(producer_attempt + 1, run_meta['run_attempt'] + 1):
         later = authenticate_attempt(repository, run_meta, number, api=api)
-        jobs = _jobs(run_meta, later, api=api, full=False)
+        jobs = executed_jobs(repository, run_meta, later, api=api, full=False)
         require(all(job['conclusion'] == 'skipped' or name in DOWNSTREAM for name, job in jobs.items()),
                 'later generation or correction work started')
     return original
