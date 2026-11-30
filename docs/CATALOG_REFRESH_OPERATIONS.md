@@ -130,6 +130,26 @@ rejected parent only after its replacement has passed review, publication, and
 exact live verification; require the natural freshness monitor to observe the
 replacement before calling the incident recovered.
 
+The November 30 fresh run `46519787427` then persisted and validated candidate
+`8f476a045623a652f802bbdeb0f80d2ab0db197dcac710123c6c5ef54f1c875c`.
+Its full NASA population audit confirmed the original seven repairs, but found
+three additional mandatory-NOI defects in A.14, A.16, and A.18. The acronym-only
+audit had missed full-word Notices of Intent, a revised full-proposal date, and
+an older undated briefing marker. Publication was cancelled during checkout;
+review creation, serving changes, provider smokes, merge, and Pages never ran.
+
+Use the existing exact `submission-revalidation` continuation for that current
+candidate. Its original November 30 source/evidence clocks, six vector requests,
+and spending owner remain authoritative. Add only preliminary events established
+by the same record's explicit NASA source clauses, preserving its official full
+deadline and all existing facts. The administrative projection checks both its
+in-memory and serialized records against the source-derived schedule and retains
+strict membership/citation checks for other records. It rebuilds the derived
+indexes, feeds, and affected current change snapshots, leaving historical and
+closure snapshots unchanged. Reuse the complete corpus and vector bytes when
+their existing compatibility proof passes; do not collect or embed again merely
+because this later interpretation audit held publication.
+
 ## Independent public freshness check
 
 The Alerts Worker observes the public Pages marker, publication receipt, and exact catalog metadata once per hour on its existing Cloudflare retry schedule. Its read-only `/catalog-health` endpoint reports public publication availability, source freshness, and the age of the observation independently of Alerts delivery health. The source clock must fall in the current day's 10:17 UTC window by 6 p.m. Eastern. Before 6 p.m. the previous daily window is acceptable.
