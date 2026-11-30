@@ -14,7 +14,7 @@ CASES = json.loads(FIXTURE.read_text(encoding='utf-8'))
 
 
 class NasaSubmissionPrerequisiteTests(unittest.TestCase):
-    def test_actual_source_clauses_recover_all_seven_required_gates(self):
+    def test_actual_source_clauses_recover_all_ten_required_gates(self):
         allowed = {'deadlines', 'has_preliminary_stage', 'preliminary_required',
                    'preliminary_stage_type', 'next_submission'}
         for case in CASES['cases']:
@@ -53,7 +53,8 @@ class NasaSubmissionPrerequisiteTests(unittest.TestCase):
                 after = (date.fromisoformat(first) + timedelta(days=1)).isoformat()
                 after_first = project(case['record'], after)['next_submission']
                 self.assertEqual((after_first['date'], after_first['access']), (full, 'prerequisite_closed'))
-                self.assertEqual(after_first['prerequisites'][0]['date'], first)
+                self.assertTrue(any(gate.get('date') == first and gate.get('required') is True
+                                    for gate in after_first['prerequisites']))
                 after_full = (date.fromisoformat(full) + timedelta(days=1)).isoformat()
                 self.assertEqual(project(case['record'], after_full)['next_submission']['access'], 'closed')
 
@@ -96,6 +97,58 @@ class NasaSubmissionPrerequisiteTests(unittest.TestCase):
         record = deepcopy(source)
         record['description'] = record['description'].replace('by October 15, 2026', 'by October 16, 2026', 1)
         self.assertEqual(project_nasa_prerequisite(record), record)
+
+    def test_current_noi_header_preserves_a_deferred_official_full_date(self):
+        source = next(case['record'] for case in CASES['cases']
+                      if case['record']['opportunity_id'] == '363240')
+        self.assertIn('proposals are due October 20, 2026', source['description'])
+        self.assertIn('deferred to December 2, 2026', source['description'])
+        result = project(source, CASES['as_of'])
+        self.assertEqual(result['deadlines'][:-1], source['deadlines'])
+        self.assertEqual(result['close_date'], '2026-12-02')
+        self.assertEqual(result['next_submission']['date'], '2026-12-02')
+        self.assertEqual(result['next_submission']['access'], 'prerequisite_closed')
+        self.assertEqual(result['next_submission']['prerequisites'][0]['date'], '2026-08-20')
+
+    def test_dated_noi_coexists_with_the_unchanged_unbound_synopsis_marker(self):
+        source = next(case['record'] for case in CASES['cases']
+                      if case['record']['opportunity_id'] == '363759')
+        placeholder = next(event for event in source['deadlines'] if event.get('kind') == 'preproposal')
+        result = project(source, CASES['as_of'])
+        self.assertIn(placeholder, result['deadlines'])
+        self.assertIsNone(placeholder.get('date'))
+        self.assertIsNone(placeholder.get('required'))
+        self.assertEqual(result['next_submission']['access'], 'prerequisite_closed')
+        self.assertEqual(project(result, CASES['as_of']), result)
+        for field, value in [('date', '2026-10-15'), ('required', True), ('evidence_id', 'owned-notice-fact')]:
+            with self.subTest(field=field):
+                conflict = deepcopy(source)
+                conflict['deadlines'][1][field] = value
+                self.assertEqual(project_nasa_prerequisite(conflict), conflict)
+
+    def test_header_only_noi_requires_one_owned_official_full_deadline(self):
+        source = next(case['record'] for case in CASES['cases']
+                      if case['record']['opportunity_id'] == '364021')
+        self.assertNotIn('proposals are due', source['description'])
+        for fault in ('unverified_full', 'missing_source_field', 'foreign_full', 'competing_cycle',
+                      'conflicting_noi', 'optional', 'invalid_noi'):
+            with self.subTest(fault=fault):
+                record = deepcopy(source)
+                if fault == 'unverified_full':
+                    record['deadlines'][0]['confidence'] = 'source_listed'
+                elif fault == 'missing_source_field':
+                    record['deadlines'][0].pop('source_field')
+                elif fault == 'foreign_full':
+                    record['deadlines'][0]['source_url'] += '-different-notice'
+                elif fault == 'competing_cycle':
+                    record['deadlines'].append({'kind': 'application', 'date': '2028-01-15', 'cycle': 'FY2028'})
+                elif fault == 'conflicting_noi':
+                    record['description'] += ' Mandatory NOIs are due November 17, 2026, and proposals are due January 15, 2027.'
+                elif fault == 'optional':
+                    record['description'] += ' Notices of Intent are optional.'
+                else:
+                    record['description'] = record['description'].replace('11/16/2026', '02/30/2027')
+                self.assertEqual(project_nasa_prerequisite(record), record)
 
     def listing(self, first, full):
         url = 'https://nspires.nasaprs.com/external/solicitations/summary.do?solId=E3'

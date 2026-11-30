@@ -7,11 +7,13 @@ interpretation; this module limits the outputs that a continuation may change.
 from copy import deepcopy
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 
 from tools import program_area_revalidation as common
 
+PRELIMINARY_FIELDS = frozenset({'has_preliminary_stage', 'preliminary_required', 'preliminary_stage_type'})
 RECORD_FIELDS = frozenset({'deadlines', 'close_date_kind', 'document_evidence',
-    'document_search_text', 'next_submission'})
+    'document_search_text', 'next_submission'}) | PRELIMINARY_FIELDS
 QUALIFICATION_FIELDS = frozenset({'label', 'kind', 'deadline_kind', 'stage',
     'date_qualifier', 'date_qualifier_citation'})
 CYCLE_FIELDS = frozenset({'cycle', 'cycle_citation', 'field_authority', 'parser_version',
@@ -49,6 +51,38 @@ def qualified_items(before, after, *, facts=False):
                 'present': key in old, 'value': old.get(key)}, 'reversible_source_fields')
 
 
+def nasa_schedule_baseline(record):
+    """Only the shared source-owned NASA projection may add a stored stage."""
+    from scripts.submission_schedule import (
+        PRELIMINARY, _nasa_roses, project_nasa_listing_stage, project_nasa_prerequisite)
+
+    if not _nasa_roses(record):
+        return record
+    baseline = project_nasa_prerequisite(project_nasa_listing_stage(record))
+    if baseline == record:
+        return baseline
+    url = urlparse(str(record.get('detail_page') or record.get('funding_opportunity_url')
+                       or record.get('primary_document_url') or ''))
+    require(url.scheme == 'https' and not url.username and not url.password and url.hostname in {
+        'grants.gov', 'www.grants.gov', 'nspires.nasaprs.com', 'solicitation.nasaprs.com'},
+        'owned_nasa_source')
+    require(unchanged_fields(record, baseline, {'deadlines'} | PRELIMINARY_FIELDS),
+        'nasa_projection_only_submission_fields')
+    old, new = record.get('deadlines', []), baseline.get('deadlines', [])
+    require(isinstance(old, list) and isinstance(new, list) and len(new) >= len(old),
+        'retained_nasa_deadline_membership')
+    for prior, retained in zip(old, new):
+        if prior == retained:
+            continue
+        require(prior.get('kind') in PRELIMINARY and
+            unchanged_fields(prior, retained, {'required', 'obligation', 'requirement_citation'}) and
+            prior.get('required') is not False and retained.get('required') is True and
+            ('requirement_citation' not in prior or
+             prior['requirement_citation'] == retained.get('requirement_citation')),
+            'retained_nasa_source_event_and_citation')
+    return baseline
+
+
 def record_firewall(before, after):
     from scripts.extract_document_evidence import refine_application_cycles
 
@@ -82,7 +116,14 @@ def record_firewall(before, after):
             {k: v for k, v in fact.get('citation', {}).items() if k not in citation_fields} in retained_citations
             for fact in cycle_facts if fact.get('id') not in old_ids), 'owned_cited_cycle_additions')
         before = cycle_baseline
-    qualified_items(before.get('deadlines', []), after.get('deadlines', []))
+    nasa_baseline = nasa_schedule_baseline(before)
+    require({key: value for key, value in after.items() if key in PRELIMINARY_FIELDS} ==
+        {key: value for key, value in nasa_baseline.items() if key in PRELIMINARY_FIELDS},
+        'source_owned_preliminary_flags')
+    expected_deadlines = nasa_baseline.get('deadlines', [])
+    qualified_items(expected_deadlines, after.get('deadlines', []))
+    if nasa_baseline != before:
+        require(after.get('deadlines', []) == expected_deadlines, 'exact_source_owned_nasa_stages')
     old, new = before.get('document_evidence') or {}, after.get('document_evidence') or {}
     require(unchanged_fields(old, new, {'facts'}), 'retained_document_identity_and_clock')
     qualified_items(old.get('facts', []), new.get('facts', []), facts=True)
@@ -98,6 +139,26 @@ def record_firewall(before, after):
             and after.get('document_search_text') == text(after), 'derived_public_fact_text')
 
 
+def retained_next_submission(record, as_of):
+    """Restore compacted citations only in the derived selection copy."""
+    from scripts.submission_schedule import next_submission
+
+    selected = next_submission(record, as_of)
+    facts = (record.get('document_evidence') or {}).get('facts') or []
+    for event in [selected.get('event'), *selected.get('prerequisites', [])]:
+        if not event or event.get('citation'):
+            continue
+        reference = event.get('evidence_id') or event.get('document_evidence_id')
+        bound = [fact for fact in facts if reference and fact.get('type') == 'deadline'
+                 and fact.get('id') == reference]
+        if not bound:
+            continue
+        require(len(bound) == 1 and bound[0].get('date') == event.get('date')
+            and isinstance(bound[0].get('citation'), dict), 'bound_selection_citation')
+        event['citation'] = deepcopy(bound[0]['citation'])
+    return selected
+
+
 def project_catalog(catalog, cache):
     from scripts.extract_document_evidence import refine_administrative_close, refine_application_cycles
     from scripts.submission_schedule import project
@@ -109,10 +170,12 @@ def project_catalog(catalog, cache):
         row = rows[index]
         cycle_changed = refine_application_cycles(row)
         administrative_changed = refine_administrative_close(row)
-        if not (cycle_changed or administrative_changed):
+        nasa_changed = nasa_schedule_baseline(row) != row
+        if not (cycle_changed or administrative_changed or nasa_changed):
             require(row == old, 'unaffected_row')
             continue
         row = project(row, as_of)
+        row['next_submission'] = retained_next_submission(row, as_of)
         record_firewall(old, row)
         require(row != old, 'affected_row')
         rows[index] = row
@@ -122,6 +185,28 @@ def project_catalog(catalog, cache):
         after['search_index'] = build_search_index(rows)
     require(unchanged_fields(before, after, {'opportunities', 'search_index'}), 'unchanged_catalog_metadata')
     return after, deepcopy(cache), changed
+
+
+def verify_serialized_catalog(before, after, raw):
+    """Recheck the actual public bytes, including source text and citations."""
+    from scripts.build_catalog import compact_catalog_payload
+
+    published = json.loads(raw.decode('utf-8').split('=', 1)[1].strip().removesuffix(';'))
+    original, expected = compact_catalog_payload(before), compact_catalog_payload(after)
+    require(len(original['opportunities']) == len(expected['opportunities']) ==
+        len(published['opportunities']), 'serialized_row_membership')
+    for old, new, intended, source_row, projected_row in zip(original['opportunities'],
+            published['opportunities'], expected['opportunities'], before['opportunities'],
+            after['opportunities'], strict=True):
+        if old == intended:
+            require(new == old, 'serialized_unaffected_row')
+        else:
+            # Cycle refinement restores rich citations before native compaction.
+            # Prove that rich projection strictly, then require its exact wire form.
+            record_firewall(source_row, projected_row)
+            require(new == intended, 'serialized_expected_record_projection')
+    require(unchanged_fields(expected, published, {'opportunities'}), 'serialized_catalog_metadata')
+    return published
 
 
 def projection(parent_root, audit_at, candidate_id):
@@ -143,6 +228,7 @@ def projection(parent_root, audit_at, candidate_id):
     outputs = {common.PROJECTION[0]: catalog_javascript_bytes(after),
         common.PROJECTION[1]: catalog_metadata_javascript_bytes(after),
         common.PROJECTION[2]: cache_raw}
+    verify_serialized_catalog(before, after, outputs[common.PROJECTION[0]])
     changes_path = parent_root / 'feeds/changes.xml'
     original_changes_path = parent_root / 'feeds/changes.json'
     refreshed_event_ids = []

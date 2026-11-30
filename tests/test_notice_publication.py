@@ -11,6 +11,44 @@ from tools.verify_notice_publication import verify
 
 
 class NoticePublicationTests(unittest.TestCase):
+    def test_missing_current_mandatory_nois_block_read_only_publication(self):
+        from scripts.build_catalog import compact_catalog_payload
+        from scripts.submission_schedule import next_submission
+
+        fixture = json.loads((Path(__file__).parent / 'fixtures/parsing/nasa-required-submissions.json')
+                             .read_text(encoding='utf-8'))
+        cases = {case['record']['opportunity_id']: case for case in fixture['cases']}
+        now = datetime(2026, 11, 30, tzinfo=timezone.utc)
+        for identifier in ('363240', '363759', '364021'):
+            with self.subTest(opportunity=identifier):
+                case = cases[identifier]
+                catalog = {'generated_at': e.iso_utc(now), 'opportunities': [deepcopy(case['record'])]}
+                with tempfile.TemporaryDirectory() as directory:
+                    prepared, cache = e.enrich_document_evidence(catalog, {'records': {}}, now=now,
+                        max_documents=0, max_subtopic_documents=0, request_delay=0,
+                        fetcher=lambda *_: self.fail('Publication replay must not fetch a notice'),
+                        structure_cache=StructureCache(directory))
+                prepared = json.loads(json.dumps(compact_catalog_payload(prepared)))
+                selected = prepared['opportunities'][0]['next_submission']
+                self.assertEqual(selected['date'], case['expected']['full_date'])
+                self.assertEqual(selected['access'], 'prerequisite_closed')
+                before = deepcopy((prepared, cache))
+                self.assertTrue(verify(prepared, cache)['publication_ready'])
+
+                damaged = deepcopy(prepared)
+                row = damaged['opportunities'][0]
+                row['deadlines'] = [event for event in row['deadlines']
+                                    if event['kind'] != 'letter_of_intent']
+                row.update(has_preliminary_stage=False, preliminary_required=None, preliminary_stage_type=None)
+                row['next_submission'] = next_submission(row, now.date())
+                self.assertNotEqual(row['next_submission']['access'], 'prerequisite_closed')
+                report = verify(damaged, cache)
+                self.assertFalse(report['publication_ready'])
+                self.assertIn('deadlines', report['changes'][0]['fields'])
+                self.assertIn('next_submission', report['changes'][0]['fields'])
+                self.assertEqual((report['source_requests'], report['provider_requests']), (0, 0))
+                self.assertEqual((prepared, cache), before)
+
     def test_missing_required_nasa_first_step_blocks_the_serialized_publication(self):
         from scripts.build_catalog import compact_catalog_payload
         from scripts.submission_schedule import next_submission

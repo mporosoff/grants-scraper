@@ -543,6 +543,313 @@
         "next_date": "2027-01-08",
         "access": "open"
       }
+    },
+    {
+      "name": "ROSES25: A.14 Atmosphere",
+      "record": {
+        "opportunity_id": "363240",
+        "title": "ROSES25: A.14 Atmosphere",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/363240",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-ATMOS",
+        "primary_document_url": null,
+        "description": "PLEASE NOTE: this program has MANDATORY Notices of Intent, which are due via NSPIRES by 8/20/2026. See the full posting on NSPIRES for details. NOTICE: September 18, 2026. Section 3.1 on participation of NASA ISFM scientists has been improved. Details on the redacted and anonymized budget requirements have been added to Table A.14-1 to be consistent with Section 4.3.2. The instructions regarding BioSketches and Current and Pending Support in Table A.14-2 have been improved. New text is in bold and deleted text is struck through. NOTICE: Amended September 16, 2026. The due date for proposals has been deferred to December 2, 2026. Also, Section 4.3.3 \"Use of Generative AI\" now mentions a related NSPIRES cover page question. An updated FAQ will soon be available under \"Other Documents\" on the right side of this NSPIRES page. ﻿NOTICE: August 4, 2026. Going forward, a $0.09/SBU charge now applies to all proposing to Earth Science (ROSES Appendix A) to use any NASA high-end computing resource. Proposers must account for this in their budget, per the instructions provided in Section 7.3 of ROSES-25 A.1 Earth Science Research Overview. NOTICE: July 30, 2026. An erroneous reference in Section 4.1 to was corrected to refer to Section 4.2 regarding Sub-element of relevance. Section 4.3.3 \"Use of Generative AI\" was added. On the NSPIRES cover page, the NOI Program Specific Data Cover Page Element was updated to include the Rough Budget estimate per year which is required. New text is in bold and deleted text is struck through. NOTICE: Amended July 20, 2026. This amendment adds this new program element to ROSES-2025. Mandatory Notices of Intent are due by August 20, 2026, and proposals are due October 20, 2026. Any proposal not preceded by an on-time NOI will be declined without review. Proposals submitted to this program will be evaluated using dual anonymous peer review, see Section 4.4. Proposers to this program element are strongly encouraged to use the optional Earth Science Division template for the required summary table of work effort of the proposal; templates are available at https://science.nasa.gov/researchers/templates-for-earth-science-division-appendix-a-roses-proposals. NOTICE: Research security training required starting August 5, 2026. All PIs and any Co-Is that would spend ≥ 10% time on a proposed grants or cooperative agreements must certify they have taken research security training. NASA will be satisfied with the four online research security training modules on the National Science Foundation's (NSF) Research Security Training website at https://www.nsf.gov/research-security/training or the SECURE Center condensed version of the four modules at https://www.secure-center.org/ctm",
+        "close_date": "2026-12-02",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-02",
+            "time": "11:59:59 PM",
+            "timezone": "EST",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363240",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-09-23T15:03:20.342299Z",
+            "document_evidence_id": "evidence-363240-8132641fe2d5",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-16T16:56:01.088916Z",
+            "last_seen_at": "2026-10-16T16:56:01.088916Z",
+            "name": null,
+            "sha256": "36532adadb54d5f60bbc4a7013bfe7f5ee474a4be627426f500dbbfeed25b250",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-ATMOS",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Artificial intelligence and machine learning",
+                "Education and workforce",
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": [
+            {
+              "citation": {
+                "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-ATMOS",
+                "document_name": null,
+                "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-ATMOS",
+                "extracted_at": "2026-10-16T16:56:01.088916Z",
+                "location": "section “Notices”",
+                "page": null,
+                "quote": "…eous reference in Section 4.1 to was corrected to refer to Section 4.2 regarding Sub-element of relevance. Section 4.3.3 \"Use of Generative AI\" was added. On the NSPIRES cover page, the NOI Program Specific Data Cover Page Element was updated to include the Rough Budget estimate per year which is required. New text is in bold and deleted text is struck thr…",
+                "section": "Notices",
+                "sha256": "36532adadb54d5f60bbc4a7013bfe7f5ee474a4be627426f500dbbfeed25b250",
+                "structural_reference": {
+                  "block_id": "html-27",
+                  "heading_path": [
+                    "Misconduct Policy",
+                    "A.14 AtmosphereClose",
+                    "Notices"
+                  ],
+                  "kind": "list_item",
+                  "source_position": [
+                    421,
+                    7
+                  ]
+                }
+              },
+              "confidence": "machine_extracted_needs_verification",
+              "display_value": "Cover sheet (required)",
+              "fact_contract": "typed-notice-facts-1",
+              "id": "evidence-363240-e08311451e3c",
+              "label": "Cover sheet",
+              "obligation": "required",
+              "parser_version": "component-owner-3",
+              "source_authority": "machine_extracted_official_document",
+              "stage": "application",
+              "subject": "Cover sheet",
+              "type": "application_component",
+              "value": "Cover sheet"
+            }
+          ]
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Artificial intelligence and machine learning",
+          "Education and workforce",
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "letter_of_intent",
+        "preliminary_date": "2026-08-20",
+        "full_date": "2026-12-02",
+        "next_date": "2026-12-02",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: A.16 Cryosphere",
+      "record": {
+        "opportunity_id": "363759",
+        "title": "ROSES 2025: A.16 Cryosphere",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/363759",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-CRYO",
+        "primary_document_url": null,
+        "description": "PLEASE NOTE: this program has MANDATORY Notices of Intent, which are due via NSPIRES by October 16, 2026. See the full posting on NSPIRES for details. NOTICE: November 2, 2026. Detail was added to Section 2.2 about the location of the Program Meetings and the expected participants. Section 3.7 \"Use of Generative Super Intelligence\" was added. An erroneous reference in Table A.16-1 was removed. Denis Felikson was added as a point of contact in Section 6. New text is in bold and deleted text is struck through. A FAQ and a link to a recording of one of the Pre-proposal briefings have been posted under other documents on the NSPIRES page for this program element. ﻿NOTICE: September 18, 2026. Details on the redacted and anonymized budget requirements have been added to Table A.16-1. and instructions regarding Biographical Sketches and Current and Pending Support in Table A.16-2 have been improved. New text is in bold and deleted text is struck through NOTICE: Amended September 1, 2026. This amendment adds this new program element to ROSES-2025. Mandatory Notices of Intent (see Section 4) are due by October 16, 2026, and proposals are due December 4, 2026. Any proposal not preceded by an on-time Notice of Intent (NOI) will be returned without review. The length of the S/T/M section is limited to 12 pages. A briefing for proposers to this program element will occur approximately 6 weeks before the proposal due date. Teleconference information will be posted under \"other documents\" on the NSPIRES page for this program element. Proposers are strongly encouraged to use the optional Earth Science Division template for the required summary table of work effort, see https://science.nasa.gov/researchers/templates-for-earth-science-division-appendix-a-roses-proposals. Proposals submitted to this program will be evaluated using dual anonymous peer review, see Section 5.2.",
+        "close_date": "2026-12-04",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-04",
+            "time": "11:59:59 PM",
+            "timezone": "EST",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363759",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-05T23:45:24.687545Z",
+            "document_evidence_id": "evidence-363759-476b963d9424",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          {
+            "kind": "preproposal",
+            "date": null,
+            "text": null,
+            "required": null,
+            "confidence": "machine_extracted_needs_verification",
+            "estimated": false,
+            "source": "Grants.gov synopsis text",
+            "source_url": "https://www.grants.gov/search-results-detail/363759",
+            "detail_checked_at": "2026-11-05T23:45:24.687545Z"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": true,
+        "preliminary_required": null,
+        "preliminary_stage_type": "preproposal",
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": true,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-11-05T23:46:57.079098Z",
+            "last_seen_at": "2026-11-05T23:46:57.079098Z",
+            "name": null,
+            "sha256": "a56e461305ba55e3b100787c16958aa4f4421b93e566be8e7dcacd011daafba9",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-CRYO",
+            "version": 2
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "letter_of_intent",
+        "preliminary_date": "2026-10-16",
+        "full_date": "2026-12-04",
+        "next_date": "2026-12-04",
+        "access": "prerequisite_closed"
+      }
+    },
+    {
+      "name": "ROSES 2025: A.18 Geosphere",
+      "record": {
+        "opportunity_id": "364021",
+        "title": "ROSES 2025: A.18 Geosphere",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "detail_page": "https://www.grants.gov/search-results-detail/364021",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-GEO",
+        "primary_document_url": null,
+        "description": "PLEASE NOTE: this program has MANDATORY Notices of Intent, which are due via NSPIRES by 11/16/2026. See the full posting on NSPIRES for details.",
+        "close_date": "2027-01-15",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364021",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-08T19:04:02.960563Z"
+          }
+        ],
+        "submission_requirements": [],
+        "has_preliminary_stage": false,
+        "preliminary_required": null,
+        "preliminary_stage_type": null,
+        "document_evidence_status": "current",
+        "document_evidence": {
+          "document": {
+            "changed_since_previous": false,
+            "content_type": "text/html;charset=UTF-8",
+            "first_seen_at": "2026-10-17T13:51:21.718795Z",
+            "last_seen_at": "2026-10-17T13:51:21.718795Z",
+            "name": null,
+            "sha256": "c878252b15f824b5c5976c1a3aac450b50158ebce7b4528b42718179e07d1f3b",
+            "source_kind": "agency_notice",
+            "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-GEO",
+            "version": 1
+          },
+          "source_fields": {
+            "topic_areas": {
+              "present": true,
+              "value": [
+                "Energy",
+                "Space and aeronautics"
+              ]
+            }
+          },
+          "facts": []
+        },
+        "eligibility_text": "Proposers must be affiliated with an institution at nspires.nasaprs.com/ and, in general, NASA provides funding only to U.S",
+        "award_floor": null,
+        "award_ceiling": null,
+        "topic_areas": [
+          "Energy",
+          "Space and aeronautics"
+        ]
+      },
+      "expected": {
+        "kind": "letter_of_intent",
+        "preliminary_date": "2026-11-16",
+        "full_date": "2027-01-15",
+        "next_date": "2027-01-15",
+        "access": "prerequisite_closed"
+      }
     }
   ],
   "negative_controls": [
@@ -824,5 +1131,6 @@
         ]
       }
     }
-  ]
+  ],
+  "additional_noi_source_candidate": "8f476a045623a652f802bbdeb0f80d2ab0db197dcac710123c6c5ef54f1c875c"
 }
