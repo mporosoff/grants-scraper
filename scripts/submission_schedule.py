@@ -316,7 +316,117 @@ def project_two_step_prerequisite(record):
     return result
 
 
+def _nasa_roses(record):
+    return (record.get('source') in {'Grants.gov', 'NASA ROSES'}
+        and re.search(r'\bNASA\b', str(record.get('agency') or ''), re.I)
+        and re.match(r'ROSES\s*(?:20)?\d{2}\s*:', str(record.get('title') or ''), re.I))
+
+
+def project_nasa_listing_stage(record):
+    """Expose the adapter's cited stage without inventing its obligation."""
+    result = deepcopy(record)
+    if not _nasa_roses(record) or record.get('source') != 'NASA ROSES':
+        return result
+    preliminary = [event for event in events(record) if event.get('kind') in PRELIMINARY]
+    full = [event for event in events(record) if event.get('kind') in FULL]
+    if len(preliminary) != 1 or len(full) != 1:
+        return result
+    gate = preliminary[0]; citation = gate.get('citation') or {}
+    quote = citation.get('quote'); required = gate.get('required')
+    if (gate.get('kind') not in {'preproposal', 'letter_of_intent'} or gate.get('stage') != gate['kind']
+            or not valid_date(gate.get('date')) or full[0].get('date') != record.get('close_date')
+            or not valid_date(record.get('close_date')) or gate['date'] >= record['close_date']
+            or gate.get('source') != 'NASA ROSES' or gate.get('source_field') != 'source listing'
+            or gate.get('source_url') != record.get('detail_page')
+            or citation.get('source_url') != record.get('detail_page')
+            or citation.get('source_field') != 'source listing' or not isinstance(quote, str) or not quote
+            or quote not in str(record.get('close_date_note') or '')):
+        return result
+    if required is not None:
+        label = 'Mandatory' if required is True else 'Optional' if required is False else None
+        if (not label or gate.get('kind') != 'letter_of_intent' or not re.search(r'\(' + label + r' NOI\)', quote, re.I)
+                or gate.get('requirement_citation') != citation):
+            return result
+    result.update(has_preliminary_stage=True, preliminary_required=required, preliminary_stage_type=gate['kind'])
+    return result
+
+
+def project_nasa_prerequisite(record):
+    """Project explicitly required ROSES stages from one owned synopsis pair."""
+    result = deepcopy(record)
+    if not _nasa_roses(record) or not isinstance(record.get('description'), str):
+        return result
+    text = record['description'][:12000]
+    if re.search(r'\b(?:Step[ -]1 proposals?|NOIs?|Notices? of Intent)\s+'
+                 r'(?:are\s+|is\s+)?(?:optional|not required|not requested)\b|'
+                 r'\bNeither NOIs? nor Step[ -]1 Proposals?\b', text, re.I):
+        return result
+    from scripts.extract_document_evidence import DATE_RE, parse_document_date
+    step_pair = re.compile(r'\bStep[ -]1 proposals are due(?: by)? (?P<first>' + DATE_RE.pattern
+        + r'),? and Step[ -]2 proposals are due(?: by)? (?P<second>' + DATE_RE.pattern + r')', re.I)
+    noi_label = r'Mandatory NOIs?(?:\s+\(see Section [\d.]+\))?'
+    noi_pair = re.compile(r'\b' + noi_label + r' are due(?: by)? (?P<first>' + DATE_RE.pattern
+        + r'),? and (?:full )?proposals are due(?: by)? (?P<second>' + DATE_RE.pattern + r')', re.I)
+    steps, nois = list(step_pair.finditer(text)), list(noi_pair.finditer(text))
+    if bool(steps) == bool(nois):
+        return result  # Absent or competing stage families are not one owned pair.
+    pairs = steps or nois
+    dates = {(parse_document_date(pair['first']), parse_document_date(pair['second'])) for pair in pairs}
+    if len(dates) != 1:
+        return result
+    first, second = next(iter(dates))
+    if not first or not second or first >= second or second != record.get('close_date'):
+        return result
+    if steps:
+        obligations = list(re.finditer(r'\bStep[ -]2 proposals cannot be submitted if a '
+            r'Step[ -]1 proposal was not submitted\b|\bonly proposers (?:that|who) submit a '
+            r'Step[ -]1 proposal (?:will be|are) eligible to submit a Step[ -]2 proposal\b', text, re.I))
+        declarations = list(re.finditer(r'\bStep[ -](?P<step>[12]) proposals? '
+            r'(?:are due(?: by)?|due date is) (?P<date>' + DATE_RE.pattern + r')', text, re.I))
+        if (not obligations or {parse_document_date(match['date']) for match in declarations
+                               if match['step'] == '1'} != {first}
+                or {parse_document_date(match['date']) for match in declarations
+                    if match['step'] == '2'} != {second}):
+            return result
+        requirement = obligations[0].group()
+        kind = 'preproposal'
+    else:
+        declarations = list(re.finditer(r'\b(?:' + noi_label + r' are due(?: by)?|'
+            r'MANDATORY Notices of Intent, which are due via NSPIRES by) (?P<date>'
+            + DATE_RE.pattern + r')', text, re.I))
+        if {parse_document_date(match['date']) for match in declarations} != {first}:
+            return result
+        requirement = pairs[0].group()
+        kind = 'letter_of_intent'
+    full = [event for event in events(record) if event.get('kind') in FULL]
+    preliminary = [event for event in events(record) if event.get('kind') in PRELIMINARY]
+    if (len(full) != 1 or full[0].get('date') != second or record.get('preliminary_required') is False
+            or len(preliminary) > 1 or (preliminary and
+                (preliminary[0].get('kind') != kind or preliminary[0].get('date') != first
+                 or preliminary[0].get('required') is False or not compatible(preliminary[0], full[0])))):
+        return result
+    source_url = record.get('detail_page') or record.get('funding_opportunity_url') or record.get('primary_document_url')
+    if urlparse(str(source_url or '')).hostname not in {
+            'grants.gov', 'www.grants.gov', 'nspires.nasaprs.com', 'solicitation.nasaprs.com'}:
+        return result
+    if preliminary:
+        event = next(item for field in ('deadlines', 'submission_requirements')
+                     for item in (result.get(field) or []) if item == preliminary[0])
+    else:
+        event = {'kind': kind, 'stage': kind, 'date': first,
+            'source': record['source'] + ' synopsis', 'source_url': source_url,
+            'source_field': 'description', 'confidence': 'source_listed',
+            'citation': {'source_field': 'description', 'quote': pairs[0].group(), 'source_url': source_url}}
+        event.update({key: full[0][key] for key in ('application_class', 'cycle', 'track') if key in full[0]})
+        result['deadlines'] = (result.get('deadlines') or []) + [event]
+    event.update(required=True, obligation='required', requirement_citation={
+        'source_field': 'description', 'quote': requirement, 'source_url': source_url})
+    result.update(has_preliminary_stage=True, preliminary_required=True, preliminary_stage_type=kind)
+    return result
+
+
 def project(record, as_of):
-    result = project_two_step_prerequisite(project_invitation_access(record))
+    result = project_nasa_prerequisite(project_nasa_listing_stage(
+        project_two_step_prerequisite(project_invitation_access(record))))
     result['next_submission'] = next_submission(result, as_of)
     return result
