@@ -4,8 +4,27 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/source-type/state.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/source-type/state.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Clean Energy Communities Cohort Track</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON6246</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <summary>NYSERDA | Application 2027-01-14 | NYSERDA seeks applications from Counties, Cities, Towns, or Villages in New York State to participate in Round 1 of the Clean Energy Communities (CEC) Cohort Track. The CEC Cohort Track brings local governments together in peer-learning cohorts to move transformational clean energy strategies from theory to practice across New York’s communities through in-depth training, technical assistance, and…</summary>
+  </entry>
+  <entry>
+    <title>Clean Energy Communities Action Track</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON6171</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Energy"/>
+    <summary>NYSERDA | Application 2027-03-31 | Assists municipalities in adopting clean energy into their operations, policies, and programs by providing guidance for implementing pre-determined high impact energy actions, free technical assistance, and project funding.</summary>
+  </entry>
   <entry>
     <title>Long-Term Contracts to Purchase Index Storage Credits (ISCs)</title>
     <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001ScHx7AAF"/>

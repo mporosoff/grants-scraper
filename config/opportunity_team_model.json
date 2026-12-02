@@ -435,7 +435,6 @@
       "243973": "662b3261e874870d38251f98afc84ff4efb9e9319be105b3b138e5e61c46c3c8",
       "254073": "4761caddb4f4a3e0bf5bcc1025a76db66023cf908d63d588e70528edfea81475",
       "275109": "5637a8a89aada07b0a8df4e48f591a224dccb75c69bad185e98f75e75c3f1ee6",
-      "278447": "7f0a25e37d2c91aa4f3cb2999f68cae71fcb226f4e5374c8efa4d89aab145e6e",
       "290351": "18f6b4c52937e8345de83d304949647457f586e7a3721da6887125be6f9c8943",
       "300997": "2886c61e6ad5c2f807e2bb4b1a792f863378635eb83a99bd1f9d240cd3111045",
       "302271": "52d49e4c0bf287f497398c4535119676692a3062422e1062836c8261f463560b",
@@ -582,12 +581,10 @@
       "345241:tdac-baa-020": "b553676de0c8c846eb8bd34dacf2750b0cf9cb41e0333543e35ddbc9bbaf3071",
       "345241:tdac-baa-022": "b55b88827e8e4096d66864db48c3fb2a2705819f679863b929e7133dab3dc633",
       "345241:tdac-baa-026": "3a24559ea30b1a26b371f8618eb1bb20d03ddeeca61b228aa397d74698cde7c3",
-      "345738": "d272ea432d2d3357f76fbea6048a92a715d257c04e54a832a3207ce188997150",
       "345938": "4e154c278b81a1cfaca1015bbae6d52c055a1ab9bea4b67fba4f1fa2b2da1871",
       "346203": "83194213269f6a411d6005a6436285d9b18ccb1d188f82c2fd414dfb0fa98467",
       "346815": "e615a80746e3cfdbe53075659af7af482793eb23432e512e9f5cde1002fdf83d",
       "347026": "8806ce501c818cf980125625165101822b751d2bc6910406d1ee6bd9c06d857b",
-      "347331": "0bcb315724e4143ce8052328cb185fefbb70f924a42843b19da4d05b81739294",
       "347414": "21fa793b1be5ac1c804421d72e8a290dd4bfa499d877be4c16f0bb6ab0750b36",
       "347679": "004d7cabcd667d63a95af1fc58a46a2a0d48c09bec5fec4e26c17ce3087fbc44",
       "347680": "65ab6d996e9d65cafd9c07382b8ddf4b59ac7962689ea5a907218a5c4a3cf080",
@@ -853,7 +850,6 @@
       "358411": "5d743411ba0d093ffe4593c16bbc4e9733cc18006bdd6be0532574dd509d338a",
       "358552": "79c413b8aae4cf38b3a4cd8cf0a1c1361163a2b267a2359ac33d74c4f60e97c0",
       "358684": "efe00ec962bbe6460c9ccd20f598371d8f37f23d71e0b76e79006d6c59b1a03b",
-      "358689": "14c1cad9a5db21e995cebb01a109d6e79de0602c5d9e586b265d3ab7f95e9ece",
       "358816": "b641844f5115bc4e23b08d78671eac9d16f2838fcabd54b52ae420a9d22e6658",
       "358823": "efbb5b3c84b326fca6d02b890fe5b6efa012d57521ad936241c891a477f50c45",
       "358824": "e72869df3495a72d9a62d22c47411d3009e848b9328d5abb0944671ac87b8e69",
@@ -1006,7 +1002,6 @@
       "361160": "7a2cfe8b9f3504bef517d9729cd01a73e664a9bc4e0580517a3c1aa2c9fd3b9f",
       "361164": "600f33d5b98fe2d026ff6bc3cba0e6de2d636776704f133da06ce3ce8e7f58bd",
       "361169": "dfd65d039d91250131a965b293d17052fae018ed137105caa11295bbe668b701",
-      "361186": "8aff4699384a6c1bf3a375176aaecd81d231624084a182af62ee328bfb90e2f0",
       "361187": "e9b8596ff0e4090ba53983fbcfda02b267d90ac9252eeec609aae6363e656cf7",
       "361204": "af1680424ecd21f19ada41c3515612debdf2010f3d8dbe46eccb37176d40d14d",
       "361206": "53eb4be986749ee3055857a114b17e33849093b5e278a0ac5d0b24734dea459c",
@@ -1171,7 +1166,6 @@
       "361952": "79b9e019030efa131052b902a8b1a39bc9c761965fce0fe234724d7216f99368",
       "361994": "84bf3cb57154cabfd7fbf48c37ca66e13389d7afec54935384a226725a050479",
       "361997": "3ccdbbac58a862922959b4660e75812282b3f57cabc6a76a3db8ae4448a6ff64",
-      "362014": "7ab1e7face9284d90cc9632b69f6dc5c479ede0beceb1eb74ea59de24b368a89",
       "362025": "ff98cecdeaf6f9d3104df95267c3372cf1d106ba79ebbf6937909a271f2d56e2",
       "362029": "dc85999366d4daec3d9276b925ccd64f158141355d5e656df3808df9c32aac82",
       "362034": "d61621fed58c88ceeaf8019b5f4fd8a423ed3f9b615ee28c4b3c9a70daa77bef",
@@ -1240,7 +1234,6 @@
       "362982": "4d2eabecfd8e42c93eb6497f7a50df04708196fffb55d68f644ab913c16414f1",
       "362983": "15580ba94d0facfc69a37c589369bea8f477454ee0f73c6e10d8a673b0841ef5",
       "362984": "551bd7f919b16e3692d7799f4749c49079873a15c2ee95e4d8df88f3edafc336",
-      "362996": "1faee6d341ce76dddf651190a007b3ded649f583ac51445ab730416704a16d1e",
       "363025": "97ad30a696092e9d817971f68876bd01e3609b810f6a35179428b89c8e573972",
       "363036": "806afbca321558f96668bbc1b909ecade4de27f4b22784d2a4f04e4abf6031a6",
       "363037": "742f9b6f39539235543adc2589ce77477ec9f68ff3de32984aa8250a0820529b",
@@ -1251,7 +1244,6 @@
       "363054": "ea82ec3311b3fe6d56b4e997a084d6754c4f7d86670a7aebfac6d9a63e204821",
       "363055": "1b061818948ed41a88d089dd2eb194b0ab42a49f3025ef05e2e91c34fd9a0a73",
       "363058": "1db0271a76939979a2f8f7a56d33ac4ffd0b1e4e4cb278b3d2fecb1fa1c3f37f",
-      "363059": "6b483d99582b58ab9e9352cb9385354e70c95bb5cbea308b63ef635ecb758416",
       "363069": "5708dfbf8423ba5ba4fd7f2086686b0b93442f8bb2c503047e3b3b9806059f1c",
       "363095": "52882569a76d0c687e6490f37b9ed9d5bac342569f9670956fce8f42b562600b",
       "363107": "c597895aa53ca9eb02fd0e6fd49eac1d9edbe0395d63f0666cb90468e28bf39b",
@@ -1311,7 +1303,7 @@
       "363341": "204bbc63b62626faad423f71b1f2430d8e9c54e07f727e611c2d8d012ebfa619",
       "363342": "23f20c8a629c936abdcf20472e3330819170692ce2b22a6a16ed738eb9b680d7",
       "363343": "88d981172aa44f33737794743adb5812bded76e77aa775e2f72e3e1933c4d68b",
-      "363349": "1d9e62e2f1912050296a2df22fbd75d736705f0f70cba93ec0f0dd4a73a683ae",
+      "363349": "df4784846c8aac2612231c2437b92b535a2a9612dd8713ed2506863b8f3f257e",
       "363350": "6381aacbcfdc02f1e68dd26a02327a5ab0c4da00680080779dc9a3b7c35d3dc4",
       "363353": "828bf9d43f7ffe29a938a73d6a336623ce3bd6cd1251fdf111eb07ea74f88183",
       "363354": "aa7af658b9ec37e5a6703d9448326490b512030005c23ab8692574627a5dbbc6",
@@ -1335,8 +1327,8 @@
       "363415": "8cdec51ed31b409e305c29934ad65536eac84b0889a9eda9e238cb5b816bcd75",
       "363416": "b1d37bdc7088cbb38c567ad6656a50a7b377b91b71b3530d99a6ba6d03ad59f5",
       "363417": "975c7e74717a62e4c9e13e29b2aaee867178310748be93c66d939b657a1d6662",
-      "363419": "f120a2d9b26ac10d2609e42451fafde9c2b27832df058bbf4fb8cc253b456611",
-      "363420": "3f7f0e932a1cde6e8b84235fe5900caf1d5ee42712bd2f4eee41096bb34eeb93",
+      "363419": "1d4188d9443dce8677bf5d768106612b81a2fe98aecfcd26b47ca2e3e7045646",
+      "363420": "22739d6b4dc0ec9eeab7e43650255d6cac6bd0875e10d1f78387025e5dfd1d0b",
       "363421": "a3fbbbf301609238bffc5e21b13805720cc3d749d6fe03fdee8e01fb1c1b6e90",
       "363431": "981a0b610a0f537172fd2cd7132f728da750b89c21f0e5c502162a290a8d40d8",
       "363446": "09bd3004881559b742d59649d57f48f2695bc48794f0811467d8db821c3cb765",
@@ -1348,7 +1340,6 @@
       "363475": "290e766c19720ae9baecfd0cca63a4837350f2c3dc7664878706ed384a6928ca",
       "363476": "7906c914a5f0dd5b5cec21e4a81672e4103c40142169763b05a22addcfa066a6",
       "363481": "25012c5b0276158fbe2e84919fd9e2b6b08386dabd10c37a1bbac9f23ade48b8",
-      "363484": "31a96fe5f03e6e1d07fbeed7f0037cf24ccb4f2b0f07f8a24281108e9d85f850",
       "363488": "bd6a88c82f993bee04ece4b24f9c22032c009a5d3a340e4e27e20fd21e70d446",
       "363491": "e8dca797cbd4210a9b41e35a2c152e371952c245161c5a3437d2176269e71704",
       "363493": "601c68fca3ecc1c5331281c428d8654f11cf62f60fcb76a860a61d308d158a9e",
@@ -1449,7 +1440,6 @@
       "363811": "f74a5ddbd2043bb630e55fe04f2e20ceb125e5bcd74205fe030799d771222b6e",
       "363812": "0be34867d5a49f9852884dd9c81487b635969eacfd1cc06662f76bc2d9ef7a28",
       "363813": "eeacce055664e3343743e23d76e5043d49edeac1b20f1d5c9ecfeb9f9949b69a",
-      "363815": "841c3b974cc481b0e5f2b6222d8588b0792c81fece1f01cf25b6b1a9c6d7202c",
       "363826": "8d73abeb252b4e2c296fa9ea527b5ba729ade13cc2b0aea83be342d2b510955d",
       "363829": "b5d0db855e80d818e626cb1276eecbc8b68d07716ce3901c9672f7a2de84d8ce",
       "363833": "032bf96f5d2229c4dd93e39d0e9668c2c41462436392bb357bbc58a4b846b86a",
@@ -1492,7 +1482,6 @@
       "363915": "5769be5ceb213e53bd58ba0c4cac7a7e5ced2be2306a8732bb2978cb0524d4be",
       "363917": "ea95e4d3fb5681695e9c15bbfcfdffd2010a6bd96a84b3c3f5c2901eb5635478",
       "363926": "4f13e9de77766c9eeab4de99a8d29c53a31537b8a9018cac18fe2a9b5141457a",
-      "363929": "1c2d01f29626f3dae9668b5d122585d62562f2d6d6667146dd8b31806a9f7f45",
       "363936": "5c8cd1c9a38035b2fdd9ae2178ca2f3116bf0fa46c5b6659ea081f0167680a53",
       "363939": "8ef62dfa63cf71fdb9691a303dd535d0e2e1980bb4d9da69612fc18f22c41d84",
       "363940": "71161af0d7bce59831cb6441ad5290236e6c2e50d75f3835563693eeb8e20dcc",
@@ -1521,7 +1510,6 @@
       "363985": "4d423342027b6c846282ce0d57ce754c475b37a7a2efccb5fa034e8dac44fd7e",
       "363986": "2b7fa83792287d5f77f1391b3b9446624fdd9dd2c335a4b1deb7a67a8eaaf564",
       "363991": "b5f72daaeffa9b2520626b9ed158c2b9be15cf5735ca672d9c7b9a964780ff34",
-      "363992": "186ad48b5d96251ce6ea172e8fd6f7ce2c9419ec0928a8bda94880ba8e0e68dc",
       "364003": "7012d1f5c22411a61187e6044f3788e3f120af6137b55cef3fc7d1f526ba202f",
       "364006": "0ee1ce80cad9a19588c15448f9bfd3df31a15bf5659444a9ede37744c63983f4",
       "364008": "bbb0dd5a012e129c407ff2011ba56676c5cf57a9654ceea56a98eb07cd0dc8f9",
@@ -1532,19 +1520,16 @@
       "364026": "e4bbdf65d2d9951386947aed22180bc5deae83b1518d58bed9cbbe038f2ed9e7",
       "364027": "2fbfc21e9e8cb83875ca3cd719b049c91e78e4c4041ef57b3cd137bb1ae164ec",
       "364028": "bf3748c6aa38c62b5e7295f5a3925b9471630400c039b8d3e8dd04c532d037b8",
-      "364029": "3cb121f32524e3c4d4df1d717d1f1477941f060fdc5fb2dac2c12d05d2c6c038",
       "364030": "8f3de78fa4aec88f75129a33bc50d4f71a455e103ee43eef2c870ecd584542d2",
       "364031": "77e8c6c5ff317de27bc852b06a814179dfa6d6b57b89c9d75348b8381fbc1d8e",
       "364032:b-7": "938d6482727dbef9396c1a0cd6248316968b1b60f5e0d2c72accf3a7883ad81f",
       "364033": "fef173e8d7333dd4be55cb1bd183f31b47ac18319a0206f8db2953e718a40b01",
       "364039:b-8": "b0ce5a5d9a4763b9e03db63a2c8b001849251890e57c78bb104731a37c70b9fb",
-      "364043": "0afb237b73efb346f9f93087c73ca82925ed4105315b2af865011ed9eed4ac91",
       "364055": "5b8b8cbd05bd3ec6b796b948f04d70b0ab7b8a46bdf812efd095e25072908493",
       "364065": "569f5fcddc7b1651547036e1fb76f93657df8ba1844d2f88f4febdf7c95bb28a",
       "364066": "2a2c58f0ce8b17b5218a0a5b24a45b59bdc6abe5ce6bb57c82cdf80ca368e18d",
       "364086": "dc6698dec6f06a1da47285c2fbf4c1f55ecae1d22fe3453b4a0d20b9cc762813",
       "364087": "dec0722fafe55d9becb7684873b104ab74293d4ccc339438bda666cfcb61572d",
-      "364097": "5dc897d71f05ec9e3f5f80656271ac20d33f7888ce23ed52f06f48de906c0e40",
       "364098": "5569c37b1a74999091c8bccbbfed5bcd72ac7cc12657b6f6dd777c96c3d919e4",
       "364112": "d05f7a46562fdc57b9e10b7411da12777a5452364d37fbf7a9d4b35982848054",
       "364113": "8ab33136c82ae6f554770f70a521d139781a727202a02fe04c45379a30821d92",
@@ -1565,9 +1550,6 @@
       "364128": "3e2b63a2a55be34167b585193485e67f8a17f7c158f5a61392cc69ed9b5e2610",
       "364129": "e06f5bfd5a22323c7f6ebac053c0858064cd031f2bbbab79c98218a2d3765c3f",
       "364134": "268421fe5d3ac64f273842d912764b0adb69ca80a90786902479506b572ba3ab",
-      "364138": "8ce3018cb424885e7a351fcea897bdeeb4b16c5f7ad45af8aa3d2d9bd8d5f152",
-      "364139": "0c882728a5f38a69c00bc985058157e6e94a97faefdbfbcc9bee38affbdba64f",
-      "364140": "c5d7018eab783059147632037991ce374b7215ae3f38aff755b72cd6256d51d5",
       "364143": "8eecfb88d85bbaf09a99d5bcc0f2fd0df056c37864face6e3e712a6a61373fef",
       "364144": "2c62671474c613335c3e5adb9384c17756b1d29d1110ee2be3a059813fdc31ed",
       "364145": "84f2a4417c3ca89e67927292789daf6dbb4921e56d34d65f12aa388715d90109",
@@ -1587,16 +1569,6 @@
       "364173": "5033e37f4023f92be8deb7b48f04958f7377d4a87ef0f3ef0ed9d2237663c02e",
       "364174": "cfcd7a782f4b8116845b16b2454f1049511e213f250b06de24468e0a2f730d4a",
       "364176": "898e83427f5ef052c27358aba219e871fb0f76eaab05a04532b9297c4d169b25",
-      "364177": "d814200ffbc70cbd6c28c0729a56cd4223b7358e84871c6b03d863a380600455",
-      "364178": "4e441d39431eb137a8c53402106c6dbdd019cc00cd48370b5177efdef117f5b2",
-      "364179": "5bafa50bafb4fe98d1a2a7af38258a263f81fcf8c2009f3fff6fd32a450e18f6",
-      "364180": "31e9d04ff007749ba3259ef883baf45913f0ee26b42d5c4a8bc8d6e431924822",
-      "364181": "7e3ed37850c90547f84a24223607d171fd823705a40e1b4b5320b1f391809b72",
-      "364182": "79ee95997c745ec0c311cd9a5faefdc0491bdd8da39f2713e29a49dd13760967",
-      "364183": "bc840a9991fd0820f3bdb8793a63610c39036e7723bae059d0848717a138e68b",
-      "364184": "b49264701d21e4259f6977891fe412fe502448f31b6aebf3f5622fb9df6b4067",
-      "364185": "eeff4580c9d02760227e2ee57cbc5a601deec2b8967636a6d62deb72a4eecf84",
-      "364186": "997e80b8c7549ebee248bebbe39b04f5e31c0e063c5482f3f9bedc7a11f7bd0c",
       "364187": "0cefc9cbad28670a806bc8419b411fd86c05ea3d4ae21a39f0acd18d2c6de65d",
       "364188": "ca824bfb5edfc963fb935e8ca03d587fb324496ba08ac6e4bd5830f8d6fa1a5d",
       "364190": "5678d8b2fdf58abd3b55fe868aa4d711e8e979e02e573853cbc4abd55c5d80a1",
@@ -1665,7 +1637,7 @@
       "364294": "f6e9ccb6f4d945b0d5d752e0b64e515033c89d55e2354771fd6b2f34b1f10e46",
       "364297": "148bf30cc754811edb9f0386efdffce12b669f14837eeac3b331f9d86aec4987",
       "364298": "cd2fdc59ab334c0b007f0165671f6c9004514c00fbb1e5d1fd2f989133220237",
-      "364299": "8d1807a5cc36d2234d57a64c52924a256bae29d9608db815e28a1ce91b08b79c",
+      "364299": "42370be8aeb6a741235101a2ae1c4cacc4297dd462885ac851e654460e980dfe",
       "364301": "12a1d8fa0959679c12a7ee113b640409fec733d1ad4f087d311b2cad5e59a8bc",
       "364302:b-9": "bf302aac35d1b0b2d24a14b61a1ad8dd03c3d2161cda83bf0d8fbb09e76c593d",
       "364303": "67c1e128c07b21cac5361cb5869ffb58994c868fb7d4dae6bfecfad62d85ea60",
@@ -1673,10 +1645,11 @@
       "364307": "a15e6d7d4ac69600c2b0b3168bc0415f2860e87b023b2a1a3677e81486d0be28",
       "364309": "71f57b70791b8270433c9c17bbbfd4bd679aca9964552cb72883c397d07418e0",
       "364310": "31141e7ebf6d3d35c95c6a1b08bfbffd8fc2b58e42d172fb23b568412b3c3abe",
-      "364311": "8e66d64697fd215a0b9245fa606d8a7faf62252ef64d8b3b5644a08f2dbbba0c",
+      "364311": "67b67209acf7298eb6e87254c08a9009d64ba913aa284feed5c4edcfd5d8baf5",
       "364312": "b361a7cd3b2b8f881598b7a41dcce8e8ba16a5a67d642f1de7844acc10eef2d8",
       "364313": "f0c72db324e69e4664f7763003de24eff29cb2c235761a1edeccc17c0386cd5a",
       "364314": "575ee26265cd905eac5c05fe4d34a12e8c72b61beed91b079d7efae56381ace1",
+      "364322": "f636cfdc0ba2cbd60fea6bfdd4209c701a43ed9cc25fa05679f741ce82be0732",
       "39841": "742fee0c1a96d809c8bb680b5f2c9847387b7ae9e04ed3f763224ffe8e13ac40",
       "45810": "02f02a0d3439c0e9df998500ff1905264f8bb2cda37de843187a5d0847b1bab0",
       "45812": "95977ecd9e44c97037f99cf1313a98bd72b9db464f43e2adb5d3461546ad669e",
@@ -1687,7 +1660,7 @@
       "arpa-h:ARPA-H-SOL-24-106": "552d4299f5c586478bd4cd5e7eb7f4946a0e6235975ce8512cdbde44adda1e3b",
       "arpa-h:ehi": "eb75b4e4045548bdca13480be001a4175b0b737f0e95a73d887cf46c75918513",
       "arpa-h:spectra": "4cd11e9a9adeb6700ca01f951f0ec17cc27331a92a883da2fee30f5aef91ee94",
-      "arpa-h:surpass": "e7831b344c930c589ae760de39e40894ae2a945107e39fc2f4f90ac4a6f850a1",
+      "arpa-h:surpass": "eed26b7d5ea97d09396eecf536de60a56f1b7865632bde92bcd058c516027cf7",
       "arpa-h:unique": "01ebce426deff4d432b012c1123f9c707d5c2265bec8581e9f6e4639371c4218",
       "darpa-iarpa:darpa-darpapa260201": "23e6bc029f152591348b4bb353bcf4838abed186f20779eea75dd227ed0d89a5",
       "nasa-roses:25-D.3F-a0947606d9": "9dc826b25a459fba9db62c93fada8156bc092223a9a7c41240b8294e6501a045",
@@ -1716,12 +1689,14 @@
       "nyserda:PON6121": "310c53a13cfa84d2ef30b50549af0061ce32fe20df50ce12a43a823379cc0926",
       "nyserda:PON6122": "f1dfd69eb337f1e7528172966c7602163070db999750fc55d9e0f8bfebb6e1db",
       "nyserda:PON6149": "35c8dde059338fb2580f79cbe02a88ee4ee07449b78b0dc320edaaa68be5e47b",
+      "nyserda:PON6171": "66a7540222a23a5b59394ed8109de3bdf18ea263f4ed67b867ef17742662d0c6",
       "nyserda:PON6189": "abb7c5b66c3b9ac9fa98846f71175fea8dc078f138cc01e96cdce072e1d45782",
       "nyserda:PON6201": "93e566dd520f8f1d169bb9771cfeadf5b053f8009261d94205fcdfd6c4c36ba9",
       "nyserda:PON6206": "6c4f6eb248624e215b1861064d7919104876a122a84b745604f6b45daf8cafa4",
       "nyserda:PON6236": "d249774222fb7be6a0d6681591183e5a57b6e5cabec28dc0182d6822c5d42965",
       "nyserda:PON6239": "204782b16d59418b1cafec792211ea52721a05ea75a4761647f7f13f82785e0b",
       "nyserda:PON6242": "096477230e97e35b5366df3dfa36717149fea782a46efa0c1fa3f683180f8e93",
+      "nyserda:PON6246": "695c359bd8e547842fb84cc2d96f95682abd746ae4ff15cc2a303d90e9fbc2d6",
       "nyserda:RFP1": "2723d5bc04fb4ed477d433fc63d55dad0379f19a4bb7368c4d5a98cc769b6c72",
       "nyserda:RFP18": "f88358c7c8ce18a00099755b8fa159efc06b32cffdd9ea3bbee62c47c94677f1",
       "nyserda:RFP23": "92fe359ad05c94444e3c1ceeefb474cb5070de8c67bd51f858d5ab41db810cb8",
@@ -17924,7 +17899,7 @@
       "key": "4d7718fd7556fa78a1524064c88f2d017cf894d35480e29109694d8c25645514",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -26272,6 +26247,20 @@
       "stage": "queue",
       "state": "deferred"
     },
+    "363349": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "c3ad32b52e2a4e4ca66401a310a2e92cb6a6fdf3b63507c1bf8e4727e6323563",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "source_changed"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "source_changed",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
     "363360": {
       "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
       "key": "de88b642248b6e23aac55107e8f9affffc13a2aeada0f10b6ceb5808fa0b1e5d",
@@ -26390,6 +26379,34 @@
       "maintenance_pending": {
         "next_action": "retry_maintenance",
         "reason": "retryable_maintenance_failure"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "source_changed",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
+    "363419": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "41ab713a1953950b93a05d0636c6f77f2d1c4bcb9ba00db7b5f3beba55484bce",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "source_changed"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "source_changed",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
+    "363420": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "6bb2f4f98eb937fae813dca5bd4f21b4b0c449919c64dfe6da7fa089b314cb76",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -32281,7 +32298,7 @@
       "key": "48e0609cb5b7906a3063541a40f52fa23907557d8922a7fd52b0053399e86887",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -32295,7 +32312,7 @@
       "key": "7b8a6625182dae81f1ef7142ab5a03e1b00ba79fcc1f6b331ce57cce30c93eab",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -32799,7 +32816,7 @@
       "key": "2b958af5bb4cedc96be9d6319a5574298529479173dffc5e458eef5e5391618c",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33009,7 +33026,7 @@
       "key": "49266af48bdb977a50a2699971958e4d464d903749bcc973b3ab281811b00d68",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33023,7 +33040,7 @@
       "key": "faa84fba091556ffa32b5b5b4abbf774fdfd0a68fa48c1e1c084ff1c47938df8",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33037,7 +33054,7 @@
       "key": "a83c6ffd6604e7d9ed570d25bdc54d2ee3b647cf3c45a9dd9b8083576aa6de95",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33051,7 +33068,7 @@
       "key": "076000636b2b3494d11f0d5a95095fda6a1a07fddaa99f21a5990cc9e5966f6c",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33065,7 +33082,7 @@
       "key": "4b94c0478f0accdd1cae37e3e4f976cbca44c2c4e4b93b84e558ed3cc545a4cd",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33079,7 +33096,7 @@
       "key": "10e1c9ac026972ee83654d6d291c0c747491037e6647590d45b07197d60ff9eb",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33093,7 +33110,7 @@
       "key": "5dc08b7651a5c79cd3c1c888c3113632e8a342367bf4e6e3b22cb7b5e3d3be48",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33107,7 +33124,7 @@
       "key": "66185215f1f4cf2eab2be89dbe2017865e279958991afde21f93d3598fa1143f",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33121,7 +33138,7 @@
       "key": "930f5f3f99879d0c20ff05bca3b25ea65a3d657e1d475a1e93e35aa16d7d1410",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33135,7 +33152,7 @@
       "key": "ae5df54fff30538ae83628129cc6fb6bcfda442aab1c8b8c0ab772339ebc8d4a",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33149,7 +33166,7 @@
       "key": "0f29b508b2897d359226104a02d80af0fd2b04798f2223a0ae1f2f6f7fa54702",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33161,6 +33178,20 @@
     "364314": {
       "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
       "key": "778f92f59f6105a12defa6b786a1fe6001c8a9833bbfbf6ab8af083d49ce2f50",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "retryable_maintenance_failure"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "new_since_accepted_snapshot",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
+    "364322": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "266b04c0c75177dad128a9773ffecb3bf79bfb042c6680258895fb4fb3bc1c6b",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
         "reason": "new_since_accepted_snapshot"
@@ -33349,7 +33380,7 @@
       "key": "9f092779b61c5be0bd489fa206b4c2649bbf7ca3aac0a8765b0cb20645df0f61",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33962,6 +33993,20 @@
       "stage": "queue",
       "state": "deferred"
     },
+    "nyserda:PON6171": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "347ccd0938908dcbef02d6a97c3364b0f3208d4cfb1f9851dccd842af49d53bf",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "new_since_accepted_snapshot"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "new_since_accepted_snapshot",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
     "nyserda:PON6189": {
       "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
       "key": "d1c33ce858d0514e251751a5546f7414619d6200d461237ed892127a14cd70e0",
@@ -34080,6 +34125,20 @@
       "maintenance_pending": {
         "next_action": "retry_maintenance",
         "reason": "retryable_maintenance_failure"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "new_since_accepted_snapshot",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
+    "nyserda:PON6246": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "4295f17b02b8b985d557a266d52dd6dff9758b238c2de297d4f4e0480689977b",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "new_since_accepted_snapshot"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34733,7 +34792,7 @@
       "state": "deferred"
     }
   },
-  "generation_id": "1eadc52acc79d1cc61e12dc28853cb11e150c5ce44b3c65e9ea356dccd542f09",
+  "generation_id": "9d585d3919c222b8130fa0d200cf808b0e2e15c593980e55776f5668af24da76",
   "limitations": [
     "The directory may omit relevant researchers and does not imply availability or eligibility.",
     "Only bounded opportunity scopes receive proposals; broad parents require a specific child topic.",
@@ -45084,7 +45143,8 @@
         "version": "retained-team-recovery-1"
       },
       "registry_generation_at_generation": "e2bc3e384309d7a627f4e38dc9889ed04e8b008fee2c37db721e8f80a01f9b12",
-      "review_state": "proposed",
+      "revalidation_reason": "The official opportunity scope changed or is no longer eligible.",
+      "review_state": "needs_revalidation",
       "roles": [
         {
           "accepted_terms": [

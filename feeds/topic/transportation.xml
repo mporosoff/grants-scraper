@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -145,6 +145,15 @@
     <category term="Education and workforce"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-01-29 | The National Institute for Occupational Safety and Health (NIOSH) K01 grant provides "protected time" for a supervised career development experience in occupational health and safety research. NIOSH supports the mentoring of junior investigators during the critical transition from postdoctoral training to securing independent R01 funding. We hope to foster investigators' careers, who are vital for…</summary>
+  </entry>
+  <entry>
+    <title>FY 2027 National Infrastructure Investments</title>
+    <link href="https://www.grants.gov/search-results-detail/364322"/>
+    <id>urn:funding-finder:grants-gov:364322</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author><name>Office of the Secretary - Policy</name></author>
+    <category term="Transportation"/>
+    <summary>Office of the Secretary - Policy | Application 2027-02-28 | BUILD grants are to be awarded on a competitive basis for surface transportation infrastructure projects with a significant local or regional impact. Eligible BUILD grant projects are: highway or bridge projects eligible under title 23; public transportation projects eligible under chapter 53 title 49; passenger and freight rail transportation projects; port infrastructure investments including in…</summary>
   </entry>
   <entry>
     <title>Foundational Research in Robotics (FRR)</title>
@@ -334,15 +343,6 @@
     <author><name>Office for Victims of Crime</name></author>
     <category term="Transportation"/>
     <summary>Office for Victims of Crime | Application 2027-01-06 | This is a notice of funding opportunity (NOFO) for the OVC and OVW FY 2026 Victim Services for Angel Families Program - Invited Notice of Funding Opportunity. This opportunity will fund direct services to crime victims to address their needs and connect them to other resources. Services and referrals provided to victims and surviving Angel families through this program may include, but are not lim…</summary>
-  </entry>
-  <entry>
-    <title>FY 26 Broad Agency Announcement (BAA) - Federal Railroad Administration</title>
-    <link href="https://sam.gov/opp/7b28c18c42cf4d44b6b65709148ec8e0/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3A7b28c18c42cf4d44b6b65709148ec8e0</id>
-    <updated>2026-10-22T00:00:00Z</updated>
-    <author><name>U.S. Department of Transportation - Federal Railroad Administration (FRA)</name></author>
-    <category term="Transportation"/>
-    <summary>U.S. Department of Transportation - Federal Railroad Administration (FRA) | Concept Paper 2027-09-30 | Applied rail transportation research in remaining FY26-27 track, rolling-stock, and train-control topics. Only current Appendix C research topics in the October 22 second revision. Amendment 2 closes FRA-TR-003 and FRA-TR-004 in addition to the previously closed FRA-TR-005, FRA-TR-006, FRA-TR-007, and FRA-TR-009; these six topics are excluded. Remaining track topics are FRA-TR-001, FRA-TR-002, FRA…</summary>
   </entry>
   <entry>
     <title>BJA FY 2026 Missing and Unidentified Human Remains (MUHR) Program</title>

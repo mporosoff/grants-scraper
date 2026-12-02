@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -328,35 +328,6 @@
     <summary>National Endowment for the Humanities | Application 2027-01-13 | These awards provide funds for 20-year term endowments to support long-term work in the humanities on college and university campuses and at independent educational and research institutions.</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Colorado Plateau Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364181"/>
-    <id>urn:funding-finder:grants-gov:364181</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Arts and culture"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Infectious disease"/>
-    <category term="Space and aeronautics"/>
-    <category term="Water"/>
-    <summary>Geological Survey | Application 2026-11-30 | This Notice of Funding Opportunity (NOFO) is for a U.S. Geological Survey (USGS) National and Regional Climate Adaptation Science Center (NRCASC) competitive financial assistance research award to a CESU partner. Projects supported under this cooperative agreement should advance Administration priorities, including, but not limited to, American energy dominance, critical mineral development, water…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Great Lakes-Northern Forest Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364180"/>
-    <id>urn:funding-finder:grants-gov:364180</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Arts and culture"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Space and aeronautics"/>
-    <category term="Water"/>
-    <summary>Geological Survey | Application 2026-11-30 | This Notice of Funding Opportunity (NOFO) is for a U.S. Geological Survey (USGS) National and Regional Climate Adaptation Science Center (NRCASC) competitive research financial assistance award to a CESU partner. Projects supported under this cooperative agreement should advance Administration priorities, including, but not limited to, American energy dominance, critical mineral development, water…</summary>
-  </entry>
-  <entry>
     <title>FY 2026 - 2028 Broad Agency Announcement (BAA), National Ocean Service</title>
     <link href="https://www.grants.gov/search-results-detail/364142"/>
     <id>urn:funding-finder:grants-gov:364142</id>
@@ -641,5 +612,26 @@
     <category term="Education and workforce"/>
     <category term="Materials science"/>
     <summary>Dept of the Army -- Materiel Command | Application 2030-06-02 | The ARO is soliciting proposals for Staff Research Program opportunities. The purpose of the program is to enable ARO scientific staff to maintain and expand professional competence in support of fulfilling the ARO mission through the conduct of hands-on, basic research. The staff research will be performed collaboratively with institutions external to ARO. Staff research efforts will involve scie…</summary>
+  </entry>
+  <entry>
+    <title>The Research on Research Security Program (RoRS)</title>
+    <link href="https://www.grants.gov/search-results-detail/358684"/>
+    <id>urn:funding-finder:grants-gov:358684</id>
+    <updated>2025-04-16T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Arts and culture"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>U.S. National Science Foundation | Posted | NSF is committed to securing the nation's research enterprise as part of its core mission. The Research on Research Security (RoRS) program will advance the understanding of the full scope, potential, challenges, and nature of the research on research security field through scholarly evidence. Background The following activities provide background and context for developing proposals to submit to …</summary>
+  </entry>
+  <entry>
+    <title>Intervention Research to Improve Native American Health (R34 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358373"/>
+    <id>urn:funding-finder:grants-gov:358373</id>
+    <updated>2025-01-22T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2027-01-07 | The purpose of this notice of funding opportunity (NOFO) is to support research on interventions to improve health in Native American (NA) populations. This includes 1) etiologic research, where there is a significant gap in knowledge, that will directly inform intervention development or adaptations, 2) research that develops, adapts, or tests the efficacy or effectiveness of health promotion and…</summary>
   </entry>
 </feed>
