@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -411,20 +411,6 @@
     <summary>Health Resources and Services Administration | Estimated Application 2026-12-31 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Colorado Plateau Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364181"/>
-    <id>urn:funding-finder:grants-gov:364181</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Arts and culture"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Infectious disease"/>
-    <category term="Space and aeronautics"/>
-    <category term="Water"/>
-    <summary>Geological Survey | Application 2026-11-30 | This Notice of Funding Opportunity (NOFO) is for a U.S. Geological Survey (USGS) National and Regional Climate Adaptation Science Center (NRCASC) competitive financial assistance research award to a CESU partner. Projects supported under this cooperative agreement should advance Administration priorities, including, but not limited to, American energy dominance, critical mineral development, water…</summary>
-  </entry>
-  <entry>
     <title>Expanded Surveillance for Pediatric Infectious Diseases</title>
     <link href="https://www.grants.gov/search-results-detail/363342"/>
     <id>urn:funding-finder:grants-gov:363342</id>
@@ -641,5 +627,16 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Infectious disease"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2028-01-25 | This Notice of Funding Opportunity (NOFO) solicits applications to develop shared-use research facilities or research-supporting facilities that enable collaborative research and benefit broad research communities at large. The NOFO supports two existing construction programs: the Biomedical Research Facilities (BRF) program and the HIV/AIDS Research Facilities (HRF) program. The BRF program suppo…</summary>
+  </entry>
+  <entry>
+    <title>NARMS Cooperative Agreement Program to Strengthen Antibiotic Resistance Surveillance in Retail Food Specimens</title>
+    <link href="https://www.grants.gov/search-results-detail/360006"/>
+    <id>urn:funding-finder:grants-gov:360006</id>
+    <updated>2025-07-11T00:00:00Z</updated>
+    <author><name>Food and Drug Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Infectious disease"/>
+    <category term="Public health"/>
+    <summary>Food and Drug Administration | Letter Of Intent 2027-03-01 | This Funding Opportunity Announcement (FOA) issued by the Food and Drug Administration (FDA), Center for Veterinary Medicine (CVM), builds upon the National Antimicrobial Resistance Monitoring System (NARMS) which was initiated in 1996 as one of the key activities in a national action plan to combat antibiotic resistance threats. The purpose of this FOA is to protect and promote public health by e…</summary>
   </entry>
 </feed>

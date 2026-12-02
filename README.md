@@ -285,13 +285,13 @@ Self-service Alerts is deployed through [the Alerts Worker](workers/alerts/), D1
 
 <!-- catalog-stats:start -->
 This replaces the former 48-record Chemical and Sustainability Engineering feed. The
-November 30, 2026 build contains 1,195 current funding opportunities (862 posted and 333
+December 2, 2026 build contains 1,168 current funding opportunities (843 posted and 325
 forecasted) from ARPA-H (8), DARPA / IARPA research solicitations (1), Grants.gov
-(1,100), NASA ROSES (1), NYSERDA (43), SAM.gov (28), U.S. National Science Foundation
-(1), VPR funding digest (limited submissions & foundations) (13), with no deadline
-before the catalog date. It provides a direct official announcement for 161 records, an
-official source-page route for another 553, and the official Grants.gov record for the
-remaining 481. Across all route types, 625 records also contain an official source URL.
+(1,073), NASA ROSES (1), NYSERDA (45), SAM.gov (27), U.S. National Science Foundation
+(1), VPR funding digest (limited submissions & foundations) (12), with no deadline
+before the catalog date. It provides a direct official announcement for 162 records, an
+official source-page route for another 544, and the official Grants.gov record for the
+remaining 462. Across all route types, 614 records also contain an official source URL.
 <!-- catalog-stats:end -->
 
 Funding values are intentionally not conflated: award floor/ceiling drive

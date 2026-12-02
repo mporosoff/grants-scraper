@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -271,19 +271,6 @@
     <summary>Geological Survey | Application 2027-02-01 | The U.S. Geological Survey (USGS) Landslide Hazards Program announces a funding opportunity under the Cooperative Landslide Hazard Mapping and Assessment Program, established by the National Landslide Preparedness Act (Public Law 116-323). This program provides resources to assist state, local, Tribal, and territorial governments in reducing landslide risk through hazard mapping, risk assessments,…</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364178"/>
-    <id>urn:funding-finder:grants-gov:364178</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Data science"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Space and aeronautics"/>
-    <category term="Water"/>
-    <summary>Geological Survey | Application 2026-11-30 | This Notice of Funding Opportunity (NOFO) is for a U.S. Geological Survey (USGS) National and Regional Climate Adaptation Science Center (NRCASC) competitive research award to a CESU partner. Projects supported under this cooperative agreement should advance Administration priorities, including, but not limited to, American energy dominance, critical mineral development, water security, infrastruc…</summary>
-  </entry>
-  <entry>
     <title>Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)</title>
     <link href="https://www.grants.gov/search-results-detail/364174"/>
     <id>urn:funding-finder:grants-gov:364174</id>
@@ -388,15 +375,6 @@
     <summary>Office of Science | Application 2027-01-12 | prerequisite closed | American scientists and engineers will power the super intelligence (SI) revolution in science and innovation through the Genesis Mission. DOE SC hereby invites applications from United States (U.S.) Institutions of Higher Education and domestic doctoral-granting institutions to develop and demonstrate the effectiveness of novel four-year doctoral training pilots with dual competency in SI and ano…</summary>
   </entry>
   <entry>
-    <title>Restoring Joint Health and Function to Reduce Pain (RE-JOIN) 2.0</title>
-    <link href="https://www.grants.gov/search-results-detail/361186"/>
-    <id>urn:funding-finder:grants-gov:361186</id>
-    <updated>2026-10-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Data science"/>
-    <summary>National Institutes of Health | Estimated Application 2026-12-01 | The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), in conjunction with other NIH Institutes and Centers (ICs) as a part of the congressionally mandated NIH Helping to End Addiction Long Term (HEAL) initiative intends to publish a Notice of Funding Opportunity (NOFO) to leverage and accelerate the progress achieved in the Restoring Joint Health and Function to Reduce…</summary>
-  </entry>
-  <entry>
     <title>Simulation-augmented, real-time Platform Adaptive Seamless Trials (SURPASS)</title>
     <link href="https://arpa-h.gov/explore-funding/programs/surpass"/>
     <id>urn:funding-finder:arpa-h:arpa-h%3Asurpass</id>
@@ -405,7 +383,7 @@
     <category term="Technology development"/>
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
-    <summary>Advanced Research Projects Agency for Health (ARPA-H) | Preapplication 2026-11-30 | Current ARPA-H program. SURPASS | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); win…</summary>
+    <summary>Advanced Research Projects Agency for Health (ARPA-H) | Application 2027-01-22 | prerequisite closed | Current ARPA-H program. SURPASS | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); win…</summary>
   </entry>
   <entry>
     <title>FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program</title>
@@ -760,5 +738,29 @@
     <category term="Data science"/>
     <category term="Water"/>
     <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non- Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (J…</summary>
+  </entry>
+  <entry>
+    <title>WaterSMART: Desalination Construction Projects</title>
+    <link href="https://www.grants.gov/search-results-detail/362395"/>
+    <id>urn:funding-finder:grants-gov:362395</id>
+    <updated>2026-05-14T00:00:00Z</updated>
+    <author><name>Bureau of Reclamation</name></author>
+    <category term="Energy"/>
+    <category term="Water"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non-Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (Ja…</summary>
+  </entry>
+  <entry>
+    <title>Directed Energy Technology Experimentation Research (DETER) Advanced Research Announcement (ARA) Open Announcement</title>
+    <link href="https://sam.gov/opp/aaef3e1141e74a12b1b75641f6c4cd7a/view"/>
+    <id>urn:funding-finder:sam-gov:sam-gov%3Aaaef3e1141e74a12b1b75641f6c4cd7a</id>
+    <updated>2026-05-12T00:00:00Z</updated>
+    <author><name>Air Force Research Laboratory</name></author>
+    <category term="Energy"/>
+    <category term="Technology development"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <summary>Air Force Research Laboratory | White Paper 2031-03-12 | Directed-energy research and experimentation, including modeling and simulation, novel sources, source components, prototype integration, laboratory and field testing, power systems and thermal management. Open, normally unclassified white papers only; separately issued calls have their own eligibility and security requirements. Submit through the ValidEval route linked by the official notice. Ful…</summary>
   </entry>
 </feed>

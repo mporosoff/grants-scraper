@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>BRAIN Initiative: Clinical Studies to Advance Next-Generation Devices for Recording and Modulation in the Human Central Nervous System</title>
@@ -316,19 +316,6 @@
     <category term="Manufacturing"/>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2030-12-30 | The New York School Bus Incentive Program (NYSBIP) is a voucher incentive program to accelerate the deployment of zero-emission school buses and associated charging infrastructure throughout New York State using funds allocated by the 2022 Clean Water, Clean Air, and Green Jobs Environmental Bond Act (Bond Act). More information about how fleets, dealers, and manufacturers can participate in NYSBI…</summary>
-  </entry>
-  <entry>
-    <title>Accelerating Scale-up and Pre-piloting of Emerging Chemical Technologies (ASPECT)</title>
-    <link href="https://www.grants.gov/search-results-detail/363815"/>
-    <id>urn:funding-finder:grants-gov:363815</id>
-    <updated>2026-09-04T00:00:00Z</updated>
-    <author><name>Golden Field Office</name></author>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Carbon management"/>
-    <category term="Climate change"/>
-    <category term="Materials science"/>
-    <summary>Golden Field Office | Application 2026-12-01 | prerequisite closed | Modification 000002: Updated Appendix A and the definition of “Construction and demolition waste”, also denoted as “C&amp;D Waste”, to align with the programmatic authorizing statute for the Alternative Fuels and Feedstocks Office listed in NOFO Part 1, Section III.G. Statutory Authority. • “Construction and demolition waste,” for the purposes of this NOFO and consistent with the statutory authorities…</summary>
   </entry>
   <entry>
     <title>Egypt Annual Program Statement</title>
@@ -791,5 +778,21 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Air Force Research Laboratory | White Paper 2027-02-14 | Experimental evaluation, prototyping and transition of structural materials and manufacturing processes for Air Force and Space Force systems; emphasizes operational utility and demonstration rather than basic or applied research. US academic offerors are inferred eligible from the unrestricted solicitation and the expressly included educational-institution offeror certifications. This entry cover…</summary>
+  </entry>
+  <entry>
+    <title>Advanced Technological Education (ATE)</title>
+    <link href="https://www.grants.gov/search-results-detail/355100"/>
+    <id>urn:funding-finder:grants-gov:355100</id>
+    <updated>2024-06-25T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <category term="Manufacturing"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Materials science"/>
+    <category term="Cybersecurity"/>
+    <summary>U.S. National Science Foundation | Application 2027-10-07 | With a focus on two-year Institutions of Higher Education (IHEs), the Advanced Technological Education (ATE) program supports the education of technicians for the high-technology fields that drive our nation's economy. The program involves partnerships between academic institutions (grades 7-12, IHEs), industry, and economic development agencies to promote improvement in the education of science a…</summary>
   </entry>
 </feed>

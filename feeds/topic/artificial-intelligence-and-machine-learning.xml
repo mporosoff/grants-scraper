@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml</id>
-  <updated>2026-11-30T21:54:19Z</updated>
+  <updated>2026-12-02T08:11:44Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Single Source: Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes: Data Resource and Administrative Coordination Center (U24 Clinical Trial Not Allowed)</title>
@@ -235,16 +235,6 @@
     <summary>Geological Survey | Application 2027-02-01 | The U.S. Geological Survey (USGS) Landslide Hazards Program announces a funding opportunity under the Cooperative Landslide Hazard Mapping and Assessment Program, established by the National Landslide Preparedness Act (Public Law 116-323). This program provides resources to assist state, local, Tribal, and territorial governments in reducing landslide risk through hazard mapping, risk assessments,…</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with Great Basin Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364185"/>
-    <id>urn:funding-finder:grants-gov:364185</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-11-30 | The U.S. Geological Survey (USGS) is offering a funding opportunity to a CESU partner for research in species barcoding. Environmental DNA (eDNA) is potentially a powerful new tool to monitor and assess the status of aquatic ecosystems and the societal values they support such as recreational fishing and species protection. Assessments based on metabarcoding can detect a wide array of species from…</summary>
-  </entry>
-  <entry>
     <title>Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)</title>
     <link href="https://www.grants.gov/search-results-detail/364174"/>
     <id>urn:funding-finder:grants-gov:364174</id>
@@ -357,7 +347,7 @@
     <category term="Technology development"/>
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
-    <summary>Advanced Research Projects Agency for Health (ARPA-H) | Preapplication 2026-11-30 | Current ARPA-H program. SURPASS | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); win…</summary>
+    <summary>Advanced Research Projects Agency for Health (ARPA-H) | Application 2027-01-22 | prerequisite closed | Current ARPA-H program. SURPASS | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); win…</summary>
   </entry>
   <entry>
     <title>FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program</title>
@@ -765,5 +755,19 @@
     <category term="Data science"/>
     <category term="Education and workforce"/>
     <summary>National Institute of Food and Agriculture | Application 2026-12-31 | TCRGP focuses on development of research capacity at Tribal colleges, specifically in agriculture, natural resources, and human sciences. The program aims to teach leadership skills, knowledge, and qualities that are necessary to prepare students to be competitive with other students for agricultural and related careers in the private sector, government, and academia. Of interest are the projects …</summary>
+  </entry>
+  <entry>
+    <title>Integrated Data Systems &amp; Services (IDSS)</title>
+    <link href="https://www.grants.gov/search-results-detail/361915"/>
+    <id>urn:funding-finder:grants-gov:361915</id>
+    <updated>2026-04-15T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Education and workforce"/>
+    <category term="Technology development"/>
+    <category term="Transportation"/>
+    <category term="Data science"/>
+    <category term="Cybersecurity"/>
+    <summary>U.S. National Science Foundation | Application 2027-07-27 | The Integrated Data Systems and Services (IDSS) program supports operations-level national-scale cyberinfrastructure systems and services that broadly advance and facilitate open, data-intensive and artificial intelligence-driven science and engineering research, innovation, and education. Through this solicitation, the IDSS program is accepting proposals for three categories of projects: Category…</summary>
   </entry>
 </feed>
