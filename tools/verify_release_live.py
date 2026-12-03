@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 import time
 import requests
 
@@ -20,6 +21,10 @@ HTTP_HEADERS = {
     'Cache-Control': 'no-cache',
     'User-Agent': 'FundingFinder-ReleaseVerifier/1.0 (+https://github.com/mporosoff/grants-scraper)',
 }
+CATALOG_STARTUP_PATHS = frozenset({
+    'assets/app-config.js', 'assets/catalog-loader.js',
+    'data/catalog-metadata.js', 'data/opportunities.js',
+})
 
 
 class ProbeHTTPError(ValueError):
@@ -174,22 +179,54 @@ def validate_publication(manifest, publication, validation):
         raise ValueError('Publication receipt does not cover this exact candidate and validation checkpoint')
 
 
+def catalog_startup_check(assets, manifest):
+    """Run the shipped loader on the exact bytes fetched from Pages."""
+    expected = {name: manifest['files'][name] for name in CATALOG_STARTUP_PATHS}
+    if set(assets) != CATALOG_STARTUP_PATHS or any(c.digest(assets[name]) != value for name, value in expected.items()):
+        raise ValueError('Live catalog startup inputs do not match the exact candidate')
+    with tempfile.TemporaryDirectory(prefix='catalog-startup-') as directory:
+        for name, raw in assets.items():
+            target = c.checked_path(directory, name)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(raw)
+        result = subprocess.run(['node', str(c.ROOT / 'tools/verify_catalog_startup.mjs'), '--root', directory],
+                                capture_output=True, text=True, timeout=90)
+    if result.returncode:
+        detail = re.sub(r'\s+', ' ', result.stderr or '')[:300]
+        raise ValueError('Live catalog startup failed: ' + detail)
+    try:
+        proof = json.loads(result.stdout)
+    except (ValueError, TypeError) as error:
+        raise ValueError('Live catalog startup returned no valid proof') from error
+    if (not isinstance(proof, dict) or proof.get('schema_version') != 1
+            or proof.get('verified') is not True or proof.get('input_hashes') != expected
+            or proof.get('loader') != {'state': 'ready', 'executions': 1, 'initializations': 1}):
+        raise ValueError('Live catalog startup proof does not cover its exact inputs')
+    return proof
+
+
 def verify(bundle, reports, *, attempts=18, sleep=time.sleep):
     manifest = c.load(bundle)
     expected_publication = c.read_json(Path(reports) / 'publication.json')
     validate_publication(manifest, expected_publication, c.read_json(Path(reports) / 'validation.json'))
     publication_query = '?publication=' + c.digest(c.encoded(expected_publication))
     paths = {name: value for name, value in manifest['files'].items() if public_path(name)}
+    startup_assets = {}
     def check(item):
         name, expected = item
         try:
-            actual = c.digest(fetch(f'{SITE}{name}?candidate={manifest["candidate_id"]}'))
+            raw = fetch(f'{SITE}{name}?candidate={manifest["candidate_id"]}')
+            actual = c.digest(raw)
+            if actual == expected and name in CATALOG_STARTUP_PATHS:
+                startup_assets[name] = raw
             return None if actual == expected else {'path': name, 'expected': expected, 'actual': actual}
         except Exception as error:
             return {'path': name, 'error': type(error).__name__,
                     **({'http': error.diagnostic} if isinstance(error, ProbeHTTPError) else {})}
     report = {'candidate_id': manifest['candidate_id'], 'timestamp': c.timestamp(), 'next_retry_stage': 'verify', 'production_mutated': False, 'verified': False}
     for attempt in range(attempts):
+        startup_assets.clear()
+        report.pop('catalog_startup', None)
         with ThreadPoolExecutor(max_workers=8) as executor:
             differences = [x for x in executor.map(check, paths.items()) if x]
         report['differences'] = differences
@@ -204,10 +241,15 @@ def verify(bundle, reports, *, attempts=18, sleep=time.sleep):
             report['publication_receipt_sha256'] = c.digest(c.encoded(expected_publication))
             report['worker'] = worker_check(manifest)
             if not differences:
+                report['catalog_startup'] = {'verified': False,
+                    'input_hashes': {name: c.digest(raw) for name, raw in startup_assets.items()}}
+                report['catalog_startup'] = catalog_startup_check(startup_assets, manifest)
                 report['worker_provenance'] = worker_provenance(bundle, reports)
             report.pop('handshake_error', None)
         except Exception as error:
             report['handshake_error'] = str(error)[:300]
+            if report.get('catalog_startup', {}).get('verified') is False:
+                report['catalog_startup']['error'] = str(error)[:300]
             if isinstance(error, ProbeHTTPError):
                 report.setdefault('http_failures', []).append({'attempt': attempt + 1, **error.diagnostic})
         c.write_json(Path(reports) / 'live-verification.json', report)

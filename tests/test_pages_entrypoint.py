@@ -310,7 +310,7 @@ class GitHubPagesEntrypointTests(unittest.TestCase):
             explorer_html,
         )
         self.assertIn(
-            'assets/catalog-loader.js?v=lazy-catalog-ownership-20260826',
+            'assets/catalog-loader.js?v=catalog-utc-20261203',
             explorer_html,
         )
         release_version = "filters-2026-08-13"

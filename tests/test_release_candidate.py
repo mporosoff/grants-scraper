@@ -833,6 +833,7 @@ class CandidateLifecycleTests(unittest.TestCase):
         serving = {'verified': True, 'fingerprint': manifest['worker_fingerprint'], 'version_id': 'serving-version'}
         with patch.object(live, 'fetch', side_effect=fetch), patch.object(live, 'worker_check', return_value={'service': 'available'}), \
              patch.object(live, 'worker_provenance', return_value=serving) as provenance, \
+             patch.object(live, 'catalog_startup_check', return_value={'verified': True}), \
              patch('tools.scheduled_catalog.catalog_generated_at', return_value='2026-09-08T00:00:00+00:00'):
             site = self.root / 'staged-pages'
             live.stage_site(self.bundle, self.reports, site)
