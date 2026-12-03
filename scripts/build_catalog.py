@@ -27,6 +27,7 @@ from zipfile import ZipFile
 
 from scripts.notice_semantics import institutional_limit_signal
 from scripts.notice_schedule import preliminary_requirement
+from scripts.nonproduction_opportunities import nonproduction_test_reason
 from scripts.source_documents import is_verified_grants_closure
 from scripts.source_http import (
     archive_origin, download_extract_archive, fetch_extract_index, grants_session,
@@ -281,10 +282,6 @@ NON_FUNDING_TITLE_RE = re.compile(
     r")",
     re.I,
 )
-TEST_OPPORTUNITY_RE = re.compile(
-    r"\btest (?:NOFO|funding opportunity)\b.{0,120}\bdo not apply\b",
-    re.I | re.S,
-)
 NOT_ACCEPTING_RE = re.compile(
     r"\b(?:not|isn't|is\s+not)\s+accepting\s+applications?\b|"
     r"\bno\s+applications?\s+(?:are|will\s+be)\s+accepted\b",
@@ -517,7 +514,12 @@ def is_current(values, status, as_of, retained_schedule=None):
         return False
     agency = clean_text(first(values, "AgencyName")) or ""
     raw_description = " ".join(values.get("Description") or [])
-    if re.search(r"\bIV&V Test Agency\b", agency, re.I) or TEST_OPPORTUNITY_RE.search(raw_description):
+    if nonproduction_test_reason({
+        "opportunity_number": first(values, "OpportunityNumber"),
+        "title": title,
+        "agency": agency,
+        "description": raw_description,
+    }):
         return False
     instrument_codes = {
         value.casefold()

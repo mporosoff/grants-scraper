@@ -17,6 +17,7 @@ from scripts import extract_document_evidence as evidence, notice_schedule, subt
 from scripts.build_catalog import compact_catalog_payload
 from scripts.enrich_catalog import read_catalog
 from scripts.notice_structure_cache import StructureCache
+from scripts.nonproduction_opportunities import nonproduction_test_reason
 
 PUBLIC_FIELDS = ('document_evidence_status', 'document_evidence', 'document_search_text',
     'topic_areas', 'document_program_areas',
@@ -25,7 +26,7 @@ PUBLIC_FIELDS = ('document_evidence_status', 'document_evidence', 'document_sear
     'preliminary_stage_type', 'preliminary_required', 'next_submission', 'award_ceiling', 'award_source')
 
 
-VALIDATOR_VERSION = 'notice-publication-8'
+VALIDATOR_VERSION = 'notice-publication-9'
 
 
 def bounded_public_value(value, limit=2048):
@@ -34,6 +35,20 @@ def bounded_public_value(value, limit=2048):
         return value
     return {'preview': serialized[:limit], 'truncated': True,
             'sha256': hashlib.sha256(serialized.encode()).hexdigest(), 'characters': len(serialized)}
+
+
+def nonproduction_record_findings(catalog):
+    """Reject retained test rows independently of the ingestion implementation."""
+    findings = []
+    for record in catalog.get('opportunities') or []:
+        reason = nonproduction_test_reason(record)
+        if reason:
+            findings.append({'opportunity_id': str(record['opportunity_id']),
+                'reason': 'nonproduction_test_opportunity', 'fields': ['opportunity_membership'],
+                'differences': [{'field': 'opportunity_membership',
+                    'before': {'opportunity_number': str(record.get('opportunity_number') or '')[:200]},
+                    'after': {'publishable': False, 'reason': reason}}]})
+    return findings
 
 
 def comparable_public_field(record, field):
@@ -222,7 +237,7 @@ def verify(catalog, cache, children=None, *, candidate_id='committed-working-cop
     rebuilt = published_records(projected)
     if [row['opportunity_id'] for row in published] != [row['opportunity_id'] for row in rebuilt]:
         raise ValueError('Notice projection changed canonical membership or order')
-    changes, replay_observations = [], []
+    changes, replay_observations = nonproduction_record_findings(catalog), []
     for before, after in zip(published, rebuilt):
         fields = [key for key in PUBLIC_FIELDS
                   if comparable_public_field(before, key) != comparable_public_field(after, key)]
@@ -280,7 +295,8 @@ def main():
     if args.feeds_only:
         report = {'schema_version': 2, 'candidate_id': args.candidate_id,
                   'validator': 'static-feed-freshness', 'validator_version': VALIDATOR_VERSION,
-                  'source_requests': 0, 'provider_requests': 0, 'changes': []}
+                  'source_requests': 0, 'provider_requests': 0,
+                  'changes': nonproduction_record_findings(catalog)}
     else:
         cache = json.loads(args.cache.read_bytes())
         report = verify(catalog, cache, read_cache(args.subtopics), candidate_id=args.candidate_id)

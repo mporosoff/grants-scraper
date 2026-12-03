@@ -10,6 +10,53 @@ Daily reporting distinguishes an already-current catalog, work due, recovery, an
 
 Team generation remains controlled separately by `config/offline_ai.json`; the schedule does not enable it or change any provider spending limit.
 
+## December 3 non-production submission-test hold
+
+Run `47107911163`, attempt 1, collected and persisted candidate
+`2231c888e1ae3769c59187702d834e9cbe36fe334f97e0879912c7b2e8181cbb`.
+Its source clock is `2026-12-03T12:44:01.421876Z`; generation and the original
+validation used protected commit `8617b0ed5a500f25c4c2996ee83df731d4db3e6f`.
+The seven original gates passed, but publication review #443 rejected Grants.gov
+record `364331`, number `2028ENDTOENDTEST`. Its title identifies a test of the
+grant-submission process, while its description copies legitimate NEA funding
+text. The earlier agency/description-only exclusion missed it. Publication
+stopped before Worker changes, provider smokes, merge, or Pages deployment.
+
+The source classifier recognizes explicit non-production submission-test
+identities as well as the existing test-agency and do-not-apply evidence. It
+does not use generic scientific testing, testbed, or demonstration keywords.
+The publication gate independently rejects a flagged canonical record even if
+it came from retained or merged data rather than the XML admission path.
+
+The existing protected `catalog-source-recovery` selector accepts this exact
+candidate and `candidate_run=47107911163`. Omit validation/publication selectors
+and keep qualification and final integration false. A finite, evidence-pinned
+withdrawal removes only this unpublished test record and its derived entries.
+The selector binds the original source inputs and the exact repaired builder
+and classifier fingerprints; unchanged, reverted, or later different source
+semantics cannot reuse this recovery identity.
+It preserves all other records, source/evidence clocks, original generation
+identity, completed scientific work, and original spending. Do not retry the
+old publication bytes or start a replacement generation allowance.
+
+The original ledger owns six completed vector requests costing 5,872 microUSD.
+The recovery selects the unchanged, ordered native vector rows for the retained
+1,373 passages from the original 1,374; it retains the original canaries,
+model-space identity, and vector-generation receipt. It performs no new source,
+document, team, or embedding requests. Compatibility must retain the package
+actually published before this rejected candidate. Persist the complete child,
+then obtain new exact-child validation, review, protected publication, and live
+verification. The rejected parent's finding remains valid until a verified
+replacement supersedes it.
+
+The stale catalog also reflects delayed schedule delivery. GitHub reported
+[an Actions/Webhooks incident on December 2](https://www.githubstatus.com/incidents/121bhnw0ptrb)
+with unprocessed workflow-triggering events. That report does not establish
+which individual catalog cron event was lost. The independent catalog watcher
+correctly retained the freshness incident; HTTP availability alone does not
+establish source freshness. Confirm the repaired source identity and cleared
+incident clocks at the first natural hourly observation after publication.
+
 ## Recovery before a complete source catalog exists
 
 A scheduled planner can queue recovery only after authenticating the original

@@ -81,6 +81,28 @@ FOA_ARTIFACTS = {
     'review': (14178218809, 'publication-' + FOA_PARENT + '-1',
         'ca83dbb606218d4afc1a32654621d9eb7c95168f2b103e58d7aca84fde0be92e'),
 }
+TEST_VERSION = 'catalog-source-recovery-20261203-v1'
+TEST_PARENT = '2231c888e1ae3769c59187702d834e9cbe36fe334f97e0879912c7b2e8181cbb'
+TEST_RUN = 47107911163
+TEST_EVENT_SHA = '8617b0ed5a500f25c4c2996ee83df731d4db3e6f'
+TEST_MANIFEST_SHA = '5d0f0f05f6adfce1eb3fc6f1381f63646582b742da9822402be052257544c8fa'
+TEST_SOURCE_BEFORE = '830fb602535e70058450c21aca006c3713c1cf10c21e67eb7d8681d461eb418f'
+TEST_SOURCE_AFTER = {
+    'scripts/build_catalog.py': '6f9f0fd3d0adb3d9c961b86b30d16dccb5a22740d210f6d82638a850c6c26194',
+    'scripts/nonproduction_opportunities.py': 'a42180cd108b487d6796a7cb8e772d5f7cd7f577eddc256c02072a5106d13653',
+}
+TEST_ARTIFACTS = {
+    'candidate': (15718809702, 'candidate-' + TEST_PARENT,
+        '8622baedfbcc4a53217168272452a810aca0c10cadcf870757ed3bf6c36bbd6a'),
+    'state': (15718934703, 'generation-spend-state-47107911163-1',
+        '936f2fd79bf13ee6017193b6e0c2327514acc02343715b2feaa6758011f05f55'),
+    'reservation': (15720224148, 'generation-spend-reservation-47107911163-1',
+        'ca9894085384985a5871e9b9b324e2f609f6c63bc2d70e9686da3cfae66b4c2f'),
+    'plan': (15718548689, 'release-plan-1',
+        '547b9f329a2b0d6f13eb9cd461dac7f403389e8f3ee2b758835462f2dda85464'),
+    'review': (15721779700, 'publication-' + TEST_PARENT + '-1',
+        '0d069374afd890a95d6bca6f2325bf1831d63178cad8873e564ee438efd5c809'),
+}
 STAGE = 'catalog-source-recovery'
 VECTOR_OUTPUTS = ('data/search-v2-voyage-manifest.json', 'data/search-v2-voyage-vectors.f16',
     'data/search-v2-release.json', 'workers/search-voyage-proxy/generated/corpus-allowlist.json')
@@ -127,6 +149,11 @@ def recovery_policies():
             'c0ecdb506e02b4341936c29c391a8db76f9abd16cf6af900812f4d070351bf6f', 6, 6366,
             '028e3803ea18754a4c054f68459dd16f9417dd26b92a1ac59b96e9a3d4817c26', 318161,
             '513d9ec3279e395d1b2352d732aa3988a27f5a8b177535b00bd98ed1cf896961'),
+        TEST_PARENT: RecoveryPolicy(TEST_VERSION, TEST_PARENT, TEST_RUN, 1, TEST_EVENT_SHA,
+            TEST_EVENT_SHA, TEST_MANIFEST_SHA, TEST_ARTIFACTS, 'schedule', 'failure',
+            'e029624f1be326f2ae78eaa64c0f8deb55c88181719d123dd34eda970cf113c6', 6, 5872,
+            'b6f34ed27dff3e570c787f43216dbacaf452fbf973cfe10088dea86ac4ce3a8d', 293498,
+            '414fb4a1d499baa2a7ff8ef1f013579715e2a8464a669908835db86021607023'),
     }
 
 
@@ -196,6 +223,13 @@ def authenticate(parent_bundle, *, api=auth.existing.api):
             'pr_number': 412, 'repository': 'mporosoff/grants-scraper',
             'production_mutated': False, 'finding_count': 1}
         require(all(blocked.get(key) == value for key, value in expected.items()), 'exact_parent_rejection')
+    if selected.candidate == TEST_PARENT:
+        blocked = auth.json_value(packets['review']['review-blocked.json'])
+        expected = {'schema_version': 1, 'status': 'review_findings', 'candidate_id': TEST_PARENT,
+            'artifact_run': str(TEST_RUN), 'head_sha': '1f2b6ea51de4cb071f405b980f31feaa4f4f701b',
+            'pr_number': 443, 'repository': 'mporosoff/grants-scraper',
+            'production_mutated': False, 'finding_count': 1}
+        require(all(blocked.get(key) == value for key, value in expected.items()), 'exact_parent_rejection')
     state = packets['state']; ledger = auth.json_value(state['ledger.json'])
     require(c.digest(state['ledger.json']) == selected.ledger_sha and ledger['logical_id'] == 'offline-' + str(selected.run)
         and ledger['limit_microusd'] == 2_000_000 and ledger['max_requests'] == 300
@@ -208,7 +242,7 @@ def authenticate(parent_bundle, *, api=auth.existing.api):
     vector = c.read_json(bundle/'files/evaluation/search_v2_hybrid_vector_build.json')
     require(vector['API_request_count'] == 6 and vector['usage_total_tokens'] == selected.vector_tokens,
         'original_vector_accounting')
-    ledger_evidence = {'ledger_sha256': selected.ledger_sha} if selected.predecessor else {
+    ledger_evidence = {'ledger_sha256': selected.ledger_sha} if selected.predecessor and selected.candidate != TEST_PARENT else {
         'state_hashes': {n: c.digest(raw) for n, raw in sorted(state.items())}}
     return original, {'original_logical_id': ledger['logical_id'], 'limit_microusd': 2_000_000,
         'max_requests': 300, 'requests_used': selected.requests, 'charged_microusd': selected.charged,
@@ -229,15 +263,26 @@ def dependency_scope(root, original):
 
 def verify_source_scope(root, original):
     from tools.release_dependencies import snapshot, changed_groups
-    changes = changed_groups(original['dependency_groups'], snapshot(root))
+    current = snapshot(root)
+    changes = changed_groups(original['dependency_groups'], current)
     parent = original.get('candidate_id')
     required = {'scripts/sources/adapters/nasa_roses.py'} if parent == ROSES_PARENT else (
-        {'scripts/build_catalog.py'} if parent == FOA_PARENT else set())
+        {'scripts/build_catalog.py'} if parent == FOA_PARENT else (
+            {'scripts/build_catalog.py', 'scripts/nonproduction_opportunities.py'} if parent == TEST_PARENT else set()))
     allowed = FOA_SOURCE_REPAIR_FILES if parent == FOA_PARENT else required or SOURCE_REPAIR_FILES
     require(set(changes.get('source', [])) <= allowed
         and not changes.get('teams') and not changes.get('semantic'), 'bounded_dependency_changes')
     if required:
         require(required <= set(changes.get('source', [])), 'source_repair_required')
+    if parent == TEST_PARENT:
+        before = original['dependency_groups']['source']['files']
+        after = current['source']['files']
+        # This finite derivation proves precisely one classifier correction,
+        # never arbitrary later parser changes in the same allowed paths.
+        require(before.get('scripts/build_catalog.py') == TEST_SOURCE_BEFORE
+            and 'scripts/nonproduction_opportunities.py' not in before
+            and {name: after.get(name) for name in TEST_SOURCE_AFTER} == TEST_SOURCE_AFTER,
+            'exact_test_filter_source_semantics')
 
 
 def derive(parent_bundle, audit_at):
@@ -249,6 +294,8 @@ def derive(parent_bundle, audit_at):
         from tools.catalog_roses_withdrawal import projection
     elif parent_id == FOA_PARENT:
         from tools.catalog_foa_withdrawal import projection
+    elif parent_id == TEST_PARENT:
+        from tools.catalog_test_notice_withdrawal import projection
     else:
         from tools.catalog_record_withdrawal import projection
     outputs, proof = projection(parent, audit_at)
