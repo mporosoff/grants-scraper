@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T14:13:18Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -223,7 +223,7 @@
     <updated>2026-11-25T00:00:00Z</updated>
     <author><name>U.S. Mission to Bahrain</name></author>
     <category term="Arts and culture"/>
-    <summary>U.S. Mission to Bahrain | Application 2027-08-15 | The Public Affairs Section (PAS) of the U.S. Embassy in Manama is pleased to announce its Public Diplomacy Small Grants Program. This is an annual program statement, outlining our funding priorities, our strategic themes of focus, and the procedure for submitting requests for funding for fiscal year 2025 (October 1, 2026, through September 30, 2027). PAS invites proposals from individuals, non-gov…</summary>
+    <summary>U.S. Mission to Bahrain | Application 2027-01-31 | The Public Affairs Section (PAS) of the U.S. Embassy in Manama is pleased to announce its Public Diplomacy Small Grants Program. This is an annual program statement, outlining our funding priorities, our strategic themes of focus, and the procedure for submitting requests for funding for fiscal year 2025 (October 1, 2026, through September 30, 2027). PAS invites proposals from individuals, non-gov…</summary>
   </entry>
   <entry>
     <title>NEA Jazz Masters Tribute Concert and Related Events, FY 2027</title>
@@ -304,18 +304,6 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Arts and culture"/>
     <summary>National Institutes of Health | Application 2027-03-05 | This Notice of Funding Opportunity (NOFO) invites new applications to participate in the Diseases of Gastrointestinal Interoception Consortium (DGIC). The overall objectives of this consortium are to: 1) identify the underlying mechanisms that link altered GI interception more directly to GI dysmotility and symptoms; 2) identify disease or response biomarkers that better assess pathophysiology or …</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Great Lakes Northern Forrest Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364192"/>
-    <id>urn:funding-finder:grants-gov:364192</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-12-02 | The USGS is offering a funding opportunity to a CESU partner for research in improving accuracy assessment and area estimation for use in annual remote-sensing based land-cover monitoring. The Earth Resources Observation and Science (EROS) Center is a remotely sensed data management, systems development, and science center for the U.S. Geological Survey's (USGS) National Land Imaging Program. The …</summary>
   </entry>
   <entry>
     <title>Endowments for Advancing the Humanities</title>
@@ -633,5 +621,15 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Application 2027-01-07 | The purpose of this notice of funding opportunity (NOFO) is to support research on interventions to improve health in Native American (NA) populations. This includes 1) etiologic research, where there is a significant gap in knowledge, that will directly inform intervention development or adaptations, 2) research that develops, adapts, or tests the efficacy or effectiveness of health promotion and…</summary>
+  </entry>
+  <entry>
+    <title>Early Immune System Development and Ontogeny (R01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357937"/>
+    <id>urn:funding-finder:grants-gov:357937</id>
+    <updated>2024-12-30T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Arts and culture"/>
+    <category term="Infectious disease"/>
+    <summary>National Institutes of Health | Application 2028-11-05 | The purpose of this Notice of Funding Opportunity (NOFO) is tofurther elucidate the mechanisms of early immune development in utero, during the early post-natal period and during early childhood in neonates, infants, and children and adolescents with or without in-utero exposure to HIV or Anti-Retroviral Therapeutics (ART).This initiative aims to understand intricate mechanisms of immune cells at …</summary>
   </entry>
 </feed>

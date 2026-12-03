@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T14:13:18Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -474,6 +474,15 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-21 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Asthma and Allergic Diseases Cooperative Research Centers (AADCRC). The AADCRC program serves as the cornerstone of NIAID's efforts to promote clinical and basic research in diseases including asthma, upper airway allergic/inflammatory diseases, food and drug allergie…</summary>
   </entry>
   <entry>
+    <title>Centers of Excellence in Healthcare Quality and Safety</title>
+    <link href="https://www.grants.gov/search-results-detail/361997"/>
+    <id>urn:funding-finder:grants-gov:361997</id>
+    <updated>2027-01-04T00:00:00Z</updated>
+    <author><name>Centers for Disease Control - NCEZID</name></author>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-08 | This Program will create a collaborative network of healthcare systems, facilities and public health partners to rapidly detect, respond to, and prevent threats to patient and healthcare worker safety. This Program will support work that improves the safety, quality and resilience of U.S. healthcare delivery. The Program will be made up of healthcare systems inclusive of multiple facilities in a v…</summary>
+  </entry>
+  <entry>
     <title>Behavioral Health Integration Initiative</title>
     <link href="https://www.grants.gov/search-results-detail/363650"/>
     <id>urn:funding-finder:grants-gov:363650</id>
@@ -577,15 +586,6 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This NOFO will provide critical disease modeling to inform decision making on the development of strategies for cVDPV2 outbreak response, optimal surveillance upon global WPV eradication, and surveillance to detect containment breaches. It will also build capacity for a diverse public health workforce of statistical and mathematical modelers. Additionally, models will assess economic implications …</summary>
-  </entry>
-  <entry>
-    <title>Centers of Excellence in Healthcare Quality and Safety</title>
-    <link href="https://www.grants.gov/search-results-detail/361997"/>
-    <id>urn:funding-finder:grants-gov:361997</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCEZID</name></author>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-02-01 | This Program will create a collaborative network of healthcare systems, facilities and public health partners to rapidly detect, respond to, and prevent threats to patient and healthcare worker safety. This Program will support work that improves the safety, quality and resilience of U.S. healthcare delivery. The Program will be made up of healthcare systems inclusive of multiple facilities in a v…</summary>
   </entry>
   <entry>
     <title>Improving Linkage to Care for People with Opioid Use Disorder (U01)</title>

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T14:13:18Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -262,6 +262,19 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-02-02 | The purpose of this supplemental funding is to strengthen organizational infrastructure and increase capacity to develop, enhance, or expand access to high quality family-centered HIV care services. The activities fall under two categories: HIV Care Innovation and Infrastructure Development.</summary>
   </entry>
   <entry>
+    <title>Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)</title>
+    <link href="https://www.grants.gov/search-results-detail/364330"/>
+    <id>urn:funding-finder:grants-gov:364330</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <author><name>Advanced Research Projects Agency Energy</name></author>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <category term="Materials science"/>
+    <summary>Advanced Research Projects Agency Energy | Application 2027-02-02 | NOFO Number: DE-FOA-0003642 - Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER) To obtain a copy of the Notice of Funding Opportunity (NOFO) please go to DOE eXCHANGE at https://exchange.energy.gov/. To apply to this NOFO, Applicants must register with and submit application materials through DOE eXCHANGE (https://exchange.energy.gov/Registration.aspx). For detailed guid…</summary>
+  </entry>
+  <entry>
     <title>Small Business Innovation Research Program (SBIR) Phase II</title>
     <link href="https://www.grants.gov/search-results-detail/363967"/>
     <id>urn:funding-finder:grants-gov:363967</id>
@@ -359,17 +372,6 @@
     <summary>Geological Survey | Application 2026-12-07 | The U.S. Geological Survey (USGS) is offering a funding opportunity to a CESU partner to support research and technology development that advances automated fish detection, enumeration, and risk assessment at Brandon Road Lock and Dam through the use of the Live Imaging Sonar Surveillance Array (LISSA). This work directly contributes to federal efforts to prevent the upstream movement of invasive …</summary>
   </entry>
   <entry>
-    <title>Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/362576"/>
-    <id>urn:funding-finder:grants-gov:362576</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-05 | The National Institutes of Health (NIH) and Centers for Disease Control and Prevention (CDC), including the participating Institutes, Centers and Offices, intend to publish a Notice of Funding Opportunity (NOFO) to invite eligible United States small business concerns (SBCs) to submit Small Business Innovation Research (SBIR) Phase I, and Fast-Track (NIH only) grant applications for the Small Busi…</summary>
-  </entry>
-  <entry>
     <title>Development and Maintenance of Human and Animal Food Rapid Response Teams</title>
     <link href="https://www.grants.gov/search-results-detail/364217"/>
     <id>urn:funding-finder:grants-gov:364217</id>
@@ -460,15 +462,6 @@
     <author><name>Administration for Community Living</name></author>
     <category term="Technology development"/>
     <summary>Administration for Community Living | Estimated Application 2026-12-16 | The purpose of the Federal SBIR program is to stimulate technological innovation in the private sector, strengthen the role of small business in meeting Federal research or research and development (R/R&amp;D) needs, and improve the return on investment from Federally-funded research for economic and social benefits to the nation. The specific purpose of ACL's SBIR program is to improve the lives of p…</summary>
-  </entry>
-  <entry>
-    <title>Commercialization Cohort Programs</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001L5iYZAAZ"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON6239</id>
-    <updated>2026-10-13T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Technology development"/>
-    <summary>NYSERDA | Application 2026-12-02 | Supports climate-tech innovators in bringing their technology to market, starting from the earliest stages to full commercial scale up. NYSERDA is making $37.9 M available through the Commercialization Cohort program which will launch four accelerators that span the continuum of the start-up journey, with programming that builds on each other in successive stages. rnRound 1 is now open for proposa…</summary>
   </entry>
   <entry>
     <title>Accelerating Research and Development of Next Generation Vaccines against Malaria - a Model for Mosquito-Borne Diseases (R61/R33 Clinical Trial Not Allowed)</title>
@@ -653,5 +646,18 @@
     <category term="Education and workforce"/>
     <category term="Technology development"/>
     <summary>National Institutes of Health | Application 2028-10-02 | This Notice of Funding Opportunity (NOFO) supports "mature" resources at synchrotron facilities that provide user access to X-ray beamlines for static and dynamic imaging of biological systems ranging from molecules to organs. "Mature" refers to the techniques made available at the resource beamlines, which must be well established and provide utility to the communities they serve without requirin…</summary>
+  </entry>
+  <entry>
+    <title>EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI-2026/27): Wave-Based Computing ( EFRI-WBC)</title>
+    <link href="https://www.grants.gov/search-results-detail/363622"/>
+    <id>urn:funding-finder:grants-gov:363622</id>
+    <updated>2026-08-17T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Technology development"/>
+    <category term="Materials science"/>
+    <category term="Quantum science"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <summary>U.S. National Science Foundation | Application 2027-02-11 | invitation required | The Emerging Frontiers in Research and Innovation (EFRI) program serves a critical role in helping the NSF Directorate for Engineering focus on important emerging areas in a timely way. The EFRI program invests in potentially transformative ideas that offer the opportunity for significant shifts in foundational engineering knowledge. EFRI-funded research must have strong potential for long-term im…</summary>
   </entry>
 </feed>
