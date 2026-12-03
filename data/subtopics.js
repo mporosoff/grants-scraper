@@ -11,8 +11,8 @@ globalThis.SUBTOPIC_CATALOG={
   "frame_evidence_cache_sha256": "2e5196fceba24921b486dce76a29f5759f642ce207fa65fc9bb9a11632a1a71c",
   "top_level_fetch_failure_count": 51
  },
- "parent_count": 29,
- "record_count": 464,
+ "parent_count": 27,
+ "record_count": 458,
  "records": {
   "103313": {
    "segmentation_method": null,
@@ -154,386 +154,11 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "325932": {
-   "segmentation_method": "label_run",
-   "subtopic_count": 5,
+   "segmentation_method": null,
+   "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopics": [
-    {
-     "child_type": "subject",
-     "confidence": "low",
-     "cov4_approval_contract": "3be94833725c58d7cfb08a56996895be8f847c874174875fa1acf8baf8f6a8a4",
-     "cov4_fundability": "accept",
-     "cov4_ownership": "owned",
-     "cov4_ownership_basis": "grants_gov_attachment_binding",
-     "cov4_prompt_version": "cov4-subject-context-1",
-     "evidence_anchor": "p18",
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-25",
-     "last_verified": "2026-10-25",
-     "opportunity_id": "325932:rstal",
-     "ordinal_label": "1",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": 19,
-     "page_start": 18,
-     "parent_id": "325932",
-     "parent_opportunity_number": "W911NF-20-S-0008",
-     "pattern_family": "label_run",
-     "program_area_labels": [],
-     "publication_reason": "tier_low",
-     "publication_state": "review",
-     "record_type": "subtopic",
-     "segmentation_method": "label_run",
-     "source_document_hash": "3099db25f2654c76795d8994a8ca3adcffb7d75efc746581e82ba64189f00788",
-     "source_document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351130",
-     "source_role": "authoritative_announcement",
-     "status": "posted",
-     "subtopic_code": "Robot sense, think, act loop",
-     "subtopic_code_norm": "rstal",
-     "subtopic_id": "325932:rstal",
-     "subtopic_ordinal": 1,
-     "subtopic_source": "inferred",
-     "summary": "perception incl uding localization and mapping, planning/control for motion, obstacle avoidance, task, missions (e.g. aided threat recognition (ATR) and threat confirming and queuing for small-unit combat operations).",
-     "term_display": {
-      "act": "act",
-      "aid": "aided",
-      "atr": "ATR",
-      "avoidance": "avoidance",
-      "combat": "combat",
-      "confirm": "confirming",
-      "control": "control",
-      "e.g": "e.g",
-      "incl": "incl",
-      "localization": "localization",
-      "loop": "loop",
-      "mapp": "mapping",
-      "mission": "missions",
-      "motion": "motion",
-      "obstacle": "obstacle",
-      "operation": "operations",
-      "perception": "perception",
-      "plann": "planning",
-      "queu": "queuing",
-      "recognition": "recognition",
-      "robot": "Robot",
-      "sense": "sense",
-      "small-unit": "small-unit",
-      "task": "task",
-      "think": "think",
-      "threat": "threat",
-      "uding": "uding"
-     },
-     "title": "Robot sense, think, act loop",
-     "title_fingerprint": "f4561c6e",
-     "topic_areas": []
-    },
-    {
-     "child_type": "subject",
-     "confidence": "low",
-     "cov4_approval_contract": "8a036517ca73fbaee6427f6e1cb60f44e92e960e7421b66d371f7d5a7f694ef7",
-     "cov4_fundability": "accept",
-     "cov4_ownership": "owned",
-     "cov4_ownership_basis": "grants_gov_attachment_binding",
-     "cov4_prompt_version": "cov4-subject-context-1",
-     "evidence_anchor": "p19",
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-25",
-     "last_verified": "2026-10-25",
-     "opportunity_id": "325932:p",
-     "ordinal_label": "2",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": 19,
-     "page_start": 19,
-     "parent_id": "325932",
-     "parent_opportunity_number": "W911NF-20-S-0008",
-     "pattern_family": "label_run",
-     "program_area_labels": [],
-     "publication_reason": "tier_low",
-     "publication_state": "review",
-     "record_type": "subtopic",
-     "segmentation_method": "label_run",
-     "source_document_hash": "3099db25f2654c76795d8994a8ca3adcffb7d75efc746581e82ba64189f00788",
-     "source_document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351130",
-     "source_role": "authoritative_announcement",
-     "status": "posted",
-     "subtopic_code": "Perception",
-     "subtopic_code_norm": "p",
-     "subtopic_id": "325932:p",
-     "subtopic_ordinal": 2,
-     "subtopic_source": "inferred",
-     "summary": "computer vision (object detection, terrain analysis) leveraging sensors such as cameras/lidar/radar etc., human physiology monitoring for health and intervention (e.g. dynamic scene understanding for robotic assistance in se arch and rescue missions for humanitarian assistance/disaster recovery (HADR) missions or downed airman search and rescue missions).",
-     "term_display": {
-      "airman": "airman",
-      "analysi": "analysis",
-      "arch": "arch",
-      "assistance": "assistance",
-      "camera": "cameras",
-      "computer": "computer",
-      "detection": "detection",
-      "disaster": "disaster",
-      "down": "downed",
-      "dynamic": "dynamic",
-      "e.g": "e.g",
-      "etc": "etc",
-      "hadr": "HADR",
-      "health": "health",
-      "human": "human",
-      "humanitarian": "humanitarian",
-      "intervention": "intervention",
-      "leverag": "leveraging",
-      "lidar": "lidar",
-      "mission": "missions",
-      "monitor": "monitoring",
-      "object": "object",
-      "perception": "Perception",
-      "physiology": "physiology",
-      "radar": "radar",
-      "recovery": "recovery",
-      "rescue": "rescue",
-      "robotic": "robotic",
-      "scene": "scene",
-      "se": "se",
-      "search": "search",
-      "sensor": "sensors",
-      "such": "such",
-      "terrain": "terrain",
-      "understand": "understanding",
-      "vision": "vision"
-     },
-     "title": "Perception",
-     "title_fingerprint": "42f31612",
-     "topic_areas": []
-    },
-    {
-     "child_type": "subject",
-     "confidence": "low",
-     "cov4_approval_contract": "09af81b01a5aa8345cfbcdd0c0640a5f2ed0a4e29fa378c99a29d70feffcdb1c",
-     "cov4_fundability": "accept",
-     "cov4_ownership": "owned",
-     "cov4_ownership_basis": "grants_gov_attachment_binding",
-     "cov4_prompt_version": "cov4-subject-context-1",
-     "evidence_anchor": "p19",
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-25",
-     "last_verified": "2026-10-25",
-     "opportunity_id": "325932:cc",
-     "ordinal_label": "3",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": 19,
-     "page_start": 19,
-     "parent_id": "325932",
-     "parent_opportunity_number": "W911NF-20-S-0008",
-     "pattern_family": "label_run",
-     "program_area_labels": [],
-     "publication_reason": "tier_low",
-     "publication_state": "review",
-     "record_type": "subtopic",
-     "segmentation_method": "label_run",
-     "source_document_hash": "3099db25f2654c76795d8994a8ca3adcffb7d75efc746581e82ba64189f00788",
-     "source_document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351130",
-     "source_role": "authoritative_announcement",
-     "status": "posted",
-     "subtopic_code": "Collaboration/Cooperation",
-     "subtopic_code_norm": "cc",
-     "subtopic_id": "325932:cc",
-     "subtopic_ordinal": 3,
-     "subtopic_source": "inferred",
-     "summary": "Collaborative/Cooperat ive AI in adversarial environments, trust and transparency, reduction of cognitive load. Metrics and Measures of collaboration. Human-robot teaming (e.g. algorithms supporting dynamic re-planning of tasks based upon application of computable models of command intent to automatically generate altered plans and recommending actions for human decision to better meet command intent for a given mission).",
-     "term_display": {
-      "action": "actions",
-      "adversarial": "adversarial",
-      "ai": "AI",
-      "algorithm": "algorithms",
-      "alter": "altered",
-      "automatically": "automatically",
-      "bas": "based",
-      "better": "better",
-      "cognitive": "cognitive",
-      "collaboration": "Collaboration",
-      "collaborative": "Collaborative",
-      "command": "command",
-      "computable": "computable",
-      "cooperat": "Cooperat",
-      "cooperation": "Cooperation",
-      "decision": "decision",
-      "dynamic": "dynamic",
-      "e.g": "e.g",
-      "environment": "environments",
-      "generate": "generate",
-      "given": "given",
-      "human": "human",
-      "human-robot": "Human-robot",
-      "intent": "intent",
-      "ive": "ive",
-      "load": "load",
-      "measure": "Measures",
-      "meet": "meet",
-      "metric": "Metrics",
-      "mission": "mission",
-      "model": "models",
-      "plan": "plans",
-      "re-plann": "re-planning",
-      "recommend": "recommending",
-      "reduction": "reduction",
-      "task": "tasks",
-      "team": "teaming",
-      "transparency": "transparency",
-      "trust": "trust",
-      "upon": "upon"
-     },
-     "title": "Collaboration/Cooperation",
-     "title_fingerprint": "7332b8e1",
-     "topic_areas": []
-    },
-    {
-     "child_type": "subject",
-     "confidence": "low",
-     "cov4_approval_contract": "ceced24384d956d6037f4156d9661f8f0bfe900269f5bb064aee6cbed9e5d69e",
-     "cov4_fundability": "accept",
-     "cov4_ownership": "owned",
-     "cov4_ownership_basis": "grants_gov_attachment_binding",
-     "cov4_prompt_version": "cov4-subject-context-1",
-     "evidence_anchor": "p19",
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-25",
-     "last_verified": "2026-10-25",
-     "opportunity_id": "325932:da",
-     "ordinal_label": "4",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": 19,
-     "page_start": 19,
-     "parent_id": "325932",
-     "parent_opportunity_number": "W911NF-20-S-0008",
-     "pattern_family": "label_run",
-     "program_area_labels": [],
-     "publication_reason": "tier_low",
-     "publication_state": "review",
-     "record_type": "subtopic",
-     "segmentation_method": "label_run",
-     "source_document_hash": "3099db25f2654c76795d8994a8ca3adcffb7d75efc746581e82ba64189f00788",
-     "source_document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351130",
-     "source_role": "authoritative_announcement",
-     "status": "posted",
-     "subtopic_code": "Decision aids",
-     "subtopic_code_norm": "da",
-     "subtopic_id": "325932:da",
-     "subtopic_ordinal": 4,
-     "subtopic_source": "inferred",
-     "summary": "triage tools, task management, expl ainable AI (e.g. use of computable models of command intent/human intent to support visual ization of recommended actions to meet human intent for a given task/subtask).",
-     "term_display": {
-      "action": "actions",
-      "ai": "AI",
-      "aids": "aids",
-      "ainable": "ainable",
-      "command": "command",
-      "computable": "computable",
-      "decision": "Decision",
-      "e.g": "e.g",
-      "expl": "expl",
-      "given": "given",
-      "human": "human",
-      "intent": "intent",
-      "ization": "ization",
-      "management": "management",
-      "meet": "meet",
-      "model": "models",
-      "recommend": "recommended",
-      "subtask": "subtask",
-      "task": "task",
-      "tool": "tools",
-      "triage": "triage",
-      "visual": "visual"
-     },
-     "title": "Decision aids",
-     "title_fingerprint": "799b17d5",
-     "topic_areas": []
-    },
-    {
-     "child_type": "subject",
-     "confidence": "low",
-     "cov4_approval_contract": "92da3f07516721e8bf80dd33aca9f29310a664322ca8d0f0c858867da7433280",
-     "cov4_fundability": "accept",
-     "cov4_ownership": "owned",
-     "cov4_ownership_basis": "grants_gov_attachment_binding",
-     "cov4_prompt_version": "cov4-subject-context-1",
-     "evidence_anchor": "p19",
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-25",
-     "last_verified": "2026-10-25",
-     "opportunity_id": "325932:cac",
-     "ordinal_label": "5",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": 19,
-     "page_start": 19,
-     "parent_id": "325932",
-     "parent_opportunity_number": "W911NF-20-S-0008",
-     "pattern_family": "label_run",
-     "program_area_labels": [],
-     "publication_reason": "tier_low",
-     "publication_state": "review",
-     "record_type": "subtopic",
-     "segmentation_method": "label_run",
-     "source_document_hash": "3099db25f2654c76795d8994a8ca3adcffb7d75efc746581e82ba64189f00788",
-     "source_document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351130",
-     "source_role": "authoritative_announcement",
-     "status": "posted",
-     "subtopic_code": "Command and Control",
-     "subtopic_code_norm": "cac",
-     "subtopic_id": "325932:cac",
-     "subtopic_ordinal": 5,
-     "subtopic_source": "inferred",
-     "summary": "capturing command intent, mission planning, execution,  and after-action reporting. Linking assets together faster. Transfer of control between AI assets and humans. (e.g. assistance in visualization of logical event streams and physical evolution of continuous system parameters such as target engagements associated with complex activities for human-robot teaming such as transfer of tactical control associated with application of rules of engagement when moving from WEAPONS HOLD to WEAPONS TIGHT to WEAPONS FREE in a given combat environment).",
-     "term_display": {
-      "activity": "activities",
-      "after-action": "after-action",
-      "ai": "AI",
-      "asset": "assets",
-      "assistance": "assistance",
-      "associat": "associated",
-      "between": "between",
-      "captur": "capturing",
-      "combat": "combat",
-      "command": "Command",
-      "communication": "Communication",
-      "complex": "complex",
-      "continuou": "continuous",
-      "control": "control",
-      "e.g": "e.g",
-      "engagement": "engagement",
-      "environment": "environment",
-      "event": "event",
-      "evolution": "evolution",
-      "execution": "execution",
-      "faster": "faster",
-      "free": "FREE",
-      "given": "given",
-      "hold": "HOLD",
-      "human": "humans",
-      "human-machine": "human-machine",
-      "human-robot": "human-robot",
-      "incl": "incl",
-      "inte": "inte",
-      "intent": "intent",
-      "interaction": "Interaction",
-      "link": "Linking",
-      "logical": "logical",
-      "mission": "mission",
-      "mov": "moving",
-      "parameter": "parameters",
-      "physical": "physical",
-      "such": "such",
-      "transfer": "Transfer",
-      "weapon": "WEAPONS"
-     },
-     "title": "Command and Control",
-     "title_fingerprint": "b301fc76",
-     "topic_areas": []
-    }
-   ]
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
   },
   "326733": {
    "segmentation_method": null,
@@ -16019,13 +15644,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "359150": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "359152": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -27326,69 +26944,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
-  },
-  "363240": {
-   "segmentation_method": "nasa_roses_table",
-   "subtopic_count": 1,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopics": [
-    {
-     "amended": true,
-     "child_source_url": "https://solicitation.nasaprs.com/NNH25ZDA001N-ATMOS",
-     "child_type": "subject",
-     "confidence": "high",
-     "division": "A",
-     "evidence_anchor": null,
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-16",
-     "last_verified": "2026-10-16",
-     "native_deadline_text": "08/20/2026 (Mandatory NOI) | 12/02/2026",
-     "native_status": "dated",
-     "opportunity_id": "363240:a-14",
-     "ordinal_label": "A.14",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": null,
-     "page_start": null,
-     "parent_id": "363240",
-     "parent_opportunity_number": "NNH25ZDA001N-ATMOS",
-     "pattern_family": null,
-     "program_area_labels": [],
-     "publication_reason": "high_confidence",
-     "publication_state": "publishable",
-     "record_type": "subtopic",
-     "segmentation_method": null,
-     "source_document_hash": "08b6d52ae04d93b370cc7f134680e955e9dfa2d8a4cff59692dd262ee5b693ea",
-     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 79.html",
-     "source_role": "authoritative_announcement",
-     "source_version": {
-      "amendment": 79,
-      "year": 2025
-     },
-     "status": "posted",
-     "subtopic_code": "A.14",
-     "subtopic_code_norm": "a-14",
-     "subtopic_id": "363240:a-14",
-     "subtopic_ordinal": 13,
-     "subtopic_source": "native",
-     "summary": "NASA ROSES program element A.14: Atmosphere.",
-     "term_display": {
-      "02": "02",
-      "08": "08",
-      "12": "12",
-      "20": "20",
-      "2026": "2026",
-      "atmosphere": "Atmosphere",
-      "division": "division",
-      "mandatory": "Mandatory",
-      "noi": "NOI",
-      "rose": "ROSES"
-     },
-     "title": "Atmosphere",
-     "title_fingerprint": "cafe3eba",
-     "topic_areas": []
-    }
-   ]
   },
   "363244": {
    "segmentation_method": null,
@@ -39081,13 +38636,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364122": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364123": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -39306,34 +38854,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "364188": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364190": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364191": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364192": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "364193": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -40094,6 +39614,27 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "364328": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364329": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364330": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "39841": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -40396,13 +39937,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "nyserda:PON6236": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "nyserda:PON6239": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -41726,8 +41260,8 @@ globalThis.SUBTOPIC_CATALOG={
  },
  "schema_version": 1,
  "search_index": {
-  "average_document_length": 140.41409691629957,
-  "document_count": 227,
+  "average_document_length": 140.9867256637168,
+  "document_count": 226,
   "document_lengths": [
    836,
    401,
@@ -41945,7 +41479,6 @@ globalThis.SUBTOPIC_CATALOG={
    12,
    12,
    12,
-   11,
    14,
    11,
    10,
@@ -41967,51 +41500,47 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "01": [
-    220,
+    219,
+    1,
+    224,
     1,
     225,
-    1,
-    226,
     1
    ],
    "02": [
-    216,
+    221,
     1,
     222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "03": [
-    217,
+    216,
     1,
-    221,
+    220,
     1,
-    223,
-    1,
-    226,
-    1
-   ],
-   "04": [
-    218,
-    1
-   ],
-   "05": [
     222,
-    1
-   ],
-   "06": [
+    1,
     225,
     1
    ],
+   "04": [
+    217,
+    1
+   ],
+   "05": [
+    221,
+    1
+   ],
+   "06": [
+    224,
+    1
+   ],
    "08": [
-    216,
+    218,
     1,
-    219,
-    1,
-    226,
+    225,
     1
    ],
    "09": [
@@ -42199,11 +41728,11 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     95,
     1,
+    216,
+    1,
     217,
     1,
     218,
-    1,
-    219,
     1
    ],
    "10-1000x": [
@@ -42261,11 +41790,11 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
+    219,
+    1,
     220,
     1,
     221,
-    1,
-    222,
     1
    ],
    "110": [
@@ -42477,9 +42006,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     217,
     1,
-    218,
-    1,
-    224,
+    223,
     1
    ],
    "120": [
@@ -42523,19 +42050,19 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
-    217,
+    216,
     1,
-    220,
+    219,
     1
    ],
    "16": [
     5,
     2,
-    218,
+    217,
+    1,
+    219,
     1,
     220,
-    1,
-    221,
     1
    ],
    "17": [
@@ -42545,13 +42072,13 @@ globalThis.SUBTOPIC_CATALOG={
    "18": [
     6,
     2,
-    224,
+    223,
     2
    ],
    "19": [
     6,
     2,
-    226,
+    225,
     1
    ],
    "1930": [
@@ -42569,11 +42096,9 @@ globalThis.SUBTOPIC_CATALOG={
    "20": [
     7,
     2,
-    216,
+    220,
     1,
     221,
-    1,
-    222,
     1
    ],
    "200": [
@@ -42754,19 +42279,19 @@ globalThis.SUBTOPIC_CATALOG={
     217,
     2,
     218,
-    2,
+    1,
     219,
     1,
     220,
     1,
     221,
     1,
-    222,
-    1,
-    224,
+    223,
     1
    ],
    "2027": [
+    218,
+    1,
     219,
     1,
     220,
@@ -42778,16 +42303,14 @@ globalThis.SUBTOPIC_CATALOG={
     223,
     1,
     224,
-    1,
-    225,
     2,
-    226,
+    225,
     2
    ],
    "21": [
     7,
     2,
-    225,
+    224,
     1
    ],
    "22": [
@@ -42819,7 +42342,7 @@ globalThis.SUBTOPIC_CATALOG={
    "25": [
     10,
     2,
-    225,
+    224,
     1
    ],
    "26": [
@@ -42883,7 +42406,7 @@ globalThis.SUBTOPIC_CATALOG={
    "28": [
     12,
     2,
-    219,
+    218,
     1
    ],
    "29": [
@@ -43887,7 +43410,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     92,
     1,
-    221,
+    220,
     1
    ],
    "accessible": [
@@ -46793,7 +46316,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "ariel": [
-    224,
+    223,
     1
    ],
    "aris": [
@@ -47817,9 +47340,9 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "astrophysic": [
-    217,
+    216,
     1,
-    223,
+    222,
     1
    ],
    "asymptotic": [
@@ -47842,8 +47365,6 @@ globalThis.SUBTOPIC_CATALOG={
     3,
     1,
     9,
-    1,
-    216,
     1
    ],
    "atmospheric": [
@@ -49223,7 +48744,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     19,
     2,
-    226,
+    225,
     1
    ],
    "biomaterial": [
@@ -52153,7 +51674,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     155,
     2,
-    217,
+    216,
     1
    ],
    "computationally": [
@@ -52911,7 +52432,7 @@ globalThis.SUBTOPIC_CATALOG={
     2
    ],
    "contribution": [
-    224,
+    223,
     1
    ],
    "control": [
@@ -53653,7 +53174,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "cryosphere": [
-    218,
+    217,
     1
    ],
    "cryptographic": [
@@ -56796,8 +56317,6 @@ globalThis.SUBTOPIC_CATALOG={
     224,
     1,
     225,
-    1,
-    226,
     1
    ],
    "dmitry": [
@@ -61131,7 +60650,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     86,
     3,
-    225,
+    224,
     1
    ],
    "floating-point": [
@@ -61611,7 +61130,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     209,
     1,
-    222,
+    221,
     1
    ],
    "foundational": [
@@ -62889,7 +62408,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "geosphere": [
-    220,
+    219,
     1
    ],
    "gerde": [
@@ -63467,11 +62986,11 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "heliophysic": [
+    220,
+    1,
     221,
     1,
-    222,
-    1,
-    225,
+    224,
     1
    ],
    "help": [
@@ -64281,7 +63800,7 @@ globalThis.SUBTOPIC_CATALOG={
    "hydrosphere": [
     3,
     1,
-    219,
+    218,
     1
    ],
    "hypersonic": [
@@ -68941,7 +68460,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "low-cost": [
-    221,
+    220,
     1
    ],
    "low-dimension": [
@@ -69407,11 +68926,9 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     217,
     1,
-    218,
+    219,
     1,
-    220,
-    1,
-    224,
+    223,
     1
    ],
    "maneuver": [
@@ -72633,7 +72150,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     176,
     1,
-    217,
+    216,
     1
    ],
    "network-bas": [
@@ -72945,11 +72462,9 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     217,
     1,
-    218,
+    219,
     1,
-    220,
-    1,
-    224,
+    223,
     1
    ],
    "noise": [
@@ -76533,7 +76048,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "preparatory": [
-    224,
+    223,
     1
    ],
    "prepare": [
@@ -79970,8 +79485,6 @@ globalThis.SUBTOPIC_CATALOG={
     224,
     1,
     225,
-    1,
-    226,
     1
    ],
    "rotary-w": [
@@ -80549,9 +80062,9 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     212,
     1,
-    222,
+    221,
     1,
-    224,
+    223,
     1
    ],
    "scientific": [
@@ -82283,13 +81796,13 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     94,
     1,
-    221,
+    220,
     1,
-    226,
+    225,
     1
    ],
    "spaceflight": [
-    222,
+    221,
     1
    ],
    "spacetime": [
@@ -82885,27 +82398,27 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "step-1": [
-    219,
+    218,
+    1,
+    220,
     1,
     221,
     1,
-    222,
+    224,
     1,
     225,
-    1,
-    226,
     1
    ],
    "step-2": [
-    219,
+    218,
+    1,
+    220,
     1,
     221,
     1,
-    222,
+    224,
     1,
     225,
-    1,
-    226,
     1
    ],
    "stephanie": [
@@ -83385,7 +82898,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     90,
     1,
-    226,
+    225,
     1
    ],
    "sub": [
@@ -84921,7 +84434,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     215,
     1,
-    225,
+    224,
     1
    ],
    "technology-enhanc": [
@@ -85199,7 +84712,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     75,
     1,
-    217,
+    216,
     1
    ],
    "theory": [
@@ -85251,7 +84764,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     83,
     1,
-    223,
+    222,
     1
    ],
    "theory-guid": [
@@ -86933,7 +86446,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     193,
     1,
-    224,
+    223,
     1
    ],
    "uas": [
@@ -89624,7 +89137,6 @@ globalThis.SUBTOPIC_CATALOG={
    "361526:a-21",
    "361526:b-21",
    "361526:c-21",
-   "363240:a-14",
    "363747:d-4",
    "363759:a-16",
    "363789:a-17",
@@ -89637,5 +89149,5 @@ globalThis.SUBTOPIC_CATALOG={
    "364304:e-3"
   ]
  },
- "searchable_record_count": 227
+ "searchable_record_count": 226
 };

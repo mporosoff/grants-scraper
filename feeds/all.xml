@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T14:13:18Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -921,6 +921,24 @@
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | CDC announces the availability of fiscal year (FY) 2027 funds to implement CDC-RFA-DP-27-0072, Promoting Population Health through Increased Capacity in Alcohol Epidemiology and the Prevention of Excessive Alcohol Use. The purpose of this NOFO is to build state capacity in alcohol epidemiology and provide the tools and information needed to perform core public health functions related to excessive…</summary>
   </entry>
   <entry>
+    <title>Rural Communities Opioid Response Program - Evaluation</title>
+    <link href="https://www.grants.gov/search-results-detail/363600"/>
+    <id>urn:funding-finder:grants-gov:363600</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Rural Communities Opioid Response Program (RCORP) - Evaluation is to evaluate the impact of rural behavioral health strategies and methods employed under the RCORP initiative, and to develop evaluation tools and resources for use in rural communities to inform future community-led rural health initiatives</summary>
+  </entry>
+  <entry>
+    <title>Rural Communities Opioid Response Program - Overdose Response</title>
+    <link href="https://www.grants.gov/search-results-detail/363686"/>
+    <id>urn:funding-finder:grants-gov:363686</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | RCORP - Overdose Response supports rural areas to address immediate, short-term substance use disorder (SUD) and related behavioral health service needs. Specifically, RCORP - Overdose Response funds focused efforts that reduce the risk of opioid-related overdose, improve local response to overdose and SUD, and promote long-term recovery and health. Funding will support communities in meeting at l…</summary>
+  </entry>
+  <entry>
     <title>Alheimer's Disease Programs Initiative (ADPI) - State Programs for Dementia Specific Respite</title>
     <link href="https://www.grants.gov/search-results-detail/364114"/>
     <id>urn:funding-finder:grants-gov:364114</id>
@@ -936,26 +954,5 @@
     <updated>2027-03-01T00:00:00Z</updated>
     <author><name>Administration for Community Living</name></author>
     <summary>Administration for Community Living | Estimated Application 2027-05-03 | Cooperative agreements under this Alzheimer's Disease Programs Initiative (ADPI) Notice of Funding Opportunity announcement (NOFO) are intended to support and promote the development and implementation of dementia-capable home and community-based service (HCBS) systems in Indian Country. The Dementia Capability in Indian Country program 36 month program is intended to support federally recognized …</summary>
-  </entry>
-  <entry>
-    <title>Amyotrophic Lateral Sclerosis (ALS) Intermediate Patient Population Expanded Access (U01 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/363926"/>
-    <id>urn:funding-finder:grants-gov:363926</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Neuroscience"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-25 | The National Institute of Neurological Disorders and Stroke (NINDS) is interested in supporting the conduct of scientific research utilizing data from intermediate-size patient population expanded access protocols for ALS ("intermediate expanded access protocol for ALS", see Expanded Access Categories for Drugs (Including Biologics)). Eligible intermediate expanded access protocols for ALS should:…</summary>
-  </entry>
-  <entry>
-    <title>Single Source: Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes: Data Resource and Administrative Coordination Center (U24 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/363874"/>
-    <id>urn:funding-finder:grants-gov:363874</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Neuroscience"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-01 | invitation required | The National Institute of Mental Health (NIMH) intends to issue a single-source cooperative agreement award to the University of California, Santa Cruz. The award will renew the Data Resource and Administrative Coordination Center (DRACC), a component of the Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium. The long-term goal of …</summary>
   </entry>
 </feed>
