@@ -72,6 +72,33 @@ test('withdrawal copies exact row bytes and retains the false reuse policy and o
     input.manifest.reuse_contract, input.manifest.reuse_space_identity), [null, null, null]);
 });
 
+test('the nonproduction notice can lose exactly one parent row without another embedding request', () => {
+  const input = fixture(), oldId = REMOVED_PARENTS[0];
+  for (const row of input.originalCorpus) {
+    if (row.parent_id !== oldId) continue;
+    Object.assign(row, {parent_id:'364331', record_id:'364331', passage_id:'parent:364331'});
+  }
+  input.manifest.passages = input.originalCorpus.map((row, vector_row) => ({passage_id:row.passage_id,
+    parent_id:row.parent_id, record_id:row.record_id, passage_kind:row.passage_kind,
+    text_sha256:digest(row.text), vector_row}));
+  input.manifest.corpus_sha256 = corpusHash(input.originalCorpus);
+  input.manifest.integrity_sha256 = manifestDigest(input.manifest);
+  input.corpus = input.originalCorpus.filter(row => row.parent_id !== '364331');
+  const originalBinary = Buffer.from(input.binary), originalCanaries = JSON.stringify(input.canaries);
+  const result = projectSubset({...input, removedParents:['364331']});
+  assert.equal(result.removed_rows.length, 1);
+  assert.equal(result.removed_rows[0].passage_id, 'parent:364331');
+  assert.equal(result.manifest.passage_count, input.manifest.passage_count - 1);
+  assert.equal(result.manifest.reuse_permitted, false);
+  assert.equal(result.manifest.model_space_fingerprint, input.manifest.model_space_fingerprint);
+  assert.equal(JSON.stringify(input.canaries), originalCanaries);
+  for (const row of result.retained_rows) assert.deepEqual(
+    result.binary.subarray(row.vector_row * 2048, (row.vector_row + 1) * 2048),
+    originalBinary.subarray(row.parent_vector_row * 2048, (row.parent_vector_row + 1) * 2048));
+  const changed = structuredClone(input.corpus); changed[0].text += ' changed scientific input';
+  assert.throws(() => projectSubset({...input, corpus:changed, removedParents:['364331']}), /exact_ordered_corpus_subset/);
+});
+
 test('changed text, ownership, kind, title or input fields cannot borrow an old vector', () => {
   for (const change of [row => {row.text += ' amendment';}, row => {row.parent_id = 'other';},
     row => {row.record_id = 'other';}, row => {row.passage_kind = 'parent';},

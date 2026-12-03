@@ -1,0 +1,771 @@
+{
+  "source": "Native candidate2231, run47107911163/A1. Public target and real ARPA-E control; no private input.",
+  "record": {
+    "opportunity_id": "364331",
+    "opportunity_number": "2028ENDTOENDTEST",
+    "title": "testing the grant submission process from start to finish",
+    "agency": "National Endowment for the Arts",
+    "agency_code": "NEA",
+    "status": "posted",
+    "source": "Grants.gov",
+    "source_type": "Federal",
+    "detail_page": "https://www.grants.gov/search-results-detail/364331",
+    "funding_opportunity_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+    "primary_document_url": null,
+    "primary_document_name": null,
+    "primary_document_source": null,
+    "primary_document_confidence": null,
+    "detail_enrichment_status": "current",
+    "posted_date": "2026-12-02",
+    "close_date": "2027-02-28",
+    "close_date_note": null,
+    "deadlines": [
+      {
+        "kind": "application",
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": null,
+        "note": null,
+        "estimated": false,
+        "source": "Grants.gov XML extract",
+        "source_url": "https://www.grants.gov/search-results-detail/364331",
+        "source_field": "CloseDate",
+        "confidence": "official_structured",
+        "detail_checked_at": "2026-12-03T12:44:18.909494Z"
+      }
+    ],
+    "deadline_source": "Grants.gov XML extract",
+    "archive_date": null,
+    "status_verification_required": false,
+    "last_updated": "2026-12-02",
+    "estimated_award_date": null,
+    "estimated_project_start": null,
+    "fiscal_year": null,
+    "version": "Synopsis 1",
+    "rolling": false,
+    "opportunity_category": "Discretionary",
+    "funding_category_codes": [
+      "CP",
+      "DPR",
+      "ELT",
+      "ENV",
+      "HO",
+      "HU",
+      "RD"
+    ],
+    "funding_categories": [
+      "Consumer Protection",
+      "Disaster Prevention and Relief",
+      "Employment, Labor and Training",
+      "Environment",
+      "Housing",
+      "Humanities",
+      "Regional Development"
+    ],
+    "funding_instrument_codes": [
+      "G"
+    ],
+    "funding_instruments": [
+      "Grant"
+    ],
+    "eligibility_codes": [
+      "00",
+      "01",
+      "02",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "11",
+      "12",
+      "13",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "applicant_types": [
+      "State governments",
+      "County governments",
+      "City or township governments",
+      "Special district governments",
+      "Independent school districts",
+      "Public and state institutions of higher education",
+      "Federally recognized Native American tribal governments",
+      "Public and Indian housing authorities",
+      "Other Native American tribal organizations",
+      "Nonprofits with 501(c)(3) status",
+      "Nonprofits without 501(c)(3) status",
+      "Private institutions of higher education",
+      "Individuals",
+      "For-profit organizations other than small businesses",
+      "Small businesses"
+    ],
+    "eligibility_text": null,
+    "disciplines": [
+      "Community and Social Sciences",
+      "Environmental and Life Sciences",
+      "Arts and Humanities",
+      "Business and Economic Development"
+    ],
+    "topic_areas": [
+      "Arts and culture",
+      "Education and workforce",
+      "Environmental science"
+    ],
+    "aln": [
+      "45.024"
+    ],
+    "award_floor": 10000,
+    "award_ceiling": 100000,
+    "total_program_funding": 650000000,
+    "expected_number_of_awards": 500,
+    "award_source": "Grants.gov XML extract",
+    "cost_share_required": true,
+    "contacts": [
+      {
+        "name": "National Endowment for the Arts",
+        "email": "ANDERSONC@ARTS.GOV",
+        "phone": "202-682-5504",
+        "role": "Agency contact",
+        "source_url": "https://www.grants.gov/search-results-detail/364331"
+      }
+    ],
+    "has_preliminary_stage": false,
+    "preliminary_required": null,
+    "preliminary_stage_type": null,
+    "limited_submission": false,
+    "limited_submission_source": "synopsis_heuristic",
+    "career_stage_signal": null,
+    "description": "Grants for Arts Projects (GAP) provides project-based funding for organizations in the areas of Arts Education, Challenge America, Dance, Design & Our Town, Folk & Traditional Arts, Literary Arts, Local Arts Agencies, Museums, Music, Opera, Presenting & Multidisciplinary Works, Theater & Musical Theater, and Visual and Media Arts. Funded activities may include a wide range of arts projects described in the application guidelines. Awards require a 1:1 cost share. We welcome applications from first-time and returning applicants; from organizations serving rural, urban, suburban, and tribal communities of all sizes; and from organizations with a range of operating budgets. Eligible applicants include: nonprofit, tax-exempt 501(c)(3), U.S. organizations; units of state or local government; and federally recognized tribal communities or tribes. Funding in this category is not available for individuals, fiscally sponsored entities, commercial/for-profit enterprises, State Arts Agencies (SAA), or Regional Arts Organizations (RAO).",
+    "source_facet": "Grants.gov",
+    "detail_enriched_at": "2026-12-03T12:44:18.909494Z",
+    "api_revision": 1,
+    "api_version": "1",
+    "api_last_updated": "2026-12-02",
+    "attachment_count": 0,
+    "document_urls": [],
+    "history": {
+      "synopsis_count": 0,
+      "forecast_count": 0,
+      "modified_field_count": 0,
+      "change_comment_count": 0
+    },
+    "actionability_status": "current_by_structured_date",
+    "document_evidence_status": "current",
+    "document_evidence_checked_at": "2026-12-03T12:45:45.207748Z",
+    "document_evidence": {
+      "schema_version": 1,
+      "document": {
+        "url": "https://www.arts.gov/grants/grants-for-arts-projects",
+        "name": null,
+        "source_kind": "agency_notice",
+        "content_type": "text/html; charset=utf-8",
+        "sha256": "c42a344b47597e77116a15501857c3c21823bdd110f0e27bdc8ea2444854734b",
+        "version": 1,
+        "first_seen_at": "2026-12-03T12:45:45.207748Z",
+        "last_seen_at": "2026-12-03T12:45:45.207748Z",
+        "changed_since_previous": false
+      },
+      "extraction": {
+        "method": "html",
+        "page_count": null,
+        "pages_read": null,
+        "pages_with_text": 4,
+        "truncated": false,
+        "structure_version": "notice-blocks-2",
+        "warnings": [],
+        "content_kind": "html",
+        "text_characters": 1509
+      },
+      "facts": [],
+      "review_queue": [
+        {
+          "type": "deadline_evidence_withheld",
+          "status": "needs_review",
+          "label": "Verify official submission dates; ambiguous narrative information was withheld",
+          "message": "Only locally owned submission dates and components are published."
+        }
+      ],
+      "dependency_version": 2,
+      "source_fields": {
+        "topic_areas": {
+          "present": true,
+          "value": [
+            "Arts and culture",
+            "Education and workforce",
+            "Environmental science"
+          ]
+        }
+      }
+    },
+    "submission_requirements": [],
+    "document_status_signals": [],
+    "document_search_text": null,
+    "next_submission": {
+      "version": 2,
+      "as_of": "2026-12-03",
+      "application_class": "new",
+      "date": "2027-02-28",
+      "event": {
+        "kind": "application",
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": null,
+        "note": null,
+        "estimated": false,
+        "source": "Grants.gov XML extract",
+        "source_url": "https://www.grants.gov/search-results-detail/364331",
+        "source_field": "CloseDate",
+        "confidence": "official_structured",
+        "detail_checked_at": "2026-12-03T12:44:18.909494Z"
+      },
+      "access": "open",
+      "prerequisites": []
+    }
+  },
+  "control": {
+    "opportunity_id": "nyserda:PON6171",
+    "opportunity_number": "PON 6171",
+    "title": "Clean Energy Communities Action Track",
+    "agency": "NYSERDA",
+    "agency_authority": "source_default",
+    "agency_code": null,
+    "status": "posted",
+    "source": "NYSERDA",
+    "source_type": "State",
+    "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+    "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+    "primary_document_url": null,
+    "primary_document_name": null,
+    "primary_document_source": null,
+    "primary_document_confidence": null,
+    "detail_enrichment_status": "not_applicable",
+    "posted_date": null,
+    "close_date": "2027-03-31",
+    "close_date_note": "Next of 4 future NYSERDA application rounds; later rounds are listed in the details.",
+    "deadlines": [
+      {
+        "kind": "application",
+        "date": "2027-03-31",
+        "time": null,
+        "timezone": null,
+        "note": "Next of 4 future NYSERDA application rounds; later rounds are listed in the details.",
+        "estimated": false,
+        "source": "NYSERDA",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "source_field": "source listing",
+        "confidence": "source_listed"
+      },
+      {
+        "kind": "application",
+        "date": "2027-06-30",
+        "time": "3:00 PM",
+        "timezone": "ET",
+        "note": "Round 2",
+        "estimated": false,
+        "source": "NYSERDA",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "source_field": "source listing",
+        "confidence": "source_listed"
+      },
+      {
+        "kind": "application",
+        "date": "2027-09-30",
+        "time": "3:00 PM",
+        "timezone": "ET",
+        "note": "Round 3",
+        "estimated": false,
+        "source": "NYSERDA",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "source_field": "source listing",
+        "confidence": "source_listed"
+      },
+      {
+        "kind": "application",
+        "date": "2027-12-31",
+        "time": "3:00 PM",
+        "timezone": "ET",
+        "note": "Round 4",
+        "estimated": false,
+        "source": "NYSERDA",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "source_field": "source listing",
+        "confidence": "source_listed"
+      }
+    ],
+    "deadline_source": "NYSERDA listing",
+    "archive_date": null,
+    "status_verification_required": false,
+    "last_updated": null,
+    "estimated_award_date": null,
+    "estimated_project_start": null,
+    "fiscal_year": null,
+    "version": null,
+    "rolling": false,
+    "opportunity_category": null,
+    "funding_category_codes": [],
+    "funding_categories": [],
+    "funding_instrument_codes": [],
+    "funding_instruments": [],
+    "eligibility_codes": [],
+    "applicant_types": [],
+    "eligibility_text": null,
+    "disciplines": [],
+    "topic_areas": [
+      "Energy"
+    ],
+    "aln": [],
+    "award_floor": null,
+    "award_ceiling": null,
+    "total_program_funding": null,
+    "expected_number_of_awards": null,
+    "award_source": "NYSERDA listing",
+    "cost_share_required": null,
+    "contacts": [
+      {
+        "name": "Katie Dooley",
+        "email": "cec-action-support@nyserda.ny.gov",
+        "phone": null,
+        "role": "Program contact",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF"
+      },
+      {
+        "name": "Jeff Scharl",
+        "email": "cec-action-support@nyserda.ny.gov",
+        "phone": null,
+        "role": "Program contact",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF"
+      },
+      {
+        "name": "Chris Reohr",
+        "email": "cec-action-support@nyserda.ny.gov",
+        "phone": null,
+        "role": "Program contact",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF"
+      }
+    ],
+    "has_preliminary_stage": false,
+    "preliminary_required": null,
+    "preliminary_stage_type": null,
+    "limited_submission": false,
+    "limited_submission_source": "synopsis_heuristic",
+    "career_stage_signal": null,
+    "description": "Assists municipalities in adopting clean energy into their operations, policies, and programs by providing guidance for implementing pre-determined high impact energy actions, free technical assistance, and project funding.",
+    "detail_enriched_at": null,
+    "api_revision": null,
+    "api_version": null,
+    "api_last_updated": null,
+    "attachment_count": 0,
+    "document_urls": [],
+    "history": null,
+    "actionability_status": "current_by_source_listed_date",
+    "document_evidence_status": "current",
+    "document_evidence": {
+      "schema_version": 1,
+      "document": {
+        "url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "name": null,
+        "source_kind": "agency_notice",
+        "content_type": "text/html; charset=utf-8",
+        "sha256": "da01c4340ce5e8421ad30e8a04425bb8956347dc760ff83cf911c403e1b984b7",
+        "version": 1,
+        "first_seen_at": "2026-12-02T08:11:44.438961Z",
+        "last_seen_at": "2026-12-02T08:11:44.438961Z",
+        "changed_since_previous": false
+      },
+      "extraction": {
+        "method": "html",
+        "page_count": null,
+        "pages_read": null,
+        "pages_with_text": 9,
+        "truncated": false,
+        "structure_version": "notice-blocks-2",
+        "warnings": [],
+        "content_kind": "html",
+        "text_characters": 2571
+      },
+      "facts": [],
+      "review_queue": [
+        {
+          "type": "deadline_evidence_withheld",
+          "status": "needs_review",
+          "label": "Verify official submission dates; ambiguous narrative information was withheld",
+          "message": "Only locally owned submission dates and components are published."
+        }
+      ],
+      "dependency_version": 2,
+      "source_fields": {
+        "topic_areas": {
+          "present": true,
+          "value": [
+            "Energy"
+          ]
+        }
+      }
+    },
+    "document_search_text": null,
+    "source_facet": "NYSERDA",
+    "source_first_seen_date": "2026-11-30",
+    "document_evidence_checked_at": "2026-12-02T08:11:44.438961Z",
+    "submission_requirements": [],
+    "document_status_signals": [],
+    "next_submission": {
+      "version": 2,
+      "as_of": "2026-12-03",
+      "application_class": "new",
+      "date": "2027-03-31",
+      "event": {
+        "kind": "application",
+        "date": "2027-03-31",
+        "time": null,
+        "timezone": null,
+        "note": "Next of 4 future NYSERDA application rounds; later rounds are listed in the details.",
+        "estimated": false,
+        "source": "NYSERDA",
+        "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MkI6jAAF",
+        "source_field": "source listing",
+        "confidence": "source_listed"
+      },
+      "access": "open",
+      "prerequisites": []
+    }
+  },
+  "catalog_metadata": {
+    "schema_version": 3,
+    "source": {
+      "name": "Grants.gov",
+      "url": "https://www.grants.gov/",
+      "extract_page": "https://www.grants.gov/xml-extract",
+      "extract_file": "GrantsDBExtract20261203v2.zip",
+      "api_enrichment": {
+        "endpoint": "https://api.grants.gov/v1/api/fetchOpportunity",
+        "notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services."
+      },
+      "agency_funding_page_enrichment": {
+        "scope": "Official NSF funding pages for undated program lifecycle verification and damaged-synopsis repair",
+        "recheck_days": 14,
+        "parser_version": 4
+      },
+      "document_evidence": {
+        "method": "Official PDF/HTML retrieval with deterministic extraction and page/section citations",
+        "raw_documents_retained": false,
+        "schema_version": 1
+      }
+    },
+    "generated_at": "2026-12-03T12:44:01.421876Z",
+    "record_count": 2,
+    "status_counts": {
+      "posted": 2
+    },
+    "diagnostics": {
+      "quality": {},
+      "additional_sources": {
+        "source_record_counts": {
+          "NYSERDA": 1
+        }
+      },
+      "detail_enrichment": {
+        "detail_enriched_count": 1,
+        "detail_pending_count": 1,
+        "primary_document_count": 0,
+        "agency_notice_count": 2,
+        "agency_synopsis_count": 0,
+        "one_click_official_source_count": 2,
+        "per_award_amount_count": 1,
+        "any_amount_count": 1,
+        "deadline_conflict_count": 0,
+        "award_conflict_count": 0,
+        "preliminary_deadline_count": 0,
+        "contact_count": 2,
+        "contact_email_count": 2
+      },
+      "document_evidence": {
+        "document_current_count": 2,
+        "document_pending_count": 0,
+        "document_failed_count": 0,
+        "citation_fact_count": 0,
+        "document_deadline_count": 0,
+        "limited_submission_review_count": 0,
+        "review_queue_count": 2,
+        "changed_document_count": 0,
+        "archived_cache_count": 0,
+        "refreshed_count": 0,
+        "not_modified_count": 0,
+        "failed_request_count": 0,
+        "failures": []
+      }
+    },
+    "detail_enrichment_generated_at": "2026-12-03T12:44:18.909494Z",
+    "document_evidence_generated_at": "2026-12-03T12:45:45.207748Z",
+    "link_health_generated_at": "2026-12-03T12:50:20.159984Z"
+  },
+  "document_evidence": {
+    "source_signature": "https://www.arts.gov/grants/grants-for-arts-projects||1|1|2026-12-02|2026-12-02",
+    "source_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+    "extractor_identity": "official-evidence-3",
+    "deadline_extractor_identity": "submission-date-6",
+    "parser_dependencies": {
+      "amounts": "award-basis-11:primary-program-context-1:substantive-boundaries-2",
+      "cost_share": "cost-obligation-2:primary-program-context-1:substantive-boundaries-2",
+      "sections": "substantive-section-2:primary-program-context-1:substantive-boundaries-2",
+      "components": "component-owner-3:primary-program-context-1:substantive-boundaries-2",
+      "limits": "submission-subject-1:primary-program-context-1:substantive-boundaries-2",
+      "status": "notice-subject-2:primary-program-context-1:substantive-boundaries-2",
+      "deadlines": "submission-date-6:submission-fields-21:primary-program-context-1:substantive-boundaries-2",
+      "award_context": "award-context-1:primary-program-context-1:substantive-boundaries-2"
+    },
+    "structure_identity": {
+      "document_sha256": "c42a344b47597e77116a15501857c3c21823bdd110f0e27bdc8ea2444854734b",
+      "source_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+      "structure_version": "notice-blocks-2",
+      "source_scope_identity": null
+    },
+    "interpreted_at": "2026-12-03T12:45:45.207748Z",
+    "checked_at": "2026-12-03T12:45:45.207748Z",
+    "status": "current",
+    "last_error": null,
+    "document": {
+      "url": "https://www.arts.gov/grants/grants-for-arts-projects",
+      "name": null,
+      "source_kind": "agency_notice",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c42a344b47597e77116a15501857c3c21823bdd110f0e27bdc8ea2444854734b",
+      "bytes": 51088,
+      "etag": "\"1796239576-gzip\"",
+      "last_modified": "Wed, 02 Dec 2026 19:26:16 GMT",
+      "version": 1,
+      "first_seen_at": "2026-12-03T12:45:45.207748Z",
+      "last_seen_at": "2026-12-03T12:45:45.207748Z",
+      "changed_since_previous": false
+    },
+    "extraction": {
+      "method": "html",
+      "page_count": null,
+      "pages_read": null,
+      "pages_with_text": 4,
+      "truncated": false,
+      "structure_version": "notice-blocks-2",
+      "warnings": [],
+      "content_kind": "html",
+      "text_characters": 1509
+    },
+    "facts": [],
+    "program_areas": [],
+    "review_queue": [
+      {
+        "type": "deadline_evidence_withheld",
+        "status": "needs_review",
+        "label": "Verify official submission dates; ambiguous narrative information was withheld",
+        "message": "Only locally owned submission dates and components are published."
+      }
+    ],
+    "version_history": [],
+    "archived_from_catalog_at": null,
+    "subtopics": [],
+    "subtopic_method": null,
+    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+    "subtopic_attempts": [
+      {
+        "source": "primary",
+        "outcome": "no_layer_accepted",
+        "subtopics": 0
+      }
+    ],
+    "subtopic_cov4": {
+      "model": "claude-sonnet-5",
+      "repeats": 1,
+      "offered": 0,
+      "bypassed": 0,
+      "bypassed_provenance": {},
+      "ownership": {},
+      "fundability": {},
+      "published": 0,
+      "dropped": 0,
+      "review": 0,
+      "classifier_calls": 0,
+      "api_requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_reported_calls": 0,
+      "usage_unreported_requests": 0,
+      "classifier_errors": {}
+    },
+    "subtopic_reason": "no_layer_accepted"
+  },
+  "detail": {
+    "source_signature": "posted|2026-12-02|Synopsis 1|2027-02-28|",
+    "fetched_at": "2026-12-03T12:44:18.909494Z",
+    "api_revision": 1,
+    "api_version": "1",
+    "api_last_updated": "2026-12-02",
+    "deadline": {
+      "date": "2027-02-28",
+      "note": null,
+      "time": null,
+      "timezone": null
+    },
+    "rolling": false,
+    "preliminary_deadline": null,
+    "award": {
+      "floor": 10000,
+      "ceiling": 100000,
+      "program_total": 650000000,
+      "expected_awards": 500
+    },
+    "funding_opportunity_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+    "primary_document": null,
+    "primary_document_policy": "doe-companion-primary-1",
+    "document_urls": [],
+    "attachment_count": 0,
+    "history": {
+      "synopsis_count": 0,
+      "forecast_count": 0,
+      "modified_field_count": 0,
+      "change_comment_count": 0
+    },
+    "api_notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.",
+    "source_record_version": 1,
+    "contact_version": 1,
+    "contacts": [
+      {
+        "name": "National Endowment for the Arts",
+        "email": "ANDERSONC@ARTS.GOV",
+        "phone": "202-682-5504",
+        "role": "Agency contact",
+        "source_url": "https://www.grants.gov/search-results-detail/364331"
+      }
+    ]
+  },
+  "subtopics": {
+    "segmentation_method": null,
+    "subtopic_count": 0,
+    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+    "subtopic_reason": "no_layer_accepted",
+    "subtopics": []
+  },
+  "event": {
+    "id": "88e1a70a171c689541f5",
+    "type": "new",
+    "label": "New opportunity",
+    "changed_at": "2026-12-03T12:44:01.421876Z",
+    "opportunity_id": "364331",
+    "detail": "First appeared in the public catalog",
+    "record": {
+      "opportunity_id": "364331",
+      "opportunity_number": "2028ENDTOENDTEST",
+      "title": "testing the grant submission process from start to finish",
+      "agency": "National Endowment for the Arts",
+      "source": "Grants.gov",
+      "source_type": "Federal",
+      "status": "posted",
+      "posted_date": "2026-12-02",
+      "close_date": "2027-02-28",
+      "deadlines": [
+        {
+          "kind": "application",
+          "date": "2027-02-28",
+          "time": null,
+          "timezone": null,
+          "note": null,
+          "estimated": false,
+          "source": "Grants.gov XML extract",
+          "source_url": "https://www.grants.gov/search-results-detail/364331",
+          "source_field": "CloseDate",
+          "confidence": "official_structured",
+          "detail_checked_at": "2026-12-03T12:44:18.909494Z"
+        }
+      ],
+      "submission_requirements": [],
+      "next_submission": {
+        "version": 2,
+        "as_of": "2026-12-03",
+        "application_class": "new",
+        "date": "2027-02-28",
+        "event": {
+          "kind": "application",
+          "date": "2027-02-28",
+          "time": null,
+          "timezone": null,
+          "note": null,
+          "estimated": false,
+          "source": "Grants.gov XML extract",
+          "source_url": "https://www.grants.gov/search-results-detail/364331",
+          "source_field": "CloseDate",
+          "confidence": "official_structured",
+          "detail_checked_at": "2026-12-03T12:44:18.909494Z"
+        },
+        "access": "open",
+        "prerequisites": []
+      },
+      "source_aliases": null,
+      "last_updated": "2026-12-02",
+      "version": "Synopsis 1",
+      "topic_areas": [
+        "Arts and culture",
+        "Education and workforce",
+        "Environmental science"
+      ],
+      "disciplines": [
+        "Community and Social Sciences",
+        "Environmental and Life Sciences",
+        "Arts and Humanities",
+        "Business and Economic Development"
+      ],
+      "applicant_types": [
+        "State governments",
+        "County governments",
+        "City or township governments",
+        "Special district governments",
+        "Independent school districts",
+        "Public and state institutions of higher education",
+        "Federally recognized Native American tribal governments",
+        "Public and Indian housing authorities",
+        "Other Native American tribal organizations",
+        "Nonprofits with 501(c)(3) status",
+        "Nonprofits without 501(c)(3) status",
+        "Private institutions of higher education",
+        "Individuals",
+        "For-profit organizations other than small businesses",
+        "Small businesses"
+      ],
+      "funding_instruments": [
+        "Grant"
+      ],
+      "award_floor": 10000,
+      "award_ceiling": 100000,
+      "detail_page": "https://www.grants.gov/search-results-detail/364331",
+      "funding_opportunity_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+      "primary_document_url": null
+    }
+  },
+  "link_records": {
+    "https://www.arts.gov/grants/grants-for-arts-projects": {
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.arts.gov/grants/grants-for-arts-projects",
+      "content_type": "text/html",
+      "redirected": false,
+      "access_restricted": false,
+      "checked_at": "2026-12-03T12:50:17.049369Z",
+      "error": null,
+      "record_ids": [
+        "364331"
+      ]
+    },
+    "https://www.grants.gov/search-results-detail/364331": {
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.grants.gov/search-results-detail/364331",
+      "content_type": "text/html",
+      "redirected": false,
+      "access_restricted": false,
+      "checked_at": "2026-12-03T12:50:17.139490Z",
+      "error": null,
+      "record_ids": [
+        "364331"
+      ]
+    }
+  }
+}

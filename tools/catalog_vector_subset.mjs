@@ -17,6 +17,13 @@ export const PARENT_CANDIDATE = '5801e4912b642ad70e4383b0f805adc95aad7d892b85f8b
 const PARENT_MANIFEST_SHA = '13c34c94b4ca1fc76d67e07ee0271cdcfccd392b45f6d66786abf02d5215dee2';
 const ROSES_PARENT = 'cf3f76587bd136588a8b86ceb149224b34a10580a4a3fa64677df29a126d3487';
 const FOA_PARENT = 'e8bd098f1aca899ff496006f93b1b6648e88029b63d06c8f78c985ba77a8199e';
+export const TEST_PARENT_CANDIDATE = '2231c888e1ae3769c59187702d834e9cbe36fe334f97e0879912c7b2e8181cbb';
+const TEST_WITHDRAWAL = Object.freeze({
+  version: 'catalog-nonproduction-test-subset-20261203-v1',
+  manifestSha: '5d0f0f05f6adfce1eb3fc6f1381f63646582b742da9822402be052257544c8fa',
+  removedParents: Object.freeze(['364331']),
+  accounting: {API_request_count:6, usage_total_tokens:293498, estimated_cost_at_published_paid_pricing_usd:0.00587},
+});
 const FOA_WITHDRAWAL = Object.freeze({
   version: 'catalog-terminal-foa-subset-20261115-v1',
   manifestSha: '1901e7b34963869df707ce8421f2de7cb692534d9c8b7eafc1d566b07b694125',
@@ -36,7 +43,7 @@ const OCTOBER_WITHDRAWAL = Object.freeze({
   accounting: {API_request_count:6, usage_total_tokens:298906, estimated_cost_at_published_paid_pricing_usd:0.005978},
 });
 const POLICIES = new Map([[PARENT_CANDIDATE, OCTOBER_WITHDRAWAL],
-  [ROSES_PARENT, ROSES_WITHDRAWAL], [FOA_PARENT, FOA_WITHDRAWAL]]);
+  [ROSES_PARENT, ROSES_WITHDRAWAL], [FOA_PARENT, FOA_WITHDRAWAL], [TEST_PARENT_CANDIDATE, TEST_WITHDRAWAL]]);
 const MANIFEST = 'data/search-v2-voyage-manifest.json';
 const BINARY = 'data/search-v2-voyage-vectors.f16';
 const CANARIES = 'data/search-v2-voyage-canaries.json';
