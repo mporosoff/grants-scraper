@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T12:45:45Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -185,6 +185,17 @@
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-27 | The CDC announces the availability of FY 2027 funds for a cooperative agreement to continue enhanced national surveillance for human prion diseases, also known as transmissible spongiform encephalopathies (TSEs), in the United States. The purpose is to continue an active surveillance program to help confirm suspected and clinically diagnosed cases of human prion disease and to monitor the occurren…</summary>
   </entry>
   <entry>
+    <title>testing the grant submission process from start to finish</title>
+    <link href="https://www.grants.gov/search-results-detail/364331"/>
+    <id>urn:funding-finder:grants-gov:364331</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <author><name>National Endowment for the Arts</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Endowment for the Arts | Application 2027-02-28 | Grants for Arts Projects (GAP) provides project-based funding for organizations in the areas of Arts Education, Challenge America, Dance, Design &amp; Our Town, Folk &amp; Traditional Arts, Literary Arts, Local Arts Agencies, Museums, Music, Opera, Presenting &amp; Multidisciplinary Works, Theater &amp; Musical Theater, and Visual and Media Arts. Funded activities may include a wide range of arts projects describ…</summary>
+  </entry>
+  <entry>
     <title>National Urban Indian Health Program (Education and Research)</title>
     <link href="https://www.grants.gov/search-results-detail/363494"/>
     <id>urn:funding-finder:grants-gov:363494</id>
@@ -223,7 +234,7 @@
     <updated>2026-11-25T00:00:00Z</updated>
     <author><name>U.S. Mission to Bahrain</name></author>
     <category term="Arts and culture"/>
-    <summary>U.S. Mission to Bahrain | Application 2027-08-15 | The Public Affairs Section (PAS) of the U.S. Embassy in Manama is pleased to announce its Public Diplomacy Small Grants Program. This is an annual program statement, outlining our funding priorities, our strategic themes of focus, and the procedure for submitting requests for funding for fiscal year 2025 (October 1, 2026, through September 30, 2027). PAS invites proposals from individuals, non-gov…</summary>
+    <summary>U.S. Mission to Bahrain | Application 2027-01-31 | The Public Affairs Section (PAS) of the U.S. Embassy in Manama is pleased to announce its Public Diplomacy Small Grants Program. This is an annual program statement, outlining our funding priorities, our strategic themes of focus, and the procedure for submitting requests for funding for fiscal year 2025 (October 1, 2026, through September 30, 2027). PAS invites proposals from individuals, non-gov…</summary>
   </entry>
   <entry>
     <title>NEA Jazz Masters Tribute Concert and Related Events, FY 2027</title>
@@ -304,18 +315,6 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Arts and culture"/>
     <summary>National Institutes of Health | Application 2027-03-05 | This Notice of Funding Opportunity (NOFO) invites new applications to participate in the Diseases of Gastrointestinal Interoception Consortium (DGIC). The overall objectives of this consortium are to: 1) identify the underlying mechanisms that link altered GI interception more directly to GI dysmotility and symptoms; 2) identify disease or response biomarkers that better assess pathophysiology or …</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Great Lakes Northern Forrest Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364192"/>
-    <id>urn:funding-finder:grants-gov:364192</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-12-02 | The USGS is offering a funding opportunity to a CESU partner for research in improving accuracy assessment and area estimation for use in annual remote-sensing based land-cover monitoring. The Earth Resources Observation and Science (EROS) Center is a remotely sensed data management, systems development, and science center for the U.S. Geological Survey's (USGS) National Land Imaging Program. The …</summary>
   </entry>
   <entry>
     <title>Endowments for Advancing the Humanities</title>

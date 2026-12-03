@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml</id>
-  <updated>2026-12-02T08:11:44Z</updated>
+  <updated>2026-12-03T12:45:45Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -111,6 +111,24 @@
     <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
   </entry>
   <entry>
+    <title>Rural Communities Opioid Response Program - Evaluation</title>
+    <link href="https://www.grants.gov/search-results-detail/363600"/>
+    <id>urn:funding-finder:grants-gov:363600</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Rural Communities Opioid Response Program (RCORP) - Evaluation is to evaluate the impact of rural behavioral health strategies and methods employed under the RCORP initiative, and to develop evaluation tools and resources for use in rural communities to inform future community-led rural health initiatives</summary>
+  </entry>
+  <entry>
+    <title>Rural Communities Opioid Response Program - Overdose Response</title>
+    <link href="https://www.grants.gov/search-results-detail/363686"/>
+    <id>urn:funding-finder:grants-gov:363686</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | RCORP - Overdose Response supports rural areas to address immediate, short-term substance use disorder (SUD) and related behavioral health service needs. Specifically, RCORP - Overdose Response funds focused efforts that reduce the risk of opioid-related overdose, improve local response to overdose and SUD, and promote long-term recovery and health. Funding will support communities in meeting at l…</summary>
+  </entry>
+  <entry>
     <title>AIDS Research Center on Mental Health and HIV/AIDS (P30 Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/362945"/>
     <id>urn:funding-finder:grants-gov:362945</id>
@@ -187,15 +205,6 @@
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-27 | The National Institute of Mental Health (NIMH) intends to publish a notice of funding opportunity (NOFO) to solicit research applications for practice-based research centers to support interdisciplinary teams of mental health researchers to engage in high-impact studies that will significantly advance clinical practice and generate knowledge to fuel the transformation of mental health care in the …</summary>
-  </entry>
-  <entry>
-    <title>Rural Communities Opioid Response Program - Evaluation</title>
-    <link href="https://www.grants.gov/search-results-detail/363600"/>
-    <id>urn:funding-finder:grants-gov:363600</id>
-    <updated>2027-01-23T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Social and behavioral sciences"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-03-23 | The purpose of the Rural Communities Opioid Response Program (RCORP) - Evaluation is to evaluate the impact of rural behavioral health strategies and methods employed under the RCORP initiative, and to develop evaluation tools and resources for use in rural communities to inform future community-led rural health initiatives</summary>
   </entry>
   <entry>
     <title>Rural Communities Opioid Response Program - Child and Adolescent Behavioral Health</title>
@@ -479,18 +488,6 @@
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2027-10-25 | The purpose of the Research Enhancement Award Program (REAP) for Health Professional Schools and Graduate Schools is to support small scale research grants at institutions that do not receive substantial funding from the NIH, with an emphasis on providing biomedical research experiences primarily for health professional, undergraduate and graduate students and enhancing the research environment at…</summary>
-  </entry>
-  <entry>
-    <title>Maximizing the Scientific Value of Data Generated by the Environmental Influences on Child Health Outcomes (ECHO) Program: Ruth L. Kirschstein National Research Service Award (NRSA) Individual Postdoctoral Fellowship (F32)</title>
-    <link href="https://www.grants.gov/search-results-detail/359150"/>
-    <id>urn:funding-finder:grants-gov:359150</id>
-    <updated>2026-05-28T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>National Institutes of Health | Application 2026-12-02 | This NOFO seeks to advance research and training in high-priority areas of child health by stimulating the use of Environmental Influences on Child Health Outcomes (ECHO) Cohort data by postdoctoral fellows from relevant scientific disciplines. This RFA will provide opportunities for fellows to study child health outcomes through the analysis of ECHO's large longitudinal data sets within the NICHD…</summary>
   </entry>
   <entry>
     <title>Limited Competition: Instrumentation Grant Program for Resource-Limited Institutions (S10 - Clinical Trial Not Allowed)</title>
