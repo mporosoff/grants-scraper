@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import vm from "node:vm";
 import { shellDom } from "../helpers/shell-dom.mjs";
+import { createCatalogStartupHarness, verifyCatalogStartup } from "../../tools/verify_catalog_startup.mjs";
 
 const root = new URL("../../", import.meta.url);
 const paths = {
@@ -89,6 +90,48 @@ test("generated startup metadata is small and coherent with the canonical catalo
   assert.equal(metadata.catalog_url, `./data/opportunities.js?v=${metadata.asset_version}`);
   assert.match(metadata.asset_version, /^catalog-\d{8}T\d{12}Z$/);
   assert.equal(metadata.release_identity, releaseIdentity(catalog, metadata.asset_version));
+});
+
+const startupSources = {
+  "assets/app-config.js": sources.config,
+  "assets/catalog-loader.js": sources.loader,
+  "data/catalog-metadata.js": sources.metadata,
+  "data/opportunities.js": sources.catalog,
+};
+
+test("the actual generated catalog reaches ready through the shipped loader", async () => {
+  const result = await verifyCatalogStartup({ sources: startupSources });
+  const metadata = assignedJson(sources.metadata, "GRANT_CATALOG_METADATA");
+  assert.equal(result.record_count, metadata.record_count);
+  assert.equal(result.pipeline_generated_at, metadata.pipeline_generated_at);
+  assert.equal(result.release_identity, metadata.release_identity);
+  assert.equal(result.loader.state, "ready");
+});
+
+test("canonicalizing UTC does not accept a catalog from another release", async () => {
+  for (const field of ["pipeline_generated_at", "asset_version", "release_identity"]) {
+    const metadata = assignedJson(sources.metadata, "GRANT_CATALOG_METADATA");
+    if (field === "pipeline_generated_at") metadata[field] = "2000-01-01T00:00:00Z";
+    if (field === "asset_version") {
+      metadata[field] = "catalog-20000101T000000000000Z";
+      metadata.catalog_url = `./data/opportunities.js?v=${metadata[field]}`;
+    }
+    if (field === "release_identity") metadata[field] += ":another-release";
+    const harness = createCatalogStartupHarness({
+      ...startupSources,
+      "data/catalog-metadata.js": `globalThis.GRANT_CATALOG_METADATA=${JSON.stringify(metadata)};`,
+    });
+    try {
+      await assert.rejects(harness.loader.ensureCatalogReady(), /does not match its startup metadata/, field);
+      assert.equal(harness.loader.getSnapshot().state, "failed", field);
+      assert.equal(harness.loader.getSnapshot().executions, 1, field);
+      assert.equal(harness.initialized.length, 0, field);
+      assert.equal(harness.context.GRANT_CATALOG, undefined, field);
+      assert.equal(harness.timers.size, 0, field);
+    } finally {
+      harness.close();
+    }
+  }
 });
 
 test("loader owns one bounded lifecycle without executable prefetch or unsafe code paths", () => {

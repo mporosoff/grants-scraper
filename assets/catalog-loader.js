@@ -148,17 +148,26 @@
     const parsed = values
       .map(value => {
         const text = String(value);
-        const canonical = text.match(
-          /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d+))?Z$/,
+        const explicitOffset = text.match(
+          /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d+))?(Z|[+-]\d{2}:\d{2})$/,
         );
+        const time = explicitOffset
+          ? Date.parse(`${explicitOffset[1]}${explicitOffset[3]}`)
+          : Date.parse(text);
+        // Python's catalog metadata normalizes explicit UTC offsets and retains
+        // microseconds. Date.parse alone would truncate the release identity.
+        const microseconds = explicitOffset
+          ? String(explicitOffset[2] || "").padEnd(6, "0").slice(0, 6)
+          : "";
         return {
-          value: text,
-          time: canonical
-            ? Date.parse(`${canonical[1]}Z`)
-            : Date.parse(text),
-          fraction: canonical
-            ? Number(String(canonical[2] || "").padEnd(9, "0").slice(0, 9))
-            : 0,
+          value: explicitOffset && Number.isFinite(time)
+            ? new Date(time).toISOString().replace(
+              /\.000Z$/,
+              Number(microseconds) ? `.${microseconds}Z` : "Z",
+            )
+            : text,
+          time,
+          fraction: Number(microseconds),
         };
       })
       .filter(item => Number.isFinite(item.time))
