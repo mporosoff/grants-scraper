@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -463,6 +463,17 @@
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-08 | This notice of funding opportunity (NOFO) will help build a workforce that's prepared to collect and use high-quality cancer data. This work is essential to understand the impact of cancer and inform public health action, research, and policy. This NOFO will support the National Program of Cancer Registries (NPCR) by: Strengthening the cancer surveillance workforce. Improving NPCR cancer data qual…</summary>
   </entry>
   <entry>
+    <title>State Occupational Safety and Health Surveillance Program (U60)</title>
+    <link href="https://www.grants.gov/search-results-detail/363431"/>
+    <id>urn:funding-finder:grants-gov:363431</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Cancer"/>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | NIOSH has provided financial and technical assistance to develop or expand state-level OSH surveillance capacity and infrastructure since the 1970s. From 2021-2026, NIOSH funded cooperative agreements in 23 states under announcement PAR-20-312. These programs varied in scope and focus, each providing a level of occupational health expertise to the public health system in their state. Grantees incl…</summary>
+  </entry>
+  <entry>
     <title>Asthma and Allergic Diseases Cooperative Research Centers</title>
     <link href="https://www.grants.gov/search-results-detail/362953"/>
     <id>urn:funding-finder:grants-gov:362953</id>
@@ -588,6 +599,24 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This NOFO will provide critical disease modeling to inform decision making on the development of strategies for cVDPV2 outbreak response, optimal surveillance upon global WPV eradication, and surveillance to detect containment breaches. It will also build capacity for a diverse public health workforce of statistical and mathematical modelers. Additionally, models will assess economic implications …</summary>
   </entry>
   <entry>
+    <title>Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/360646"/>
+    <id>urn:funding-finder:grants-gov:360646</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Public health"/>
+    <summary>National Institutes of Health | Application 2030-01-25 | The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications respon…</summary>
+  </entry>
+  <entry>
+    <title>Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/362101"/>
+    <id>urn:funding-finder:grants-gov:362101</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Public health"/>
+    <summary>National Institutes of Health | Application 2030-03-16 | This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies inclu…</summary>
+  </entry>
+  <entry>
     <title>Improving Linkage to Care for People with Opioid Use Disorder (U01)</title>
     <link href="https://www.grants.gov/search-results-detail/363058"/>
     <id>urn:funding-finder:grants-gov:363058</id>
@@ -607,41 +636,5 @@
     <category term="Public health"/>
     <category term="Social and behavioral sciences"/>
     <summary>Indian Health Service | Estimated Application 2027-02-01 | The purpose of the NUIBH program is to strengthen behavioral health services for Urban Indian communities by increasing awareness, advocacy, education, and collaboration nationwide. The program supports Urban Indian Organizations (UIOs) through technical assistance, training, information sharing, strategic planning, and quality improvement to expand culturally appropriate behavioral health service…</summary>
-  </entry>
-  <entry>
-    <title>State Occupational Safety and Health Surveillance Program (U60)</title>
-    <link href="https://www.grants.gov/search-results-detail/363431"/>
-    <id>urn:funding-finder:grants-gov:363431</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | NIOSH has provided financial and technical assistance to develop or expand state-level OSH surveillance capacity and infrastructure since the 1970s. From 2021-2026, NIOSH funded cooperative agreements in 23 states under announcement PAR-20-312. These programs varied in scope and focus, each providing a level of occupational health expertise to the public health system in their state. Grantees incl…</summary>
-  </entry>
-  <entry>
-    <title>Establishing a Research Network to Guide Foundational Research on Human Consciousness</title>
-    <link href="https://www.grants.gov/search-results-detail/362097"/>
-    <id>urn:funding-finder:grants-gov:362097</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <category term="Neuroscience"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Transportation"/>
-    <summary>National Institutes of Health | Estimated Application 2027-02-08 | This Funding Opportunity will establish the NIH Blueprint for Neuroscience Research Network to Guide Foundational Research on Human Consciousness, leveraging a trans-NIH collaboration of 14 Institutes, Centers, and Offices dedicated to reducing the burden of nervous system disorders. Consciousness is central to numerous serious biomedical conditions, including coma, delirium, dementia, traumatic b…</summary>
-  </entry>
-  <entry>
-    <title>Digital Health Technology and Reciprocal Innovation to Improve Clinical and Public Health Outcomes</title>
-    <link href="https://www.grants.gov/search-results-detail/363049"/>
-    <id>urn:funding-finder:grants-gov:363049</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Environmental science"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Estimated Application 2027-02-11 | This initiative will support research on the development, validation, feasibility, and effectiveness of innovative digital health interventions or tools (including mobile health) specifically suited for underserved settings in the U.S. and globally. Research should utilize new or emerging technologies, platforms, systems, and/or analytics to address high priority health problems, expand the eviden…</summary>
   </entry>
 </feed>

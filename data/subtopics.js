@@ -11,8 +11,8 @@ globalThis.SUBTOPIC_CATALOG={
   "frame_evidence_cache_sha256": "2e5196fceba24921b486dce76a29f5759f642ce207fa65fc9bb9a11632a1a71c",
   "top_level_fetch_failure_count": 51
  },
- "parent_count": 27,
- "record_count": 458,
+ "parent_count": 26,
+ "record_count": 457,
  "records": {
   "103313": {
    "segmentation_method": null,
@@ -12878,6 +12878,13 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "356204": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "356205": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -14245,20 +14252,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "356691": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "356723": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "356724": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -15910,6 +15903,13 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "359816": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "359827": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -19238,6 +19238,20 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "360639": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "360646": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "360653": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -20124,6 +20138,20 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "361369": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "361370": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "361380": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -20131,7 +20159,21 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "361394": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "361418": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "361426": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -28715,72 +28757,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "363747": {
-   "segmentation_method": "nasa_roses_table",
-   "subtopic_count": 1,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopics": [
-    {
-     "amended": true,
-     "child_source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={5509DEBF-B8B4-2F3D-0EFB-350EFE67DCD5}&path=&method=init",
-     "child_type": "subject",
-     "confidence": "high",
-     "division": "D",
-     "evidence_anchor": null,
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-16",
-     "last_verified": "2026-10-24",
-     "native_deadline_text": "10/15/2026 (Mandatory NOI) | 12/03/2026",
-     "native_status": "dated",
-     "opportunity_id": "363747:d-4",
-     "ordinal_label": "D.4",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": null,
-     "page_start": null,
-     "parent_id": "363747",
-     "parent_opportunity_number": "NNH25ZDA001N-TCAN",
-     "pattern_family": null,
-     "program_area_labels": [],
-     "publication_reason": "high_confidence",
-     "publication_state": "publishable",
-     "record_type": "subtopic",
-     "segmentation_method": null,
-     "source_document_hash": "48cad331befaa4c524b8ca839c4f92273329135378956fb1ca0024d3f702c48e",
-     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 80.html",
-     "source_role": "authoritative_announcement",
-     "source_version": {
-      "amendment": 80,
-      "year": 2025
-     },
-     "status": "posted",
-     "subtopic_code": "D.4",
-     "subtopic_code_norm": "d-4",
-     "subtopic_id": "363747:d-4",
-     "subtopic_ordinal": 48,
-     "subtopic_source": "native",
-     "summary": "NASA ROSES program element D.4: Theoretical and Computational Astrophysics Networks.",
-     "term_display": {
-      "03": "03",
-      "10": "10",
-      "12": "12",
-      "15": "15",
-      "2026": "2026",
-      "astrophysic": "Astrophysics",
-      "computational": "Computational",
-      "division": "division",
-      "mandatory": "Mandatory",
-      "network": "Networks",
-      "noi": "NOI",
-      "rose": "ROSES",
-      "theoretical": "Theoretical"
-     },
-     "title": "Theoretical and Computational Astrophysics Networks",
-     "title_fingerprint": "bb89344b",
-     "topic_areas": []
-    }
-   ]
-  },
   "363748": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -29158,13 +29134,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "363844": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "363846": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39579,6 +39548,13 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "364308": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "364309": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -39629,6 +39605,62 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "364330": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364332": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364333": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364337": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364338": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364339": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364340": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364341": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364342": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -39986,13 +40018,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "nyserda:RFP6041": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "nyserda:RFP6125": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -41260,8 +41285,8 @@ globalThis.SUBTOPIC_CATALOG={
  },
  "schema_version": 1,
  "search_index": {
-  "average_document_length": 140.9867256637168,
-  "document_count": 226,
+  "average_document_length": 141.5511111111111,
+  "document_count": 225,
   "document_lengths": [
    836,
    401,
@@ -41479,7 +41504,6 @@ globalThis.SUBTOPIC_CATALOG={
    12,
    12,
    12,
-   14,
    11,
    10,
    11,
@@ -41500,47 +41524,45 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "01": [
-    219,
+    218,
+    1,
+    223,
     1,
     224,
-    1,
-    225,
     1
    ],
    "02": [
+    220,
+    1,
     221,
     1,
     222,
-    1,
-    223,
     1
    ],
    "03": [
-    216,
+    219,
     1,
-    220,
-    1,
-    222,
-    1,
-    225,
-    1
-   ],
-   "04": [
-    217,
-    1
-   ],
-   "05": [
     221,
-    1
-   ],
-   "06": [
+    1,
     224,
     1
    ],
+   "04": [
+    216,
+    1
+   ],
+   "05": [
+    220,
+    1
+   ],
+   "06": [
+    223,
+    1
+   ],
    "08": [
-    218,
+    217,
     1,
-    225,
+    224,
     1
    ],
    "09": [
@@ -41731,8 +41753,6 @@ globalThis.SUBTOPIC_CATALOG={
     216,
     1,
     217,
-    1,
-    218,
     1
    ],
    "10-1000x": [
@@ -41790,11 +41810,11 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
+    218,
+    1,
     219,
     1,
     220,
-    1,
-    221,
     1
    ],
    "110": [
@@ -42004,9 +42024,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     216,
     1,
-    217,
-    1,
-    223,
+    222,
     1
    ],
    "120": [
@@ -42050,19 +42068,17 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
-    216,
-    1,
-    219,
+    218,
     1
    ],
    "16": [
     5,
     2,
-    217,
+    216,
+    1,
+    218,
     1,
     219,
-    1,
-    220,
     1
    ],
    "17": [
@@ -42072,13 +42088,13 @@ globalThis.SUBTOPIC_CATALOG={
    "18": [
     6,
     2,
-    223,
+    222,
     2
    ],
    "19": [
     6,
     2,
-    225,
+    224,
     1
    ],
    "1930": [
@@ -42096,9 +42112,9 @@ globalThis.SUBTOPIC_CATALOG={
    "20": [
     7,
     2,
-    220,
+    219,
     1,
-    221,
+    220,
     1
    ],
    "200": [
@@ -42277,19 +42293,19 @@ globalThis.SUBTOPIC_CATALOG={
     216,
     2,
     217,
-    2,
+    1,
     218,
     1,
     219,
     1,
     220,
     1,
-    221,
-    1,
-    223,
+    222,
     1
    ],
    "2027": [
+    217,
+    1,
     218,
     1,
     219,
@@ -42301,16 +42317,14 @@ globalThis.SUBTOPIC_CATALOG={
     222,
     1,
     223,
-    1,
-    224,
     2,
-    225,
+    224,
     2
    ],
    "21": [
     7,
     2,
-    224,
+    223,
     1
    ],
    "22": [
@@ -42342,7 +42356,7 @@ globalThis.SUBTOPIC_CATALOG={
    "25": [
     10,
     2,
-    224,
+    223,
     1
    ],
    "26": [
@@ -42406,7 +42420,7 @@ globalThis.SUBTOPIC_CATALOG={
    "28": [
     12,
     2,
-    218,
+    217,
     1
    ],
    "29": [
@@ -43410,7 +43424,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     92,
     1,
-    220,
+    219,
     1
    ],
    "accessible": [
@@ -46316,7 +46330,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "ariel": [
-    223,
+    222,
     1
    ],
    "aris": [
@@ -47340,9 +47354,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "astrophysic": [
-    216,
-    1,
-    222,
+    221,
     1
    ],
    "asymptotic": [
@@ -48744,7 +48756,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     19,
     2,
-    225,
+    224,
     1
    ],
    "biomaterial": [
@@ -51673,9 +51685,7 @@ globalThis.SUBTOPIC_CATALOG={
     93,
     2,
     155,
-    2,
-    216,
-    1
+    2
    ],
    "computationally": [
     7,
@@ -52432,7 +52442,7 @@ globalThis.SUBTOPIC_CATALOG={
     2
    ],
    "contribution": [
-    223,
+    222,
     1
    ],
    "control": [
@@ -53174,7 +53184,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "cryosphere": [
-    217,
+    216,
     1
    ],
    "cryptographic": [
@@ -56315,8 +56325,6 @@ globalThis.SUBTOPIC_CATALOG={
     223,
     1,
     224,
-    1,
-    225,
     1
    ],
    "dmitry": [
@@ -60650,7 +60658,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     86,
     3,
-    224,
+    223,
     1
    ],
    "floating-point": [
@@ -61130,7 +61138,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     209,
     1,
-    221,
+    220,
     1
    ],
    "foundational": [
@@ -62408,7 +62416,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "geosphere": [
-    219,
+    218,
     1
    ],
    "gerde": [
@@ -62986,11 +62994,11 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "heliophysic": [
+    219,
+    1,
     220,
     1,
-    221,
-    1,
-    224,
+    223,
     1
    ],
    "help": [
@@ -63800,7 +63808,7 @@ globalThis.SUBTOPIC_CATALOG={
    "hydrosphere": [
     3,
     1,
-    218,
+    217,
     1
    ],
    "hypersonic": [
@@ -68460,7 +68468,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "low-cost": [
-    220,
+    219,
     1
    ],
    "low-dimension": [
@@ -68924,11 +68932,9 @@ globalThis.SUBTOPIC_CATALOG={
    "mandatory": [
     216,
     1,
-    217,
+    218,
     1,
-    219,
-    1,
-    223,
+    222,
     1
    ],
    "maneuver": [
@@ -72149,8 +72155,6 @@ globalThis.SUBTOPIC_CATALOG={
     170,
     1,
     176,
-    1,
-    216,
     1
    ],
    "network-bas": [
@@ -72460,11 +72464,9 @@ globalThis.SUBTOPIC_CATALOG={
    "noi": [
     216,
     1,
-    217,
+    218,
     1,
-    219,
-    1,
-    223,
+    222,
     1
    ],
    "noise": [
@@ -76048,7 +76050,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "preparatory": [
-    223,
+    222,
     1
    ],
    "prepare": [
@@ -79483,8 +79485,6 @@ globalThis.SUBTOPIC_CATALOG={
     223,
     1,
     224,
-    1,
-    225,
     1
    ],
    "rotary-w": [
@@ -80062,9 +80062,9 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     212,
     1,
-    221,
+    220,
     1,
-    223,
+    222,
     1
    ],
    "scientific": [
@@ -81796,13 +81796,13 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     94,
     1,
-    220,
+    219,
     1,
-    225,
+    224,
     1
    ],
    "spaceflight": [
-    221,
+    220,
     1
    ],
    "spacetime": [
@@ -82398,27 +82398,27 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "step-1": [
-    218,
+    217,
+    1,
+    219,
     1,
     220,
     1,
-    221,
+    223,
     1,
     224,
-    1,
-    225,
     1
    ],
    "step-2": [
-    218,
+    217,
+    1,
+    219,
     1,
     220,
     1,
-    221,
+    223,
     1,
     224,
-    1,
-    225,
     1
    ],
    "stephanie": [
@@ -82898,7 +82898,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     90,
     1,
-    225,
+    224,
     1
    ],
    "sub": [
@@ -84434,7 +84434,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     215,
     1,
-    224,
+    223,
     1
    ],
    "technology-enhanc": [
@@ -84711,8 +84711,6 @@ globalThis.SUBTOPIC_CATALOG={
     61,
     1,
     75,
-    1,
-    216,
     1
    ],
    "theory": [
@@ -84764,7 +84762,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     83,
     1,
-    222,
+    221,
     1
    ],
    "theory-guid": [
@@ -86446,7 +86444,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     193,
     1,
-    223,
+    222,
     1
    ],
    "uas": [
@@ -89137,7 +89135,6 @@ globalThis.SUBTOPIC_CATALOG={
    "361526:a-21",
    "361526:b-21",
    "361526:c-21",
-   "363747:d-4",
    "363759:a-16",
    "363789:a-17",
    "364021:a-18",
@@ -89149,5 +89146,5 @@ globalThis.SUBTOPIC_CATALOG={
    "364304:e-3"
   ]
  },
- "searchable_record_count": 226
+ "searchable_record_count": 225
 };

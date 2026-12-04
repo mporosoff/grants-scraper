@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -402,6 +402,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-06-10 | This NOFO invites a single source application for the continuation of the Biostatistics and Coordinating Center (BCC) at Pennsylvania State University-Hershey Medical Center during a 3-year continuation of the CLEAR (Closed Loop and Education for Hypglycemia Awareness Restoration) Study Consortium. This BCC team has provided extensive logistical and statistical support for the CLEAR-Study Consorti…</summary>
   </entry>
   <entry>
+    <title>Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/364337"/>
+    <id>urn:funding-finder:grants-gov:364337</id>
+    <updated>2027-05-10T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Neuroscience"/>
+    <summary>National Institutes of Health | Estimated Application 2027-07-10 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) that invites applications aiming to streamline the early-stage evaluation of promising pharmacological interventions for Alzheimer's disease (AD) and AD-related dementias (ADRD) by bundling independent protocols for phase-1 clinical trials with phase-1b/phase-2a clinical trials. Candidate interventions …</summary>
+  </entry>
+  <entry>
     <title>Native American Research Centers for Health (NARCH)</title>
     <link href="https://www.grants.gov/search-results-detail/361270"/>
     <id>urn:funding-finder:grants-gov:361270</id>
@@ -587,6 +597,15 @@
     <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-06-01 | In alignment with CDC's viral hepatitis strategic goals and current epidemiology, this Notice of Funding Opportunity (NOFO) will address the need for increasing awareness of viral hepatitis prevention, testing, and treatment options among populations disproportionately affected by hepatitis B and/or hepatitis C virus infections. The priority populations' needs will also be addressed by increasing …</summary>
   </entry>
   <entry>
+    <title>Rural Communities Opioid Response Program - Behavioral Health Network Advancement</title>
+    <link href="https://www.grants.gov/search-results-detail/363601"/>
+    <id>urn:funding-finder:grants-gov:363601</id>
+    <updated>2027-03-29T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-05-28 | The Rural Communities Opioid Response Program - Behavioral Health Network Advancement Program (RCORP-BHNAP) helps networks in rural areas provide coordinated, lasting services for substance use disorder (SUD) and related behavioral health needs. The program will help networks expand access to care, coordinate services and share resources across sectors, close gaps in care, and improve behavioral h…</summary>
+  </entry>
+  <entry>
     <title>The National Rural Health Information Technology Assessment Program</title>
     <link href="https://www.grants.gov/search-results-detail/364232"/>
     <id>urn:funding-finder:grants-gov:364232</id>
@@ -638,15 +657,6 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The NIH seeks to advance its mission by supporting multidisciplinary research centers aligned with the scientific priorities of participating NIH Institutes, Centers, and Offices. These Parent Center Core Grants will support integrated research programs organized around a major scientific objective or theme, with shared infrastructure and resources that foster collaboration, advance innovative and…</summary>
-  </entry>
-  <entry>
-    <title>Single Source: Resource Center for the Support for Research Excellence (SuRE) Program</title>
-    <link href="https://www.grants.gov/search-results-detail/362575"/>
-    <id>urn:funding-finder:grants-gov:362575</id>
-    <updated>2027-03-25T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-25 | invitation required | The Support for Research Excellence (SuRE) program aims to develop and sustain research excellence at resource-limited institutions, many of which disproportionately serve regions of the U.S. that have not historically participated in substantial NIH research, by supporting investigator-initiated research with strong student participation. A SuRE Resource Center has been established to enhance the…</summary>
   </entry>
   <entry>
     <title>Undiagnosed Diseases Network (UDN) Clinical and Data Coordinating Center</title>
@@ -736,6 +746,15 @@
     <category term="Education and workforce"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The overall goal of the NIH Ruth L. Kirschstein National Research Service Award (NRSA) program is to help ensure that a pool of highly trained scientists is available in appropriate scientific disciplines to address the Nation's biomedical, behavioral, and clinical research needs. In alignment with the goal of the NRSA program, the Medical Scientist Training Program (MSTP) supports the development…</summary>
+  </entry>
+  <entry>
+    <title>Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health</title>
+    <link href="https://www.grants.gov/search-results-detail/363687"/>
+    <id>urn:funding-finder:grants-gov:363687</id>
+    <updated>2027-03-15T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Social and behavioral sciences"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-05-14 | The RCORP-Child, Adolescent, and Family Behavioral Health Program funds rural areas to ensure that families affected by substance use have access to a full range of coordinated behavioral health and support services. By addressing needs early in life and including the whole family, it will reduce children's and adolescents' long-term risk of behavioral health conditions, including substance use di…</summary>
   </entry>
   <entry>
     <title>Elder Justice Innovation Grants FY2027</title>
@@ -937,22 +956,5 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Social and behavioral sciences"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | RCORP - Overdose Response supports rural areas to address immediate, short-term substance use disorder (SUD) and related behavioral health service needs. Specifically, RCORP - Overdose Response funds focused efforts that reduce the risk of opioid-related overdose, improve local response to overdose and SUD, and promote long-term recovery and health. Funding will support communities in meeting at l…</summary>
-  </entry>
-  <entry>
-    <title>Alheimer's Disease Programs Initiative (ADPI) - State Programs for Dementia Specific Respite</title>
-    <link href="https://www.grants.gov/search-results-detail/364114"/>
-    <id>urn:funding-finder:grants-gov:364114</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Education and workforce"/>
-    <summary>Administration for Community Living | Estimated Application 2027-05-03 | Cooperative agreements awarded under the Alzheimer's Disease Programs Initiative (ADPI) State and Territory Programs for Dementia Specific Respite Notice of Funding Opportunity (NOFO) 36 month program are intended to expand and strengthen supports for unpaid family caregivers by increasing access to high-quality, dementia-specific respite services delivered by dementia-trained providers through th…</summary>
-  </entry>
-  <entry>
-    <title>Alzheimer's Disease Programs Initiative (ADPI) - Dementia Capability in Indian Country</title>
-    <link href="https://www.grants.gov/search-results-detail/364115"/>
-    <id>urn:funding-finder:grants-gov:364115</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <summary>Administration for Community Living | Estimated Application 2027-05-03 | Cooperative agreements under this Alzheimer's Disease Programs Initiative (ADPI) Notice of Funding Opportunity announcement (NOFO) are intended to support and promote the development and implementation of dementia-capable home and community-based service (HCBS) systems in Indian Country. The Dementia Capability in Indian Country program 36 month program is intended to support federally recognized …</summary>
   </entry>
 </feed>

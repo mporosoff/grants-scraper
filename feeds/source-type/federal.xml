@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -402,6 +402,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-06-10 | This NOFO invites a single source application for the continuation of the Biostatistics and Coordinating Center (BCC) at Pennsylvania State University-Hershey Medical Center during a 3-year continuation of the CLEAR (Closed Loop and Education for Hypglycemia Awareness Restoration) Study Consortium. This BCC team has provided extensive logistical and statistical support for the CLEAR-Study Consorti…</summary>
   </entry>
   <entry>
+    <title>Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/364337"/>
+    <id>urn:funding-finder:grants-gov:364337</id>
+    <updated>2027-05-10T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Neuroscience"/>
+    <summary>National Institutes of Health | Estimated Application 2027-07-10 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) that invites applications aiming to streamline the early-stage evaluation of promising pharmacological interventions for Alzheimer's disease (AD) and AD-related dementias (ADRD) by bundling independent protocols for phase-1 clinical trials with phase-1b/phase-2a clinical trials. Candidate interventions …</summary>
+  </entry>
+  <entry>
     <title>Native American Research Centers for Health (NARCH)</title>
     <link href="https://www.grants.gov/search-results-detail/361270"/>
     <id>urn:funding-finder:grants-gov:361270</id>
@@ -574,16 +584,5 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Education and workforce"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-05-25 | This program supports organizations to screen and educate people exposed to radiation related to the mining of uranium and U.S. testing of nuclear weapons.</summary>
-  </entry>
-  <entry>
-    <title>National Viral Hepatitis Education, Awareness, and Capacity Building for Communities and Providers</title>
-    <link href="https://www.grants.gov/search-results-detail/363142"/>
-    <id>urn:funding-finder:grants-gov:363142</id>
-    <updated>2027-03-30T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCHHSTP</name></author>
-    <category term="Education and workforce"/>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-06-01 | In alignment with CDC's viral hepatitis strategic goals and current epidemiology, this Notice of Funding Opportunity (NOFO) will address the need for increasing awareness of viral hepatitis prevention, testing, and treatment options among populations disproportionately affected by hepatitis B and/or hepatitis C virus infections. The priority populations' needs will also be addressed by increasing …</summary>
   </entry>
 </feed>
