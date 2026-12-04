@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -112,6 +112,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-07-31 | The National Institutes of Health (NIH) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications that propose early to definitive clinical trials. Trials testing drugs, devices, biologics, procedures, behavioral, social, economic, health services, or other biomedical or non-pharmacological interventions are of interest to this initiative. The trials should align with the r…</summary>
   </entry>
   <entry>
+    <title>Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/364337"/>
+    <id>urn:funding-finder:grants-gov:364337</id>
+    <updated>2027-05-10T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Neuroscience"/>
+    <summary>National Institutes of Health | Estimated Application 2027-07-10 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) that invites applications aiming to streamline the early-stage evaluation of promising pharmacological interventions for Alzheimer's disease (AD) and AD-related dementias (ADRD) by bundling independent protocols for phase-1 clinical trials with phase-1b/phase-2a clinical trials. Candidate interventions …</summary>
+  </entry>
+  <entry>
     <title>Somatic Mosaicism across Human Tissues (SMaHT) Program: Experimental and Computational Technology Development (RM1 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363860"/>
     <id>urn:funding-finder:grants-gov:363860</id>
@@ -213,6 +223,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The National Institute of Neurological Disorders and Stroke (NINDS) is interested in supporting the conduct of scientific research utilizing data from intermediate-size patient population expanded access protocols for ALS ("intermediate expanded access protocol for ALS", see Expanded Access Categories for Drugs (Including Biologics)). Eligible intermediate expanded access protocols for ALS should:…</summary>
   </entry>
   <entry>
+    <title>Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364339"/>
+    <id>urn:funding-finder:grants-gov:364339</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-01 | The National Cancer Institute (NCI) intends to release a Notice of Funding Opportunity (NOFO) to solicit applications for a Characterization Center (CC) and Data Analysis Centers (DACs), two of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium (CPTAC), to generate comprehensive proteogenomic characterization data and provide the computational infrastructure to int…</summary>
+  </entry>
+  <entry>
     <title>Single Source: Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes: Data Resource and Administrative Coordination Center (U24 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363874"/>
     <id>urn:funding-finder:grants-gov:363874</id>
@@ -222,6 +242,16 @@
     <category term="Biology and biotechnology"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Estimated Application 2027-06-01 | invitation required | The National Institute of Mental Health (NIMH) intends to issue a single-source cooperative agreement award to the University of California, Santa Cruz. The award will renew the Data Resource and Administrative Coordination Center (DRACC), a component of the Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium. The long-term goal of …</summary>
+  </entry>
+  <entry>
+    <title>Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364338"/>
+    <id>urn:funding-finder:grants-gov:364338</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-01 | The National Cancer Institute (NCI) intends to release a Notice of Funding Opportunity (NOFO) to solicit applications for the Translational Centers (TCs), one of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium (CPTAC), to conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing pre…</summary>
   </entry>
   <entry>
     <title>Implementation and Evaluation of Databases to Examine AIDS</title>
@@ -372,6 +402,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-28 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Childhood Asthma in Urban Settings Clinical Research Network (CAUSE) network. The CAUSE network will support multi-site clinical studies and trials on the prevention and treatment of asthma in economically disadvantaged pediatric populations where disease burden is hi…</summary>
   </entry>
   <entry>
+    <title>Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)</title>
+    <link href="https://www.grants.gov/search-results-detail/363281"/>
+    <id>urn:funding-finder:grants-gov:363281</id>
+    <updated>2027-01-04T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-04 | The National Mesothelioma Virtual Bank (NMVB) was established in 2006 to serve as a resource for malignant mesothelioma research. This funding opportunity will advance biomedical research for malignant mesothelioma by adding more biospecimens together with demographic data and clinical data. Examples of biospecimens include fresh frozen tumor and control tissues, paraffin embedded tissues, blood, …</summary>
+  </entry>
+  <entry>
     <title>Bridge2AI Network for AI Health Science</title>
     <link href="https://www.grants.gov/search-results-detail/363107"/>
     <id>urn:funding-finder:grants-gov:363107</id>
@@ -392,14 +432,35 @@
     <summary>National Institutes of Health | Estimated Application 2027-01-05 | The purpose of this funding opportunity is to support mechanistic research to understand how exposure to metals and metal-containing compounds alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through …</summary>
   </entry>
   <entry>
-    <title>Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)</title>
-    <link href="https://www.grants.gov/search-results-detail/363281"/>
-    <id>urn:funding-finder:grants-gov:363281</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <title>ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359827"/>
+    <id>urn:funding-finder:grants-gov:359827</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
     <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | The National Mesothelioma Virtual Bank (NMVB) was established in 2006 to serve as a resource for malignant mesothelioma research. This funding opportunity will advance biomedical research for malignant mesothelioma by adding more biospecimens together with demographic data and clinical data. Examples of biospecimens include fresh frozen tumor and control tissues, paraffin embedded tissues, blood, …</summary>
+    <category term="Data science"/>
+    <summary>National Institutes of Health | Application 2029-05-25 | NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical rel…</summary>
+  </entry>
+  <entry>
+    <title>Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361369"/>
+    <id>urn:funding-finder:grants-gov:361369</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Neuroscience"/>
+    <category term="Technology development"/>
+    <summary>National Institutes of Health | Application 2029-10-01 | The National Institute of Neurological Disorders and Stroke, National Institute of Aging, the NIH Helping to End Addiction Long Term (HEAL) initiative, and other participating ICs support applications to develop in vitro, ex vivo or in vivo assays and conduct screening efforts. Assays utilizing New Approach Methodologies (NAMs) may be used when appropriate. This is with the goal of identifying and…</summary>
+  </entry>
+  <entry>
+    <title>Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361370"/>
+    <id>urn:funding-finder:grants-gov:361370</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Technology development"/>
+    <summary>National Institutes of Health | Application 2029-10-01 | This NOFO is to support applications to conduct pharmacodynamic, pharmacokinetic, and efficacy studies to demonstrate that proposed therapeutic agent(s) have sufficient biological activity to warrant further development as therapeutics for disorders supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH Helping to End Addi…</summary>
   </entry>
   <entry>
     <title>Identify and Evaluate Potential Risk Factors for Amyotrophic Lateral Sclerosis (ALS)</title>
@@ -441,17 +502,6 @@
     <category term="Biology and biotechnology"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Estimated Application 2027-02-10 | Type 1 diabetes (T1D) is a complex disease involving interactions among many different cell types, tissues, organs and biological processes. Genetics, the environment, and lifestyle all play a role in disease development and progression. Over the past two decades, the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) has supported major T1D research consortia covering basic,…</summary>
-  </entry>
-  <entry>
-    <title>Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/362278"/>
-    <id>urn:funding-finder:grants-gov:362278</id>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Education and workforce"/>
-    <category term="Infectious disease"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-25 | This Notice of Funding Opportunity (NOFO) encourages applications to provide continuing support for a National Swine Resource and Research Center (NSRRC). The NSRRC aims to enable gold-standard science in biomedical research by serving as a centralized national resource for the creation, breeding, cryopreservation, and distribution of genetically modified models. By consolidating these essential f…</summary>
   </entry>
   <entry>
     <title>ROSES 2025: E.3 Space Biology: Research Studies</title>
@@ -593,53 +643,5 @@
     <category term="Biology and biotechnology"/>
     <category term="Cancer"/>
     <summary>National Institutes of Health | Application 2029-09-25 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence (SPOREs). Based on the proposed research, applications may be jointly funded with the National Institute of Dental and Craniofacial Research (NIDCR). This is a re-issuance of PAR-23-284. The program will fund P50 …</summary>
-  </entry>
-  <entry>
-    <title>Early-Onset Cancers: Investigating Etiology, Mechanisms, and Early Detection Strategies (RP1 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361438"/>
-    <id>urn:funding-finder:grants-gov:361438</id>
-    <updated>2026-10-14T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Application 2029-10-11 | This Notice of Funding Opportunity (NOFO) invites applications that investigate the etiology of sporadic non-hereditary early-onset cancers (EOCs: ages 18 to 49 years) and the underlying biological mechanisms that play a role in these cancers to inform prevention and control strategies. The proposed research is expected to advance the understanding of the unexplained rise of cancers in young adult…</summary>
-  </entry>
-  <entry>
-    <title>Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/359170"/>
-    <id>urn:funding-finder:grants-gov:359170</id>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <summary>National Institutes of Health | Application 2026-12-14 | The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to develop, apply, and test predictive models and perform integrative analyses to determine the impact of genomic variation on genome function. Centers funded through this initiative will become a part of the Impact of Genomic Variation on Function (IGVF) Consortium. As consortium members, centers will work togethe…</summary>
-  </entry>
-  <entry>
-    <title>Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/359277"/>
-    <id>urn:funding-finder:grants-gov:359277</id>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Application 2026-12-14 | The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to study the effects of genetic or environmental interactions on genomic variant impact. To accomplish this, interaction centers will first propose a research framework to investigate whether interactions with effects beyond additive are important modifiers of the impact of variants. Centers will apply their framew…</summary>
-  </entry>
-  <entry>
-    <title>IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358855"/>
-    <id>urn:funding-finder:grants-gov:358855</id>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <summary>National Institutes of Health | Application 2026-12-14 | The National Human Genome Research Institute (NHGRI) is publishing a Notice of Funding Opportunity (NOFO) to solicit applications for the Impact of Genomic Variation on Function (IGVF) Data and Coordinating Center (DACC). The DACC will serve as the coordinating center for the IGVF Consortium and will be responsible for expanding and further developing a broadly accessible set of resources, includi…</summary>
-  </entry>
-  <entry>
-    <title>Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358854"/>
-    <id>urn:funding-finder:grants-gov:358854</id>
-    <updated>2026-10-09T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <summary>National Institutes of Health | Application 2026-12-14 | The purpose of this Notice of Funding Opportunity (NOFO) is to solicit applications to characterize genomic variation to assess the impact of individual variants on genome function. This will be accomplished by systematically perturbing variants or elements using one or more high-throughput methods; collecting data on the effects of variants in DNA, RNA, or protein-coding elements on molecular, ce…</summary>
   </entry>
 </feed>

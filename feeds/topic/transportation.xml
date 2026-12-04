@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -80,27 +80,37 @@
     <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-03-08 | This forecast is for CDC's Core State Injury Prevention Program (Core SIPP), a cooperative agreement to support public health infrastructure, data, and partnerships to use data to identify potential risk and inform the implementation of strategies to prevent unintentional injury. Actions using the best available evidence are intended to increase protective factors and reduce risk factors for injur…</summary>
   </entry>
   <entry>
+    <title>NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)</title>
+    <link href="https://www.grants.gov/search-results-detail/363195"/>
+    <id>urn:funding-finder:grants-gov:363195</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Education and workforce"/>
+    <category term="Transportation"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The Agriculture, Forestry, and Fishing (AgFF) sector is essential to the safety, security, and economic stability of the U.S. because it produces the nation's food, fuel, and fiber. At the same time, AgFF workers experience some of the highest occupational fatality and non-fatal injury rates of any sector. AgFF workers also face increased risk of poor mental health, death by suicide, and substance…</summary>
+  </entry>
+  <entry>
     <title>NIOSH Centers of Excellence for Total Worker Health® (U19)</title>
     <link href="https://www.grants.gov/search-results-detail/363369"/>
     <id>urn:funding-finder:grants-gov:363369</id>
-    <updated>2026-12-16T00:00:00Z</updated>
+    <updated>2027-01-05T00:00:00Z</updated>
     <author><name>Centers for Disease Control and Prevention - ERA</name></author>
     <category term="Artificial intelligence and machine learning"/>
     <category term="Education and workforce"/>
     <category term="Technology development"/>
     <category term="Transportation"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-26 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
   </entry>
   <entry>
-    <title>NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)</title>
-    <link href="https://www.grants.gov/search-results-detail/363195"/>
-    <id>urn:funding-finder:grants-gov:363195</id>
-    <updated>2026-12-04T00:00:00Z</updated>
+    <title>NIOSH Mentored Research Scientist Development Award (K01)</title>
+    <link href="https://www.grants.gov/search-results-detail/363783"/>
+    <id>urn:funding-finder:grants-gov:363783</id>
+    <updated>2027-01-05T00:00:00Z</updated>
     <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Agriculture and food"/>
     <category term="Education and workforce"/>
     <category term="Transportation"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-03 | The Agriculture, Forestry, and Fishing (AgFF) sector is essential to the safety, security, and economic stability of the U.S. because it produces the nation's food, fuel, and fiber. At the same time, AgFF workers experience some of the highest occupational fatality and non-fatal injury rates of any sector. AgFF workers also face increased risk of poor mental health, death by suicide, and substance…</summary>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The National Institute for Occupational Safety and Health (NIOSH) K01 grant provides "protected time" for a supervised career development experience in occupational health and safety research. NIOSH supports the mentoring of junior investigators during the critical transition from postdoctoral training to securing independent R01 funding. We hope to foster investigators' careers, who are vital for…</summary>
   </entry>
   <entry>
     <title>Disaster Assistance for State Units on Aging (SUAs) and Tribal Organizations</title>
@@ -111,6 +121,16 @@
     <category term="Agriculture and food"/>
     <category term="Transportation"/>
     <summary>Administration for Community Living | Estimated Application 2027-09-01 | Grants awarded under this announcement are to provide disaster reimbursement and assistance funds to those State Units on Aging (SUAs), and federally recognized Tribal Organizations who are currently receiving a grant under Title VI of the Older Americans Act (OAA), as amended. Total funding available for disaster assistance is subject to the availability of funds appropriated. The estimated numbe…</summary>
+  </entry>
+  <entry>
+    <title>NASA Innovative Advanced Concepts (NIAC) Phase III</title>
+    <link href="https://www.grants.gov/search-results-detail/364332"/>
+    <id>urn:funding-finder:grants-gov:364332</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>NASA Headquarters</name></author>
+    <category term="Space and aeronautics"/>
+    <category term="Transportation"/>
+    <summary>NASA Headquarters | Preproposal 2027-01-19 | Appendix NNH26ZTR001N-27NIAC_A3 seeks NIAC Phase III proposals that will strategically advance and transition the most promising NIAC Phase II studies. NIAC’s goal is to “Change the Possible” in aerospace missions - including exploration, science, aeronautics, commercial, or other U.S. activities in the Earth’s atmosphere and/or space - by supporting visionary, yet credible, concept development ac…</summary>
   </entry>
   <entry>
     <title>Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)</title>
@@ -162,16 +182,6 @@
     <category term="Social and behavioral sciences"/>
     <category term="Transportation"/>
     <summary>National Institutes of Health | Estimated Application 2027-02-08 | This Funding Opportunity will establish the NIH Blueprint for Neuroscience Research Network to Guide Foundational Research on Human Consciousness, leveraging a trans-NIH collaboration of 14 Institutes, Centers, and Offices dedicated to reducing the burden of nervous system disorders. Consciousness is central to numerous serious biomedical conditions, including coma, delirium, dementia, traumatic b…</summary>
-  </entry>
-  <entry>
-    <title>NIOSH Mentored Research Scientist Development Award (K01)</title>
-    <link href="https://www.grants.gov/search-results-detail/363783"/>
-    <id>urn:funding-finder:grants-gov:363783</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Education and workforce"/>
-    <category term="Transportation"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-01-29 | The National Institute for Occupational Safety and Health (NIOSH) K01 grant provides "protected time" for a supervised career development experience in occupational health and safety research. NIOSH supports the mentoring of junior investigators during the critical transition from postdoctoral training to securing independent R01 funding. We hope to foster investigators' careers, who are vital for…</summary>
   </entry>
   <entry>
     <title>FY 2027 National Infrastructure Investments</title>
@@ -632,21 +642,5 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Transportation"/>
     <summary>National Institutes of Health | Application 2028-11-07 | This is a Notice of Funding Opportunity (NOFO) for a Limited Competition that invites applications from eligible organizations to apply. Please see Section III. Eligibility for additional information. In accordance with NIH standard peer-review processes, the applications will be peer-reviewed, and only meritorious applications will be considered. The purpose of this NOFO is to solicit current or …</summary>
-  </entry>
-  <entry>
-    <title>Transport Phenomena (TP)</title>
-    <link href="https://www.grants.gov/search-results-detail/362063"/>
-    <id>urn:funding-finder:grants-gov:362063</id>
-    <updated>2026-04-24T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Quantum science"/>
-    <category term="Separations and membranes"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>U.S. National Science Foundation | Posted | The Transport Phenomena (TP) program supports fundamental research to understand, model, and control the transport of mass, momentum, energy, and species across multiple scales. Innovative TP research supports advances in artificial intelligence; manufacturing; biotechnology; microelectronics; energy generation, extraction, and utilization; nuclear energy; quantum science and engineering; and othe…</summary>
   </entry>
 </feed>

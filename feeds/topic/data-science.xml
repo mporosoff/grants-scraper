@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -157,6 +157,28 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
+  </entry>
+  <entry>
+    <title>Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0</title>
+    <link href="https://www.grants.gov/search-results-detail/364340"/>
+    <id>urn:funding-finder:grants-gov:364340</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Highway Traffic Safety Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Cybersecurity"/>
+    <summary>National Highway Traffic Safety Administration | Application 2027-01-07 | Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high inci…</summary>
+  </entry>
+  <entry>
+    <title>ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359827"/>
+    <id>urn:funding-finder:grants-gov:359827</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Data science"/>
+    <summary>National Institutes of Health | Application 2029-05-25 | NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical rel…</summary>
   </entry>
   <entry>
     <title>Health and Extreme Weather Research Coordination and Data Center (U2C - Clinical Trial Not Allowed)</title>
@@ -738,29 +760,5 @@
     <category term="Data science"/>
     <category term="Water"/>
     <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non- Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (J…</summary>
-  </entry>
-  <entry>
-    <title>WaterSMART: Desalination Construction Projects</title>
-    <link href="https://www.grants.gov/search-results-detail/362395"/>
-    <id>urn:funding-finder:grants-gov:362395</id>
-    <updated>2026-05-14T00:00:00Z</updated>
-    <author><name>Bureau of Reclamation</name></author>
-    <category term="Energy"/>
-    <category term="Water"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non-Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (Ja…</summary>
-  </entry>
-  <entry>
-    <title>Directed Energy Technology Experimentation Research (DETER) Advanced Research Announcement (ARA) Open Announcement</title>
-    <link href="https://sam.gov/opp/aaef3e1141e74a12b1b75641f6c4cd7a/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Aaaef3e1141e74a12b1b75641f6c4cd7a</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <author><name>Air Force Research Laboratory</name></author>
-    <category term="Energy"/>
-    <category term="Technology development"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Air Force Research Laboratory | White Paper 2031-03-12 | Directed-energy research and experimentation, including modeling and simulation, novel sources, source components, prototype integration, laboratory and field testing, power systems and thermal management. Open, normally unclassified white papers only; separately issued calls have their own eligibility and security requirements. Submit through the ValidEval route linked by the official notice. Ful…</summary>
   </entry>
 </feed>

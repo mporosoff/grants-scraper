@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -201,15 +201,6 @@
     <category term="Health equity"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | As authorized under section 464z-3(h) of the Public Health Service Act, the purpose of the John Lewis NIMHD Research Endowment Program is to strengthen the research infrastructure and training capacity at eligible institutions of higher education to facilitate health disparities research. Specific strategic objectives include: 1) improving the institutional physical infrastructure and acquisition …</summary>
-  </entry>
-  <entry>
-    <title>Single Source: Resource Center for the Support for Research Excellence (SuRE) Program</title>
-    <link href="https://www.grants.gov/search-results-detail/362575"/>
-    <id>urn:funding-finder:grants-gov:362575</id>
-    <updated>2027-03-25T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-25 | invitation required | The Support for Research Excellence (SuRE) program aims to develop and sustain research excellence at resource-limited institutions, many of which disproportionately serve regions of the U.S. that have not historically participated in substantial NIH research, by supporting investigator-initiated research with strong student participation. A SuRE Resource Center has been established to enhance the…</summary>
   </entry>
   <entry>
     <title>Undiagnosed Diseases Network (UDN) Clinical and Data Coordinating Center</title>
@@ -516,6 +507,16 @@
     <summary>Administration for Community Living | Estimated Application 2027-03-26 | The purpose of this RRTC is to conduct research, training, technical assistance and related activities toward evidence-based services, supports, interventions, or technologies to support parents with disabilities as they engage in their parenting roles. NIDILRR plans to make one grant under this announcement. This grant will have a 60-month project period, with five 12-month budget periods.</summary>
   </entry>
   <entry>
+    <title>FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity</title>
+    <link href="https://www.grants.gov/search-results-detail/363878"/>
+    <id>urn:funding-finder:grants-gov:363878</id>
+    <updated>2027-01-26T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-03-29 | The Community Compass Technical Assistance (CCTA) program awards competitive grants to eligible applicants. With these grants, you will provide technical assistance (TA) to the people and organizations HUD serves. Under this Notice of Funding Opportunity (NOFO), HUD will award up to $86,000,000 in 2026 funding for TA. We invite applications from organizations with deep experience and a commitment …</summary>
+  </entry>
+  <entry>
     <title>National Breastfeeding Support, Implementation, and Hospital Quality Improvement Initiative</title>
     <link href="https://www.grants.gov/search-results-detail/363978"/>
     <id>urn:funding-finder:grants-gov:363978</id>
@@ -592,23 +593,26 @@
     <summary>Administration for Community Living | Estimated Application 2027-03-05 | Section 420(a)(1) of the Older Americans Act (OAA) requires a national legal assistance support system which provides, develops, and supports legal assistance activities for older individuals, including case consultations, training, the provision of substantive legal advice and assistance, and assistance in the design, implementation, and administration of legal assistance delivery systems to loca…</summary>
   </entry>
   <entry>
-    <title>Promoting Cancer Surveillance Workforce, Education, and Data Use</title>
-    <link href="https://www.grants.gov/search-results-detail/363986"/>
-    <id>urn:funding-finder:grants-gov:363986</id>
+    <title>NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)</title>
+    <link href="https://www.grants.gov/search-results-detail/363195"/>
+    <id>urn:funding-finder:grants-gov:363195</id>
     <updated>2027-01-05T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCCDPHP</name></author>
-    <category term="Cancer"/>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Agriculture and food"/>
     <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-08 | This notice of funding opportunity (NOFO) will help build a workforce that's prepared to collect and use high-quality cancer data. This work is essential to understand the impact of cancer and inform public health action, research, and policy. This NOFO will support the National Program of Cancer Registries (NPCR) by: Strengthening the cancer surveillance workforce. Improving NPCR cancer data qual…</summary>
+    <category term="Transportation"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The Agriculture, Forestry, and Fishing (AgFF) sector is essential to the safety, security, and economic stability of the U.S. because it produces the nation's food, fuel, and fiber. At the same time, AgFF workers experience some of the highest occupational fatality and non-fatal injury rates of any sector. AgFF workers also face increased risk of poor mental health, death by suicide, and substance…</summary>
   </entry>
   <entry>
-    <title>Children’s Hospitals Graduate Medical Education (CHGME) Payment Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363113"/>
-    <id>urn:funding-finder:grants-gov:363113</id>
-    <updated>2027-01-04T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
+    <title>NIOSH Centers of Excellence for Total Worker Health® (U19)</title>
+    <link href="https://www.grants.gov/search-results-detail/363369"/>
+    <id>urn:funding-finder:grants-gov:363369</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Artificial intelligence and machine learning"/>
     <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-02-03 | The Children’s Hospitals Graduate Medical Education (CHGME) Payment Program funds freestanding, children's hospitals. The money helps their graduate medical education (GME) programs train resident physicians and dentists.</summary>
+    <category term="Technology development"/>
+    <category term="Transportation"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -169,6 +169,15 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-27 | The National Institute of Mental Health (NIMH) intends to publish a notice of funding opportunity (NOFO) to solicit research applications for practice-based research centers to support interdisciplinary teams of mental health researchers to engage in high-impact studies that will significantly advance clinical practice and generate knowledge to fuel the transformation of mental health care in the …</summary>
   </entry>
   <entry>
+    <title>NIOSH Exploratory/Developmental Grant Program (R21)</title>
+    <link href="https://www.grants.gov/search-results-detail/363327"/>
+    <id>urn:funding-finder:grants-gov:363327</id>
+    <updated>2027-01-15T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Environmental science"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-06-16 | The R21 grant program is designed to advance our understanding of occupational diseases and injuries by focusing on the following three objectives: Identify the risks and conditions linked to workplace health issues. Develop strategies to reduce risks and limit exposure to hazardous environments. Translate significant scientific discoveries into prevention measures and products that can effectivel…</summary>
+  </entry>
+  <entry>
     <title>Partnership with Common Fund Data Ecosystem Resources</title>
     <link href="https://www.grants.gov/search-results-detail/363488"/>
     <id>urn:funding-finder:grants-gov:363488</id>
@@ -179,6 +188,28 @@
     <category term="Neuroscience"/>
     <category term="Technology development"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The NIH Office of Strategic Coordination (Common Fund) has generated many valuable and widely available datasets. The Common Fund Data Ecosystem is helping to ensure that all Common Fund (CF) data are Findable, Accessible, Interoperable, and Reusable (FAIR). The purpose of this Notice of Funding Opportunity (NOFO) is to announce the availability of funds for projects that involve collaboration bet…</summary>
+  </entry>
+  <entry>
+    <title>NIOSH Miner Safety and Health Training Program - Western United States - U60</title>
+    <link href="https://www.grants.gov/search-results-detail/363232"/>
+    <id>urn:funding-finder:grants-gov:363232</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | Background: Despite advances in technology and improvements in work environments, mining remains one of the most challenging and hazardous occupations in the United States. The industry continues to experience a fatality rate nearly three times higher than the national average for all industries, according to the U.S. Bureau of Labor Statistics (BLS). Public MSHA data show that in 2025, the U.S. m…</summary>
+  </entry>
+  <entry>
+    <title>NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)</title>
+    <link href="https://www.grants.gov/search-results-detail/363189"/>
+    <id>urn:funding-finder:grants-gov:363189</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The National Institute for Occupational Safety and Health (NIOSH) is committed to addressing a wide range of occupational health and safety hazards affecting those who work in the agriculture, forestry, and fishing (AgFF) sector. Children and adolescents ("youth") are consistently more likely to be fatally injured working in agriculture compared to other industries. While many steps have been take…</summary>
   </entry>
   <entry>
     <title>World Trade Center Youth Research Coordinating Center (U54)</title>
@@ -205,15 +236,6 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
   </entry>
   <entry>
-    <title>NIOSH Exploratory/Developmental Grant Program (R21)</title>
-    <link href="https://www.grants.gov/search-results-detail/363327"/>
-    <id>urn:funding-finder:grants-gov:363327</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Environmental science"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-16 | The R21 grant program is designed to advance our understanding of occupational diseases and injuries by focusing on the following three objectives: Identify the risks and conditions linked to workplace health issues. Develop strategies to reduce risks and limit exposure to hazardous environments. Translate significant scientific discoveries into prevention measures and products that can effectivel…</summary>
-  </entry>
-  <entry>
     <title>Community Development Block Grant Program for Indian Tribes and Alaska Native Villages</title>
     <link href="https://www.grants.gov/search-results-detail/364031"/>
     <id>urn:funding-finder:grants-gov:364031</id>
@@ -225,15 +247,13 @@
     <summary>Department of Housing and Urban Development | Estimated Application 2027-03-31 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
   </entry>
   <entry>
-    <title>NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)</title>
-    <link href="https://www.grants.gov/search-results-detail/363189"/>
-    <id>urn:funding-finder:grants-gov:363189</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Education and workforce"/>
+    <title>NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361426"/>
+    <id>urn:funding-finder:grants-gov:361426</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
     <category term="Environmental science"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-03 | The National Institute for Occupational Safety and Health (NIOSH) is committed to addressing a wide range of occupational health and safety hazards affecting those who work in the agriculture, forestry, and fishing (AgFF) sector. Children and adolescents ("youth") are consistently more likely to be fatally injured working in agriculture compared to other industries. While many steps have been take…</summary>
+    <summary>National Institutes of Health | Application 2029-09-25 | The NEI Center Core Grant combines three or more Resource and/or Service Cores for a group of R01 investigators to enhance their research, consolidate resources, avoid duplication of efforts, and/or contribute to cost effectiveness by providing a service with lower costs or higher quality than could be attempted for independent projects by several individual Program Directors/Principal Investigato…</summary>
   </entry>
   <entry>
     <title>Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)</title>
@@ -258,17 +278,6 @@
     <category term="Environmental science"/>
     <category term="Neuroscience"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | CDC/ATSDR is inviting research proposals to study risk factors for Amyotrophic Lateral Sclerosis (ALS). Studies on military service, contact sports, traumatic brain injury, neuroinflammation, and infections agents and exposures are encouraged. Funding will be for four funding options: Option A - Support research with strong existing evidence such as studies on known environmental or genetic risk f…</summary>
-  </entry>
-  <entry>
-    <title>NIOSH Miner Safety and Health Training Program - Western United States - U60</title>
-    <link href="https://www.grants.gov/search-results-detail/363232"/>
-    <id>urn:funding-finder:grants-gov:363232</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | Background: Despite advances in technology and improvements in work environments, mining remains one of the most challenging and hazardous occupations in the United States. The industry continues to experience a fatality rate nearly three times higher than the national average for all industries, according to the U.S. Bureau of Labor Statistics (BLS). Public MSHA data show that in 2025, the U.S. m…</summary>
   </entry>
   <entry>
     <title>Establishing a Research Network to Guide Foundational Research on Human Consciousness</title>
@@ -652,14 +661,5 @@
     <author><name>Environmental Protection Agency</name></author>
     <category term="Environmental science"/>
     <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all threshold eligibility…</summary>
-  </entry>
-  <entry>
-    <title>FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364201"/>
-    <id>urn:funding-finder:grants-gov:364201</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Environmental Protection Agency</name></author>
-    <category term="Environmental science"/>
-    <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml</id>
-  <updated>2026-12-03T14:13:18Z</updated>
+  <updated>2026-12-04T19:16:32Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)</title>
@@ -17,6 +17,26 @@
     <category term="Data science"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-06-11 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement and sustainment of informatics tools, software, and research resources that enable the acquisition, management, analysis, visualization, and interpretation of data across the cancer research continuum, including cancer biology, diagnosis and treatment, early detection, risk assessment and preventi…</summary>
+  </entry>
+  <entry>
+    <title>Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364339"/>
+    <id>urn:funding-finder:grants-gov:364339</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-01 | The National Cancer Institute (NCI) intends to release a Notice of Funding Opportunity (NOFO) to solicit applications for a Characterization Center (CC) and Data Analysis Centers (DACs), two of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium (CPTAC), to generate comprehensive proteogenomic characterization data and provide the computational infrastructure to int…</summary>
+  </entry>
+  <entry>
+    <title>Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364338"/>
+    <id>urn:funding-finder:grants-gov:364338</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-01 | The National Cancer Institute (NCI) intends to release a Notice of Funding Opportunity (NOFO) to solicit applications for the Translational Centers (TCs), one of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium (CPTAC), to conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing pre…</summary>
   </entry>
   <entry>
     <title>Health Promotion and Disease Prevention Research Centers: 2027 Special Interest Project Supplements (SIPS)</title>
@@ -98,6 +118,27 @@
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-08 | This notice of funding opportunity (NOFO) will help build a workforce that's prepared to collect and use high-quality cancer data. This work is essential to understand the impact of cancer and inform public health action, research, and policy. This NOFO will support the National Program of Cancer Registries (NPCR) by: Strengthening the cancer surveillance workforce. Improving NPCR cancer data qual…</summary>
   </entry>
   <entry>
+    <title>State Occupational Safety and Health Surveillance Program (U60)</title>
+    <link href="https://www.grants.gov/search-results-detail/363431"/>
+    <id>urn:funding-finder:grants-gov:363431</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Cancer"/>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | NIOSH has provided financial and technical assistance to develop or expand state-level OSH surveillance capacity and infrastructure since the 1970s. From 2021-2026, NIOSH funded cooperative agreements in 23 states under announcement PAR-20-312. These programs varied in scope and focus, each providing a level of occupational health expertise to the public health system in their state. Grantees incl…</summary>
+  </entry>
+  <entry>
+    <title>Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)</title>
+    <link href="https://www.grants.gov/search-results-detail/363281"/>
+    <id>urn:funding-finder:grants-gov:363281</id>
+    <updated>2027-01-04T00:00:00Z</updated>
+    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-04 | The National Mesothelioma Virtual Bank (NMVB) was established in 2006 to serve as a resource for malignant mesothelioma research. This funding opportunity will advance biomedical research for malignant mesothelioma by adding more biospecimens together with demographic data and clinical data. Examples of biospecimens include fresh frozen tumor and control tissues, paraffin embedded tissues, blood, …</summary>
+  </entry>
+  <entry>
     <title>Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/363713"/>
     <id>urn:funding-finder:grants-gov:363713</id>
@@ -125,27 +166,6 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Cancer"/>
     <summary>National Institutes of Health | Application 2027-01-25 | The National Cancer Institute (NCI) is announcing its intent to issue a single source cooperative agreement award to Sloan Kettering Institute for Cancer Research to continue support for the Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium that will continue to focus on prevention, diagnosis, treatment, and mechanisms of treatment resistance in SCLC. Please see Section III…</summary>
-  </entry>
-  <entry>
-    <title>Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)</title>
-    <link href="https://www.grants.gov/search-results-detail/363281"/>
-    <id>urn:funding-finder:grants-gov:363281</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | The National Mesothelioma Virtual Bank (NMVB) was established in 2006 to serve as a resource for malignant mesothelioma research. This funding opportunity will advance biomedical research for malignant mesothelioma by adding more biospecimens together with demographic data and clinical data. Examples of biospecimens include fresh frozen tumor and control tissues, paraffin embedded tissues, blood, …</summary>
-  </entry>
-  <entry>
-    <title>State Occupational Safety and Health Surveillance Program (U60)</title>
-    <link href="https://www.grants.gov/search-results-detail/363431"/>
-    <id>urn:funding-finder:grants-gov:363431</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | NIOSH has provided financial and technical assistance to develop or expand state-level OSH surveillance capacity and infrastructure since the 1970s. From 2021-2026, NIOSH funded cooperative agreements in 23 states under announcement PAR-20-312. These programs varied in scope and focus, each providing a level of occupational health expertise to the public health system in their state. Grantees incl…</summary>
   </entry>
   <entry>
     <title>Canine Cancer Immunotherapy Network (K9CIN; U01 Clinical Trial Not Allowed)</title>
@@ -637,25 +657,5 @@ a high level of innovation and creativity. The goal is to support the best young
     <category term="Cancer"/>
     <category term="Education and workforce"/>
     <summary>National Institutes of Health | Application 2027-01-07 | This Notice of Funding Opportunity (NOFO) aims to support research on interdisciplinary population approaches to increasing awareness of the relationship between alcohol and cancer risk, understanding and changing social norms related to alcohol consumption, developing and/or evaluating alcohol policy approaches, and the development, testing, and implementation of population-level interventions to…</summary>
-  </entry>
-  <entry>
-    <title>Clinical Characterization of Cancer Therapy-induced Adverse Sequelae and Mechanism-based Interventional Strategies (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357015"/>
-    <id>urn:funding-finder:grants-gov:357015</id>
-    <updated>2024-11-06T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Application 2028-01-07 | The purpose of this Funding Opportunity Announcement (FOA) is to support collaborative research projects designed to address adverse sequelae of cancer therapies that persist and become chronic comorbidities or develop as delayed posttreatment effects. This FOA supports basic, translational, and clinical research projects that seek to identify the mechanisms of therapy-induced adverse sequelae, cl…</summary>
-  </entry>
-  <entry>
-    <title>Integration of Imaging and Fluid-Based Tumor Monitoring in Cancer Therapy (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357003"/>
-    <id>urn:funding-finder:grants-gov:357003</id>
-    <updated>2024-11-06T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Application 2027-02-05 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) seeks research project (R01) grant applications describing projects that integrate imaging and fluid-based tumor monitoring (liquid biopsy) assays during cancer therapy in patients to determine the optimal use of those modalities in the characterization of therapy response and/or emergence of resistance.</summary>
   </entry>
 </feed>
