@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -429,7 +429,7 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <author><name>National Institutes of Health</name></author>
     <category term="Biology and biotechnology"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-05 | The purpose of this funding opportunity is to support mechanistic research to understand how exposure to metals and metal-containing compounds alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through …</summary>
+    <summary>National Institutes of Health | Application 2027-02-03 | The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms throug…</summary>
   </entry>
   <entry>
     <title>ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)</title>
@@ -592,17 +592,6 @@
     <summary>National Institutes of Health | Estimated Application 2027-02-16 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications related to the ethical, legal, and social implications (ELSI) of genomics. Genomics has the potential to improve human health and well-being. Driven by advances in technology and analysis, genomics is being integrated into large swaths of biomedical research and me…</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Great Rivers Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364176"/>
-    <id>urn:funding-finder:grants-gov:364176</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-12-04 | The U.S. Geological Survey (USGS) invites proposals from Cooperative Ecosystem Studies Unit (CESU) Great Rivers network partners for novel research focusing on the development and application of Bayesian statistical methods. This funding opportunity seeks to advance methodologies for analyzing passive bat acoustic monitoring data, specifically for estimating species occurrence and relative abundan…</summary>
-  </entry>
-  <entry>
     <title>Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit</title>
     <link href="https://www.grants.gov/search-results-detail/364187"/>
     <id>urn:funding-finder:grants-gov:364187</id>
@@ -643,5 +632,16 @@
     <category term="Biology and biotechnology"/>
     <category term="Cancer"/>
     <summary>National Institutes of Health | Application 2029-09-25 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence (SPOREs). Based on the proposed research, applications may be jointly funded with the National Institute of Dental and Craniofacial Research (NIDCR). This is a re-issuance of PAR-23-284. The program will fund P50 …</summary>
+  </entry>
+  <entry>
+    <title>Early-Onset Cancers: Investigating Etiology, Mechanisms, and Early Detection Strategies (RP1 Clinical Trials Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/361438"/>
+    <id>urn:funding-finder:grants-gov:361438</id>
+    <updated>2026-10-14T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2029-10-11 | This Notice of Funding Opportunity (NOFO) invites applications that investigate the etiology of sporadic non-hereditary early-onset cancers (EOCs: ages 18 to 49 years) and the underlying biological mechanisms that play a role in these cancers to inform prevention and control strategies. The proposed research is expected to advance the understanding of the unexplained rise of cancers in young adult…</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -505,6 +505,35 @@
     <summary>Indian Health Service | Estimated Application 2027-03-01 | The purpose of the BH2I program is to improve the physical, mental, social, and spiritual health of American Indian and Alaska Native (AI/AN) individuals by expanding integrated, coordinated behavioral health care. The program supports Tribal and Urban Indian Organization (UIO) health systems in delivering culturally responsive, trauma-informed services that integrate behavioral health with primar…</summary>
   </entry>
   <entry>
+    <title>Children's Mental Health Initiative</title>
+    <link href="https://www.grants.gov/search-results-detail/363812"/>
+    <id>urn:funding-finder:grants-gov:363812</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
+    <category term="Public health"/>
+    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to provide comprehensive community mental health services to children, youth, and young adults, birth through age 21 with a serious emotional disturbance, which may include efforts to identify and serve children at risk, and their families.</summary>
+  </entry>
+  <entry>
+    <title>GLS Campus Suicide Prevention</title>
+    <link href="https://www.grants.gov/search-results-detail/363809"/>
+    <id>urn:funding-finder:grants-gov:363809</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to support a comprehensive, public health, and evidence-based approach for colleges and universities that: improves access to behavioral health services for all college students, including those at risk for suicide, depression, serious mental illness, and substance use disorders that can lead to school failure; prevents and mitigates suicide, mental health conditions…</summary>
+  </entry>
+  <entry>
+    <title>State Pilot Program for Treatment for Pregnant and Postpartum Women</title>
+    <link href="https://www.grants.gov/search-results-detail/363808"/>
+    <id>urn:funding-finder:grants-gov:363808</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
+    <category term="Public health"/>
+    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to strengthen and expand the state system’s ability to provide integrated, evidence-based substance used disorder and maternal mental health services for pregnant and post-partum women and their families.</summary>
+  </entry>
+  <entry>
     <title>Continuing Enhanced National Surveillance for Prion Diseases in the United States</title>
     <link href="https://www.grants.gov/search-results-detail/363153"/>
     <id>urn:funding-finder:grants-gov:363153</id>
@@ -540,35 +569,6 @@
     <summary>Department of Housing and Urban Development | Estimated Application 2027-03-31 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
   </entry>
   <entry>
-    <title>Children's Mental Health Initiative</title>
-    <link href="https://www.grants.gov/search-results-detail/363812"/>
-    <id>urn:funding-finder:grants-gov:363812</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
-    <category term="Public health"/>
-    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to provide comprehensive community mental health services to children, youth, and young adults, birth through age 21 with a serious emotional disturbance, which may include efforts to identify and serve children at risk, and their families.</summary>
-  </entry>
-  <entry>
-    <title>GLS Campus Suicide Prevention</title>
-    <link href="https://www.grants.gov/search-results-detail/363809"/>
-    <id>urn:funding-finder:grants-gov:363809</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to support a comprehensive, public health, and evidence-based approach for colleges and universities that: improves access to behavioral health services for all college students, including those at risk for suicide, depression, serious mental illness, and substance use disorders that can lead to school failure; prevents and mitigates suicide, mental health conditions…</summary>
-  </entry>
-  <entry>
-    <title>State Pilot Program for Treatment for Pregnant and Postpartum Women</title>
-    <link href="https://www.grants.gov/search-results-detail/363808"/>
-    <id>urn:funding-finder:grants-gov:363808</id>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author><name>Substance Abuse and Mental Health Services Adminis</name></author>
-    <category term="Public health"/>
-    <summary>Substance Abuse and Mental Health Services Adminis | Forecasted | The purpose of this program is to strengthen and expand the state system’s ability to provide integrated, evidence-based substance used disorder and maternal mental health services for pregnant and post-partum women and their families.</summary>
-  </entry>
-  <entry>
     <title>Capacity Building for Global, Regional, and National Immunization Programs</title>
     <link href="https://www.grants.gov/search-results-detail/363591"/>
     <id>urn:funding-finder:grants-gov:363591</id>
@@ -599,6 +599,31 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This NOFO will provide critical disease modeling to inform decision making on the development of strategies for cVDPV2 outbreak response, optimal surveillance upon global WPV eradication, and surveillance to detect containment breaches. It will also build capacity for a diverse public health workforce of statistical and mathematical modelers. Additionally, models will assess economic implications …</summary>
   </entry>
   <entry>
+    <title>Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence</title>
+    <link href="https://www.grants.gov/search-results-detail/364346"/>
+    <id>urn:funding-finder:grants-gov:364346</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Public health"/>
+    <category term="Technology development"/>
+    <category term="Water"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <summary>Environmental Protection Agency | Application 2027-02-03 | The U.S. Environmental Protection Agency (EPA) is announcing this Innovative Water Technology Notice of Funding Opportunity (NOFO) to fund research that uses Super Intelligence (SI) to enhance realtime control and optimization in drinking water, wastewater treatment processes, or both-emphasizing solutions that are practical for small- and medium-size utilities and drawing on transferable lessons …</summary>
+  </entry>
+  <entry>
+    <title>Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/362108"/>
+    <id>urn:funding-finder:grants-gov:362108</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Public health"/>
+    <summary>National Institutes of Health | Application 2029-11-09 | The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world …</summary>
+  </entry>
+  <entry>
     <title>Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/360646"/>
     <id>urn:funding-finder:grants-gov:360646</id>
@@ -615,26 +640,5 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2030-03-16 | This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies inclu…</summary>
-  </entry>
-  <entry>
-    <title>Improving Linkage to Care for People with Opioid Use Disorder (U01)</title>
-    <link href="https://www.grants.gov/search-results-detail/363058"/>
-    <id>urn:funding-finder:grants-gov:363058</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | The Centers for Disease Control and Prevention’s (CDC) National Center for Injury Prevention and Control (NCIPC, Injury Center) is soliciting investigator-initiated research to develop, implement, and rigorously evaluate strategies to address and overcome barriers to implementing evidence-based linkage to care services in health care settings. Strategies should focus on individuals with opioid use…</summary>
-  </entry>
-  <entry>
-    <title>National Urban Indian Health Program (Education and Research)</title>
-    <link href="https://www.grants.gov/search-results-detail/363494"/>
-    <id>urn:funding-finder:grants-gov:363494</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Indian Health Service</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Indian Health Service | Estimated Application 2027-02-01 | The purpose of the NUIBH program is to strengthen behavioral health services for Urban Indian communities by increasing awareness, advocacy, education, and collaboration nationwide. The program supports Urban Indian Organizations (UIOs) through technical assistance, training, information sharing, strategic planning, and quality improvement to expand culturally appropriate behavioral health service…</summary>
   </entry>
 </feed>

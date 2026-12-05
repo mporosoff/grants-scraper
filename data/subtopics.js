@@ -11,8 +11,8 @@ globalThis.SUBTOPIC_CATALOG={
   "frame_evidence_cache_sha256": "2e5196fceba24921b486dce76a29f5759f642ce207fa65fc9bb9a11632a1a71c",
   "top_level_fetch_failure_count": 51
  },
- "parent_count": 26,
- "record_count": 457,
+ "parent_count": 25,
+ "record_count": 456,
  "records": {
   "103313": {
    "segmentation_method": null,
@@ -10765,13 +10765,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "348375": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "348599": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -12550,13 +12543,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "353055": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "353413": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -12802,13 +12788,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "355417": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
-  "355439": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -20229,6 +20208,13 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
+  "361522": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
   "361526": {
    "segmentation_method": "genesis_focus_workbook",
    "subtopic_count": 119,
@@ -26176,13 +26162,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "361876": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "361896": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -28736,13 +28715,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "363734": {
-   "segmentation_method": "nasa_roses_table",
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "native_parent_reconciliation_failed",
-   "subtopics": []
-  },
   "363738": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -28784,69 +28756,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
-  },
-  "363759": {
-   "segmentation_method": "nasa_roses_table",
-   "subtopic_count": 1,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopics": [
-    {
-     "amended": true,
-     "child_source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-CRYO",
-     "child_type": "subject",
-     "confidence": "high",
-     "division": "A",
-     "evidence_anchor": null,
-     "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-     "first_seen": "2026-10-16",
-     "last_verified": "2026-11-05",
-     "native_deadline_text": "10/16/2026 (Mandatory NOI) | 12/04/2026",
-     "native_status": "dated",
-     "opportunity_id": "363759:a-16",
-     "ordinal_label": "A.16",
-     "own_deadline": null,
-     "own_deadline_is_advisory": true,
-     "page_end": null,
-     "page_start": null,
-     "parent_id": "363759",
-     "parent_opportunity_number": "NNH25ZDA001N-CRYO",
-     "pattern_family": null,
-     "program_area_labels": [],
-     "publication_reason": "high_confidence",
-     "publication_state": "publishable",
-     "record_type": "subtopic",
-     "segmentation_method": null,
-     "source_document_hash": "4f6ab9bdc06df991bcdba70cdd5b8531fb48612dd55bb357571f0ce27a0acde2",
-     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 81.html",
-     "source_role": "authoritative_announcement",
-     "source_version": {
-      "amendment": 81,
-      "year": 2025
-     },
-     "status": "posted",
-     "subtopic_code": "A.16",
-     "subtopic_code_norm": "a-16",
-     "subtopic_id": "363759:a-16",
-     "subtopic_ordinal": 15,
-     "subtopic_source": "native",
-     "summary": "NASA ROSES program element A.16: Cryosphere.",
-     "term_display": {
-      "04": "04",
-      "10": "10",
-      "12": "12",
-      "16": "16",
-      "2026": "2026",
-      "cryosphere": "Cryosphere",
-      "division": "division",
-      "mandatory": "Mandatory",
-      "noi": "NOI",
-      "rose": "ROSES"
-     },
-     "title": "Cryosphere",
-     "title_fingerprint": "6eafcfa7",
-     "topic_areas": []
-    }
-   ]
   },
   "363777": {
    "segmentation_method": null,
@@ -38808,13 +38717,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364176": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364187": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -39661,6 +39563,48 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopics": []
   },
   "364342": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364343": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364344": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364345": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364346": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364347": {
+   "segmentation_method": null,
+   "subtopic_count": 0,
+   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
+   "subtopic_reason": "no_layer_accepted",
+   "subtopics": []
+  },
+  "364348": {
    "segmentation_method": null,
    "subtopic_count": 0,
    "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
@@ -41226,13 +41170,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "vpr-email:infoready-2028013": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "vpr-email:infoready-2028504": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -41285,8 +41222,8 @@ globalThis.SUBTOPIC_CATALOG={
  },
  "schema_version": 1,
  "search_index": {
-  "average_document_length": 141.5511111111111,
-  "document_count": 225,
+  "average_document_length": 142.13392857142858,
+  "document_count": 224,
   "document_lengths": [
    836,
    401,
@@ -41504,7 +41441,6 @@ globalThis.SUBTOPIC_CATALOG={
    12,
    12,
    12,
-   11,
    10,
    11,
    14,
@@ -41524,45 +41460,41 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "01": [
-    218,
+    217,
+    1,
+    222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "02": [
+    219,
+    1,
     220,
     1,
     221,
-    1,
-    222,
     1
    ],
    "03": [
-    219,
+    218,
     1,
-    221,
-    1,
-    224,
-    1
-   ],
-   "04": [
-    216,
-    1
-   ],
-   "05": [
     220,
-    1
-   ],
-   "06": [
+    1,
     223,
     1
    ],
+   "05": [
+    219,
+    1
+   ],
+   "06": [
+    222,
+    1
+   ],
    "08": [
-    217,
+    216,
     1,
-    224,
+    223,
     1
    ],
    "09": [
@@ -41751,8 +41683,6 @@ globalThis.SUBTOPIC_CATALOG={
     95,
     1,
     216,
-    1,
-    217,
     1
    ],
    "10-1000x": [
@@ -41810,11 +41740,11 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
+    217,
+    1,
     218,
     1,
     219,
-    1,
-    220,
     1
    ],
    "110": [
@@ -42022,9 +41952,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     81,
     2,
-    216,
-    1,
-    222,
+    221,
     1
    ],
    "120": [
@@ -42068,17 +41996,15 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     95,
     1,
-    218,
+    217,
     1
    ],
    "16": [
     5,
     2,
-    216,
+    217,
     1,
     218,
-    1,
-    219,
     1
    ],
    "17": [
@@ -42088,13 +42014,13 @@ globalThis.SUBTOPIC_CATALOG={
    "18": [
     6,
     2,
-    222,
+    221,
     2
    ],
    "19": [
     6,
     2,
-    224,
+    223,
     1
    ],
    "1930": [
@@ -42112,9 +42038,9 @@ globalThis.SUBTOPIC_CATALOG={
    "20": [
     7,
     2,
-    219,
+    218,
     1,
-    220,
+    219,
     1
    ],
    "200": [
@@ -42291,19 +42217,19 @@ globalThis.SUBTOPIC_CATALOG={
     95,
     9,
     216,
-    2,
+    1,
     217,
     1,
     218,
     1,
     219,
     1,
-    220,
-    1,
-    222,
+    221,
     1
    ],
    "2027": [
+    216,
+    1,
     217,
     1,
     218,
@@ -42315,16 +42241,14 @@ globalThis.SUBTOPIC_CATALOG={
     221,
     1,
     222,
-    1,
-    223,
     2,
-    224,
+    223,
     2
    ],
    "21": [
     7,
     2,
-    223,
+    222,
     1
    ],
    "22": [
@@ -42356,7 +42280,7 @@ globalThis.SUBTOPIC_CATALOG={
    "25": [
     10,
     2,
-    223,
+    222,
     1
    ],
    "26": [
@@ -42420,7 +42344,7 @@ globalThis.SUBTOPIC_CATALOG={
    "28": [
     12,
     2,
-    217,
+    216,
     1
    ],
    "29": [
@@ -43424,7 +43348,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     92,
     1,
-    219,
+    218,
     1
    ],
    "accessible": [
@@ -46330,7 +46254,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "ariel": [
-    222,
+    221,
     1
    ],
    "aris": [
@@ -47354,7 +47278,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "astrophysic": [
-    221,
+    220,
     1
    ],
    "asymptotic": [
@@ -48756,7 +48680,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     19,
     2,
-    224,
+    223,
     1
    ],
    "biomaterial": [
@@ -52442,7 +52366,7 @@ globalThis.SUBTOPIC_CATALOG={
     2
    ],
    "contribution": [
-    222,
+    221,
     1
    ],
    "control": [
@@ -53181,10 +53105,6 @@ globalThis.SUBTOPIC_CATALOG={
    ],
    "crust": [
     198,
-    1
-   ],
-   "cryosphere": [
-    216,
     1
    ],
    "cryptographic": [
@@ -56323,8 +56243,6 @@ globalThis.SUBTOPIC_CATALOG={
     222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "dmitry": [
@@ -60658,7 +60576,7 @@ globalThis.SUBTOPIC_CATALOG={
     2,
     86,
     3,
-    223,
+    222,
     1
    ],
    "floating-point": [
@@ -61138,7 +61056,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     209,
     1,
-    220,
+    219,
     1
    ],
    "foundational": [
@@ -62416,7 +62334,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "geosphere": [
-    218,
+    217,
     1
    ],
    "gerde": [
@@ -62994,11 +62912,11 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "heliophysic": [
+    218,
+    1,
     219,
     1,
-    220,
-    1,
-    223,
+    222,
     1
    ],
    "help": [
@@ -63808,7 +63726,7 @@ globalThis.SUBTOPIC_CATALOG={
    "hydrosphere": [
     3,
     1,
-    217,
+    216,
     1
    ],
    "hypersonic": [
@@ -68468,7 +68386,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "low-cost": [
-    219,
+    218,
     1
    ],
    "low-dimension": [
@@ -68930,11 +68848,9 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "mandatory": [
-    216,
+    217,
     1,
-    218,
-    1,
-    222,
+    221,
     1
    ],
    "maneuver": [
@@ -72462,11 +72378,9 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "noi": [
-    216,
+    217,
     1,
-    218,
-    1,
-    222,
+    221,
     1
    ],
    "noise": [
@@ -76050,7 +75964,7 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "preparatory": [
-    222,
+    221,
     1
    ],
    "prepare": [
@@ -79483,8 +79397,6 @@ globalThis.SUBTOPIC_CATALOG={
     222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "rotary-w": [
@@ -80062,9 +79974,9 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     212,
     1,
-    220,
+    219,
     1,
-    222,
+    221,
     1
    ],
    "scientific": [
@@ -81796,13 +81708,13 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     94,
     1,
-    219,
+    218,
     1,
-    224,
+    223,
     1
    ],
    "spaceflight": [
-    220,
+    219,
     1
    ],
    "spacetime": [
@@ -82398,27 +82310,27 @@ globalThis.SUBTOPIC_CATALOG={
     1
    ],
    "step-1": [
-    217,
+    216,
+    1,
+    218,
     1,
     219,
     1,
-    220,
+    222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "step-2": [
-    217,
+    216,
+    1,
+    218,
     1,
     219,
     1,
-    220,
+    222,
     1,
     223,
-    1,
-    224,
     1
    ],
    "stephanie": [
@@ -82898,7 +82810,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     90,
     1,
-    224,
+    223,
     1
    ],
    "sub": [
@@ -84434,7 +84346,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     215,
     1,
-    223,
+    222,
     1
    ],
    "technology-enhanc": [
@@ -84762,7 +84674,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     83,
     1,
-    221,
+    220,
     1
    ],
    "theory-guid": [
@@ -86444,7 +86356,7 @@ globalThis.SUBTOPIC_CATALOG={
     1,
     193,
     1,
-    222,
+    221,
     1
    ],
    "uas": [
@@ -89135,7 +89047,6 @@ globalThis.SUBTOPIC_CATALOG={
    "361526:a-21",
    "361526:b-21",
    "361526:c-21",
-   "363759:a-16",
    "363789:a-17",
    "364021:a-18",
    "364032:b-7",
@@ -89146,5 +89057,5 @@ globalThis.SUBTOPIC_CATALOG={
    "364304:e-3"
   ]
  },
- "searchable_record_count": 225
+ "searchable_record_count": 224
 };

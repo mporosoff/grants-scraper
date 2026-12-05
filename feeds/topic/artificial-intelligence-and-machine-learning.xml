@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Single Source: Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes: Data Resource and Administrative Coordination Center (U24 Clinical Trial Not Allowed)</title>
@@ -89,6 +89,34 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Environmental science"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
+  </entry>
+  <entry>
+    <title>Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>
+    <link href="https://www.grants.gov/search-results-detail/364347"/>
+    <id>urn:funding-finder:grants-gov:364347</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Materials science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Manufacturing"/>
+    <summary>U.S. National Science Foundation | Application 2027-02-01 | The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment of materials for applications that strengthen the U.S. economy, national security, and enhance quality of life. DMREF is a partnership between NSF and other U.S. and interna…</summary>
+  </entry>
+  <entry>
+    <title>Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence</title>
+    <link href="https://www.grants.gov/search-results-detail/364346"/>
+    <id>urn:funding-finder:grants-gov:364346</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Public health"/>
+    <category term="Technology development"/>
+    <category term="Water"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <summary>Environmental Protection Agency | Application 2027-02-03 | The U.S. Environmental Protection Agency (EPA) is announcing this Innovative Water Technology Notice of Funding Opportunity (NOFO) to fund research that uses Super Intelligence (SI) to enhance realtime control and optimization in drinking water, wastewater treatment processes, or both-emphasizing solutions that are practical for small- and medium-size utilities and drawing on transferable lessons …</summary>
   </entry>
   <entry>
     <title>Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0</title>
@@ -743,30 +771,5 @@
     <category term="Data science"/>
     <category term="Education and workforce"/>
     <summary>National Institute of Food and Agriculture | Application 2026-12-31 | TCRGP focuses on development of research capacity at Tribal colleges, specifically in agriculture, natural resources, and human sciences. The program aims to teach leadership skills, knowledge, and qualities that are necessary to prepare students to be competitive with other students for agricultural and related careers in the private sector, government, and academia. Of interest are the projects …</summary>
-  </entry>
-  <entry>
-    <title>Integrated Data Systems &amp; Services (IDSS)</title>
-    <link href="https://www.grants.gov/search-results-detail/361915"/>
-    <id>urn:funding-finder:grants-gov:361915</id>
-    <updated>2026-04-15T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Education and workforce"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <category term="Data science"/>
-    <category term="Cybersecurity"/>
-    <summary>U.S. National Science Foundation | Application 2027-07-27 | The Integrated Data Systems and Services (IDSS) program supports operations-level national-scale cyberinfrastructure systems and services that broadly advance and facilitate open, data-intensive and artificial intelligence-driven science and engineering research, innovation, and education. Through this solicitation, the IDSS program is accepting proposals for three categories of projects: Category…</summary>
-  </entry>
-  <entry>
-    <title>Broad Agency Announcement (BAA) Naval Air Warfare Center Aircraft Division (NAWCAD) Webster Outlying Field (WOLF) Airborne Systems Integration (ASI) Division</title>
-    <link href="https://sam.gov/opp/b9d86f57c8a348238b5322eda840c54e/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Ab9d86f57c8a348238b5322eda840c54e</id>
-    <updated>2026-04-02T00:00:00Z</updated>
-    <author><name>Naval Air Warfare Center Aircraft Division (NAWCAD) Webster Outlying Field</name></author>
-    <category term="Education and workforce"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Naval Air Warfare Center Aircraft Division (NAWCAD) Webster Outlying Field | Preproposal 2027-04-10 | Research in airborne systems integration, manned/unmanned platforms, sensors, advanced computing, networking, protection and survivability. Phase I requires a proposal abstract of at most five pages plus a quad chart. Only selected Phase I submissions can progress to full proposals. Current SAM explicitly sets April 10, 2027; PDF p13 retains an unfilled DD Month 2026 placeholder, which is not trea…</summary>
   </entry>
 </feed>

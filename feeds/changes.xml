@@ -4,8 +4,424 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-04T19:18:47Z</updated>
+  <updated>2026-12-05T18:55:28Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Deadline changed: Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)</title>
+    <link href="https://www.grants.gov/search-results-detail/357140"/>
+    <id>urn:funding-finder:change:facddc3d9df52d62128a</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2028-05-04 → 2027-01-25</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Port of Colombo Digitalization Project</title>
+    <link href="https://www.grants.gov/search-results-detail/364308"/>
+    <id>urn:funding-finder:change:f3a29866d12aeae22eed</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2028-02-01 → 2027-02-01</summary>
+  </entry>
+  <entry>
+    <title>Status changed: BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/361448"/>
+    <id>urn:funding-finder:change:e7b447c0a38825529fc9</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="status_changed"/>
+    <summary>forecasted → posted</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: GLS Campus Suicide Prevention</title>
+    <link href="https://www.grants.gov/search-results-detail/363809"/>
+    <id>urn:funding-finder:change:e33f20a6b51e08879177</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/361448"/>
+    <id>urn:funding-finder:change:e263140181b7e098449d</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-06-01 → 2029-06-26</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364348"/>
+    <id>urn:funding-finder:change:de2766eb205c82bd5631</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/361522"/>
+    <id>urn:funding-finder:change:db0f9d84682ead8220bc</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Assisted Outpatient Treatment</title>
+    <link href="https://www.grants.gov/search-results-detail/363811"/>
+    <id>urn:funding-finder:change:d9dba614dfb99223ad62</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/363222"/>
+    <id>urn:funding-finder:change:d14b57602619626c9e2f</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>
+    <link href="https://www.grants.gov/search-results-detail/364347"/>
+    <id>urn:funding-finder:change:d0df3c5d7211bc4d4cdb</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356800"/>
+    <id>urn:funding-finder:change:cdcfcab6071fa4551aa5</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/361448"/>
+    <id>urn:funding-finder:change:cb70158e249d541579c2</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science</title>
+    <link href="https://www.grants.gov/search-results-detail/364280"/>
+    <id>urn:funding-finder:change:c46a31a3ea8cb05945c2</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-04</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)</title>
+    <link href="https://www.grants.gov/search-results-detail/357140"/>
+    <id>urn:funding-finder:change:c21cbed795be39c531cb</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359656"/>
+    <id>urn:funding-finder:change:bf22c6fede14d512269c</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Residential Treatment for Pregnant and Postpartum Women</title>
+    <link href="https://www.grants.gov/search-results-detail/363807"/>
+    <id>urn:funding-finder:change:aeed2315d3993cb2f6eb</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Status changed: Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/362108"/>
+    <id>urn:funding-finder:change:ad4936f68d413db76403</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="status_changed"/>
+    <summary>forecasted → posted</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: W. M. KECK Foundation Research Program</title>
+    <link href="http://rochester.infoready4.com/CompetitionSpace/"/>
+    <id>urn:funding-finder:change:ab1ef16938cea557bd5f</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/362108"/>
+    <id>urn:funding-finder:change:a8c109dc342948e5f37d</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364241"/>
+    <id>urn:funding-finder:change:9f697a1de42b88de186e</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water</title>
+    <link href="https://www.grants.gov/search-results-detail/364344"/>
+    <id>urn:funding-finder:change:9e076aeda50dc6c75cf1</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356620"/>
+    <id>urn:funding-finder:change:9dee3f219aef5429b224</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-01-29 → 2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/363861"/>
+    <id>urn:funding-finder:change:994baf3377cadde79707</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-01-05 → 2027-02-03</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/362108"/>
+    <id>urn:funding-finder:change:98e77feb1cd57bff8b97</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-02-23 → 2029-11-09</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Emergency Department Alternatives to Opioids Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363813"/>
+    <id>urn:funding-finder:change:945c81b5b3faa25b0f57</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: ROSES 2025: A.16 Cryosphere</title>
+    <link href="https://www.grants.gov/search-results-detail/363759"/>
+    <id>urn:funding-finder:change:86be048c9def5bc78f01</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356620"/>
+    <id>urn:funding-finder:change:84ae86798c325e07bd31</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/353055"/>
+    <id>urn:funding-finder:change:83f6a73386714eea8896</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Cooperative Agreement for affiliated Partner with the Great Rivers Cooperative Ecosystem Studies Unit</title>
+    <link href="https://www.grants.gov/search-results-detail/364176"/>
+    <id>urn:funding-finder:change:82cb7f793e6945b02098</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356620"/>
+    <id>urn:funding-finder:change:6dc1d0675aaf6d95071a</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: First Responders-Comprehensive Addiction and Recovery Act</title>
+    <link href="https://www.grants.gov/search-results-detail/364173"/>
+    <id>urn:funding-finder:change:6a678847febc910fb5fc</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Development and Maintenance of Human and Animal Food Rapid Response Teams</title>
+    <link href="https://www.grants.gov/search-results-detail/364217"/>
+    <id>urn:funding-finder:change:693ce1af656b4dd3f74f</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-04</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/363861"/>
+    <id>urn:funding-finder:change:6524a347c83da851f3ab</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence</title>
+    <link href="https://www.grants.gov/search-results-detail/364346"/>
+    <id>urn:funding-finder:change:5e656296debae26cae74</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Building Communities of Recovery</title>
+    <link href="https://www.grants.gov/search-results-detail/363810"/>
+    <id>urn:funding-finder:change:5c47dae299fb95b3d5de</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Port of Colombo Digitalization Project</title>
+    <link href="https://www.grants.gov/search-results-detail/364308"/>
+    <id>urn:funding-finder:change:58385d48c5eaaa3bb91b</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: State Pilot Program for Treatment for Pregnant and Postpartum Women</title>
+    <link href="https://www.grants.gov/search-results-detail/363808"/>
+    <id>urn:funding-finder:change:566417b181c0fe4bd28d</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Residential Services for Unaccompanied Alien Children</title>
+    <link href="https://www.grants.gov/search-results-detail/364134"/>
+    <id>urn:funding-finder:change:52f714a257d98cfa18fe</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2026-12-29 → 2027-01-04</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Controlling and Preventing STIs in US Health Departments (CAP-STIs)</title>
+    <link href="https://www.grants.gov/search-results-detail/362349"/>
+    <id>urn:funding-finder:change:526ccda50a8d9de2267f</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-04</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: MPPEP Phase 3 Invasive Wild-Caught Catfish</title>
+    <link href="https://www.grants.gov/search-results-detail/363804"/>
+    <id>urn:funding-finder:change:525de42df77fd862a7f4</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Status changed: Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/363861"/>
+    <id>urn:funding-finder:change:47f4b298ea6af87f0fea</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="status_changed"/>
+    <summary>forecasted → posted</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Centers of Research Excellence in Science and Technology (CREST)</title>
+    <link href="https://www.grants.gov/search-results-detail/348375"/>
+    <id>urn:funding-finder:change:4378638ced99cf8e967e</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Dairy Business Innovation Initiatives Program (DBI) Fiscal Year 2026</title>
+    <link href="https://www.grants.gov/search-results-detail/364006"/>
+    <id>urn:funding-finder:change:3f65e1913e60d3eeef19</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-04</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Residential Services for Unaccompanied Alien Children</title>
+    <link href="https://www.grants.gov/search-results-detail/364134"/>
+    <id>urn:funding-finder:change:3f20cad5b60e85245e4b</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/355439"/>
+    <id>urn:funding-finder:change:3e31b459c7b9d1aebf59</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Solar System Exploration Research Virtual Institute Cooperative Agreement Notice-5 (SSERVI CAN-5)</title>
+    <link href="https://www.grants.gov/search-results-detail/363734"/>
+    <id>urn:funding-finder:change:36bc675db31301c5ec71</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Children's Mental Health Initiative</title>
+    <link href="https://www.grants.gov/search-results-detail/363812"/>
+    <id>urn:funding-finder:change:3561db580528348fe5fa</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Accelerated Bachelor's to PhD (AccelPhD)</title>
+    <link href="https://www.grants.gov/search-results-detail/364341"/>
+    <id>urn:funding-finder:change:33cc5259f4e82a0e563c</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Recovery and Recycling of Critical Minerals from Waste Materials</title>
+    <link href="https://www.grants.gov/search-results-detail/364345"/>
+    <id>urn:funding-finder:change:1d0c6c74da2dd7d95452</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Providers Clinical Support System - Universities</title>
+    <link href="https://www.grants.gov/search-results-detail/363806"/>
+    <id>urn:funding-finder:change:128cacf2d6ece5366560</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Specialty Crop Multi-State Grant Program 2026</title>
+    <link href="https://www.grants.gov/search-results-detail/361876"/>
+    <id>urn:funding-finder:change:0985d9968a3285cde6f0</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Annual Program Statement (APS) for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364343"/>
+    <id>urn:funding-finder:change:090433d352d63530db90</id>
+    <updated>2026-12-05T18:51:50.288878Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
   <entry>
     <title>Status changed: Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)</title>
     <link href="https://www.grants.gov/search-results-detail/362101"/>
@@ -1189,421 +1605,5 @@
     <updated>2026-11-30T21:52:42.546074Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS</title>
-    <link href="https://www.grants.gov/search-results-detail/364278"/>
-    <id>urn:funding-finder:change:bfe4d78c62f547aa3112</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: NEA Jazz Masters Tribute Concert and Related Events, FY 2027</title>
-    <link href="https://www.grants.gov/search-results-detail/364303"/>
-    <id>urn:funding-finder:change:bbde1e79d3fd47dbd866</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: U.S. Mission to the Kingdom of Bahrain Annual Program Statement (Public Diplomacy Small Grants Program)</title>
-    <link href="https://www.grants.gov/search-results-detail/364307"/>
-    <id>urn:funding-finder:change:b7a3b1ad097290b361a9</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Media Projects</title>
-    <link href="https://www.grants.gov/search-results-detail/364309"/>
-    <id>urn:funding-finder:change:acdf0c5d032dfe404426</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: BJA FY 2026 Residential Substance Abuse Treatment for State Prisoners - Formula Grants Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364043"/>
-    <id>urn:funding-finder:change:ac4d93f58d2fc10db2b3</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-11-30</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Air Force Fiscal Year 2027 Young Investigator Program (YIP)</title>
-    <link href="https://www.grants.gov/search-results-detail/363829"/>
-    <id>urn:funding-finder:change:97094cba202ad10e553f</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: National Animal Disease Preparedness and Response Program (NADPRP) FY 2027 Industry Preparedness Funding Opportunity</title>
-    <link href="https://www.grants.gov/search-results-detail/364214"/>
-    <id>urn:funding-finder:change:90f7b3c0e1ac075c0849</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Curriculum Development: Western Civilization</title>
-    <link href="https://www.grants.gov/search-results-detail/364310"/>
-    <id>urn:funding-finder:change:8c1f1a8370c722334bde</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: QBI Topic: Independent Verification and Validation</title>
-    <link href="https://sam.gov/workspace/contract/opp/3fc74819705a4a81b205327ba4537973/view"/>
-    <id>urn:funding-finder:change:882b6a4f768f5b5feaa6</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: American Indian Alaska Native Head Start Expansion, Early Head Start Expansion and Early Head Start-Child Care Partnership Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364312"/>
-    <id>urn:funding-finder:change:8081c580fd2fbe7853c5</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: American Indian Alaska Native Head Start Grants in Multiple States</title>
-    <link href="https://www.grants.gov/search-results-detail/364313"/>
-    <id>urn:funding-finder:change:7b9b3db20caf87826996</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: BJA FY 2026 Residential Substance Abuse Treatment for State Prisoners - Formula Grants Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364043"/>
-    <id>urn:funding-finder:change:78e8a7c1de849ea0d503</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: DOJ FY 2026 Invited to Apply - Model Cities Initiative (MCI)</title>
-    <link href="https://www.grants.gov/search-results-detail/364275"/>
-    <id>urn:funding-finder:change:53b4db750443ce6bd791</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: National Animal Disease Preparedness and Response Program (NADPRP) FY 2027 Industry Preparedness Funding Opportunity</title>
-    <link href="https://www.grants.gov/search-results-detail/364214"/>
-    <id>urn:funding-finder:change:5011e26ef286f5cd4146</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-07 → 2027-02-03</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIJ FY 2026 Research and Evaluation on Drones as First Responders</title>
-    <link href="https://www.grants.gov/search-results-detail/364139"/>
-    <id>urn:funding-finder:change:38f852ef80deafd84082</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: National Animal Disease Preparedness and Response Program (NADPRP) FY 2027 State Preparedness Funding Opportunity</title>
-    <link href="https://www.grants.gov/search-results-detail/364215"/>
-    <id>urn:funding-finder:change:37bd7120335e038fd397</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-07 → 2027-02-03</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Fiscal Year 2024 Flood Mitigation Assistance Swift Current</title>
-    <link href="https://www.grants.gov/search-results-detail/354620"/>
-    <id>urn:funding-finder:change:3205e52cd5cd0fff3fc9</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Strengthening U.S. Public Health Infrastructure Through Tailored Support</title>
-    <link href="https://www.grants.gov/search-results-detail/364314"/>
-    <id>urn:funding-finder:change:2518a5c7be75c73109e7</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Disaster Assistance for State Units on Aging (SUAs) and Tribal Organizations</title>
-    <link href="https://www.grants.gov/search-results-detail/364311"/>
-    <id>urn:funding-finder:change:23804db1dee4abaeaf6d</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling</title>
-    <link href="https://www.grants.gov/search-results-detail/364301"/>
-    <id>urn:funding-finder:change:151cfc61b5545d218208</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science</title>
-    <link href="https://www.grants.gov/search-results-detail/364280"/>
-    <id>urn:funding-finder:change:103a7f2cf0e3644637e4</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-02-18 → 2027-01-04</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology</title>
-    <link href="https://www.grants.gov/search-results-detail/364302"/>
-    <id>urn:funding-finder:change:01bb5d9d665c3e7e2470</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-06-25 → 2027-01-22</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364305"/>
-    <id>urn:funding-finder:change:00a24e10ed500758269f</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Landscape Scale Restoration Grant Program for Tribes</title>
-    <link href="https://www.grants.gov/search-results-detail/364145"/>
-    <id>urn:funding-finder:change:ff1ea6e79f01dcd621c8</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364194"/>
-    <id>urn:funding-finder:change:feda944bda39d7d06926</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-23</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science</title>
-    <link href="https://www.grants.gov/search-results-detail/364280"/>
-    <id>urn:funding-finder:change:fc8790c6a67a2ff1efca</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures</title>
-    <link href="https://www.grants.gov/search-results-detail/364291"/>
-    <id>urn:funding-finder:change:fc858442f6679ab2c3ae</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Research for PFAS Destruction in Environmental Media</title>
-    <link href="https://www.grants.gov/search-results-detail/364290"/>
-    <id>urn:funding-finder:change:fba270636b31bf74632c</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361816"/>
-    <id>urn:funding-finder:change:f769b2e1d5e268fd2991</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-22 → 2027-03-09</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Landscape Scale Restoration Grant Program for Non-Federal Lands</title>
-    <link href="https://www.grants.gov/search-results-detail/364144"/>
-    <id>urn:funding-finder:change:f4ca938d7c06b224b6c4</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Facilitator Training for Victim Offender Dialogue</title>
-    <link href="https://www.grants.gov/search-results-detail/364293"/>
-    <id>urn:funding-finder:change:f1132565e49f248edd04</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: 2027 Thomas R. Pickering Foreign Affairs Fellowship Program Administration Grant</title>
-    <link href="https://www.grants.gov/search-results-detail/364162"/>
-    <id>urn:funding-finder:change:ed7a7021e68a90e1c18d</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Status changed: HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361821"/>
-    <id>urn:funding-finder:change:d7e5215b9249d19510d9</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement</title>
-    <link href="https://www.grants.gov/search-results-detail/364008"/>
-    <id>urn:funding-finder:change:d76b054e5441a4f954ea</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-12-03 → 2026-12-17</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Core Research in Biological Sciences (BIO Core)</title>
-    <link href="https://www.grants.gov/search-results-detail/363615"/>
-    <id>urn:funding-finder:change:d69090c81f803c641142</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Advanced Nuclear Energy Licensing Cost-Share Grant Program</title>
-    <link href="https://www.grants.gov/search-results-detail/358100"/>
-    <id>urn:funding-finder:change:d53e4030691485d6b7a4</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-11-30 → 2027-01-31</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361821"/>
-    <id>urn:funding-finder:change:cc12c5877aafd0b081a9</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: OJP FY 2026 Special Attorneys Program Round 12</title>
-    <link href="https://www.grants.gov/search-results-detail/364297"/>
-    <id>urn:funding-finder:change:c59809b8894f24359fcc</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-08</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361820"/>
-    <id>urn:funding-finder:change:c1df9d8d921b25fef17f</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-22 → 2027-03-09</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361821"/>
-    <id>urn:funding-finder:change:ba3ed1be0283b10d14a5</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-22 → 2027-03-09</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: 2027 Donald M. Payne International Development Graduate Fellowship Program - Selection</title>
-    <link href="https://www.grants.gov/search-results-detail/364155"/>
-    <id>urn:funding-finder:change:b0ab6ab06495fce8acac</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361820"/>
-    <id>urn:funding-finder:change:abba4c0deb554bf75558</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Controlling and Preventing STIs in US Health Departments (CAP-STIs)</title>
-    <link href="https://www.grants.gov/search-results-detail/362349"/>
-    <id>urn:funding-finder:change:aa377dde325074004673</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: 2027 Thomas R. Pickering Foreign Affairs Fellowship Program Selection Grant</title>
-    <link href="https://www.grants.gov/search-results-detail/364158"/>
-    <id>urn:funding-finder:change:a60a42ce1f53bbbd8bc2</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Facilitating Behavior Change Training for Trainers</title>
-    <link href="https://www.grants.gov/search-results-detail/364298"/>
-    <id>urn:funding-finder:change:a3639a61c31f313b94af</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: FY 2027 Crash Causal Factors Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364171"/>
-    <id>urn:funding-finder:change:a2a534c6b0b7ca5101e3</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
-    <link href="https://www.grants.gov/search-results-detail/364299"/>
-    <id>urn:funding-finder:change:9fb4050be550a3a77b71</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Status changed: HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361816"/>
-    <id>urn:funding-finder:change:9531b212c6169d0402c9</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Status changed: HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361815"/>
-    <id>urn:funding-finder:change:8c9c2e3379343978e4a7</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: OJP FY 2026 Special Attorneys Program Round 12</title>
-    <link href="https://www.grants.gov/search-results-detail/364297"/>
-    <id>urn:funding-finder:change:872b4b7ad367d33a79ed</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement</title>
-    <link href="https://www.grants.gov/search-results-detail/364008"/>
-    <id>urn:funding-finder:change:867ad2905d05a9814b9e</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: 2027 Thomas R. Pickering Foreign Affairs Fellowship Program Selection Grant</title>
-    <link href="https://www.grants.gov/search-results-detail/364158"/>
-    <id>urn:funding-finder:change:84aca279e47d7710d5de</id>
-    <updated>2026-11-23T18:04:37.711431Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-11-23 → 2026-11-25</summary>
   </entry>
 </feed>
