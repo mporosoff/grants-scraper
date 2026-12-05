@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -194,6 +194,22 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-27 | The CDC announces the availability of FY 2027 funds for a cooperative agreement to continue enhanced national surveillance for human prion diseases, also known as transmissible spongiform encephalopathies (TSEs), in the United States. The purpose is to continue an active surveillance program to help confirm suspected and clinically diagnosed cases of human prion disease and to monitor the occurren…</summary>
+  </entry>
+  <entry>
+    <title>Annual Program Statement (APS) for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364343"/>
+    <id>urn:funding-finder:grants-gov:364343</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>U.S. Mission to Tunisia</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Arts and culture"/>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <summary>U.S. Mission to Tunisia | Application 2027-01-08 | The Public Diplomacy Section (PDS) of U.S. Embassy Tunis invites proposals for results-oriented programs that support one or more of the following priority areas (subject to availability of funds): o Strengthening U.S. - Tunisia partnership for Security and Prosperity o Advancing American Leadership in Trade, Standards, Science, Technology, and Health Sciences o Advancing American Excellence throu…</summary>
   </entry>
   <entry>
     <title>Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants</title>
@@ -621,15 +637,5 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Application 2027-01-07 | The purpose of this notice of funding opportunity (NOFO) is to support research on interventions to improve health in Native American (NA) populations. This includes 1) etiologic research, where there is a significant gap in knowledge, that will directly inform intervention development or adaptations, 2) research that develops, adapts, or tests the efficacy or effectiveness of health promotion and…</summary>
-  </entry>
-  <entry>
-    <title>Early Immune System Development and Ontogeny (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357937"/>
-    <id>urn:funding-finder:grants-gov:357937</id>
-    <updated>2024-12-30T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Arts and culture"/>
-    <category term="Infectious disease"/>
-    <summary>National Institutes of Health | Application 2028-11-05 | The purpose of this Notice of Funding Opportunity (NOFO) is tofurther elucidate the mechanisms of early immune development in utero, during the early post-natal period and during early childhood in neonates, infants, and children and adolescents with or without in-utero exposure to HIV or Anti-Retroviral Therapeutics (ART).This initiative aims to understand intricate mechanisms of immune cells at …</summary>
   </entry>
 </feed>

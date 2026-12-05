@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -252,6 +252,22 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This notice of funding opportunity (NOFO) will support eradicating polio globally, eliminating measles and rubella, and vaccination in public health emergencies by: Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)Improving vaccine-preventable disease (VPD) surveillance performance (DETECT)Improving outbreak response performance (R…</summary>
   </entry>
   <entry>
+    <title>Annual Program Statement (APS) for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364343"/>
+    <id>urn:funding-finder:grants-gov:364343</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>U.S. Mission to Tunisia</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Arts and culture"/>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <summary>U.S. Mission to Tunisia | Application 2027-01-08 | The Public Diplomacy Section (PDS) of U.S. Embassy Tunis invites proposals for results-oriented programs that support one or more of the following priority areas (subject to availability of funds): o Strengthening U.S. - Tunisia partnership for Security and Prosperity o Advancing American Leadership in Trade, Standards, Science, Technology, and Health Sciences o Advancing American Excellence throu…</summary>
+  </entry>
+  <entry>
     <title>Ryan White HIV/AIDS Program Part D - Women, Infants, Children and Youth Grant Supplemental Funding</title>
     <link href="https://www.grants.gov/search-results-detail/363415"/>
     <id>urn:funding-finder:grants-gov:363415</id>
@@ -260,6 +276,22 @@
     <category term="Infectious disease"/>
     <category term="Technology development"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-02-02 | The purpose of this supplemental funding is to strengthen organizational infrastructure and increase capacity to develop, enhance, or expand access to high quality family-centered HIV care services. The activities fall under two categories: HIV Care Innovation and Infrastructure Development.</summary>
+  </entry>
+  <entry>
+    <title>Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence</title>
+    <link href="https://www.grants.gov/search-results-detail/364346"/>
+    <id>urn:funding-finder:grants-gov:364346</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Public health"/>
+    <category term="Technology development"/>
+    <category term="Water"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <summary>Environmental Protection Agency | Application 2027-02-03 | The U.S. Environmental Protection Agency (EPA) is announcing this Innovative Water Technology Notice of Funding Opportunity (NOFO) to fund research that uses Super Intelligence (SI) to enhance realtime control and optimization in drinking water, wastewater treatment processes, or both-emphasizing solutions that are practical for small- and medium-size utilities and drawing on transferable lessons …</summary>
   </entry>
   <entry>
     <title>Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)</title>
@@ -403,7 +435,7 @@
     <category term="Environmental science"/>
     <category term="Public health"/>
     <category term="Technology development"/>
-    <summary>Food and Drug Administration | Letter Of Intent 2026-12-04 | The purpose of this Notice of Funding Opportunity (NOFO) is to develop and maintain Rapid Response Teams (RRTs) to facilitate long-term improvements and innovation within the national integrated food safety system by unifying and coordinating federal, state, and local human and animal food (HAF) emergency response efforts including:1) Strengthening the link among epidemiology, lab, and environment…</summary>
+    <summary>Food and Drug Administration | Application 2027-01-04 | The purpose of this Notice of Funding Opportunity (NOFO) is to develop and maintain Rapid Response Teams (RRTs) to facilitate long-term improvements and innovation within the national integrated food safety system by unifying and coordinating federal, state, and local human and animal food (HAF) emergency response efforts including:1) Strengthening the link among epidemiology, lab, and environment…</summary>
   </entry>
   <entry>
     <title>Drop in Alternative Fuels Innovation Projects</title>
@@ -635,26 +667,5 @@
     <category term="Public health"/>
     <category term="Technology development"/>
     <summary>National Institutes of Health | Estimated Application 2027-01-25 | The Clinical and Translational Science Awards Program Trial Innovation Network (TIN) is a collaborative initiative aimed at addressing critical roadblocks in the design and implementation of multi-center clinical trials. The goal of the TIN is to execute trials better, faster, and more cost-efficiently, as well as serve as a national laboratory to study, understand, and innovate the process of con…</summary>
-  </entry>
-  <entry>
-    <title>IUSE: Innovation in Two-Year College STEM Education (ITYC)</title>
-    <link href="https://www.grants.gov/search-results-detail/363752"/>
-    <id>urn:funding-finder:grants-gov:363752</id>
-    <updated>2026-08-31T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Technology development"/>
-    <summary>U.S. National Science Foundation | Application 2026-12-09 | The National Science Foundation (NSF) plays a prominent role in the improvement of undergraduate STEM education at the Nation’s colleges and universities. Through the IUSE: Innovation in Two-Year College STEM Education (ITYC) program, the agency seeks to extend this effort by making an intentional investment in the country’s two-year institutions of higher education, or two-year colleges. The twin…</summary>
-  </entry>
-  <entry>
-    <title>Exploratory Clinical Neuroscience Research on Substance Use Disorders (R61/R33 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361518"/>
-    <id>urn:funding-finder:grants-gov:361518</id>
-    <updated>2026-08-31T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Neuroscience"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Application 2028-06-16 | This notice of funding opportunity (NOFO) uses a R61/R33 Phased Innovation Award activity code to support clinical research applications that are exploratory and developmental in nature and focus on understanding the neurobiological mechanisms underlying substance use disorders (SUD), including fundamental circuitry and behavior relevant to substance use. For projects not requiring a phased resear…</summary>
   </entry>
 </feed>

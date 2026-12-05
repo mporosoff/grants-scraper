@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-12-04T19:16:32Z</updated>
+  <updated>2026-12-05T18:53:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>BRAIN Initiative: Clinical Studies to Advance Next-Generation Devices for Recording and Modulation in the Human Central Nervous System</title>
@@ -15,6 +15,34 @@
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Estimated Application 2027-01-28 | The Brain Research through Advancing Innovative Neurotechnologies® (BRAIN) Initiative along with other NIH Institutes and Centers (ICs) intends to publish a Notice of Funding Opportunity (NOFO) to encourage investigators to pursue first-in-human or early-stage clinical studies for recording and/or stimulating devices to treat central nervous system disorders and better understand the human brain. …</summary>
+  </entry>
+  <entry>
+    <title>Annual Program Statement (APS) for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364343"/>
+    <id>urn:funding-finder:grants-gov:364343</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>U.S. Mission to Tunisia</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Arts and culture"/>
+    <category term="Cybersecurity"/>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <summary>U.S. Mission to Tunisia | Application 2027-01-08 | The Public Diplomacy Section (PDS) of U.S. Embassy Tunis invites proposals for results-oriented programs that support one or more of the following priority areas (subject to availability of funds): o Strengthening U.S. - Tunisia partnership for Security and Prosperity o Advancing American Leadership in Trade, Standards, Science, Technology, and Health Sciences o Advancing American Excellence throu…</summary>
+  </entry>
+  <entry>
+    <title>Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>
+    <link href="https://www.grants.gov/search-results-detail/364347"/>
+    <id>urn:funding-finder:grants-gov:364347</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Materials science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Manufacturing"/>
+    <summary>U.S. National Science Foundation | Application 2027-02-01 | The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment of materials for applications that strengthen the U.S. economy, national security, and enhance quality of life. DMREF is a partnership between NSF and other U.S. and interna…</summary>
   </entry>
   <entry>
     <title>Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)</title>
@@ -764,32 +792,5 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2027-06-15 | This Notice of Funding Opportunity Announcement (NOFO) from the NIH Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative is intended to support establishment of facilities at minority-serving institutions (MSIs) and Institutional Development Award (IDeA)-eligible institutions for scaled production and distribution of brain cell type-specific access and manipulation reag…</summary>
-  </entry>
-  <entry>
-    <title>Computational and Data-Enabled Science and Engineering</title>
-    <link href="https://www.grants.gov/search-results-detail/356055"/>
-    <id>urn:funding-finder:grants-gov:356055</id>
-    <updated>2024-08-15T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Catalysis and reaction engineering"/>
-    <category term="Data science"/>
-    <category term="Environmental science"/>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <category term="Materials science"/>
-    <category term="Energy"/>
-    <summary>U.S. National Science Foundation | Posted | Large-scale simulations and the ability to accumulate massive amounts of data have revolutionized science and engineering. The goal of the Computational and Data-enabled Science and Engineering (CDS&amp;E) meta-program is to identify and capitalize on opportunities for major scientific and engineering breakthroughs through new computational and data-analysis approaches and best practices. The CDS&amp;E me…</summary>
-  </entry>
-  <entry>
-    <title>Experiments, Prototypes, Research, and Evaluation Supporting Systems (EXPRESS)</title>
-    <link href="https://sam.gov/opp/4177337919ca4c9db8d9ddf1e58c24aa/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3A4177337919ca4c9db8d9ddf1e58c24aa</id>
-    <updated>2024-07-19T00:00:00Z</updated>
-    <author><name>Air Force Research Laboratory</name></author>
-    <category term="Education and workforce"/>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>Air Force Research Laboratory | White Paper 2027-02-14 | Experimental evaluation, prototyping and transition of structural materials and manufacturing processes for Air Force and Space Force systems; emphasizes operational utility and demonstration rather than basic or applied research. US academic offerors are inferred eligible from the unrestricted solicitation and the expressly included educational-institution offeror certifications. This entry cover…</summary>
   </entry>
 </feed>
