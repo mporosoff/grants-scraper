@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T18:53:21Z",
+  "generated_at": "2026-12-06T18:49:39Z",
   "excluded_noncurrent": 1,
   "feeds": [
     {
       "title": "All new opportunities",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/all.xml",
-      "count": 1174
+      "count": 1173
     },
     {
       "title": "Funding Finder | Federal",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml",
-      "count": 1121
+      "count": 1120
     },
     {
       "title": "Funding Finder | Internal",
@@ -80,7 +80,7 @@
     {
       "title": "Funding Finder | Education and workforce",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml",
-      "count": 444
+      "count": 443
     },
     {
       "title": "Funding Finder | Energy",
@@ -135,7 +135,7 @@
     {
       "title": "Funding Finder | Social and behavioral sciences",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml",
-      "count": 120
+      "count": 119
     },
     {
       "title": "Funding Finder | Space and aeronautics",

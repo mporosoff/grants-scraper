@@ -4,8 +4,40 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-05T18:55:28Z</updated>
+  <updated>2026-12-06T18:51:54Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: Cooperative Research Agreements Related to the World Trade Center Health Program (U01)</title>
+    <link href="https://www.grants.gov/search-results-detail/356163"/>
+    <id>urn:funding-finder:change:c62bbf3f5a838f6accf3</id>
+    <updated>2026-12-06T18:48:26.943675Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-05</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit</title>
+    <link href="https://www.grants.gov/search-results-detail/364231"/>
+    <id>urn:funding-finder:change:8f4b9156c5355ac0f184</id>
+    <updated>2026-12-06T18:48:26.943675Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-05</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program - Fiscal Year 2026</title>
+    <link href="https://www.grants.gov/search-results-detail/361994"/>
+    <id>urn:funding-finder:change:66ac26f6a2462c2e496d</id>
+    <updated>2026-12-06T18:48:26.943675Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-05</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356620"/>
+    <id>urn:funding-finder:change:606c094975847aa21b09</id>
+    <updated>2026-12-06T18:48:26.943675Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
   <entry>
     <title>Deadline changed: Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)</title>
     <link href="https://www.grants.gov/search-results-detail/357140"/>
@@ -1573,37 +1605,5 @@
     <updated>2026-11-30T21:52:42.546074Z</updated>
     <category term="closing_soon"/>
     <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
-    <link href="https://www.grants.gov/search-results-detail/363419"/>
-    <id>urn:funding-finder:change:cd55cc7e12f7da943f9d</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: National Animal Disease Preparedness and Response Program (NADPRP) FY 2027 State Preparedness Funding Opportunity</title>
-    <link href="https://www.grants.gov/search-results-detail/364215"/>
-    <id>urn:funding-finder:change:c9648558d2149e1781b3</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: ROSES 2025: E.3 Space Biology: Research Studies</title>
-    <link href="https://www.grants.gov/search-results-detail/364304"/>
-    <id>urn:funding-finder:change:c2e2bf663afb840f2693</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems</title>
-    <link href="https://www.grants.gov/search-results-detail/364270"/>
-    <id>urn:funding-finder:change:c0b7e692795a14cce61f</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
   </entry>
 </feed>
