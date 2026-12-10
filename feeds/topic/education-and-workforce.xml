@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -102,6 +102,17 @@
     <summary>National Institutes of Health | Estimated Application 2027-06-10 | This NOFO invites a single source application for the continuation of the Biostatistics and Coordinating Center (BCC) at Pennsylvania State University-Hershey Medical Center during a 3-year continuation of the CLEAR (Closed Loop and Education for Hypglycemia Awareness Restoration) Study Consortium. This BCC team has provided extensive logistical and statistical support for the CLEAR-Study Consorti…</summary>
   </entry>
   <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364350"/>
+    <id>urn:funding-finder:grants-gov:364350</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to develop workflows and platforms to…</summary>
+  </entry>
+  <entry>
     <title>Advancing Screening, Diagnosis, and Referral for Late Talking Children</title>
     <link href="https://www.grants.gov/search-results-detail/362352"/>
     <id>urn:funding-finder:grants-gov:362352</id>
@@ -152,16 +163,6 @@
     <summary>National Institutes of Health | Estimated Application 2027-09-25 | The National Institute on Aging intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Claude D. Pepper Older Americans Independence Centers (OAICs) award. The goal of the OAIC program is to establish centers of excellence in geriatrics research and research education to increase scientific knowledge leading to better ways to maintain or restore independence in o…</summary>
   </entry>
   <entry>
-    <title>NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/363052"/>
-    <id>urn:funding-finder:grants-gov:363052</id>
-    <updated>2027-04-30T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-01 | This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, …</summary>
-  </entry>
-  <entry>
     <title>Hubs of Interdisciplinary Research and Training in Global Environmental and Occupational Health (GEOHealth)</title>
     <link href="https://www.grants.gov/search-results-detail/363873"/>
     <id>urn:funding-finder:grants-gov:363873</id>
@@ -170,6 +171,16 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Estimated Application 2027-09-22 | Robust international research collaborations are critical for advancing the environmental and occupational health science that informs the health, safety, and well-being of Americans. Environmental health problems cross national boundaries and research in international settings benefits all people who suffer from the same or related environmental health problems. The Fogarty International Center (…</summary>
+  </entry>
+  <entry>
+    <title>Advancing Gold Standard Science Notice of Funding Opportunity</title>
+    <link href="https://www.grants.gov/search-results-detail/364359"/>
+    <id>urn:funding-finder:grants-gov:364359</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-05-15 | This forecast is pre-decisional and subject to change: The Advancing Gold Standard Science Notice of Funding Opportunity (NOFO) provides competitive awards to eligible applicants, including government institutions, institutions of higher education, nonprofit, and for-profit institutions, to support research on housing and community development policy. Awards made through this NOFO will fund qualit…</summary>
   </entry>
   <entry>
     <title>Radiation Exposure Screening and Education Program</title>
@@ -535,6 +546,15 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
   </entry>
   <entry>
+    <title>Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements</title>
+    <link href="https://www.grants.gov/search-results-detail/363450"/>
+    <id>urn:funding-finder:grants-gov:363450</id>
+    <updated>2027-01-18T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of the Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) program is to develop and deliver technical assistance (TA) that supports existing and potential Health Center Program award recipients and look-alikes (LALs), hereafter referred to as health centers, both directly and collaboratively with other HRSA-funded TA programs. PCAs will improve the health of medica…</summary>
+  </entry>
+  <entry>
     <title>Strengthening U.S. Public Health Infrastructure Through Tailored Support</title>
     <link href="https://www.grants.gov/search-results-detail/364314"/>
     <id>urn:funding-finder:grants-gov:364314</id>
@@ -591,28 +611,5 @@
     <author><name>Administration for Community Living</name></author>
     <category term="Education and workforce"/>
     <summary>Administration for Community Living | Estimated Application 2027-03-05 | Section 420(a)(1) of the Older Americans Act (OAA) requires a national legal assistance support system which provides, develops, and supports legal assistance activities for older individuals, including case consultations, training, the provision of substantive legal advice and assistance, and assistance in the design, implementation, and administration of legal assistance delivery systems to loca…</summary>
-  </entry>
-  <entry>
-    <title>NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)</title>
-    <link href="https://www.grants.gov/search-results-detail/363195"/>
-    <id>urn:funding-finder:grants-gov:363195</id>
-    <updated>2027-01-05T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Education and workforce"/>
-    <category term="Transportation"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The Agriculture, Forestry, and Fishing (AgFF) sector is essential to the safety, security, and economic stability of the U.S. because it produces the nation's food, fuel, and fiber. At the same time, AgFF workers experience some of the highest occupational fatality and non-fatal injury rates of any sector. AgFF workers also face increased risk of poor mental health, death by suicide, and substance…</summary>
-  </entry>
-  <entry>
-    <title>NIOSH Centers of Excellence for Total Worker Health® (U19)</title>
-    <link href="https://www.grants.gov/search-results-detail/363369"/>
-    <id>urn:funding-finder:grants-gov:363369</id>
-    <updated>2027-01-05T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Education and workforce"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
   </entry>
 </feed>

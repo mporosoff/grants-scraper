@@ -4,8 +4,18 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/community-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/community-development.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Advancing Gold Standard Science Notice of Funding Opportunity</title>
+    <link href="https://www.grants.gov/search-results-detail/364359"/>
+    <id>urn:funding-finder:grants-gov:364359</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-05-15 | This forecast is pre-decisional and subject to change: The Advancing Gold Standard Science Notice of Funding Opportunity (NOFO) provides competitive awards to eligible applicants, including government institutions, institutions of higher education, nonprofit, and for-profit institutions, to support research on housing and community development policy. Awards made through this NOFO will fund qualit…</summary>
+  </entry>
   <entry>
     <title>Undiagnosed Diseases Network (UDN) Clinical and Data Coordinating Center</title>
     <link href="https://www.grants.gov/search-results-detail/363836"/>
@@ -40,6 +50,17 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-08 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to support the continued operation and expansion of the Exceptional Longevity Data Management and Coordinating Center (EL DMCC) through a single U24 cooperative agreement award. The NOFO will be open to all eligible applicants. Established in 2022, the EL DMCC serves as the central hub for NIA’s human l…</summary>
+  </entry>
+  <entry>
+    <title>Community Development Block Grant Program for Indian Tribes and Alaska Native Villages</title>
+    <link href="https://www.grants.gov/search-results-detail/364031"/>
+    <id>urn:funding-finder:grants-gov:364031</id>
+    <updated>2027-01-27T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Community development"/>
+    <category term="Environmental science"/>
+    <category term="Public health"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-05-12 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
   </entry>
   <entry>
     <title>FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity</title>
@@ -82,17 +103,6 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish a WTC Youth Research Coordinating Center ("Center") through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research cohort for emerging he…</summary>
-  </entry>
-  <entry>
-    <title>Community Development Block Grant Program for Indian Tribes and Alaska Native Villages</title>
-    <link href="https://www.grants.gov/search-results-detail/364031"/>
-    <id>urn:funding-finder:grants-gov:364031</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author><name>Department of Housing and Urban Development</name></author>
-    <category term="Community development"/>
-    <category term="Environmental science"/>
-    <category term="Public health"/>
-    <summary>Department of Housing and Urban Development | Estimated Application 2027-03-31 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
   </entry>
   <entry>
     <title>Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants</title>

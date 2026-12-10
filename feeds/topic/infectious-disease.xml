@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -184,16 +184,6 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-27 | The National Institute of Allergy and Infectious Diseases (NIAID), with partnering National Institutes of Health Institutes, Centers, and Offices, seeks to advance its mission through continued support for the Implementation and Evaluation of Databases to Examine AIDS Consortium. This research network integrates clinical, epidemiologic, genomic, and contextual real-world data through harmonized da…</summary>
   </entry>
   <entry>
-    <title>Clinical Data, Safety and Statistical Centers (CDSSC)</title>
-    <link href="https://www.grants.gov/search-results-detail/362957"/>
-    <id>urn:funding-finder:grants-gov:362957</id>
-    <updated>2027-02-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-01 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the support of the Clinical Data, Safety and Statistical Centers program. The overall objective of this program is to provide coordination and oversight for multiple activities in service to clinical research and mechanistic studies supported by NIAID, including all Division of Allergy, Immunolog…</summary>
-  </entry>
-  <entry>
     <title>Single Cell Opioid Responses in the Context of HIV (SCORCH) Program: Phase 2</title>
     <link href="https://www.grants.gov/search-results-detail/363680"/>
     <id>urn:funding-finder:grants-gov:363680</id>
@@ -270,6 +260,17 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-21 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Asthma and Allergic Diseases Cooperative Research Centers (AADCRC). The AADCRC program serves as the cornerstone of NIAID's efforts to promote clinical and basic research in diseases including asthma, upper airway allergic/inflammatory diseases, food and drug allergie…</summary>
   </entry>
   <entry>
+    <title>Capacity Building for Global, Regional, and National Immunization Programs</title>
+    <link href="https://www.grants.gov/search-results-detail/363591"/>
+    <id>urn:funding-finder:grants-gov:363591</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <author><name>Centers for Disease Control-GHC</name></author>
+    <category term="Infectious disease"/>
+    <category term="Public health"/>
+    <category term="Technology development"/>
+    <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This notice of funding opportunity (NOFO) will support global polio eradication, measles and rubella elimination, and the strengthening of sustainable, resilient immunization systems to respond to, recover from, and prepare for public health emergencies by: Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)Improving vaccine-preventa…</summary>
+  </entry>
+  <entry>
     <title>Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)</title>
     <link href="https://www.grants.gov/search-results-detail/362731"/>
     <id>urn:funding-finder:grants-gov:362731</id>
@@ -277,6 +278,24 @@
     <author><name>Centers for Disease Control - NCHHSTP</name></author>
     <category term="Infectious disease"/>
     <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-02-16 | This NOFO supports integrated viral hepatitis surveillance and prevention programs in states, territories, and large cities in the United States. Key strategies include viral hepatitis outbreak response and surveillance for hepatitis A, acute and chronic hepatitis B, and acute, chronic, and perinatal hepatitis C. Surveillance activities include developing and utilizing disease registries, conducti…</summary>
+  </entry>
+  <entry>
+    <title>Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/362957"/>
+    <id>urn:funding-finder:grants-gov:362957</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Infectious disease"/>
+    <summary>National Institutes of Health | Application 2027-06-17 | The purpose of this notice of funding opportunity (NOFO) is to solicit applications for the National Institute of Allergy and Infectious Diseases (NIAID) Division of Allergy, Immunology and Transplantation (DAIT) Clinical Data, Safety, and Statistical Centers (CDSSC). The CDSSC will provide operational and scientific support for the design, development, execution, and analysis of NIAID-funded clin…</summary>
+  </entry>
+  <entry>
+    <title>Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361451"/>
+    <id>urn:funding-finder:grants-gov:361451</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Infectious disease"/>
+    <summary>National Institutes of Health | Application 2027-10-21 | This Notice of Funding Opportunity (NOFO) invites applications to study how exposome factors experienced across the lifespan contribute to the onset and progression of Alzheimer's Disease Related Dementias (ADRD).Allowable research proposals will include mechanistic, translational, and/or human subject studies that aim to identify exposome factors that drive ADRD and to determine their underlying …</summary>
   </entry>
   <entry>
     <title>Ryan White HIV/AIDS Program Part D - Women, Infants, Children and Youth Grant Supplemental Funding</title>
@@ -560,16 +579,6 @@ we will not consider for support include Covid-19 relat…</summary>
     <summary>National Institutes of Health | Application 2028-10-20 | The purpose of this Funding Opportunity is to address the needs of the maternal and pediatric HIV scientific community for research data translation and sharing. This initiative will support secondary data analyses using archived HIV/AIDS data and specimens. The goal of this initiative is to encourage the scientific community to utilize HIV/AIDS archived data sets and specimen collections to answe…</summary>
   </entry>
   <entry>
-    <title>NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/359732"/>
-    <id>urn:funding-finder:grants-gov:359732</id>
-    <updated>2026-05-07T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Infectious disease"/>
-    <summary>National Institutes of Health | Application 2029-05-25 | This notice of funding opportunity (NOFO) invites submission of investigator-initiated Program Project (P01) applications. The proposed Programs should address scientific areas relevant to the NIAID mission including: biology and pathogenesis of infectious microbes, including HIV; host-microbe interactions; mechanisms regulating immune system development and function across the lifespan, and in re…</summary>
-  </entry>
-  <entry>
     <title>NIAID Resource-Related Research Projects (R24 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/359692"/>
     <id>urn:funding-finder:grants-gov:359692</id>
@@ -626,16 +635,5 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Infectious disease"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2028-01-25 | This Notice of Funding Opportunity (NOFO) solicits applications to develop shared-use research facilities or research-supporting facilities that enable collaborative research and benefit broad research communities at large. The NOFO supports two existing construction programs: the Biomedical Research Facilities (BRF) program and the HIV/AIDS Research Facilities (HRF) program. The BRF program suppo…</summary>
-  </entry>
-  <entry>
-    <title>NARMS Cooperative Agreement Program to Strengthen Antibiotic Resistance Surveillance in Retail Food Specimens</title>
-    <link href="https://www.grants.gov/search-results-detail/360006"/>
-    <id>urn:funding-finder:grants-gov:360006</id>
-    <updated>2025-07-11T00:00:00Z</updated>
-    <author><name>Food and Drug Administration</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>Food and Drug Administration | Letter Of Intent 2027-03-01 | This Funding Opportunity Announcement (FOA) issued by the Food and Drug Administration (FDA), Center for Veterinary Medicine (CVM), builds upon the National Antimicrobial Resistance Monitoring System (NARMS) which was initiated in 1996 as one of the key activities in a national action plan to combat antibiotic resistance threats. The purpose of this FOA is to protect and promote public health by e…</summary>
   </entry>
 </feed>

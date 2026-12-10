@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -120,6 +120,27 @@
     <category term="Biology and biotechnology"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Estimated Application 2027-07-10 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) that invites applications aiming to streamline the early-stage evaluation of promising pharmacological interventions for Alzheimer's disease (AD) and AD-related dementias (ADRD) by bundling independent protocols for phase-1 clinical trials with phase-1b/phase-2a clinical trials. Candidate interventions …</summary>
+  </entry>
+  <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364349"/>
+    <id>urn:funding-finder:grants-gov:364349</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to create null alleles for 600-1200 g…</summary>
+  </entry>
+  <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364350"/>
+    <id>urn:funding-finder:grants-gov:364350</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to develop workflows and platforms to…</summary>
   </entry>
   <entry>
     <title>Somatic Mosaicism across Human Tissues (SMaHT) Program: Experimental and Computational Technology Development (RM1 Clinical Trial Not Allowed)</title>
@@ -423,6 +444,69 @@
     <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
   </entry>
   <entry>
+    <title>Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358827"/>
+    <id>urn:funding-finder:grants-gov:358827</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Neuroscience"/>
+    <summary>National Institutes of Health | Application 2027-02-10 | This NOFO is for the Research Projects for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain-body dysregulation contributes to excessive drinking and Alcohol Use Disorder. One will focus on stress and negative effect; the other on neuroimmune and neuroinflammatory mechanisms. Each consortium will include coord…</summary>
+  </entry>
+  <entry>
+    <title>The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/360621"/>
+    <id>urn:funding-finder:grants-gov:360621</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Data science"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2027-03-05 | This Notice of Funding Opportunity (NOFO) requests applications for Genomic Research Centers (GRCs) and a Data Science Core for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progressio…</summary>
+  </entry>
+  <entry>
+    <title>F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364351"/>
+    <id>urn:funding-finder:grants-gov:364351</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>Fish and Wildlife Service</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <summary>Fish and Wildlife Service | Application 2027-03-13 | The Sea Duck Joint Venture (SDJV) is a collaborative conservation partnership operating under the North American Waterfowl Management Plan (NAWMP). Its mission is to advance the conservation and sustainable management of North American sea ducks by improving scientific understanding of their biology, ecology, population dynamics, and habitat needs. The SDJV brings together Federal and state/provin…</summary>
+  </entry>
+  <entry>
+    <title>HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/360385"/>
+    <id>urn:funding-finder:grants-gov:360385</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Biology and biotechnology"/>
+    <summary>National Institutes of Health | Application 2028-09-28 | This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for spe…</summary>
+  </entry>
+  <entry>
+    <title>BRAIN Initiative: Brain Behavior Quantification and Synchronization - Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361205"/>
+    <id>urn:funding-finder:grants-gov:361205</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <category term="Neuroscience"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>National Institutes of Health | Application 2028-10-13 | The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approach…</summary>
+  </entry>
+  <entry>
+    <title>Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359073"/>
+    <id>urn:funding-finder:grants-gov:359073</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <summary>National Institutes of Health | Application 2029-10-15 | This Notice of Funding Opportunity (NOFO) solicits applications that propose to conduct time-sensitive ancillary studies in conjunction with privately or publicly funded, active, ongoing clinical projects (parent projects). The parent project can be an interventional clinical trial, or a clinical study such as an observational study, or a disease-specific repository that will be actively collectin…</summary>
+  </entry>
+  <entry>
     <title>Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363861"/>
     <id>urn:funding-finder:grants-gov:363861</id>
@@ -512,7 +596,7 @@
     <category term="Biology and biotechnology"/>
     <category term="Energy"/>
     <category term="Space and aeronautics"/>
-    <summary>NASA Headquarters | Preproposal 2027-01-08 | The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is January 8, 2027. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. NOTICE: Amended November 24, 2026. This amendment releases final text for this program element, which was previously TBD. Step-1 proposals are due January 8, 2027, and Step-2 proposals are due March 19, 2027…</summary>
+    <summary>NASA Headquarters | Preproposal 2027-01-08 | The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is January 8, 2027. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. NOTICE: Amended December 8, 2026. This program element will not fund via interagency awards (IAAs; awards to or through other government agencies), see Section 1.2. Participation of team members from governm…</summary>
   </entry>
   <entry>
     <title>Blueprint Neurotherapeutics Network (BPN): Small Molecule Drug Discovery and Development</title>
@@ -558,90 +642,5 @@
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2028-10-10 | This Notice of Funding Opportunity (NOFO) supports the translation of genome editing and other biologic therapies for Alzheimer's Disease-Related Dementias (ADRD). The program spans the full translational pipeline, from therapeutic lead optimization and drug product development through IND-enabling studies and early clinical evaluation. Supported activities may include optimization of editing cons…</summary>
-  </entry>
-  <entry>
-    <title>Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/360946"/>
-    <id>urn:funding-finder:grants-gov:360946</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>National Institutes of Health | Application 2029-11-16 | The purpose of the Notice of Funding Opportunity (NOFO) is to support the analytical and clinical validation of molecular, cellular, and imaging biomarkers and assays for cancer detection, diagnosis, prognosis, monitoring, prediction of response or resistance to treatment, cancer prevention and control, as well as pharmacodynamic markers and markers of toxicity. Utilizing either a phased UH2/UH3 o…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364194"/>
-    <id>urn:funding-finder:grants-gov:364194</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Transportation"/>
-    <summary>Geological Survey | Application 2026-12-23 | The USGS is offering a funding opportunity to a CESU partner for research in carbon cycling in seabed mineral environments. Seabed minerals may contain economically significant concentrations of valuable metals and rare earth elements which are essential to transportation, technological products, and defense and national security applications (i.e., critical minerals; Energy Act, 2020; U.S. Geolog…</summary>
-  </entry>
-  <entry>
-    <title>Research on the Ethical, Legal and Social Implications (ELSI) of Genomics</title>
-    <link href="https://www.grants.gov/search-results-detail/362666"/>
-    <id>urn:funding-finder:grants-gov:362666</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <summary>National Institutes of Health | Estimated Application 2027-02-16 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications related to the ethical, legal, and social implications (ELSI) of genomics. Genomics has the potential to improve human health and well-being. Driven by advances in technology and analysis, genomics is being integrated into large swaths of biomedical research and me…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364187"/>
-    <id>urn:funding-finder:grants-gov:364187</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-12-31 | The Southwest Biological Science Center of the U.S. Geological Survey (USGS) is offering a Cooperative Agreement to one member of the Colorado Plateau CESU Program. The goal of this project is to promote continued cooperation between the USGS and a university partner of the Colorado Plateau CESU to support ecological research along the Colorado River in the Grand Canyon, Arizona. This project will…</summary>
-  </entry>
-  <entry>
-    <title>Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program (U24 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358954"/>
-    <id>urn:funding-finder:grants-gov:358954</id>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>National Institutes of Health | Application 2027-01-08 | The purpose of this Notice of Funding Opportunity (NOFO) is to support the Genomic Data Generation Center(s) for the Gabriella Miller Kids First Pediatric Research Program to support rapid generation of high quality sequence and variant data (e.g., genome-wide, RNA, and long-read DNA and RNA sequencing, genome-wide methylation profiling, and chromatin accessibility data) from a large number of hum…</summary>
-  </entry>
-  <entry>
-    <title>Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358959"/>
-    <id>urn:funding-finder:grants-gov:358959</id>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Application 2027-01-08 | invitation required | This is a Notice of Funding Opportunity (NOFO) for a Single Source that will invite application(s) from the eligible organization(s) to apply. Please see Section III. Eligibility for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered. This NOFO solicits applications for the …</summary>
-  </entry>
-  <entry>
-    <title>Specialized Programs of Research Excellence (SPOREs) in Human Cancers for Years 2027, 2028, and 2029 (P50 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/360541"/>
-    <id>urn:funding-finder:grants-gov:360541</id>
-    <updated>2026-10-14T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Arts and culture"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>National Institutes of Health | Application 2029-09-25 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence (SPOREs). Based on the proposed research, applications may be jointly funded with the National Institute of Dental and Craniofacial Research (NIDCR). This is a re-issuance of PAR-23-284. The program will fund P50 …</summary>
-  </entry>
-  <entry>
-    <title>Early-Onset Cancers: Investigating Etiology, Mechanisms, and Early Detection Strategies (RP1 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361438"/>
-    <id>urn:funding-finder:grants-gov:361438</id>
-    <updated>2026-10-14T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Application 2029-10-11 | This Notice of Funding Opportunity (NOFO) invites applications that investigate the etiology of sporadic non-hereditary early-onset cancers (EOCs: ages 18 to 49 years) and the underlying biological mechanisms that play a role in these cancers to inform prevention and control strategies. The proposed research is expected to advance the understanding of the unexplained rise of cancers in young adult…</summary>
   </entry>
 </feed>
