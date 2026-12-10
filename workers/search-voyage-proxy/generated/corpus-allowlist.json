@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "current": {
-    "corpus_sha256": "ca195ce0dc7d0d2e93efd838e61a6a5b77a4d5afc582c0d03bda0b7de154ba0e",
+    "corpus_sha256": "5835194923ff6cc1983a0e914f9051be19c21f7535b58bd2c79034eedb9adfe8",
     "model": "voyage-4-lite",
     "dimension": 1024,
     "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
@@ -9,8 +9,8 @@
     "input_type": "document",
     "source_output_dtype": "float",
     "vector_dtype": "float16-le",
-    "published_at": "2026-12-06T18:52:12.170Z",
-    "passage_count": 1382,
+    "published_at": "2026-12-07T23:57:54.848Z",
+    "passage_count": 1380,
     "passages": [
       {
         "passage_id": "child:344592:ab-0001",
@@ -4662,7 +4662,7 @@
       },
       {
         "passage_id": "parent:364125",
-        "text_sha256": "3f4830b66c216701c8dbe0da6d629f1869787029448cb4a079207e1e8ad15325"
+        "text_sha256": "8a9a71246f0cafbd5c77e2fe4c2613118a2fa07200ccc9ba17ee6c7cd96067cb"
       },
       {
         "passage_id": "parent:364126",
@@ -4915,10 +4915,6 @@
       {
         "passage_id": "parent:364239",
         "text_sha256": "4366a424bc7fffb7de9645e46fb1ac0d6e5f25da3210bcec1c6978bf64cb0365"
-      },
-      {
-        "passage_id": "parent:364240",
-        "text_sha256": "0d23c84895e363d25bdd45e3d7bf1346241b60d463bdf2d17e77c3cac795f9d9"
       },
       {
         "passage_id": "parent:364241",
@@ -5369,10 +5365,6 @@
         "text_sha256": "e22aab8a9086a761d07350610e3845c2153365db938601ca22901728f699570d"
       },
       {
-        "passage_id": "parent:nyserda:RFP6224",
-        "text_sha256": "0deb015a5cf0d5bfa73e9831b805ffb3b6c21097c99abdb30e7093cfe7267b68"
-      },
-      {
         "passage_id": "parent:nyserda:RFQL4922",
         "text_sha256": "e7b8ba0688c1f05761d5aef90f35c77a452644e018ce5119387790f2b878faed"
       },
@@ -5543,7 +5535,7 @@
     ]
   },
   "previous": {
-    "corpus_sha256": "3b0df7af2cf0f2d8ade432c89c5f00e27461a847627c653fa883d4cc52c930aa",
+    "corpus_sha256": "ca195ce0dc7d0d2e93efd838e61a6a5b77a4d5afc582c0d03bda0b7de154ba0e",
     "model": "voyage-4-lite",
     "dimension": 1024,
     "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
@@ -5551,8 +5543,8 @@
     "input_type": "document",
     "source_output_dtype": "float",
     "vector_dtype": "float16-le",
-    "published_at": "2026-12-05T18:55:56.918Z",
-    "passage_count": 1383,
+    "published_at": "2026-12-06T18:52:12.170Z",
+    "passage_count": 1382,
     "passages": [
       {
         "passage_id": "child:344592:ab-0001",
@@ -7137,10 +7129,6 @@
       {
         "passage_id": "parent:356617",
         "text_sha256": "5d69861894a8cfe869f4bc3878b96e6c5992ff4fb67a1688e14e8bede4a1a6f4"
-      },
-      {
-        "passage_id": "parent:356620",
-        "text_sha256": "becca4e226091a15948321ba9802f85bb4573a2824a1b7b7e3a75c74633d3679"
       },
       {
         "passage_id": "parent:356623",

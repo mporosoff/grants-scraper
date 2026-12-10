@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/materials-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/materials-science.xml</id>
-  <updated>2026-12-06T18:49:39Z</updated>
+  <updated>2026-12-07T23:55:50Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>
@@ -96,19 +96,6 @@
     <category term="Energy"/>
     <category term="Materials science"/>
     <summary>Geological Survey | Application 2027-02-17 | The primary objective of the STATEMAP component of the National Cooperative Geologic Mapping Program (NCGMP) is to establish the geologic framework of areas determined to be vital to the economic, social, or scientific welfare of individual states and the nation. The state Geologist/Survey Director/Chief Scientist (or similar position) shall determine mapping priorities in consultation with a mult…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364235"/>
-    <id>urn:funding-finder:grants-gov:364235</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Space and aeronautics"/>
-    <category term="Water"/>
-    <category term="Materials science"/>
-    <summary>Geological Survey | Application 2026-12-07 | Projects supported under this cooperative agreement should advance Administration priorities, including, but not limited to, American energy dominance, critical mineral development, water security, infrastructure resilience, and natural hazard preparedness. Research and activities may incorporate scientific expertise in areas such as hydrology, geology, geospatial science, biosecurity, and near-ea…</summary>
   </entry>
   <entry>
     <title>Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)</title>
@@ -467,21 +454,6 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Technology development"/>
     <category term="Catalysis and reaction engineering"/>
     <summary>Office of Science | Application 2026-12-17 | verify prerequisite | The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office (HGEO) hereby announce interest in receiving applications from interdisciplinary teams addressing the Genesis Mission National Science and Technology Challenges to acceler…</summary>
-  </entry>
-  <entry>
-    <title>Space Technology Research, Development, Demonstration, and Infusion (SpaceTech REDDI-2026)</title>
-    <link href="https://www.grants.gov/search-results-detail/360954"/>
-    <id>urn:funding-finder:grants-gov:360954</id>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <author><name>NASA Headquarters</name></author>
-    <category term="Space and aeronautics"/>
-    <category term="Technology development"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Materials science"/>
-    <summary>NASA Headquarters | Posted | The National Aeronautics and Space Administration (NASA) Headquarters, Space Technology Mission Directorate (STMD) will be releasing an Umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion-2026 (SpaceTech-REDDI-2026)” on or about December 9, 2025. The solicitation is available by opening the NSPIRES homepage at https://nspires.nasapr…</summary>
   </entry>
   <entry>
     <title>EDA FY25 Disaster Supplemental</title>

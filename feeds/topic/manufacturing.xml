@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-12-06T18:49:39Z</updated>
+  <updated>2026-12-07T23:55:50Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>BRAIN Initiative: Clinical Studies to Advance Next-Generation Devices for Recording and Modulation in the Human Central Nervous System</title>
@@ -195,17 +195,6 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Manufacturing"/>
     <summary>Office of Science | Application 2027-01-12 | prerequisite closed | American scientists and engineers will power the super intelligence (SI) revolution in science and innovation through the Genesis Mission. DOE SC hereby invites applications from United States (U.S.) Institutions of Higher Education and domestic doctoral-granting institutions to develop and demonstrate the effectiveness of novel four-year doctoral training pilots with dual competency in SI and ano…</summary>
-  </entry>
-  <entry>
-    <title>Silcon Carbide Cladding Lead Test Rod Development-Phase 1</title>
-    <link href="https://www.grants.gov/search-results-detail/364026"/>
-    <id>urn:funding-finder:grants-gov:364026</id>
-    <updated>2026-10-05T00:00:00Z</updated>
-    <author><name>Idaho Field Office</name></author>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Cybersecurity"/>
-    <summary>Idaho Field Office | Application 2026-12-07 | Silcon Carbide Cladding Lead Test Rod Development-Phase 1 Research, development, and fabrication of Silicon Carbide cladding specimens for research reactor insertion, irradiation, and post-irradiation examinations by 2030. The objective of this program is to advance the scientific and technological maturity of silicon carbide cladding for nuclear fuel rods for future use in commercial light water …</summary>
   </entry>
   <entry>
     <title>The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement</title>
@@ -623,21 +612,6 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <summary>U.S. National Science Foundation | Application 2027-09-28 | The integration of Artificial Intelligence (AI) and Biological Research has the potential to pave the way for breakthroughs in biotechnology and bio-system design that will create innovations, new industries, and jobs. To capitalize on this promise, the Directorate for Biological Sciences (BIO) will make awards for Postdoctoral Research Fellowships in Biology (PRFB) to recent doctoral degree recip…</summary>
   </entry>
   <entry>
-    <title>Space Technology Research, Development, Demonstration, and Infusion (SpaceTech REDDI-2026)</title>
-    <link href="https://www.grants.gov/search-results-detail/360954"/>
-    <id>urn:funding-finder:grants-gov:360954</id>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <author><name>NASA Headquarters</name></author>
-    <category term="Space and aeronautics"/>
-    <category term="Technology development"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Materials science"/>
-    <summary>NASA Headquarters | Posted | The National Aeronautics and Space Administration (NASA) Headquarters, Space Technology Mission Directorate (STMD) will be releasing an Umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion-2026 (SpaceTech-REDDI-2026)” on or about December 9, 2025. The solicitation is available by opening the NSPIRES homepage at https://nspires.nasapr…</summary>
-  </entry>
-  <entry>
     <title>National Science Foundation National Innovation Corps Teams (NSF National I-CorpsTM Teams) Program</title>
     <link href="https://www.grants.gov/search-results-detail/360664"/>
     <id>urn:funding-finder:grants-gov:360664</id>
@@ -792,5 +766,32 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2027-06-15 | This Notice of Funding Opportunity Announcement (NOFO) from the NIH Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative is intended to support establishment of facilities at minority-serving institutions (MSIs) and Institutional Development Award (IDeA)-eligible institutions for scaled production and distribution of brain cell type-specific access and manipulation reag…</summary>
+  </entry>
+  <entry>
+    <title>Computational and Data-Enabled Science and Engineering</title>
+    <link href="https://www.grants.gov/search-results-detail/356055"/>
+    <id>urn:funding-finder:grants-gov:356055</id>
+    <updated>2024-08-15T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Data science"/>
+    <category term="Environmental science"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <category term="Materials science"/>
+    <category term="Energy"/>
+    <summary>U.S. National Science Foundation | Posted | Large-scale simulations and the ability to accumulate massive amounts of data have revolutionized science and engineering. The goal of the Computational and Data-enabled Science and Engineering (CDS&amp;E) meta-program is to identify and capitalize on opportunities for major scientific and engineering breakthroughs through new computational and data-analysis approaches and best practices. The CDS&amp;E me…</summary>
+  </entry>
+  <entry>
+    <title>Experiments, Prototypes, Research, and Evaluation Supporting Systems (EXPRESS)</title>
+    <link href="https://sam.gov/opp/4177337919ca4c9db8d9ddf1e58c24aa/view"/>
+    <id>urn:funding-finder:sam-gov:sam-gov%3A4177337919ca4c9db8d9ddf1e58c24aa</id>
+    <updated>2024-07-19T00:00:00Z</updated>
+    <author><name>Air Force Research Laboratory</name></author>
+    <category term="Education and workforce"/>
+    <category term="Manufacturing"/>
+    <category term="Technology development"/>
+    <category term="Transportation"/>
+    <summary>Air Force Research Laboratory | White Paper 2027-02-14 | Experimental evaluation, prototyping and transition of structural materials and manufacturing processes for Air Force and Space Force systems; emphasizes operational utility and demonstration rather than basic or applied research. US academic offerors are inferred eligible from the unrestricted solicitation and the expressly included educational-institution offeror certifications. This entry cover…</summary>
   </entry>
 </feed>

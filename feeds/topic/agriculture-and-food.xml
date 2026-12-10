@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml</id>
-  <updated>2026-12-06T18:49:39Z</updated>
+  <updated>2026-12-07T23:55:50Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Healthy Lifestyles in Youth</title>
@@ -190,18 +190,6 @@
     <summary>Food and Drug Administration | Application 2026-12-14 | The purpose of this funding opportunity is to expand access for Americans to high-quality, safe, and effective generic medicines, and help reduce the risk of drug shortages through a more competitive and multi-sourced generic drug market in the U.S., congruent with FDA’s Public Health Pillars.</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with Great Lakes Northern Forest Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364227"/>
-    <id>urn:funding-finder:grants-gov:364227</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Arts and culture"/>
-    <category term="Environmental science"/>
-    <category term="Public health"/>
-    <summary>Geological Survey | Application 2026-12-07 | This project investigates PFAS bioaccumulation and partitioning in two culturally significant harvestable plants, wild rice (Manoomin) and arrowhead (Wapato), at up to four PFAS-impacted aquatic sites within the Ceded Territories. The study measures PFAS in surface water, sediment, plant tissues, and finished/cooked traditional food products, using EPA Method 1633 (40 PFAS analytes). Results will …</summary>
-  </entry>
-  <entry>
     <title>Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit</title>
     <link href="https://www.grants.gov/search-results-detail/364231"/>
     <id>urn:funding-finder:grants-gov:364231</id>
@@ -329,16 +317,6 @@
     <category term="Agriculture and food"/>
     <category term="Technology development"/>
     <summary>Rural Business-Cooperative Service | Application 2027-01-31 | The primary objective of the program is to provide grants to Agriculture Innovation Centers that will provide technical assistance to agricultural producers to market value-added agricultural products.</summary>
-  </entry>
-  <entry>
-    <title>MPPEP Phase 3 Invasive Wild-Caught Catfish</title>
-    <link href="https://www.grants.gov/search-results-detail/363804"/>
-    <id>urn:funding-finder:grants-gov:363804</id>
-    <updated>2026-09-08T00:00:00Z</updated>
-    <author><name>Rural Business-Cooperative Service</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Community development"/>
-    <summary>Rural Business-Cooperative Service | Application 2026-12-07 | The Meat and Poultry Processing Expansion Program (MPPEP) provides grants to help eligible meat and poultry processors expand their capacity, which creates new, better and more processing options for meat and poultry producers. The goal for MPPEP Phase 3 Round 2 is to support Processors of Invasive, Wild-Caught Catfish species by increasing Processing capacity and providing greater opportunity in …</summary>
   </entry>
   <entry>
     <title>Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants</title>
@@ -689,5 +667,28 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Infectious disease"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2027-11-16 | This Notice of Funding Opportunity (NOFO) invites applications for innovative basic and translational pilot research projects within the mission of the NIDDK that are aligned with NIH HIV/AIDS research priorities. These priorities were most recently outlined by the NIH Office of AIDS Research (OAR) in NOT-20-018, UPDATE: NIH HIV/AIDS Research Priorities and Guidelines for Determining HIV/AIDS Fund…</summary>
+  </entry>
+  <entry>
+    <title>Ruth L. Kirschstein National Research Service Award (NRSA) Short-Term Institutional Research Training Grant (Parent T35)</title>
+    <link href="https://www.grants.gov/search-results-detail/357996"/>
+    <id>urn:funding-finder:grants-gov:357996</id>
+    <updated>2025-01-02T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>National Institutes of Health | Application 2028-05-07 | The National Institutes of Health (NIH) will award Ruth L. Kirschstein National Research Service Award (NRSA) Short-Term Institutional Research Training Grants (T35) to eligible, domestic institutions to develop and/or enhance research training opportunities for predoctoral students interested in careers within biomedical, behavioral, or clinical research workforce. Many NIH Institutes and Centers…</summary>
+  </entry>
+  <entry>
+    <title>NIH Research Project Grant (Parent R01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357812"/>
+    <id>urn:funding-finder:grants-gov:357812</id>
+    <updated>2024-12-18T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2028-01-07 | The NIH Research Project Grant supports a discrete, specified, circumscribed project in areas representing the specific interests and competencies of the investigator(s). The proposed project must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions. This Notice of Funding Opportunity does not accept applic…</summary>
   </entry>
 </feed>
