@@ -305,6 +305,57 @@ class CheckpointArchiveContracts(unittest.TestCase):
         self.assertEqual([row['id'] for row in records], [11, 12])
         self.assertIn('actions/artifacts?per_page=100&page=2', self.calls)
 
+    def test_incomplete_later_page_restarts_archive_discovery_before_selecting_backup(self):
+        outer = self.backup()
+        first, second = (f'actions/artifacts?per_page=100&page={page}' for page in (1, 2))
+        filler = [dict(self.rows[0], id=2000 + index, name=f'unrelated-{index}') for index in range(100)]
+        replies = iter(([], [outer]))
+        self.values[first] = {'artifacts': filler, 'total_count': 101}
+        self.values[second] = lambda: {'artifacts': next(replies), 'total_count': 101}
+        self.calls.clear()
+        with self.assertLogs(archive.__name__, level='WARNING'):
+            records = archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
+        self.assertEqual(self.calls[:4], [first, second, first, second])
+        self.assertEqual([row['id'] for row in records], [11, 12])
+        self.assertEqual(self.calls.count('actions/artifacts/1001/zip'), 1)
+
+    def test_receipt_selection_does_not_use_an_inventory_with_a_shifted_total(self):
+        from tools import fetch_release_artifact as transport
+        outer = self.backup()
+        first, second = (f'actions/artifacts?per_page=100&page={page}' for page in (1, 2))
+        filler = [dict(self.rows[0], id=2000 + index, name=f'unrelated-{index}') for index in range(100)]
+        totals = iter((102, 101))
+        tails = iter(([dict(self.rows[1], id=99)], [outer]))
+        self.values[first] = lambda: {'artifacts': filler, 'total_count': next(totals)}
+        self.values[second] = lambda: {'artifacts': next(tails), 'total_count': 101}
+        self.calls.clear()
+        with self.assertLogs(archive.__name__, level='WARNING'):
+            rows = transport.repository_artifacts(REPOSITORY, self.read, candidate=CANDIDATE)
+        self.assertEqual(self.calls[:4], [first, second, first, second])
+        self.assertNotIn(99, {row['id'] for row in rows})
+        self.assertEqual(next(row for row in rows if row['id'] == 12)['_checkpoint_archive']['backup_artifact_id'], 1001)
+
+    def test_repeated_pages_exhaust_the_bound_without_using_a_partial_archive(self):
+        outer = self.backup()
+        first, second = (f'actions/artifacts?per_page=100&page={page}' for page in (1, 2))
+        filler = [dict(self.rows[0], id=2000 + index, name=f'unrelated-{index}') for index in range(99)]
+        self.values[first] = {'artifacts': [outer, *filler], 'total_count': 101}
+        self.values[second] = {'artifacts': [filler[0]], 'total_count': 101}
+        self.calls.clear()
+        with self.assertLogs(archive.__name__, level='WARNING'), \
+                self.assertRaisesRegex(ValueError, 'Incomplete checkpoint artifact inventory'):
+            archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
+        self.assertEqual(self.calls, [first, second] * archive.REPOSITORY_INVENTORY_ATTEMPTS)
+
+    def test_conflicting_metadata_for_one_artifact_never_retries_or_downloads(self):
+        outer = self.backup()
+        first = 'actions/artifacts?per_page=100&page=1'
+        self.values[first] = {'artifacts': [outer, dict(outer, digest='sha256:' + 'f' * 64)], 'total_count': 2}
+        self.calls.clear()
+        with self.assertRaisesRegex(ValueError, 'Conflicting checkpoint artifact identities'):
+            archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
+        self.assertEqual(self.calls, [first])
+
     def test_repeated_independent_archives_coalesce_the_same_original_ids(self):
         outer = self.backup()
         newer = dict(outer, id=1002)

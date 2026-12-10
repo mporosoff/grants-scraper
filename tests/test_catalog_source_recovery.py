@@ -231,6 +231,27 @@ class SelectorAndLifecycleContracts(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'bounded_dependency_changes'):
                 recovery.verify_source_scope(Path('.'), original)
 
+    def test_feed_recovery_is_exact_and_allows_no_generation_dependency_changes(self):
+        feed = recovery.feed
+        original = {'candidate_id': feed.PARENT, 'dependency_groups': groups(), 'runtime_baseline': {}}
+        env = self.environment() | {'CANDIDATE_ID': feed.PARENT, 'CANDIDATE_RUN': str(feed.RUN)}
+        with patch.object(candidate, 'git', return_value='c' * 40):
+            result = recovery.plan(Path('.'), env)
+            self.assertEqual((result['stage'], result['candidate_id'], result['openai'], result['anthropic']),
+                             (recovery.STAGE, feed.PARENT, 'false', 'false'))
+            with self.assertRaisesRegex(ValueError, 'exact_protected_manual_selector'):
+                recovery.plan(Path('.'), env | {'CANDIDATE_RUN': str(recovery.TEST_RUN)})
+        with patch.object(dependencies, 'snapshot', return_value=original['dependency_groups']):
+            recovery.verify_source_scope(Path('.'), original)
+        for group, filename in (('source', 'scripts/build_catalog.py'), ('teams', 'scripts/faculty_match.py'),
+                                ('semantic', 'tools/build_search_v2_voyage_vectors.mjs')):
+            with self.subTest(group=group), patch.object(dependencies, 'snapshot',
+                    return_value=changed_group(original['dependency_groups'], group, filename)):
+                with self.assertRaisesRegex(ValueError, 'bounded_dependency_changes'):
+                    recovery.verify_source_scope(Path('.'), original)
+        with self.assertRaisesRegex(ValueError, 'rejected_candidate_requires_exact_source_recovery'):
+            candidate.verify_dependencies(Path('.'), original)
+
     def test_workflow_stage_has_no_provider_secret_or_generation_allowance(self):
         workflow = yaml.safe_load((candidate.ROOT/'.github/workflows/refresh-opportunities.yml').read_text(encoding='utf8'))
         job = workflow['jobs'][recovery.STAGE]
