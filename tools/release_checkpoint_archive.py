@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import io
 import json
+import logging
 import math
 import os
 from pathlib import Path, PurePosixPath
@@ -20,6 +21,7 @@ SOURCE_WORKFLOW = '.github/workflows/refresh-opportunities.yml'
 BACKUP_WORKFLOW = '.github/workflows/preserve-release-checkpoints.yml'
 SCHEMA_VERSION = 1
 MAX_PAGES = 100
+REPOSITORY_INVENTORY_ATTEMPTS = 3
 MAX_ARTIFACTS = 200
 MAX_ZIP_BYTES = 512 * 1024 * 1024
 MAX_BUNDLE_BYTES = 1024 * 1024 * 1024
@@ -94,6 +96,55 @@ def _pages(read, path, field, *, require_total=False):
                 raise ValueError('Incomplete checkpoint artifact inventory')
             return rows
     raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
+
+
+class _IncompleteRepositoryInventory(ValueError):
+    """Only this error can justify a fresh repository inventory read."""
+
+
+def _repository_inventory_once(read):
+    rows, seen, total = [], {}, None
+    for page in range(1, MAX_PAGES + 1):
+        value = _decode(read(f'actions/artifacts?per_page=100&page={page}'))
+        if not isinstance(value, dict):
+            raise ValueError('Invalid checkpoint artifact inventory')
+        chunk, reported = value.get('artifacts'), value.get('total_count')
+        if not isinstance(chunk, list) or len(chunk) > 100 or type(reported) is not int or reported < 0:
+            raise ValueError('Invalid checkpoint artifact inventory')
+        if reported > MAX_PAGES * 100:
+            raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
+        if total is None:
+            total = reported
+        if reported != total or len(chunk) != min(100, total - len(rows)):
+            raise _IncompleteRepositoryInventory(
+                f'Incomplete checkpoint artifact inventory: page {page}, '
+                f'reported {reported}, initial total {total}, page rows {len(chunk)}, prior rows {len(rows)}')
+        for row in chunk:
+            if not isinstance(row, dict):
+                raise ValueError('Invalid checkpoint artifact inventory row')
+            identifier = _positive(row.get('id'))
+            if identifier in seen:
+                if row != seen[identifier]:
+                    raise ValueError('Conflicting checkpoint artifact identities')
+                raise _IncompleteRepositoryInventory(
+                    f'Incomplete checkpoint artifact inventory: repeated artifact on page {page}')
+            seen[identifier] = row
+        rows.extend(chunk)
+        if len(rows) == total:
+            return rows
+    raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
+
+
+def repository_inventory(read):
+    """Read the mutable repository listing as one complete inventory or fail closed."""
+    for attempt in range(1, REPOSITORY_INVENTORY_ATTEMPTS + 1):
+        try:
+            return _repository_inventory_once(read)
+        except _IncompleteRepositoryInventory as error:
+            if attempt == REPOSITORY_INVENTORY_ATTEMPTS:
+                raise
+            logging.getLogger(__name__).warning('%s; restarting inventory read (%s/%s)',
+                                                error, attempt + 1, REPOSITORY_INVENTORY_ATTEMPTS)
 
 
 def _run_identity(repository, meta, run, attempt=None, *, backup=False):
@@ -342,7 +393,7 @@ def preserved_artifacts(repository, run=None, *, candidate=None, task_prefix=Non
         raise ValueError('Invalid checkpoint task selector')
     task_digest = _sha(task_prefix.encode()) if task_prefix is not None else None
     read = (lambda path: globals()['api'](repository, path)) if api is None else api
-    rows = _pages(read, 'actions/artifacts', 'artifacts') if inventory is None else inventory
+    rows = repository_inventory(read) if inventory is None else inventory
     if not isinstance(rows, list) or len(rows) > MAX_PAGES * 100:
         raise ValueError('Checkpoint archive discovery exceeds its limit')
     selected = {}

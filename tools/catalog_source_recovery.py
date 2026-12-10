@@ -1,8 +1,8 @@
 """Exact, provider-free recovery of selected rejected catalog candidates.
 
 This derivation has no generation allowance. It authenticates the original
-candidate/spending ZIPs, replays documented record withdrawals and copies
-only unchanged vector rows. Publication still requires new exact-byte gates.
+candidate/spending ZIPs and replays a bounded record or static-feed correction.
+Publication still requires new exact-byte gates.
 """
 from __future__ import annotations
 import argparse
@@ -17,6 +17,7 @@ import tempfile
 
 from tools import release_candidate as c
 from tools import catalog_smoke_receipt as auth
+from tools import catalog_feed_recovery as feed
 
 VERSION = 'catalog-source-recovery-20261008-v1'
 PARENT = '5801e4912b642ad70e4383b0f805adc95aad7d892b85f8b7638aeca958da85e6'
@@ -154,6 +155,9 @@ def recovery_policies():
             'e029624f1be326f2ae78eaa64c0f8deb55c88181719d123dd34eda970cf113c6', 6, 5872,
             'b6f34ed27dff3e570c787f43216dbacaf452fbf973cfe10088dea86ac4ce3a8d', 293498,
             '414fb4a1d499baa2a7ff8ef1f013579715e2a8464a669908835db86021607023'),
+        feed.PARENT: RecoveryPolicy(feed.VERSION, feed.PARENT, feed.RUN, feed.ATTEMPT, feed.GENERATION_SHA,
+            feed.GENERATION_SHA, feed.MANIFEST_SHA, feed.ARTIFACTS, 'schedule', 'failure',
+            feed.LEDGER_SHA, feed.REQUESTS, feed.CHARGED, feed.PRIOR_LEDGER, feed.VECTOR_TOKENS, feed.PREDECESSOR),
     }
 
 
@@ -179,7 +183,8 @@ def plan(root, environment):
         and environment.get('QUALIFICATION_PILOT') != 'true', 'no_other_generation_or_recovery')
     return {'stage': STAGE, 'release_sha': c.git(root, 'rev-parse', 'HEAD'),
         'candidate_id': parent, 'candidate_run': run, 'openai': 'false', 'anthropic': 'false',
-        'team_mode': 'maintenance', 'reason': 'Authenticated record withdrawal and unchanged vector-row projection; zero new generation allowance'}
+        'team_mode': 'maintenance', 'reason': ('Authenticated static-feed correction; zero new generation allowance'
+            if parent == feed.PARENT else 'Authenticated record withdrawal and unchanged vector-row projection; zero new generation allowance')}
 
 
 def archive_files(raw):
@@ -230,6 +235,8 @@ def authenticate(parent_bundle, *, api=auth.existing.api):
             'pr_number': 443, 'repository': 'mporosoff/grants-scraper',
             'production_mutated': False, 'finding_count': 1}
         require(all(blocked.get(key) == value for key, value in expected.items()), 'exact_parent_rejection')
+    failure_evidence = (feed.authenticate_failure(original, bundle/'files', api=api)
+                        if selected.candidate == feed.PARENT else None)
     state = packets['state']; ledger = auth.json_value(state['ledger.json'])
     require(c.digest(state['ledger.json']) == selected.ledger_sha and ledger['logical_id'] == 'offline-' + str(selected.run)
         and ledger['limit_microusd'] == 2_000_000 and ledger['max_requests'] == 300
@@ -247,6 +254,7 @@ def authenticate(parent_bundle, *, api=auth.existing.api):
     return original, {'original_logical_id': ledger['logical_id'], 'limit_microusd': 2_000_000,
         'max_requests': 300, 'requests_used': selected.requests, 'charged_microusd': selected.charged,
         'new_document_ai_requests': 0, 'new_vector_requests': 0, 'new_team_requests': 0,
+        **({'validation_failure': failure_evidence} if failure_evidence is not None else {}),
         **ledger_evidence,
         'prior_vector_requests': 6, 'prior_vector_tokens': selected.vector_tokens,
         'artifacts': {role: {'id': item[0], 'name': item[1], 'sha256': item[2]}
@@ -269,7 +277,8 @@ def verify_source_scope(root, original):
     required = {'scripts/sources/adapters/nasa_roses.py'} if parent == ROSES_PARENT else (
         {'scripts/build_catalog.py'} if parent == FOA_PARENT else (
             {'scripts/build_catalog.py', 'scripts/nonproduction_opportunities.py'} if parent == TEST_PARENT else set()))
-    allowed = FOA_SOURCE_REPAIR_FILES if parent == FOA_PARENT else required or SOURCE_REPAIR_FILES
+    allowed = (set() if parent == feed.PARENT else FOA_SOURCE_REPAIR_FILES if parent == FOA_PARENT
+               else required or SOURCE_REPAIR_FILES)
     require(set(changes.get('source', [])) <= allowed
         and not changes.get('teams') and not changes.get('semantic'), 'bounded_dependency_changes')
     if required:
@@ -290,6 +299,9 @@ def derive(parent_bundle, audit_at):
     bundle = Path(parent_bundle)
     parent = bundle/'files'
     parent_id = c.read_json(bundle/'candidate.json')['candidate_id']
+    if parent_id == feed.PARENT:
+        outputs, proof = feed.projection(parent, audit_at)
+        return outputs, {'static_feed_projection': proof}
     if parent_id == ROSES_PARENT:
         from tools.catalog_roses_withdrawal import projection
     elif parent_id == FOA_PARENT:
@@ -330,6 +342,9 @@ def receipt_for(original, spending, outputs, proof, audit_at):
         'output_hashes': {n: c.digest(raw) for n, raw in sorted(outputs.items())},
         'retained_hashes': {n: h for n, h in original['files'].items() if n not in outputs
             and not c.FACET_FEED_NAME.fullmatch(n)}}
+    if selected.candidate == feed.PARENT:
+        receipt['validation_failure'] = spending['validation_failure']
+        receipt['spending'] = {key: value for key, value in spending.items() if key != 'validation_failure'}
     if selected.candidate == ROSES_PARENT:
         receipt['superseded_recovery_run'] = ROSES_REJECTED_RECOVERY['run']
         receipt['superseded_recovery_candidate'] = ROSES_REJECTED_RECOVERY['candidate_id']

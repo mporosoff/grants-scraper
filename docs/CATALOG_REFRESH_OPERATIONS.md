@@ -10,6 +10,36 @@ Daily reporting distinguishes an already-current catalog, work due, recovery, an
 
 Team generation remains controlled separately by `config/offline_ai.json`; the schedule does not enable it or change any provider spending limit.
 
+## December 7 retained candidate with expired static feeds
+
+Scheduled run `47948344144`, attempt 1, saved candidate
+`92c61cf8d48107c24a4d7582ce303d769fe074567f057a1f50dcc21074941859`.
+Validation stopped before the gates because the checkpoint artifact listing
+returned fewer rows than reported. The original artifact and accounting were
+retained. A bounded retry of an inconsistent listing starts again from page
+one; partial inventories never supply a validation, archive, or spend receipt.
+
+Run `48170996926` resumed the exact candidate. Its December 8 validation
+passed the other six gates and flagged 37 static feed entries for 15 notices
+that had expired since generation. The continuing hold prevents a retry of
+unchanged failed bytes or a second allowance for that logical run.
+
+Use the protected `catalog-source-recovery` stage with `candidate_run=47948344144`
+and the exact candidate above. Leave qualification and final integration off
+and omit validation/publication selectors. The recovery authenticates the
+original candidate and spend plus the exact failed-validation receipt. It
+rebuilds only the managed static feeds and their index for the current UTC
+day. Catalog and source clocks, change history, documents, teams, vectors,
+and original generation provenance remain unchanged. No provider calls or
+source requests are used by this recovery. Persist and validate the new
+candidate before protected publication and live verification.
+
+The recovered candidate still has the December 7 source timestamp. Publishing
+it resolves the outstanding owner; only a subsequent normal source refresh
+can satisfy the current freshness window. Let the next scheduled run perform
+that refresh, or dispatch a normal generation after verifying the completed
+recovery and confirming no daily generation is already running or verified.
+
 ## December 3 catalog startup timestamp mismatch
 
 The first recovered publication (`3c3904e296dd6c92206c28210a026b9b4c20631ae4d9958b765ee6ffdae71025`,

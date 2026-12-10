@@ -249,7 +249,7 @@ class DownloadedSpendRecovery(unittest.TestCase):
             if path == 'actions/runs/' + recovery.RUN:
                 return json.dumps(self.current).encode()
             if '/artifacts?' in path:
-                return json.dumps({'artifacts': self.artifacts}).encode()
+                return json.dumps({'artifacts': self.artifacts, 'total_count': len(self.artifacts)}).encode()
             return self.response(path)
         reservation = self.root / 'reservation.json'
         with patch.object(spending, 'api', side_effect=api), \
@@ -273,7 +273,8 @@ class DownloadedSpendRecovery(unittest.TestCase):
         def api(_repo, path):
             if path.endswith('/zip'):
                 return stream.getvalue()
-            return json.dumps({'artifacts': artifacts} if '/artifacts?' in path else self.current).encode()
+            return json.dumps({'artifacts': artifacts, 'total_count': len(artifacts)}
+                              if '/artifacts?' in path else self.current).encode()
         with patch.object(spending, 'api', side_effect=api), patch.object(recovery, 'restore') as fallback:
             spending.prepare(recovery.REPOSITORY, recovery.RUN, '4', self.destination, self.root / 'reservation.json', 'maintenance')
         fallback.assert_not_called()

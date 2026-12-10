@@ -65,21 +65,11 @@ def merge_artifacts(native, preserved):
 
 def repository_artifacts(repository, api, *, candidate=None, task_prefix=None):
     """Order native and preserved receipts together before selecting a result."""
-    artifacts = []
-    for page in range(1, 101):
-        value = json.loads(api(f'actions/artifacts?per_page=100&page={page}'))
-        rows = value['artifacts']
-        if not isinstance(rows, list) or len(rows) > 100:
-            raise ValueError('Invalid repository release artifact page')
-        artifacts.extend(rows)
-        if len(rows) < 100:
-            if value.get('total_count', len(artifacts)) > len(artifacts):
-                raise ValueError('Repository release artifact history is incomplete')
-            from tools.release_checkpoint_archive import preserved_artifacts
-            preserved = preserved_artifacts(repository, candidate=candidate, task_prefix=task_prefix,
-                                            inventory=artifacts, api=api)
-            return merge_artifacts(artifacts, preserved)
-    raise ValueError('Repository release evidence exceeds bounded lookup')
+    from tools.release_checkpoint_archive import preserved_artifacts, repository_inventory
+    artifacts = repository_inventory(api)
+    preserved = preserved_artifacts(repository, candidate=candidate, task_prefix=task_prefix,
+                                    inventory=artifacts, api=api)
+    return merge_artifacts(artifacts, preserved)
 
 
 def artifact_bytes(repository, run, artifact, api):
