@@ -1,8 +1,430 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:51:54Z",
+  "generated_at": "2026-12-07T23:57:38Z",
   "retention_days": 90,
   "events": [
+    {
+      "id": "ff990dcc4575edbdd2b0",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-07T23:54:23.878227Z",
+      "opportunity_id": "364240",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364240",
+        "opportunity_number": "DFOP0019913",
+        "title": "Strengthening Moldova’s Energy and Trade Security",
+        "agency": "Bureau of European and Eurasian Affairs",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-06",
+        "close_date": "2026-12-06",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-06",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364240",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-18T18:57:06.919628Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-06",
+          "application_class": "new",
+          "date": "2026-12-06",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-06",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364240",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-18T18:57:06.919628Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-17",
+        "version": "Synopsis 2",
+        "topic_areas": [
+          "Energy"
+        ],
+        "disciplines": [
+          "Engineering and Physical Sciences"
+        ],
+        "applicant_types": [
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": 10000000,
+        "award_ceiling": 40000000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364240",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "f33f3bdd7172b98b1b50",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-07T23:54:23.878227Z",
+      "opportunity_id": "364125",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "364125",
+        "opportunity_number": "EPA-I-R1-SNEP-2026A",
+        "title": "Southeast New England Program (SNEP) Innovative Restoration Grants",
+        "agency": "Environmental Protection Agency",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-20",
+        "close_date": "2026-12-11",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-11",
+            "time": "11:59 pm",
+            "timezone": "ET",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364125",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-24T22:19:08.778383Z",
+            "document_evidence_id": "evidence-364125-1822efbe9023",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-07",
+          "application_class": "new",
+          "date": "2026-12-11",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-11",
+            "time": "11:59 pm",
+            "timezone": "ET",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364125",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-24T22:19:08.778383Z",
+            "document_evidence_id": "evidence-364125-1822efbe9023",
+            "citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355309",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355309#page=1",
+              "document_name": "EPA-I-R1-SNEP-2026A.pdf",
+              "sha256": "d153807ceed393ff66d2a16d4b60b276f8b2518f36441e055a4951d7a3542c82",
+              "page": 1,
+              "section": null,
+              "location": "page 1",
+              "quote": "Notice of Funding Opportunity Applications Due: December 11, 2026, 11:59 pm ET Region 1, Southeast New England Program (SNEP) Innovative Restoration Grants Funding Opportunity Number: EPA-I-R1-SNEP-2026A",
+              "extracted_at": "2026-12-07T23:55:50.844269Z",
+              "structural_reference": {
+                "block_id": "pdf-1-2",
+                "kind": "line",
+                "field_label": "Applications Due",
+                "field_id": "cover:1:31"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-20",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Education and workforce",
+          "Environmental science"
+        ],
+        "disciplines": [
+          "Environmental and Life Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement",
+          "Grant"
+        ],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://www.grants.gov/search-results-detail/364125",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355309"
+      }
+    },
+    {
+      "id": "8e6e4f57078eb07b2d2b",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-07T23:54:23.878227Z",
+      "opportunity_id": "nyserda:RFP6157",
+      "detail": "Deadline 2027-01-06",
+      "record": {
+        "opportunity_id": "nyserda:RFP6157",
+        "opportunity_number": "RFP 6157",
+        "title": "NYSERDA’s New York Business-Research Innovation & Development Growth Exchange",
+        "agency": "NYSERDA",
+        "source": "NYSERDA",
+        "source_type": "State",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": "2027-01-06",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-06",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-07",
+          "application_class": "new",
+          "date": "2027-01-06",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-06",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Energy",
+          "Technology development"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV",
+        "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-06"
+    },
+    {
+      "id": "4f535bf5126e8eb446ec",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-07T23:54:23.878227Z",
+      "opportunity_id": "nyserda:RFP6224",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "nyserda:RFP6224",
+        "opportunity_number": "RFP 6224",
+        "title": "New York Economy-Wide Regulation Model Design and Build",
+        "agency": "NYSERDA",
+        "source": "NYSERDA",
+        "source_type": "State",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": "2026-12-07",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-07",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-06",
+          "application_class": "new",
+          "date": "2026-12-07",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-07",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ",
+        "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "4b52361d828ba5ee4cf1",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-07T23:54:23.878227Z",
+      "opportunity_id": "364143",
+      "detail": "Deadline 2027-01-06",
+      "record": {
+        "opportunity_id": "364143",
+        "opportunity_number": "O-OVC-2026-172807",
+        "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program – Invited Notice of Funding Opportunity",
+        "agency": "Office for Victims of Crime",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-22",
+        "close_date": "2027-01-06",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-06",
+            "time": "5:00 p.m.",
+            "timezone": "Eastern Time",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364143",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-04T19:15:07.708292Z"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-07",
+          "application_class": "new",
+          "date": "2027-01-06",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-06",
+            "time": "5:00 p.m.",
+            "timezone": "Eastern Time",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364143",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-04T19:15:07.708292Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-03",
+        "version": "Synopsis 6",
+        "topic_areas": [
+          "Transportation"
+        ],
+        "disciplines": [
+          "Community and Social Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 500000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364143",
+        "funding_opportunity_url": "https://ovc.ojp.gov/funding/current-funding-opportunities",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-06"
+    },
     {
       "id": "c62bbf3f5a838f6accf3",
       "type": "closing_soon",
@@ -362908,383 +363330,6 @@
         "version": "Synopsis 2"
       },
       "type": "status_changed"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "dcd7dc774d29dd6d77a5",
-      "label": "Closing soon",
-      "opportunity_id": "360562",
-      "record": {
-        "agency": "National Institutes of Health",
-        "applicant_types": [
-          "State governments",
-          "County governments",
-          "City or township governments",
-          "Special district governments",
-          "Independent school districts",
-          "Public and state institutions of higher education",
-          "Federally recognized Native American tribal governments",
-          "Public and Indian housing authorities",
-          "Other Native American tribal organizations",
-          "Nonprofits with 501(c)(3) status",
-          "Nonprofits without 501(c)(3) status",
-          "Private institutions of higher education",
-          "For-profit organizations other than small businesses",
-          "Small businesses",
-          "Other"
-        ],
-        "award_ceiling": 700000,
-        "award_floor": null,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/360562",
-        "disciplines": [
-          "Medical and Health"
-        ],
-        "funding_instruments": [
-          "Cooperative Agreement"
-        ],
-        "funding_opportunity_url": null,
-        "last_updated": "2026-03-24",
-        "opportunity_id": "360562",
-        "opportunity_number": "RFA-DA-27-010",
-        "posted_date": "2026-07-01",
-        "primary_document_url": null,
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "forecasted",
-        "title": "Neural Ensembles & Used Substances (NExUS) Collaboratory: Building a Multimodal Inventory of Cell Ensembles Encoding the Effects of Addictive Substances",
-        "topic_areas": [],
-        "version": "Forecast 3"
-      },
-      "type": "closing_soon"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "a27da8ebba5b3c11cc38",
-      "label": "Closing soon",
-      "opportunity_id": "361304",
-      "record": {
-        "agency": "National Institutes of Health",
-        "applicant_types": [
-          "State governments",
-          "County governments",
-          "City or township governments",
-          "Special district governments",
-          "Independent school districts",
-          "Public and state institutions of higher education",
-          "Federally recognized Native American tribal governments",
-          "Public and Indian housing authorities",
-          "Other Native American tribal organizations",
-          "Nonprofits with 501(c)(3) status",
-          "Nonprofits without 501(c)(3) status",
-          "Private institutions of higher education",
-          "For-profit organizations other than small businesses",
-          "Small businesses",
-          "Other"
-        ],
-        "award_ceiling": null,
-        "award_floor": null,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/361304",
-        "disciplines": [
-          "Medical and Health"
-        ],
-        "funding_instruments": [
-          "Grant"
-        ],
-        "funding_opportunity_url": null,
-        "last_updated": "2026-02-17",
-        "opportunity_id": "361304",
-        "opportunity_number": "PAR-26-124",
-        "posted_date": "2026-05-31",
-        "primary_document_url": null,
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "forecasted",
-        "title": "HEAL Initiative Whole Joint Health Program",
-        "topic_areas": [
-          "Biology and biotechnology",
-          "Environmental science",
-          "Social and behavioral sciences"
-        ],
-        "version": "Forecast 1"
-      },
-      "type": "closing_soon"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "65e0934098b07dc07355",
-      "label": "Closing soon",
-      "opportunity_id": "362191",
-      "record": {
-        "agency": "Defense Health Agency Contracting Activity - DHACA",
-        "applicant_types": [
-          "Unrestricted"
-        ],
-        "award_ceiling": null,
-        "award_floor": null,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/362191",
-        "disciplines": [
-          "Engineering and Physical Sciences"
-        ],
-        "funding_instruments": [
-          "Grant"
-        ],
-        "funding_opportunity_url": null,
-        "last_updated": "2026-05-06",
-        "opportunity_id": "362191",
-        "opportunity_number": "HT942526PCARPTRPA",
-        "posted_date": "2026-05-04",
-        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/351702",
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "DoW Pancreatic Cancer Research Program, Translational Research Partnership Award",
-        "topic_areas": [
-          "Cancer"
-        ],
-        "version": "Synopsis 1"
-      },
-      "type": "closing_soon"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "detail": "First appeared in the public catalog",
-      "id": "5c1a8bdef4fa860557cf",
-      "label": "New opportunity",
-      "opportunity_id": "vpr-email:NSF25-544",
-      "record": {
-        "agency": "VPR funding digest (limited submissions & foundations)",
-        "applicant_types": [],
-        "award_ceiling": null,
-        "award_floor": null,
-        "close_date": "2027-07-27",
-        "detail_page": "https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services",
-        "disciplines": [],
-        "funding_instruments": [],
-        "funding_opportunity_url": "https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services",
-        "last_updated": null,
-        "opportunity_id": "vpr-email:NSF25-544",
-        "opportunity_number": "NSF25-544",
-        "posted_date": null,
-        "primary_document_url": null,
-        "source": "VPR funding digest (limited submissions & foundations)",
-        "source_type": "Internal",
-        "status": "posted",
-        "title": "NSF Integrated Data Systems & Services (IDSS) | NSF 25-544",
-        "topic_areas": [
-          "Technology development",
-          "Transportation"
-        ],
-        "version": null
-      },
-      "type": "new"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "4df5b8c94e8423a5f67a",
-      "label": "Closing soon",
-      "opportunity_id": "362193",
-      "record": {
-        "agency": "Defense Health Agency Contracting Activity - DHACA",
-        "applicant_types": [
-          "Unrestricted"
-        ],
-        "award_ceiling": null,
-        "award_floor": null,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/362193",
-        "disciplines": [
-          "Engineering and Physical Sciences"
-        ],
-        "funding_instruments": [
-          "Grant"
-        ],
-        "funding_opportunity_url": null,
-        "last_updated": "2026-05-06",
-        "opportunity_id": "362193",
-        "opportunity_number": "HT942526PCARPFPTA",
-        "posted_date": "2026-05-04",
-        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/351703",
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "DoW Pancreatic Cancer Research Program, Focused Pilot Award",
-        "topic_areas": [
-          "Cancer"
-        ],
-        "version": "Synopsis 1"
-      },
-      "type": "closing_soon"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "3dd9850e5f615214ae68",
-      "label": "Closing soon",
-      "opportunity_id": "362190",
-      "record": {
-        "agency": "Defense Health Agency Contracting Activity - DHACA",
-        "applicant_types": [
-          "Unrestricted"
-        ],
-        "award_ceiling": null,
-        "award_floor": null,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/362190",
-        "disciplines": [
-          "Engineering and Physical Sciences"
-        ],
-        "funding_instruments": [
-          "Grant"
-        ],
-        "funding_opportunity_url": null,
-        "last_updated": "2026-05-06",
-        "opportunity_id": "362190",
-        "opportunity_number": "HT942526PCARPIDA",
-        "posted_date": "2026-05-04",
-        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/351701",
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "DoW Pancreatic Cancer Research Program, Idea Development Award",
-        "topic_areas": [
-          "Cancer"
-        ],
-        "version": "Synopsis 2"
-      },
-      "type": "closing_soon"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "detail": "No longer in the current catalog",
-      "id": "2b6d7bd8614a91975e63",
-      "label": "Closed or removed",
-      "opportunity_id": "363339",
-      "record": {
-        "agency": "U.S. Mission to Chad",
-        "applicant_types": [
-          "Other"
-        ],
-        "award_ceiling": 25000,
-        "award_floor": 2500,
-        "close_date": "2026-09-06",
-        "detail_page": "https://www.grants.gov/search-results-detail/363339",
-        "disciplines": [],
-        "funding_instruments": [
-          "Cooperative Agreement"
-        ],
-        "funding_opportunity_url": "https://mygrants.servicenowservices.com/mygrants?id=mygrants_form&table=x_g_usd4_o_grant_funding_opportunity&sys_id=6c81f4a693524b10d114b7986cba10fa&view=Default",
-        "last_updated": "2026-07-28",
-        "opportunity_id": "363339",
-        "opportunity_number": "OFOP0003424",
-        "posted_date": "2026-07-28",
-        "primary_document_url": null,
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "Building Lasting U.S.-Chad Partnerships to Promote American Excellence",
-        "topic_areas": [
-          "Education and workforce",
-          "Technology development"
-        ],
-        "version": "Synopsis 1"
-      },
-      "type": "closed_or_removed"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "detail": "No longer in the current catalog",
-      "id": "0974919a26cf0aa5fdcc",
-      "label": "Closed or removed",
-      "opportunity_id": "363487",
-      "record": {
-        "agency": "Office of National Drug Control Policy",
-        "applicant_types": [
-          "Public and state institutions of higher education",
-          "Nonprofits with 501(c)(3) status",
-          "Private institutions of higher education"
-        ],
-        "award_ceiling": 100000,
-        "award_floor": 1,
-        "close_date": "2026-09-06",
-        "detail_page": "https://www.grants.gov/search-results-detail/363487",
-        "disciplines": [
-          "Medical and Health"
-        ],
-        "funding_instruments": [
-          "Cooperative Agreement"
-        ],
-        "funding_opportunity_url": "https://www.grantsolutions.gov/gs/preaward/previewPublicAnnouncement.do?id=127466",
-        "last_updated": "2026-08-06",
-        "opportunity_id": "363487",
-        "opportunity_number": "RD-AL-RDAAL-26-001",
-        "posted_date": "2026-08-06",
-        "primary_document_url": null,
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "Applied Drug Policy Research Experiences",
-        "topic_areas": [
-          "Education and workforce",
-          "Public health"
-        ],
-        "version": "Synopsis 1"
-      },
-      "type": "closed_or_removed"
-    },
-    {
-      "changed_at": "2026-09-07T01:19:56.216585Z",
-      "deadline": "2026-10-07",
-      "detail": "Deadline 2026-10-07",
-      "id": "0038b477953775223d2e",
-      "label": "Closing soon",
-      "opportunity_id": "363700",
-      "record": {
-        "agency": "National Institute of Food and Agriculture",
-        "applicant_types": [
-          "Other"
-        ],
-        "award_ceiling": 228571,
-        "award_floor": 228571,
-        "close_date": "2026-10-07",
-        "detail_page": "https://www.grants.gov/search-results-detail/363700",
-        "disciplines": [
-          "Environmental and Life Sciences"
-        ],
-        "funding_instruments": [
-          "Grant"
-        ],
-        "funding_opportunity_url": "https://www.nifa.usda.gov/grants/funding-opportunities/tribal-colleges-education-equity-grants-tceg-program",
-        "last_updated": "2026-08-24",
-        "opportunity_id": "363700",
-        "opportunity_number": "USDA-NIFA-TCEG-011837",
-        "posted_date": "2026-08-24",
-        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/354779",
-        "source": "Grants.gov",
-        "source_type": "Federal",
-        "status": "posted",
-        "title": "Tribal Colleges Education Equity Grants Program",
-        "topic_areas": [
-          "Agriculture and food",
-          "Arts and culture",
-          "Education and workforce",
-          "Artificial intelligence and machine learning",
-          "Data science"
-        ],
-        "version": "Synopsis 1"
-      },
-      "type": "closing_soon"
     }
   ]
 }

@@ -4,8 +4,48 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-06T18:51:54Z</updated>
+  <updated>2026-12-07T23:57:38Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closed or removed: Strengthening Moldova’s Energy and Trade Security</title>
+    <link href="https://www.grants.gov/search-results-detail/364240"/>
+    <id>urn:funding-finder:change:ff990dcc4575edbdd2b0</id>
+    <updated>2026-12-07T23:54:23.878227Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Southeast New England Program (SNEP) Innovative Restoration Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364125"/>
+    <id>urn:funding-finder:change:f33f3bdd7172b98b1b50</id>
+    <updated>2026-12-07T23:54:23.878227Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: NYSERDA’s New York Business-Research Innovation &amp; Development Growth Exchange</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV"/>
+    <id>urn:funding-finder:change:8e6e4f57078eb07b2d2b</id>
+    <updated>2026-12-07T23:54:23.878227Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-06</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: New York Economy-Wide Regulation Model Design and Build</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ"/>
+    <id>urn:funding-finder:change:4f535bf5126e8eb446ec</id>
+    <updated>2026-12-07T23:54:23.878227Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: OVC and OVW FY 2026 Victim Services for Angel Families Program - Invited Notice of Funding Opportunity</title>
+    <link href="https://www.grants.gov/search-results-detail/364143"/>
+    <id>urn:funding-finder:change:4b52361d828ba5ee4cf1</id>
+    <updated>2026-12-07T23:54:23.878227Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-06</summary>
+  </entry>
   <entry>
     <title>Closing soon: Cooperative Research Agreements Related to the World Trade Center Health Program (U01)</title>
     <link href="https://www.grants.gov/search-results-detail/356163"/>
@@ -1565,45 +1605,5 @@
     <updated>2026-11-30T21:52:42.546074Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: New York Economy-Wide Regulation Model Design and Build</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001HwzX6AAJ"/>
-    <id>urn:funding-finder:change:eb426d0473ffdf4b20df</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-11-30 → 2026-12-07</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Cooperative Research Agreements Related to the World Trade Center Health Program (U01)</title>
-    <link href="https://www.grants.gov/search-results-detail/356163"/>
-    <id>urn:funding-finder:change:e93a10bf0d4f69bceab2</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-12-08 → 2027-01-05</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology</title>
-    <link href="https://www.grants.gov/search-results-detail/364302"/>
-    <id>urn:funding-finder:change:dcad985150ee7f19319f</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
-    <link href="https://www.grants.gov/search-results-detail/364299"/>
-    <id>urn:funding-finder:change:d9f6e585a185080bf7fe</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Fiscal Year (FY) Service Area Competition (SAC)</title>
-    <link href="https://www.grants.gov/search-results-detail/363420"/>
-    <id>urn:funding-finder:change:d3965da21133c72925f2</id>
-    <updated>2026-11-30T21:52:42.546074Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2026-12-30</summary>
   </entry>
 </feed>

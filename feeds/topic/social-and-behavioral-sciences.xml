@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml</id>
-  <updated>2026-12-06T18:49:39Z</updated>
+  <updated>2026-12-07T23:55:50Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -341,17 +341,6 @@
     <summary>National Institute of Corrections | Application 2026-12-16 | The expansion of women’s incarceration, accelerated largely by the war on drugs, exposed long-standing weaknesses in correctional systems built around male-centered assumptions. Prior to this growth, women represented a small and slowly rising portion of the criminal justice population, allowing gaps in gender-responsive policy, facility design, medical and behavioral health services, staffing mod…</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364230"/>
-    <id>urn:funding-finder:grants-gov:364230</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Arts and culture"/>
-    <category term="Environmental science"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Geological Survey | Application 2026-12-07 | The U.S. Geological Survey (USGS) is offering a funding opportunity to a CESU partner for research addressing the ecology, behavior, population dynamics, and resource management of fish across the Great Lakes basin and their tributary systems. The Great Lakes constitute the largest system of freshwater lakes on Earth and support exceptionally diverse native fish assemblages of significant ecologic…</summary>
-  </entry>
-  <entry>
     <title>Assessing the Feasibility of Incorporating Mechanisms in Multi-site Clinical Trials of Mind and Body Interventions on Whole Person Health Restoration (R33 Clinical Trial Required)</title>
     <link href="https://www.grants.gov/search-results-detail/359941"/>
     <id>urn:funding-finder:grants-gov:359941</id>
@@ -390,17 +379,6 @@
     <category term="Biology and biotechnology"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Estimated Application 2027-03-04 | The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for Exploratory Clinical Trials Grants Program in the mission areas of NIAMS. The goal of the NIAMS clinical trial program is to support research leading to the prevention or reduction of symptoms and improve outcomes and function in pa…</summary>
-  </entry>
-  <entry>
-    <title>IUSE: Innovation in Two-Year College STEM Education (ITYC)</title>
-    <link href="https://www.grants.gov/search-results-detail/363752"/>
-    <id>urn:funding-finder:grants-gov:363752</id>
-    <updated>2026-08-31T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Technology development"/>
-    <summary>U.S. National Science Foundation | Application 2026-12-09 | The National Science Foundation (NSF) plays a prominent role in the improvement of undergraduate STEM education at the Nation’s colleges and universities. Through the IUSE: Innovation in Two-Year College STEM Education (ITYC) program, the agency seeks to extend this effort by making an intentional investment in the country’s two-year institutions of higher education, or two-year colleges. The twin…</summary>
   </entry>
   <entry>
     <title>NINDS Efficacy and Exploratory Clinical Trials (UG3/UH3 - Clinical Trial Required)</title>
@@ -654,5 +632,26 @@
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2027-05-28 | The SuRE program supports research capacity building at eligible higher education institutions through funding investigator-initiated biomedical research inbasic, social, clinical, behavioral, or translational science that falls in the mission areas of the NIH. The purpose of SuRE-First awards is to provide support for investigator-initiated research at resource-limited institutions by full-time f…</summary>
+  </entry>
+  <entry>
+    <title>Science of Science: Discovery, Communication and Impact (SoS: DCI)</title>
+    <link href="https://www.grants.gov/search-results-detail/358882"/>
+    <id>urn:funding-finder:grants-gov:358882</id>
+    <updated>2025-05-09T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Education and workforce"/>
+    <category term="Social and behavioral sciences"/>
+    <category term="Technology development"/>
+    <summary>U.S. National Science Foundation | Posted | The Science of Science: Discovery, Communication and Impact (SoS: DCI) program is designed to advance theory and knowledge about increasing the public value of scientific activity. Science of Science draws from multiple disciplinary and field perspectives to advance theory and research about scientific discovery, communication and impact. SoS: DCI welcomes proposals applying rigorous empirical res…</summary>
+  </entry>
+  <entry>
+    <title>The Research on Research Security Program (RoRS)</title>
+    <link href="https://www.grants.gov/search-results-detail/358684"/>
+    <id>urn:funding-finder:grants-gov:358684</id>
+    <updated>2025-04-16T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Arts and culture"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>U.S. National Science Foundation | Posted | NSF is committed to securing the nation's research enterprise as part of its core mission. The Research on Research Security (RoRS) program will advance the understanding of the full scope, potential, challenges, and nature of the research on research security field through scholarly evidence. Background The following activities provide background and context for developing proposals to submit to …</summary>
   </entry>
 </feed>

@@ -1541,7 +1541,7 @@
       "364121": "d42a0e6e062b787da9a4224c5fd2fef5fc5e5c48428af0676d14eaa5e25c600c",
       "364123": "6b88a6d4996bad7fd71a2f45f60c1621b732f91b5c77e596e8e252cdb1d285bd",
       "364124": "602619d7588e98aa40ac4125e100dea2585631a8f6d56b7a7cfc85099b60020f",
-      "364125": "06154c60f8acb8868b83c6418b042d26c4745a9f4e7bbf7b32af2552c96c4846",
+      "364125": "6d1c09e61a2e6260e9cc764e3b049ac29bf2fb6dc14a2b421edb0cc1f39eb76e",
       "364126": "3e8c8c72da25f3a8d57cb7045902af05adba762e9445144ea70e900faa1bc599",
       "364127": "101e8012417d3b403d4c9de55725be040d364a2437e09a98363dce7ffb579b3e",
       "364128": "3e2b63a2a55be34167b585193485e67f8a17f7c158f5a61392cc69ed9b5e2610",
@@ -1601,7 +1601,6 @@
       "364237": "b8dfe395f5576e1aa538a34470416f37ae9a5f1bf28c0fc186256ca9e0633a3c",
       "364238": "caa93c246419f57a4592333db9453a476edaaf92fefeda415a5a0578e0cf1ae0",
       "364239": "0d70e3f64eec8aed65ba0aac035f05271e568844280064b13d130f97f8020087",
-      "364240": "486355b46fb1f6a527546a41c4aa067b8e8a799b8f94d88506db0cb4f0c305ad",
       "364241": "809d1e3dda4ca362889ec17873834713a9539e92661aa98e4d189fd6759c3da4",
       "364243": "f6db0dd9093d92f911a1d7372fb493ca256a15d4da7140f4ce65ad9d3dc2d558",
       "364244": "d2947bf89240e01192c482d7ea62fa55299ab3962a0cbf1a28477fe5c1d348a6",
@@ -1713,7 +1712,6 @@
       "nyserda:RFP3928-Rd7": "9ea7ad4d2bc81d369d4e973aec273dcba3112e1e4ea0c066101c6e135216eb12",
       "nyserda:RFP6041": "b23c335d15e2e3fbec729b5f4d4aebce777ff57720b9423ecd68c76c1556076b",
       "nyserda:RFP6157": "5b60670f221b2747b944ef972560e45cdc2a98c341632b554dbe714ded6c26f7",
-      "nyserda:RFP6224": "0e20093803181774714e20d64262ed7b4d8c1272e300a48bc4075aab1a71abcf",
       "nyserda:RFQL4922": "4361cd8a12a24c38f41e33a7531ea8e1111211bf4b99e46bb93d0b4eae3d62ed",
       "nyserda:RFQL5312": "e778d6f599f4d97323b0eb498609edc5927faa7dd2afb0dcaa89cbd3d7b39545",
       "nyserda:RFQL5548": "e4589dab1c61b89487ddc18d67197edc0d2fe1a4e94b1b52b5a03d79b64d9055",
@@ -31595,7 +31593,7 @@
       "key": "7d696bfa0f7a57b7713a929a990f7ac59cd4278b4b9875e4c35f4a193f48e160",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -35363,7 +35361,7 @@
       "state": "deferred"
     }
   },
-  "generation_id": "5454c9be4b5f1d81f5587c7e97b2ba8410026d97797fd383d3c729d7c8316cd7",
+  "generation_id": "7c1518215522c8cb6ec7877103b6fc855252162634d97656e693fa0d909d20f2",
   "limitations": [
     "The directory may omit relevant researchers and does not imply availability or eligibility.",
     "Only bounded opportunity scopes receive proposals; broad parents require a specific child topic.",
