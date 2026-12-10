@@ -103,18 +103,29 @@ class _IncompleteRepositoryInventory(ValueError):
 
 
 def _repository_inventory_once(read):
-    rows, seen, total = [], {}, None
+    rows, seen, counted, total = [], {}, None, None
     for page in range(1, MAX_PAGES + 1):
         value = _decode(read(f'actions/artifacts?per_page=100&page={page}'))
         if not isinstance(value, dict):
             raise ValueError('Invalid checkpoint artifact inventory')
         chunk, reported = value.get('artifacts'), value.get('total_count')
-        if not isinstance(chunk, list) or len(chunk) > 100 or type(reported) is not int or reported < 0:
+        has_count = 'total_count' in value
+        if (not isinstance(chunk, list) or len(chunk) > 100
+                or has_count and (type(reported) is not int or reported < 0)):
             raise ValueError('Invalid checkpoint artifact inventory')
+        if counted is None:
+            counted, total = has_count, reported
+        if has_count != counted:
+            raise _IncompleteRepositoryInventory(f'Incomplete checkpoint artifact inventory: count presence changed on page {page}')
+        if not counted:
+            # Preserve the existing short-page pagination contract for a
+            # reader that omits totals throughout the inventory.
+            rows.extend(chunk)
+            if len(chunk) < 100:
+                return rows
+            continue
         if reported > MAX_PAGES * 100:
             raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
-        if total is None:
-            total = reported
         if reported != total or len(chunk) != min(100, total - len(rows)):
             raise _IncompleteRepositoryInventory(
                 f'Incomplete checkpoint artifact inventory: page {page}, '
