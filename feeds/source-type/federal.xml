@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -420,6 +420,27 @@
     <summary>National Institutes of Health | Estimated Application 2027-07-08 | The Native American Research Centers for Health (NARCH) program funds federally-recognized American Indian/Alaska Native (AI/AN) Tribes and Tribal colleges or universities, Tribal health programs, or Tribal organizations (collectively, federally-recognized Tribes and Tribal Entities) to support health-related research, research career enhancement, and research infrastructure enhancement activities…</summary>
   </entry>
   <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364349"/>
+    <id>urn:funding-finder:grants-gov:364349</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to create null alleles for 600-1200 g…</summary>
+  </entry>
+  <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364350"/>
+    <id>urn:funding-finder:grants-gov:364350</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to develop workflows and platforms to…</summary>
+  </entry>
+  <entry>
     <title>Advancing Screening, Diagnosis, and Referral for Late Talking Children</title>
     <link href="https://www.grants.gov/search-results-detail/362352"/>
     <id>urn:funding-finder:grants-gov:362352</id>
@@ -508,16 +529,6 @@
     <summary>National Institutes of Health | Estimated Application 2027-09-25 | The National Institute on Aging intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Claude D. Pepper Older Americans Independence Centers (OAICs) award. The goal of the OAIC program is to establish centers of excellence in geriatrics research and research education to increase scientific knowledge leading to better ways to maintain or restore independence in o…</summary>
   </entry>
   <entry>
-    <title>NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/363052"/>
-    <id>urn:funding-finder:grants-gov:363052</id>
-    <updated>2027-04-30T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-01 | This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, …</summary>
-  </entry>
-  <entry>
     <title>Research to Improve Rigor, Replicability, and Reproducibility in Biomedical and Behavioral Sciences</title>
     <link href="https://www.grants.gov/search-results-detail/363915"/>
     <id>urn:funding-finder:grants-gov:363915</id>
@@ -575,14 +586,5 @@
     <updated>2027-03-31T00:00:00Z</updated>
     <author><name>National Institutes of Health</name></author>
     <summary>National Institutes of Health | Estimated Application 2027-07-09 | The Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD), as part of its stewardship of Congressionally-mandated activities under the Best Pharmaceuticals for Children Act (BPCA) and implementation of recommendations of the Task Force on Research Specific to Pregnant Women and Lactating Women (PRGLAC), intends to renew and publish a Notice of Funding Opportunity …</summary>
-  </entry>
-  <entry>
-    <title>Radiation Exposure Screening and Education Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363577"/>
-    <id>urn:funding-finder:grants-gov:363577</id>
-    <updated>2027-03-30T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-05-25 | This program supports organizations to screen and educate people exposed to radiation related to the mining of uranium and U.S. testing of nuclear weapons.</summary>
   </entry>
 </feed>

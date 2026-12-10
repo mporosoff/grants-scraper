@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>FY 2027 Build to Scale Notice of Funding Opportunity</title>
@@ -321,12 +321,12 @@
   </entry>
   <entry>
     <title>QBI Topic: Independent Verification and Validation</title>
-    <link href="https://sam.gov/workspace/contract/opp/3fc74819705a4a81b205327ba4537973/view"/>
+    <link href="https://sam.gov/workspace/contract/opp/e557c456c20243a5a0af2a3aa9fa5c59/view"/>
     <id>urn:funding-finder:darpa-iarpa-research-solicitations:darpa-iarpa%3Adarpa-darpapa260201</id>
     <updated>2025-11-17T00:00:00Z</updated>
     <author><name>Defense Advanced Research Projects Agency (DARPA)</name></author>
     <category term="Quantum science"/>
-    <summary>Defense Advanced Research Projects Agency (DARPA) | Application 2026-12-30 | DARPA is issuing a Quantum Benchmarking Initiative topic (QBIT) inviting submissions of innovative infrastructure, equipment, and expertise available to provide independent verification and validation. | See Program Summary In the simplest terms, the Quantum Benchmarking Initiative (QBI) seeks to determine whether it’s possible to build an industrially-useful computer by 2033. Specifically, QBI is…</summary>
+    <summary>Defense Advanced Research Projects Agency (DARPA) | Application 2027-01-15 | DARPA is issuing a Quantum Benchmarking Initiative topic (QBIT) inviting submissions of innovative infrastructure, equipment, and expertise available to provide independent verification and validation. | See Program Summary In the simplest terms, the Quantum Benchmarking Initiative (QBI) seeks to determine whether it’s possible to build an industrially-useful computer by 2033. Specifically, QBI is…</summary>
   </entry>
   <entry>
     <title>Computer and Information Science and Engineering (CISE): Future Computing Research (Future CoRe)</title>
@@ -387,7 +387,7 @@
     <category term="Quantum science"/>
     <category term="Data science"/>
     <category term="Cybersecurity"/>
-    <summary>Office of Naval Research | Application 2026-12-31 | verify prerequisite | ONR, ONRG, and MCWL are interested in receiving proposals for Long-Range S&amp;T Projects that offer potential for advancement and improvement of Navy and Marine Corps operations. Readers should note that this is an announcement to declare ONR, ONRG and MCWL’s broad role in competitive funding of meritorious research across a spectrum of science and engineering disciplines. All responsible sources fro…</summary>
+    <summary>Office of Naval Research | Application 2027-03-31 | verify prerequisite | ONR, ONRG, and MCWL are interested in receiving proposals for Long-Range S&amp;T Projects that offer potential for advancement and improvement of Navy and Marine Corps operations. Readers should note that this is an announcement to declare ONR, ONRG and MCWL’s broad role in competitive funding of meritorious research across a spectrum of science and engineering disciplines. All responsible sources fro…</summary>
   </entry>
   <entry>
     <title>NSF National Quantum Virtual Laboratory (NQVL)</title>

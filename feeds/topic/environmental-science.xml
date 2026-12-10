@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -64,14 +64,25 @@
     <summary>National Institutes of Health | Estimated Application 2027-10-13 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance the National Institutes of Health (NIH) mission by utilizing Special Statutory Funding Program for Type 1 Diabetes Research funds to support studies focused on the involvement of the innate immune system in the initiation of Type 1 diabetes (T1D). This initiative directly aligns with the first goal of the congressio…</summary>
   </entry>
   <entry>
-    <title>NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/363052"/>
-    <id>urn:funding-finder:grants-gov:363052</id>
-    <updated>2027-04-30T00:00:00Z</updated>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364349"/>
+    <id>urn:funding-finder:grants-gov:364349</id>
+    <updated>2027-05-03T00:00:00Z</updated>
     <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to create null alleles for 600-1200 g…</summary>
+  </entry>
+  <entry>
+    <title>Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364350"/>
+    <id>urn:funding-finder:grants-gov:364350</id>
+    <updated>2027-05-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-01 | This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, …</summary>
+    <summary>National Institutes of Health | Estimated Application 2027-06-07 | The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a program to generate AI-ready data on the phenotypic consequences of null alleles in different genetic ancestries, sexes, and environmental conditions. This Notice of Funding Opportunity will support investigators to develop workflows and platforms to…</summary>
   </entry>
   <entry>
     <title>Hubs of Interdisciplinary Research and Training in Global Environmental and Occupational Health (GEOHealth)</title>
@@ -145,6 +156,17 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The National Human Genome Research Institute (NHGRI) intends to issue a Notice of Funding Opportunity (NOFO) to support a limited competition renewal of the Analysis, Visualization, and Informatics Lab-space (AnVIL) program. AnVIL is a secure, cloud-based platform that enables researchers to access, share, and analyze large-scale genomic datasets without relying on local infrastructure. Currently,…</summary>
+  </entry>
+  <entry>
+    <title>Community Development Block Grant Program for Indian Tribes and Alaska Native Villages</title>
+    <link href="https://www.grants.gov/search-results-detail/364031"/>
+    <id>urn:funding-finder:grants-gov:364031</id>
+    <updated>2027-01-27T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Community development"/>
+    <category term="Environmental science"/>
+    <category term="Public health"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-05-12 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
   </entry>
   <entry>
     <title>Advanced Laboratories for Accelerating the Reach and Impact of Treatments for Youth and Adults with Mental Illness (ALACRITY) Research Centers</title>
@@ -226,15 +248,68 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
   </entry>
   <entry>
-    <title>Community Development Block Grant Program for Indian Tribes and Alaska Native Villages</title>
-    <link href="https://www.grants.gov/search-results-detail/364031"/>
-    <id>urn:funding-finder:grants-gov:364031</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author><name>Department of Housing and Urban Development</name></author>
-    <category term="Community development"/>
+    <title>21st Century Conservation Service Corps - National Youth and Veteran Cooperative Agreements</title>
+    <link href="https://www.grants.gov/search-results-detail/364361"/>
+    <id>urn:funding-finder:grants-gov:364361</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author><name>National Park Service</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
     <category term="Environmental science"/>
-    <category term="Public health"/>
-    <summary>Department of Housing and Urban Development | Estimated Application 2027-03-31 | The primary objective of the Indian Community Development Block Grant (ICDBG) program is the development of viable Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons of low-and moderate-incomes. See the ICDBG regulations at 24 CFR 1003.2, the full text of which is available at 24 CFR part 10…</summary>
+    <summary>National Park Service | Application 2031-12-09 | The 21st Century Conservation Service Corps (21CSC) is a collaborative effort between the National Park Service (NPS) and youth conservation organizations to put America's youth and veterans to work protecting, restoring and enhancing America's great outdoors. Through the 21CSC, young people and veterans will accomplish meaningful work and gain important personal and professional skills while cont…</summary>
+  </entry>
+  <entry>
+    <title>The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/360622"/>
+    <id>urn:funding-finder:grants-gov:360622</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2027-02-10 | This Notice of Funding Opportunity (NOFO) requests applications for the Data Coordinating Center (DCC) for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new dia…</summary>
+  </entry>
+  <entry>
+    <title>The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/360621"/>
+    <id>urn:funding-finder:grants-gov:360621</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Data science"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2027-03-05 | This Notice of Funding Opportunity (NOFO) requests applications for Genomic Research Centers (GRCs) and a Data Science Core for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progressio…</summary>
+  </entry>
+  <entry>
+    <title>F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364351"/>
+    <id>urn:funding-finder:grants-gov:364351</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>Fish and Wildlife Service</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <summary>Fish and Wildlife Service | Application 2027-03-13 | The Sea Duck Joint Venture (SDJV) is a collaborative conservation partnership operating under the North American Waterfowl Management Plan (NAWMP). Its mission is to advance the conservation and sustainable management of North American sea ducks by improving scientific understanding of their biology, ecology, population dynamics, and habitat needs. The SDJV brings together Federal and state/provin…</summary>
+  </entry>
+  <entry>
+    <title>BRAIN Initiative: Brain Behavior Quantification and Synchronization - Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361205"/>
+    <id>urn:funding-finder:grants-gov:361205</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <category term="Neuroscience"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>National Institutes of Health | Application 2028-10-13 | The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approach…</summary>
+  </entry>
+  <entry>
+    <title>NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/363052"/>
+    <id>urn:funding-finder:grants-gov:363052</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2030-05-30 | This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, …</summary>
   </entry>
   <entry>
     <title>Annual Program Statement (APS) for Fiscal Year 2027</title>
@@ -599,79 +674,5 @@
     <author><name>Environmental Protection Agency</name></author>
     <category term="Environmental science"/>
     <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364187"/>
-    <id>urn:funding-finder:grants-gov:364187</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <summary>Geological Survey | Application 2026-12-31 | The Southwest Biological Science Center of the U.S. Geological Survey (USGS) is offering a Cooperative Agreement to one member of the Colorado Plateau CESU Program. The goal of this project is to promote continued cooperation between the USGS and a university partner of the Colorado Plateau CESU to support ecological research along the Colorado River in the Grand Canyon, Arizona. This project will…</summary>
-  </entry>
-  <entry>
-    <title>FY 2026 - 2028 Broad Agency Announcement (BAA), National Ocean Service</title>
-    <link href="https://www.grants.gov/search-results-detail/364142"/>
-    <id>urn:funding-finder:grants-gov:364142</id>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <author><name>DOC NOAA - ERA Production</name></author>
-    <category term="Arts and culture"/>
-    <category term="Environmental science"/>
-    <summary>DOC NOAA - ERA Production | Application 2028-09-30 | A description of NOAA Line and Staff Offices is found at https://www.noaa.gov/about/organization, and applicants may contact the Agency Contacts in Section VII. below for more information. If you submit the same application to more than one Line or Staff Office, mention this in your application and notify the relevant contacts in Section VII. so that NOAA may coordinate internally. This notice als…</summary>
-  </entry>
-  <entry>
-    <title>Landscape Scale Restoration Grant Program for Non-Federal Lands</title>
-    <link href="https://www.grants.gov/search-results-detail/364144"/>
-    <id>urn:funding-finder:grants-gov:364144</id>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <author><name>Forest Service</name></author>
-    <category term="Environmental science"/>
-    <category term="Water"/>
-    <summary>Forest Service | Application 2027-01-26 | The Forest Service is offering this one LSR non-federal lands Notice of Funding Opportunity (NOFO) which replaces the three regional (Southern/IITF, Western, and Northeast/Midwestern) NOFOs. The purpose of the Landscape Scale Restoration (LSR) Program is to encourage collaborative, science-based restoration of priority forest landscapes. This competitive grant program supports collaborative high i…</summary>
-  </entry>
-  <entry>
-    <title>Landscape Scale Restoration Grant Program for Tribes</title>
-    <link href="https://www.grants.gov/search-results-detail/364145"/>
-    <id>urn:funding-finder:grants-gov:364145</id>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <author><name>Forest Service</name></author>
-    <category term="Environmental science"/>
-    <category term="Water"/>
-    <summary>Forest Service | Application 2027-01-26 | The purpose of the Landscape Scale Restoration (LSR) Program is to encourage collaborative, science-based restoration of priority forest landscapes. This competitive grant program supports collaborative high impact projects that lead to measurable outcomes on priority forest landscapes, leverage public and private resources, and further priorities identified in a science-based restoration strategy…</summary>
-  </entry>
-  <entry>
-    <title>Climate Program Office FY 2027 - Super Intelligence/Machine Learning Innovation to Advance NOAA's Earth System Science and Support Hazard Resilience</title>
-    <link href="https://www.grants.gov/search-results-detail/364160"/>
-    <id>urn:funding-finder:grants-gov:364160</id>
-    <updated>2026-10-27T00:00:00Z</updated>
-    <author><name>DOC NOAA - ERA Production</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Environmental science"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <category term="Data science"/>
-    <summary>DOC NOAA - ERA Production | Application 2027-02-09 | verify prerequisite | Through this Notice of Federal Funding Opportunity, the NOAA Climate Program Office (https://cpo.noaa.gov/funding-opportunities/) is soliciting proposals for a FY 2027 grants competition focused on Super Intelligence/Machine Learning Innovation to Advance NOAA's Earth System Science and Support Hazard Resilience. The NOAA Office of Oceanic and Atmospheric Research (OAR), or "NOAA Research," provid…</summary>
-  </entry>
-  <entry>
-    <title>F26AS00088 Endangered Species Conservation - Wolf Livestock Loss Compensation and Prevention</title>
-    <link href="https://www.grants.gov/search-results-detail/364133"/>
-    <id>urn:funding-finder:grants-gov:364133</id>
-    <updated>2026-10-21T00:00:00Z</updated>
-    <author><name>Fish and Wildlife Service</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Environmental science"/>
-    <category term="Cybersecurity"/>
-    <summary>Fish and Wildlife Service | Application 2027-01-15 | The Wolf Livestock Loss Demonstration Project Grant Program, authorized under Subtitle C of the Omnibus Public Lands Management Act of 2009, provides federal financial assistance to states and tribes for two primary purposes: depredation prevention and depredation compensation. Depredation prevention funding supports livestock producers in implementing proactive, nonlethal strategies to reduce the…</summary>
-  </entry>
-  <entry>
-    <title>Southeast New England Program (SNEP) Innovative Restoration Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364125"/>
-    <id>urn:funding-finder:grants-gov:364125</id>
-    <updated>2026-10-20T00:00:00Z</updated>
-    <author><name>Environmental Protection Agency</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Environmental Protection Agency | Application 2026-12-11 | This announcement requests full proposals from Indian Tribes, State &amp; Local Governments, Institutions of Higher Education (IHEs), Interstate Agencies and Nonprofit organizations to support priorities of the Southeast New England Program (SNEP) for coastal watershed restoration. Priorities of the funding opportunity include advancing coastal and riverine restoration and connectivity across southeas…</summary>
   </entry>
 </feed>

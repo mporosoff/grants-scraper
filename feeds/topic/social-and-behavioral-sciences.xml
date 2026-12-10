@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/social-and-behavioral-sciences.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -271,6 +271,28 @@
     <category term="Health equity"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Estimated Application 2027-02-16 | The National Institute on Minority Health and Health Disparities (NIMHD), intends to publish a Notice of Funding Opportunity (NOFO) for planning grants to support preparatory, feasibility, and pilot activities that advance intervention development or solutions-oriented etiologic studies aimed at improving health and reducing health disparities outcomes among Native Hawaiian and Pacific Islander (N…</summary>
+  </entry>
+  <entry>
+    <title>NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/362313"/>
+    <id>urn:funding-finder:grants-gov:362313</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Neuroscience"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>National Institutes of Health | Application 2027-02-09 | The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. Previously, Blueprint supported f…</summary>
+  </entry>
+  <entry>
+    <title>BRAIN Initiative: Brain Behavior Quantification and Synchronization - Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/361205"/>
+    <id>urn:funding-finder:grants-gov:361205</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Environmental science"/>
+    <category term="Neuroscience"/>
+    <category term="Social and behavioral sciences"/>
+    <summary>National Institutes of Health | Application 2028-10-13 | The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approach…</summary>
   </entry>
   <entry>
     <title>Research Council of Finland (RCF) - National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)</title>
@@ -632,26 +654,5 @@
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2027-05-28 | The SuRE program supports research capacity building at eligible higher education institutions through funding investigator-initiated biomedical research inbasic, social, clinical, behavioral, or translational science that falls in the mission areas of the NIH. The purpose of SuRE-First awards is to provide support for investigator-initiated research at resource-limited institutions by full-time f…</summary>
-  </entry>
-  <entry>
-    <title>Science of Science: Discovery, Communication and Impact (SoS: DCI)</title>
-    <link href="https://www.grants.gov/search-results-detail/358882"/>
-    <id>urn:funding-finder:grants-gov:358882</id>
-    <updated>2025-05-09T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Technology development"/>
-    <summary>U.S. National Science Foundation | Posted | The Science of Science: Discovery, Communication and Impact (SoS: DCI) program is designed to advance theory and knowledge about increasing the public value of scientific activity. Science of Science draws from multiple disciplinary and field perspectives to advance theory and research about scientific discovery, communication and impact. SoS: DCI welcomes proposals applying rigorous empirical res…</summary>
-  </entry>
-  <entry>
-    <title>The Research on Research Security Program (RoRS)</title>
-    <link href="https://www.grants.gov/search-results-detail/358684"/>
-    <id>urn:funding-finder:grants-gov:358684</id>
-    <updated>2025-04-16T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Arts and culture"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>U.S. National Science Foundation | Posted | NSF is committed to securing the nation's research enterprise as part of its core mission. The Research on Research Security (RoRS) program will advance the understanding of the full scope, potential, challenges, and nature of the research on research security field through scholarly evidence. Background The following activities provide background and context for developing proposals to submit to …</summary>
   </entry>
 </feed>

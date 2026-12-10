@@ -4,8 +4,18 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/source-type/state.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/source-type/state.xml</id>
-  <updated>2026-12-07T23:55:50Z</updated>
+  <updated>2026-12-10T15:13:01Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Electric Mobility Battery Safety Innovation Program</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001PjelgAAB"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON6225</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Energy"/>
+    <category term="Technology development"/>
+    <summary>NYSERDA | Application 2027-02-03 | Develop, validate, and demonstrate innovative technologies and solutions that improve electric mobility battery and charging safety by addressing meaningful safety risks, gaps, or unmet needs. NYSERDA’s Program Opportunity Notice (PON) 6225 makes up to $3 million available to support practical, cost-effective solutions with strong safety benefits, a plan to evaluate performance, and a feasible pat…</summary>
+  </entry>
   <entry>
     <title>Clean Energy Communities Cohort Track</title>
     <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH"/>
@@ -195,6 +205,18 @@
     <category term="Education and workforce"/>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2027-01-21 | The New York State Energy Research and Development Authority (NYSERDA) is seeking proposals for clean energy career pathways projects. These projects must include clean energy technical training as well as career preparation, wraparound services, and job placement support to prepare new workers for entry-level clean energy careers. Projects funded under this solicitation are intended to build or e…</summary>
+  </entry>
+  <entry>
+    <title>Apprenticeship and Pre-apprenticeship Clean Energy Training</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0r8z000000FOEyAAO"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON5437</id>
+    <updated>2026-09-07T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <summary>NYSERDA | Application 2027-02-04 | Through this funding opportunity the New York State Energy Research and Development Authority (NYSERDA) seeks to work with labor organizations and registered pre-apprenticeship programs across the State, to grow a diverse, equitable, and inclusive pipeline of skilled talent for the clean energy labor market. This solicitation is intended to fund Projects that create and/or expand the capacity of d…</summary>
   </entry>
   <entry>
     <title>Window Heat Pump Demonstration Program - Phase I</title>

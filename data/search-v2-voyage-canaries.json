@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:57:54.848Z",
+  "generated_at": "2026-12-10T15:17:29.920Z",
   "canary_set_version": 1,
   "model_alias": "voyage-4-lite",
   "response_model": "voyage-4-lite",
@@ -15,32 +15,32 @@
   "batch_space_checks": [
     {
       "exact_match": false,
-      "minimum_cosine": 0.999974,
-      "mean_cosine": 0.999982,
+      "minimum_cosine": 0.999977,
+      "mean_cosine": 0.999981,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.999974,
-      "mean_cosine": 0.999982,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999979,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.99998,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999971,
+      "minimum_cosine": 0.99997,
       "mean_cosine": 0.999979,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999972,
+      "mean_cosine": 0.999981,
       "gross_discontinuity": false
     }
   ],

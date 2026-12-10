@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:57:54.848Z",
+  "generated_at": "2026-12-10T15:17:29.920Z",
   "status": "written",
   "build_mode": "production_full_rebuild",
   "reuse_reason": "homogeneous_unstable_identity",
@@ -8,32 +8,32 @@
   "batch_space_checks": [
     {
       "exact_match": false,
-      "minimum_cosine": 0.999974,
-      "mean_cosine": 0.999982,
+      "minimum_cosine": 0.999977,
+      "mean_cosine": 0.999981,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.999974,
-      "mean_cosine": 0.999982,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999979,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.99998,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999971,
+      "minimum_cosine": 0.99997,
       "mean_cosine": 0.999979,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999972,
+      "mean_cosine": 0.999981,
       "gross_discontinuity": false
     }
   ],
@@ -46,15 +46,15 @@
   "response_model": "voyage-4-lite",
   "input_type": "document",
   "API_key_printed_or_persisted": false,
-  "passage_count": 1380,
+  "passage_count": 1371,
   "reused_passage_count": 0,
-  "embedded_passage_count": 1380,
-  "removed_prior_passage_count": 2,
-  "corpus_sha256": "5835194923ff6cc1983a0e914f9051be19c21f7535b58bd2c79034eedb9adfe8",
-  "vector_sha256": "6662cf71201f27e8d63b5ff3fcd1536bb4e48dc55ebb604ede4a3cbe826854da",
+  "embedded_passage_count": 1371,
+  "removed_prior_passage_count": 34,
+  "corpus_sha256": "68ae42dc740feb1fe9cde7b7ebbcb576e78454b977c472982baaad54f5f8172f",
+  "vector_sha256": "ceb54aa68b05f2cc55c048adcfe448f7afe9fe1a06ea7e0d500b0ad0bffec5cd",
   "vector_format": "float16-le",
-  "vector_bytes": 2826240,
-  "build_timestamp": "2026-12-07T23:57:54.848Z",
+  "vector_bytes": 2807808,
+  "build_timestamp": "2026-12-10T15:17:29.920Z",
   "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
   "model_space": {
     "canary_set_version": 1,
@@ -81,20 +81,20 @@
   },
   "source_hashes": {
     "assets/search-hybrid.js": "ed418efea1ed6eaf68eda8476361e96a9adaf8d35c523c08b05f41bdb99ff229",
-    "data/opportunities.js": "5a482c3ccaaebaf2b98b7b3c6911f47b92ca0679a2a23096ab630e01531e76fa",
-    "data/subtopics.js": "0a2ef27fa24eeb9e829e720fa59c7dbd75041ca8a6bb6fbf6c071cf6b0615be4"
+    "data/opportunities.js": "38de8f51fff70bcf52c8b20ad99b16332da226a7da12aab9a6e6b79fa5a89b2e",
+    "data/subtopics.js": "fe68bffd9f5a2ce6723ec42f2101e5cbc7a60c210434e164cee5dae800b1f546"
   },
   "API_requests": [
     {
       "batch_index": "model-space-canaries",
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "2e9e95e31e7f3f660376b838ab656dc1",
+      "request_id": "6e81ad838aaf5473d24c7bae52d6c608",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 27703,
-      "request_payload_bytes": 153160,
-      "response_payload_bytes": 3257810,
-      "latency_ms": 1183.51684,
+      "usage_total_tokens": 28053,
+      "request_payload_bytes": 153896,
+      "response_payload_bytes": 3257735,
+      "latency_ms": 807.126096,
       "request_kind": "model_space_canaries",
       "canary_input_count": 6,
       "corpus_passage_count": 250
@@ -103,12 +103,12 @@
       "batch_index": 1,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "86f2207f944143036ca98700d8809b1e",
+      "request_id": "ee57d3445ae5e573858daac8987a5413",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 65466,
-      "request_payload_bytes": 359381,
-      "response_payload_bytes": 3257205,
-      "latency_ms": 1323.05433,
+      "usage_total_tokens": 64999,
+      "request_payload_bytes": 358017,
+      "response_payload_bytes": 3256834,
+      "latency_ms": 939.846914,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -117,12 +117,12 @@
       "batch_index": 2,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "5eadf74b85ae46170376b838ab6564c5",
+      "request_id": "1f8888194ee80cf2d24c7bae52d6c610",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 58404,
-      "request_payload_bytes": 318445,
-      "response_payload_bytes": 3257138,
-      "latency_ms": 850.755332,
+      "usage_total_tokens": 57836,
+      "request_payload_bytes": 316090,
+      "response_payload_bytes": 3257395,
+      "latency_ms": 720.89295,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -131,12 +131,12 @@
       "batch_index": 3,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "a6f47128b472c8af327fdf6cb56d886a",
+      "request_id": "3ea9711e45114c62858daac8987a5ba2",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 56681,
-      "request_payload_bytes": 311160,
-      "response_payload_bytes": 3257569,
-      "latency_ms": 1136.096626,
+      "usage_total_tokens": 56314,
+      "request_payload_bytes": 308363,
+      "response_payload_bytes": 3257239,
+      "latency_ms": 870.015955,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -145,36 +145,36 @@
       "batch_index": 4,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "900178285a8e6179f35e6c8a2a4b10b6",
+      "request_id": "2df4fb5b04c820b5d24c7bae52d6cfa6",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 63585,
-      "request_payload_bytes": 343968,
-      "response_payload_bytes": 3256930,
-      "latency_ms": 840.361689,
+      "usage_total_tokens": 64452,
+      "request_payload_bytes": 346626,
+      "response_payload_bytes": 3257139,
+      "latency_ms": 861.033938,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
     },
     {
       "batch_index": 5,
-      "passage_count": 136,
+      "passage_count": 127,
       "http_status": 200,
-      "request_id": "4ee9eb5f1e15fb46327fdf6cb56d8fed",
+      "request_id": "d54d2bd6122c82f3858daac8987a5991",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 23313,
-      "request_payload_bytes": 125280,
-      "response_payload_bytes": 1731397,
-      "latency_ms": 815.386247,
+      "usage_total_tokens": 20539,
+      "request_payload_bytes": 111008,
+      "response_payload_bytes": 1616916,
+      "latency_ms": 1629.29134,
       "request_kind": "corpus_passages",
-      "corpus_passage_count": 130,
+      "corpus_passage_count": 121,
       "canary_input_count": 6
     }
   ],
   "API_request_count": 6,
-  "usage_total_tokens": 295152,
-  "estimated_cost_at_published_paid_pricing_usd": 0.005903,
+  "usage_total_tokens": 292193,
+  "estimated_cost_at_published_paid_pricing_usd": 0.005844,
   "float16_quantization": {
-    "vectors_checked": 1380,
+    "vectors_checked": 1371,
     "minimum_cosine_to_float32": 1,
     "mean_cosine_to_float32": 1,
     "spent_set_candidate_recall_validation_required": true
