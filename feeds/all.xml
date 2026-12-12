@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -373,6 +373,24 @@
     <summary>National Institutes of Health | Estimated Application 2027-11-10 | The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the Food and Drug Administration (FDA) Center for Tobacco Products (CTP) intend to issue a Notice of Funding Opportunity (NOFO) soliciting applications for Tobacco Centers of Regulatory Science (TCORS). The awards under this NOFO will be administered by NIH using funds made available through FDA CTP and the…</summary>
   </entry>
   <entry>
+    <title>Consortium for Advancing Healthy Aging Interventions - Coordination Center</title>
+    <link href="https://www.grants.gov/search-results-detail/364367"/>
+    <id>urn:funding-finder:grants-gov:364367</id>
+    <updated>2027-06-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <summary>National Institutes of Health | Estimated Application 2027-09-25 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a data coordination center that facilitates synergies among the programs of a new consortium being developed through a companion NOFO (RFA-AG-28-004). The new consortium will test novel interventions that may advance healthy human aging, using a variety of innovative…</summary>
+  </entry>
+  <entry>
+    <title>Consortium for Advancing Healthy Aging Interventions</title>
+    <link href="https://www.grants.gov/search-results-detail/364366"/>
+    <id>urn:funding-finder:grants-gov:364366</id>
+    <updated>2027-06-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <summary>National Institutes of Health | Estimated Application 2027-10-05 | The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to invite applications to create a consortium that will assess the replicability, reproducibility, robustness, and translatability of compound interventions capable of extending healthspan and preventing age-related diseases. Building upon and expanding existing NIA-supported intervention testing effort…</summary>
+  </entry>
+  <entry>
     <title>Early to Definitive Clinical Trials (R61/R33 Clinical Trial Required)</title>
     <link href="https://www.grants.gov/search-results-detail/363991"/>
     <id>urn:funding-finder:grants-gov:363991</id>
@@ -616,6 +634,24 @@
     <category term="Infectious disease"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-06-01 | In alignment with CDC's viral hepatitis strategic goals and current epidemiology, this Notice of Funding Opportunity (NOFO) will address the need for increasing awareness of viral hepatitis prevention, testing, and treatment options among populations disproportionately affected by hepatitis B and/or hepatitis C virus infections. The priority populations' needs will also be addressed by increasing …</summary>
+  </entry>
+  <entry>
+    <title>Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364371"/>
+    <id>urn:funding-finder:grants-gov:364371</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-30 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As components of the NCI's Cancer Preventio…</summary>
+  </entry>
+  <entry>
+    <title>Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364369"/>
+    <id>urn:funding-finder:grants-gov:364369</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-30 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As a component of the NCI's Cancer Preventi…</summary>
   </entry>
   <entry>
     <title>Rural Communities Opioid Response Program - Behavioral Health Network Advancement</title>
@@ -920,44 +956,5 @@
     <author><name>Centers for Disease Control - NCIPC</name></author>
     <category term="Education and workforce"/>
     <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-05-03 | The purpose of this NOFO is to provide multiyear funding to state, territorial, tribal, and local health departments to implement and evaluate comprehensive primary prevention strategies that prevent multiple forms of violence and promote healthy development among adolescents and young adults. Building on the prior PREVAYL cooperative agreement, this NOFO emphasizes: Improving data-driven decision…</summary>
-  </entry>
-  <entry>
-    <title>Alzheimer's Disease Programs Initiative (ADPI) - States and Community Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364113"/>
-    <id>urn:funding-finder:grants-gov:364113</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
-  </entry>
-  <entry>
-    <title>Chronic Disease Education and Awareness</title>
-    <link href="https://www.grants.gov/search-results-detail/364055"/>
-    <id>urn:funding-finder:grants-gov:364055</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCCDPHP</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | This NOFO will support organizations to strengthen national chronic disease education and awareness for chronic diseases that are not supported through disease-specific CDC funding by implementing activities that enhance surveillance, address priority evidence gaps, develop and disseminate evidence-based educational resources, strengthen strategic partnerships, and promote the adoption of evidence…</summary>
-  </entry>
-  <entry>
-    <title>Evaluating Innovative Community Based Nutrition Models that Improve Health Outcomes for Older Adults in Senior Nutrition Programs</title>
-    <link href="https://www.grants.gov/search-results-detail/364120"/>
-    <id>urn:funding-finder:grants-gov:364120</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Agriculture and food"/>
-    <summary>Administration for Community Living | Estimated Application 2027-04-30 | The purpose of this Notice of Funding Opportunity is to support innovative, community-based nutrition and healthy aging models that improve the health, well-being, and quality of life of participants in the Older Americans Act (OAA) Senior Nutrition Program. Projects are expected to develop, implement, and evaluate promising approaches that strengthen nutrition services through community partnersh…</summary>
-  </entry>
-  <entry>
-    <title>Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use</title>
-    <link href="https://www.grants.gov/search-results-detail/363592"/>
-    <id>urn:funding-finder:grants-gov:363592</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCCDPHP</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | CDC announces the availability of fiscal year (FY) 2027 funds to implement CDC-RFA-DP-27-0072, Promoting Population Health through Increased Capacity in Alcohol Epidemiology and the Prevention of Excessive Alcohol Use. The purpose of this NOFO is to build state capacity in alcohol epidemiology and provide the tools and information needed to perform core public health functions related to excessive…</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -271,6 +271,24 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This notice of funding opportunity (NOFO) will support global polio eradication, measles and rubella elimination, and the strengthening of sustainable, resilient immunization systems to respond to, recover from, and prepare for public health emergencies by: Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)Improving vaccine-preventa…</summary>
   </entry>
   <entry>
+    <title>HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards</title>
+    <link href="https://www.grants.gov/search-results-detail/363160"/>
+    <id>urn:funding-finder:grants-gov:363160</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Infectious disease"/>
+    <summary>Health Resources and Services Administration | Application 2027-02-08 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
+  </entry>
+  <entry>
+    <title>HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions</title>
+    <link href="https://www.grants.gov/search-results-detail/363275"/>
+    <id>urn:funding-finder:grants-gov:363275</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Infectious disease"/>
+    <summary>Health Resources and Services Administration | Application 2027-02-08 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
+  </entry>
+  <entry>
     <title>Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)</title>
     <link href="https://www.grants.gov/search-results-detail/362731"/>
     <id>urn:funding-finder:grants-gov:362731</id>
@@ -409,24 +427,6 @@
     <category term="Biology and biotechnology"/>
     <category term="Infectious disease"/>
     <summary>National Institutes of Health | Application 2027-02-18 | The purpose of this notice of funding opportunity (NOFO) is to support the advancement of systems-level understanding of the link between infectious pathogens and inflammatory pathways that result in predisposition, onset and progression of chronic diseases. The NOFO will stimulate integration of clinical and patient data, large-scale omics datasets, advanced Artificial Intelligence (AI) and compu…</summary>
-  </entry>
-  <entry>
-    <title>HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards</title>
-    <link href="https://www.grants.gov/search-results-detail/363160"/>
-    <id>urn:funding-finder:grants-gov:363160</id>
-    <updated>2026-10-31T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Infectious disease"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2026-12-31 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
-  </entry>
-  <entry>
-    <title>HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions</title>
-    <link href="https://www.grants.gov/search-results-detail/363275"/>
-    <id>urn:funding-finder:grants-gov:363275</id>
-    <updated>2026-10-31T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Infectious disease"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2026-12-31 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
   </entry>
   <entry>
     <title>Expanded Surveillance for Pediatric Infectious Diseases</title>

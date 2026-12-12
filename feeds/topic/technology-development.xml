@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -251,6 +251,26 @@
     <category term="Public health"/>
     <category term="Technology development"/>
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This notice of funding opportunity (NOFO) will support global polio eradication, measles and rubella elimination, and the strengthening of sustainable, resilient immunization systems to respond to, recover from, and prepare for public health emergencies by: Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)Improving vaccine-preventa…</summary>
+  </entry>
+  <entry>
+    <title>Field Initiated Projects Program (Development)</title>
+    <link href="https://www.grants.gov/search-results-detail/363971"/>
+    <id>urn:funding-finder:grants-gov:363971</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>Administration for Community Living</name></author>
+    <category term="Technology development"/>
+    <summary>Administration for Community Living | Application 2027-02-08 | The purpose of the Field Initiated Projects program is to generate new knowledge through research or to develop methods, products, procedures, or technologies -- to maximize the full inclusion and integration into society, employment, independent living, family/caregiver support, and economic and self-sufficiency of people with disabilities, especially people with disabilities who have the greates…</summary>
+  </entry>
+  <entry>
+    <title>Communities and Local Government Program Implementation and Technical Support</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001ZaK20AAF"/>
+    <id>urn:funding-finder:nyserda:nyserda%3ARFP6223</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Technology development"/>
+    <summary>NYSERDA | Application 2027-02-09 | NYSERDA’s Communities and Local Government (CLG) team is seeking support for program outreach and administration, clean energy technical assistance, and research and education. This contract will assist the CLG team to provide tools and resources to communities across New York as they advance clean energy innovation and investments.</summary>
   </entry>
   <entry>
     <title>Controlling and Preventing STIs in US Health Departments (CAP-STIs)</title>
@@ -526,15 +546,6 @@
     <summary>National Institutes of Health | Application 2027-02-11 | The purpose of this notice of funding opportunity (NOFO) is to support research and/or preclinical development of highly efficacious vaccines against malaria - one of the deadliest mosquito-borne diseases - by capitalizing on recent technological innovations, particularly in structure-based immunogen design, improved formulations, and combination vaccines. The goal is to achieve long-lasting, high…</summary>
   </entry>
   <entry>
-    <title>Field Initiated Projects Program (Development)</title>
-    <link href="https://www.grants.gov/search-results-detail/363971"/>
-    <id>urn:funding-finder:grants-gov:363971</id>
-    <updated>2026-10-12T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Technology development"/>
-    <summary>Administration for Community Living | Estimated Application 2026-12-14 | The purpose of the Field Initiated Projects program is to generate new knowledge through research or to develop methods, products, procedures, or technologies -- to maximize the full inclusion and integration into society, employment, independent living, family/caregiver support, and economic and self-sufficiency of people with disabilities, especially people with disabilities who have the greates…</summary>
-  </entry>
-  <entry>
     <title>Genesis Mission Graduate Fellowship Pilot</title>
     <link href="https://www.grants.gov/search-results-detail/364033"/>
     <id>urn:funding-finder:grants-gov:364033</id>
@@ -654,17 +665,5 @@
     <category term="Public health"/>
     <category term="Technology development"/>
     <summary>National Institutes of Health | Estimated Application 2027-01-25 | The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration …</summary>
-  </entry>
-  <entry>
-    <title>The Next Generation of the Clinical and Translational Science Awards Program Trial Innovation Network</title>
-    <link href="https://www.grants.gov/search-results-detail/363253"/>
-    <id>urn:funding-finder:grants-gov:363253</id>
-    <updated>2026-09-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-25 | The Clinical and Translational Science Awards Program Trial Innovation Network (TIN) is a collaborative initiative aimed at addressing critical roadblocks in the design and implementation of multi-center clinical trials. The goal of the TIN is to execute trials better, faster, and more cost-efficiently, as well as serve as a national laboratory to study, understand, and innovate the process of con…</summary>
   </entry>
 </feed>
