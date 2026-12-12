@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>FY 2027 Build to Scale Notice of Funding Opportunity</title>
@@ -139,18 +139,6 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Energy"/>
     <summary>Office of Naval Research | Application 2027-04-09 | Established in 1985, the Department of War Multidisciplinary University Research Initiative (MURI) program funds U.S. academic research teams to conduct high-impact basic research that addresses future challenges faced by the Department of War. The MURI program specifically supports U.S. university teams investigating complex, DoW-relevant problem sets at the intersection of multiple scientific di…</summary>
-  </entry>
-  <entry>
-    <title>Air Force Fiscal Year 2027 Young Investigator Program (YIP)</title>
-    <link href="https://www.grants.gov/search-results-detail/363829"/>
-    <id>urn:funding-finder:grants-gov:363829</id>
-    <updated>2026-09-08T00:00:00Z</updated>
-    <author><name>Air Force Office of Scientific Research</name></author>
-    <category term="Education and workforce"/>
-    <category term="Quantum science"/>
-    <category term="Data science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <summary>Air Force Office of Scientific Research | Application 2026-12-11 | verify prerequisite | This is a special Notice of Funding Opportunity Announcement (NOFO) sponsored by the Air Force Office of Scientific Research (AFOSR), which will hereafter generally be referred to as “we”, “us”, “our”, or “AFOSR.” The Fiscal Year 2027 Air Force Young Investigator Research Program (YIP) intends to support individual early career scientists and engineers who have received their Ph. D. or equivalent …</summary>
   </entry>
   <entry>
     <title>NSF Division of Physics: Investigator-Initiated Research Projects (PHY) 23-615</title>
@@ -318,15 +306,6 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Quantum science"/>
     <summary>Defense Intelligence Agency | White Paper 2028-12-26 | Open research ideas responding to current DIA needs, including AI/ML, sensing and mission science, analytics, quantum information and emerging technologies. Unclassified research scope only. Exclude classified submissions and closed Need2. Commercial services not automatically in research catalog. Institution consent and senior-official acknowledgement before negotiation; no guaranteed funding. Cu…</summary>
-  </entry>
-  <entry>
-    <title>QBI Topic: Independent Verification and Validation</title>
-    <link href="https://sam.gov/workspace/contract/opp/e557c456c20243a5a0af2a3aa9fa5c59/view"/>
-    <id>urn:funding-finder:darpa-iarpa-research-solicitations:darpa-iarpa%3Adarpa-darpapa260201</id>
-    <updated>2025-11-17T00:00:00Z</updated>
-    <author><name>Defense Advanced Research Projects Agency (DARPA)</name></author>
-    <category term="Quantum science"/>
-    <summary>Defense Advanced Research Projects Agency (DARPA) | Application 2027-01-15 | DARPA is issuing a Quantum Benchmarking Initiative topic (QBIT) inviting submissions of innovative infrastructure, equipment, and expertise available to provide independent verification and validation. | See Program Summary In the simplest terms, the Quantum Benchmarking Initiative (QBI) seeks to determine whether it’s possible to build an industrially-useful computer by 2033. Specifically, QBI is…</summary>
   </entry>
   <entry>
     <title>Computer and Information Science and Engineering (CISE): Future Computing Research (Future CoRe)</title>

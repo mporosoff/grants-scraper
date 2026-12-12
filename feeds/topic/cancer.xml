@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)</title>
@@ -17,6 +17,24 @@
     <category term="Data science"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-06-11 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement and sustainment of informatics tools, software, and research resources that enable the acquisition, management, analysis, visualization, and interpretation of data across the cancer research continuum, including cancer biology, diagnosis and treatment, early detection, risk assessment and preventi…</summary>
+  </entry>
+  <entry>
+    <title>Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364371"/>
+    <id>urn:funding-finder:grants-gov:364371</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-30 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As components of the NCI's Cancer Preventio…</summary>
+  </entry>
+  <entry>
+    <title>Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364369"/>
+    <id>urn:funding-finder:grants-gov:364369</id>
+    <updated>2027-03-30T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Estimated Application 2027-06-30 | NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As a component of the NCI's Cancer Preventi…</summary>
   </entry>
   <entry>
     <title>Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)</title>
@@ -629,32 +647,5 @@ a high level of innovation and creativity. The goal is to support the best young
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
     <summary>National Institutes of Health | Application 2028-09-07 | This funding opportunity announcement (FOA) encourages the submission of exploratory/developmental research grant (R21) applications that focus on different aspects of cancer control by modifying behavior, screening, and understanding etiologic factors contributing to the development of cancer, and developing ways to control cancer. The overarching goal is to provide support to promote the early a…</summary>
-  </entry>
-  <entry>
-    <title>Modular R01s in Cancer Control and Population Sciences (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357030"/>
-    <id>urn:funding-finder:grants-gov:357030</id>
-    <updated>2024-11-07T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Cancer"/>
-    <category term="Data science"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <summary>National Institutes of Health | Application 2028-01-07 | This Notice of Funding Opportunity (NOFO) encourages applications for research in cancer control and population sciences. The overarching goal is to provide support to promote research efforts on novel scientific ideas that have the potential to substantially advance cancer research in statistical and analytic methods, epidemiology, cancer survivorship, cancer-related behaviors and behavioral inte…</summary>
-  </entry>
-  <entry>
-    <title>Academic-Industrial Partnerships (AIP) to Translate and Validate In Vivo Imaging Systems (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357018"/>
-    <id>urn:funding-finder:grants-gov:357018</id>
-    <updated>2024-11-06T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <category term="Data science"/>
-    <category term="Education and workforce"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <summary>National Institutes of Health | Application 2027-01-07 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) intends to stimulate translation of scientific discoveries and engineering developments in imaging, data science and/or spectroscopic technologies into methods or tools that address contemporary problems in understanding the fundamental biology, potential risk of development, diagnosis, treatment, and/or disease…</summary>
   </entry>
 </feed>

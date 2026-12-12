@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -194,6 +194,35 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-27 | The CDC announces the availability of FY 2027 funds for a cooperative agreement to continue enhanced national surveillance for human prion diseases, also known as transmissible spongiform encephalopathies (TSEs), in the United States. The purpose is to continue an active surveillance program to help confirm suspected and clinically diagnosed cases of human prion disease and to monitor the occurren…</summary>
+  </entry>
+  <entry>
+    <title>NEA Grants for Arts Projects 1, FY 2028</title>
+    <link href="https://www.grants.gov/search-results-detail/364363"/>
+    <id>urn:funding-finder:grants-gov:364363</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>National Endowment for the Arts</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <summary>National Endowment for the Arts | Application 2027-02-11 | Grants for Arts Projects (GAP) provides project-based funding for organizations in the areas of Arts Education, Challenge America, Dance, Design &amp; Our Town, Folk &amp; Traditional Arts, Literary Arts, Local Arts Agencies, Museums, Music, Opera, Presenting &amp; Multidisciplinary Works, Theater &amp; Musical Theater, and Visual and Media Arts. Funded activities may include a wide range of arts projects describ…</summary>
+  </entry>
+  <entry>
+    <title>NEA Research Grants in the Arts, FY 2028</title>
+    <link href="https://www.grants.gov/search-results-detail/364364"/>
+    <id>urn:funding-finder:grants-gov:364364</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>National Endowment for the Arts</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <summary>National Endowment for the Arts | Application 2027-03-29 | Research Grants in the Arts (RGA) support research studies that investigate the value and/or impact of the arts in American life. Applicants are encouraged to focus their project on one of three priority areas: Arts and Health, Arts and the Economy, or Arts and Education.</summary>
+  </entry>
+  <entry>
+    <title>NEA Research Labs, FY 2028</title>
+    <link href="https://www.grants.gov/search-results-detail/364365"/>
+    <id>urn:funding-finder:grants-gov:364365</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>National Endowment for the Arts</name></author>
+    <category term="Arts and culture"/>
+    <summary>National Endowment for the Arts | Application 2027-03-29 | The NEA Research Labs program funds long-term research agendas that include multiple empirical studies and the dissemination of various products or services for promoting public knowledge about the arts and their contributions to American life. Each Lab must include an interdisciplinary team of researchers, a technical working group, and an arts partner.</summary>
   </entry>
   <entry>
     <title>FY 2027 Sports Visitor Program</title>
@@ -605,37 +634,5 @@
     <category term="Arts and culture"/>
     <category term="Education and workforce"/>
     <summary>National Institutes of Health | Application 2027-06-14 | This Notice of Funding Opportunity (NOFO) encourages applications for support of resources that will provide access to state-of-the-art equipment, technologies, research tools, materials, organisms, software, and/or services to a substantial regional (multi-state) or national user base. Only those resources with technical capabilities that fall within the NIGMS-supported program areas are eligible…</summary>
-  </entry>
-  <entry>
-    <title>Staff Research Program</title>
-    <link href="https://www.grants.gov/search-results-detail/359236"/>
-    <id>urn:funding-finder:grants-gov:359236</id>
-    <updated>2025-06-03T00:00:00Z</updated>
-    <author><name>Dept of the Army -- Materiel Command</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Materials science"/>
-    <summary>Dept of the Army -- Materiel Command | Application 2030-06-02 | The ARO is soliciting proposals for Staff Research Program opportunities. The purpose of the program is to enable ARO scientific staff to maintain and expand professional competence in support of fulfilling the ARO mission through the conduct of hands-on, basic research. The staff research will be performed collaboratively with institutions external to ARO. Staff research efforts will involve scie…</summary>
-  </entry>
-  <entry>
-    <title>The Research on Research Security Program (RoRS)</title>
-    <link href="https://www.grants.gov/search-results-detail/358684"/>
-    <id>urn:funding-finder:grants-gov:358684</id>
-    <updated>2025-04-16T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Arts and culture"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>U.S. National Science Foundation | Posted | NSF is committed to securing the nation's research enterprise as part of its core mission. The Research on Research Security (RoRS) program will advance the understanding of the full scope, potential, challenges, and nature of the research on research security field through scholarly evidence. Background The following activities provide background and context for developing proposals to submit to …</summary>
-  </entry>
-  <entry>
-    <title>Intervention Research to Improve Native American Health (R34 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358373"/>
-    <id>urn:funding-finder:grants-gov:358373</id>
-    <updated>2025-01-22T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>National Institutes of Health | Application 2027-01-07 | The purpose of this notice of funding opportunity (NOFO) is to support research on interventions to improve health in Native American (NA) populations. This includes 1) etiologic research, where there is a significant gap in knowledge, that will directly inform intervention development or adaptations, 2) research that develops, adapts, or tests the efficacy or effectiveness of health promotion and…</summary>
   </entry>
 </feed>

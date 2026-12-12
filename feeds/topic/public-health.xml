@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-10T15:13:01Z</updated>
+  <updated>2026-12-12T03:31:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -450,7 +450,7 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <category term="Transportation"/>
-    <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-03-08 | This forecast is for CDC's Core State Injury Prevention Program (Core SIPP), a cooperative agreement to support public health infrastructure, data, and partnerships to use data to identify potential risk and inform the implementation of strategies to prevent unintentional injury. Actions using the best available evidence are intended to increase protective factors and reduce risk factors for injur…</summary>
+    <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-03-08 | This forecast is for CDC's Core State Injury Prevention Program (Core SIPP), a cooperative agreement to support public health infrastructure, data systems, and partnerships to strengthen the use of data to prevent injury. This approach includes building capacity to engage in robust, state-based data collection and surveillance and strengthening collaborations and partnerships to build capacity to …</summary>
   </entry>
   <entry>
     <title>Promoting Cancer Surveillance Workforce, Education, and Data Use</title>
@@ -580,6 +580,16 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This NOFO will provide critical disease modeling to inform decision making on the development of strategies for cVDPV2 outbreak response, optimal surveillance upon global WPV eradication, and surveillance to detect containment breaches. It will also build capacity for a diverse public health workforce of statistical and mathematical modelers. Additionally, models will assess economic implications …</summary>
   </entry>
   <entry>
+    <title>High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/360546"/>
+    <id>urn:funding-finder:grants-gov:360546</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Public health"/>
+    <summary>National Institutes of Health | Application 2028-02-11 | The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the United States Food and Drug Administration (FDA) Center for Tobacco Products (CTP) are issuing a Notice of Funding Opportunity (NOFO) soliciting R01 applications for High-Priority Research Projects in Tobacco Regulatory Science (Clinical Trial Optional).The FDA and NIH share an interest in supporting re…</summary>
+  </entry>
+  <entry>
     <title>Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence</title>
     <link href="https://www.grants.gov/search-results-detail/364346"/>
     <id>urn:funding-finder:grants-gov:364346</id>
@@ -630,17 +640,5 @@
     <author><name>Centers for Disease Control and Prevention - ERA</name></author>
     <category term="Public health"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | The Centers for Disease Control and Prevention’s (CDC) National Center for Injury Prevention and Control (NCIPC, Injury Center) is soliciting investigator-initiated research to develop, implement, and rigorously evaluate strategies to address and overcome barriers to implementing evidence-based linkage to care services in health care settings. Strategies should focus on individuals with opioid use…</summary>
-  </entry>
-  <entry>
-    <title>National Urban Indian Health Program (Education and Research)</title>
-    <link href="https://www.grants.gov/search-results-detail/363494"/>
-    <id>urn:funding-finder:grants-gov:363494</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Indian Health Service</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Indian Health Service | Estimated Application 2027-02-01 | The purpose of the NUIBH program is to strengthen behavioral health services for Urban Indian communities by increasing awareness, advocacy, education, and collaboration nationwide. The program supports Urban Indian Organizations (UIOs) through technical assistance, training, information sharing, strategic planning, and quality improvement to expand culturally appropriate behavioral health service…</summary>
   </entry>
 </feed>
