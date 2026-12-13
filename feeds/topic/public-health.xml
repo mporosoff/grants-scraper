@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -208,6 +208,16 @@
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | This NOFO will support organizations to strengthen national chronic disease education and awareness for chronic diseases that are not supported through disease-specific CDC funding by implementing activities that enhance surveillance, address priority evidence gaps, develop and disseminate evidence-based educational resources, strengthen strategic partnerships, and promote the adoption of evidence…</summary>
   </entry>
   <entry>
+    <title>Healthy Tomorrows Partnership for Children Program (HTPCP)</title>
+    <link href="https://www.grants.gov/search-results-detail/363533"/>
+    <id>urn:funding-finder:grants-gov:363533</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to c…</summary>
+  </entry>
+  <entry>
     <title>Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use</title>
     <link href="https://www.grants.gov/search-results-detail/363592"/>
     <id>urn:funding-finder:grants-gov:363592</id>
@@ -271,6 +281,15 @@
     <category term="Environmental science"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCEH | Estimated Application 2027-04-19 | The purpose of this Notice of Funding Opportunity is to support state, local, tribal, and territorial public health laboratories in conducting high-quality biomonitoring and assessing human exposure to environmental chemicals within their jurisdictions. Strengthened laboratory capacity for exposure assessment will help jurisdictions identify and reduce harmful exposures and evaluate the effectiven…</summary>
+  </entry>
+  <entry>
+    <title>Preventive Health and Health Services Block Grant - 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364377"/>
+    <id>urn:funding-finder:grants-gov:364377</id>
+    <updated>2027-02-02T00:00:00Z</updated>
+    <author><name>Centers for Disease Control-PHIC</name></author>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control-PHIC | Estimated Application 2027-04-13 | Key Goals: This program enables recipients to implement innovative and community-driven methods that meet their priority public health needs. Examples include, but are not limited to: • Addressing emerging health issues and gaps • Decreasing premature death and disabilities by focusing on the leading preventable risk factors • Supporting local programs to achieve healthy communities • Establishing…</summary>
   </entry>
   <entry>
     <title>NLM Grants for Scholarly Works in Biomedicine and Health (G13 Clinical Trial Not Allowed)</title>
@@ -429,17 +448,6 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Public health agencies across the United States continue to face persistent infrastructure gaps while responding to increasingly complex and evolving public health challenges. Strengthening public health infrastructure is essential to ensuring communities receive the foundational public health services they depend on and that health agencies are equipped to address current and emerging threats. Th…</summary>
-  </entry>
-  <entry>
-    <title>Childhood Asthma in Urban Settings Clinical Research Network</title>
-    <link href="https://www.grants.gov/search-results-detail/362950"/>
-    <id>urn:funding-finder:grants-gov:362950</id>
-    <updated>2027-01-08T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-28 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Childhood Asthma in Urban Settings Clinical Research Network (CAUSE) network. The CAUSE network will support multi-site clinical studies and trials on the prevention and treatment of asthma in economically disadvantaged pediatric populations where disease burden is hi…</summary>
   </entry>
   <entry>
     <title>Core State Injury Prevention Program (Core SIPP)</title>
@@ -631,14 +639,5 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2030-03-16 | This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies inclu…</summary>
-  </entry>
-  <entry>
-    <title>Improving Linkage to Care for People with Opioid Use Disorder (U01)</title>
-    <link href="https://www.grants.gov/search-results-detail/363058"/>
-    <id>urn:funding-finder:grants-gov:363058</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Centers for Disease Control and Prevention - ERA</name></author>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-02-01 | The Centers for Disease Control and Prevention’s (CDC) National Center for Injury Prevention and Control (NCIPC, Injury Center) is soliciting investigator-initiated research to develop, implement, and rigorously evaluate strategies to address and overcome barriers to implementing evidence-based linkage to care services in health care settings. Strategies should focus on individuals with opioid use…</summary>
   </entry>
 </feed>

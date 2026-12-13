@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/infectious-disease.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -238,17 +238,6 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-03-15 | The purpose of this program is to supplement formula-based funding provided through the HIV Care Grant Program - RWHAP Part B States/Territories Formula and AIDS Drug Assistance Program (ADAP) Formula and ADAP Supplemental Awards Notice of Funding Opportunity.</summary>
   </entry>
   <entry>
-    <title>Childhood Asthma in Urban Settings Clinical Research Network</title>
-    <link href="https://www.grants.gov/search-results-detail/362950"/>
-    <id>urn:funding-finder:grants-gov:362950</id>
-    <updated>2027-01-08T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-28 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Childhood Asthma in Urban Settings Clinical Research Network (CAUSE) network. The CAUSE network will support multi-site clinical studies and trials on the prevention and treatment of asthma in economically disadvantaged pediatric populations where disease burden is hi…</summary>
-  </entry>
-  <entry>
     <title>Asthma and Allergic Diseases Cooperative Research Centers</title>
     <link href="https://www.grants.gov/search-results-detail/362953"/>
     <id>urn:funding-finder:grants-gov:362953</id>
@@ -271,6 +260,15 @@
     <summary>Centers for Disease Control-GHC | Estimated Application 2027-02-12 | This notice of funding opportunity (NOFO) will support global polio eradication, measles and rubella elimination, and the strengthening of sustainable, resilient immunization systems to respond to, recover from, and prepare for public health emergencies by: Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)Improving vaccine-preventa…</summary>
   </entry>
   <entry>
+    <title>Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)</title>
+    <link href="https://www.grants.gov/search-results-detail/362731"/>
+    <id>urn:funding-finder:grants-gov:362731</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <author><name>Centers for Disease Control - NCHHSTP</name></author>
+    <category term="Infectious disease"/>
+    <summary>Centers for Disease Control - NCHHSTP | Application 2027-02-16 | This NOFO supports integrated viral hepatitis surveillance and prevention programs in states, territories, and large cities in the United States. Key strategies include viral hepatitis outbreak response and surveillance for hepatitis A, acute and chronic hepatitis B, and acute, chronic, and perinatal hepatitis C. Surveillance activities include developing and utilizing disease registries, conducti…</summary>
+  </entry>
+  <entry>
     <title>HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards</title>
     <link href="https://www.grants.gov/search-results-detail/363160"/>
     <id>urn:funding-finder:grants-gov:363160</id>
@@ -287,15 +285,6 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Infectious disease"/>
     <summary>Health Resources and Services Administration | Application 2027-02-08 | The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.</summary>
-  </entry>
-  <entry>
-    <title>Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)</title>
-    <link href="https://www.grants.gov/search-results-detail/362731"/>
-    <id>urn:funding-finder:grants-gov:362731</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCHHSTP</name></author>
-    <category term="Infectious disease"/>
-    <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-02-16 | This NOFO supports integrated viral hepatitis surveillance and prevention programs in states, territories, and large cities in the United States. Key strategies include viral hepatitis outbreak response and surveillance for hepatitis A, acute and chronic hepatitis B, and acute, chronic, and perinatal hepatitis C. Surveillance activities include developing and utilizing disease registries, conducti…</summary>
   </entry>
   <entry>
     <title>Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)</title>
@@ -635,5 +624,16 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Infectious disease"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2028-01-25 | This Notice of Funding Opportunity (NOFO) solicits applications to develop shared-use research facilities or research-supporting facilities that enable collaborative research and benefit broad research communities at large. The NOFO supports two existing construction programs: the Biomedical Research Facilities (BRF) program and the HIV/AIDS Research Facilities (HRF) program. The BRF program suppo…</summary>
+  </entry>
+  <entry>
+    <title>NARMS Cooperative Agreement Program to Strengthen Antibiotic Resistance Surveillance in Retail Food Specimens</title>
+    <link href="https://www.grants.gov/search-results-detail/360006"/>
+    <id>urn:funding-finder:grants-gov:360006</id>
+    <updated>2025-07-11T00:00:00Z</updated>
+    <author><name>Food and Drug Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Infectious disease"/>
+    <category term="Public health"/>
+    <summary>Food and Drug Administration | Letter Of Intent 2027-03-01 | This Funding Opportunity Announcement (FOA) issued by the Food and Drug Administration (FDA), Center for Veterinary Medicine (CVM), builds upon the National Antimicrobial Resistance Monitoring System (NARMS) which was initiated in 1996 as one of the key activities in a national action plan to combat antibiotic resistance threats. The purpose of this FOA is to protect and promote public health by e…</summary>
   </entry>
 </feed>

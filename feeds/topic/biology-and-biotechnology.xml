@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -412,17 +412,6 @@
     <summary>National Institutes of Health | Estimated Application 2027-06-04 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits grant applications proposing to develop innovative technologies for cancer research or clinical care. The emphasis of this NOFO is on early-stage projects proposing proof-of-concept/pilot studies to test the technical feasibility of the proposed method, tool, assay, platform, or instrument. Well-suited …</summary>
   </entry>
   <entry>
-    <title>Childhood Asthma in Urban Settings Clinical Research Network</title>
-    <link href="https://www.grants.gov/search-results-detail/362950"/>
-    <id>urn:funding-finder:grants-gov:362950</id>
-    <updated>2027-01-08T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Infectious disease"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-28 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Childhood Asthma in Urban Settings Clinical Research Network (CAUSE) network. The CAUSE network will support multi-site clinical studies and trials on the prevention and treatment of asthma in economically disadvantaged pediatric populations where disease burden is hi…</summary>
-  </entry>
-  <entry>
     <title>Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)</title>
     <link href="https://www.grants.gov/search-results-detail/363281"/>
     <id>urn:funding-finder:grants-gov:363281</id>
@@ -642,5 +631,15 @@
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2028-10-10 | This Notice of Funding Opportunity (NOFO) supports the translation of genome editing and other biologic therapies for Alzheimer's Disease-Related Dementias (ADRD). The program spans the full translational pipeline, from therapeutic lead optimization and drug product development through IND-enabling studies and early clinical evaluation. Supported activities may include optimization of editing cons…</summary>
+  </entry>
+  <entry>
+    <title>Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/360946"/>
+    <id>urn:funding-finder:grants-gov:360946</id>
+    <updated>2026-11-03T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <summary>National Institutes of Health | Application 2029-11-16 | The purpose of the Notice of Funding Opportunity (NOFO) is to support the analytical and clinical validation of molecular, cellular, and imaging biomarkers and assays for cancer detection, diagnosis, prognosis, monitoring, prediction of response or resistance to treatment, cancer prevention and control, as well as pharmacodynamic markers and markers of toxicity. Utilizing either a phased UH2/UH3 o…</summary>
   </entry>
 </feed>

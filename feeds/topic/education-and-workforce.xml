@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -324,6 +324,15 @@
     <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
   </entry>
   <entry>
+    <title>Autism CARES Act National Interdisciplinary Training Resource Center</title>
+    <link href="https://www.grants.gov/search-results-detail/364385"/>
+    <id>urn:funding-finder:grants-gov:364385</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The Autism CARES Act National Interdisciplinary Training Resource Center ("Resource Center") provides technical assistance (TA) and resources to strengthen the capacity of MCHB Autism CARES funded interdisciplinary training programs. These programs train health professionals and others to screen, diagnose and rule out autism/developmental disabilities (DD) across the lifespan, and provide evidence…</summary>
+  </entry>
+  <entry>
     <title>Chronic Disease Education and Awareness</title>
     <link href="https://www.grants.gov/search-results-detail/364055"/>
     <id>urn:funding-finder:grants-gov:364055</id>
@@ -334,6 +343,53 @@
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | This NOFO will support organizations to strengthen national chronic disease education and awareness for chronic diseases that are not supported through disease-specific CDC funding by implementing activities that enhance surveillance, address priority evidence gaps, develop and disseminate evidence-based educational resources, strengthen strategic partnerships, and promote the adoption of evidence…</summary>
   </entry>
   <entry>
+    <title>Healthy Tomorrows Partnership for Children Program (HTPCP)</title>
+    <link href="https://www.grants.gov/search-results-detail/363533"/>
+    <id>urn:funding-finder:grants-gov:363533</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to c…</summary>
+  </entry>
+  <entry>
+    <title>Leadership Education in Adolescent Health (LEAH)</title>
+    <link href="https://www.grants.gov/search-results-detail/363410"/>
+    <id>urn:funding-finder:grants-gov:363410</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The Leadership Education in Adolescent Health (LEAH) Program establishes adolescent and young adult (AYA) health graduate training programs that aim to expand access to high quality, team-based health care for the AYA population. The LEAH program trains health care professionals who can address chronic disease prevention in adolescents and young adults.</summary>
+  </entry>
+  <entry>
+    <title>Maternal and Child Health (MCH) Nutrition Training Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363411"/>
+    <id>urn:funding-finder:grants-gov:363411</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of this program is to improve the nutrition and overall well-being of mothers, children, and families. MCH Nutrition Training Programs will provide interdisciplinary graduate education to build a skilled workforce, provide technical assistance to state Title V and other MCH programs, expand nutrition education and career pathways, and improve access to high-quality nutrition services t…</summary>
+  </entry>
+  <entry>
+    <title>National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)</title>
+    <link href="https://www.grants.gov/search-results-detail/364387"/>
+    <id>urn:funding-finder:grants-gov:364387</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH) is to support hemophilia treatment centers (HTC) with improving access to coordinated evidence-based comprehensive care for individuals with hemophilia and other related bleeding and clotting disorders. The National Coordinating Center for Regional Excellence for Acce…</summary>
+  </entry>
+  <entry>
+    <title>Pediatric Pulmonary Centers (PPC) Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364390"/>
+    <id>urn:funding-finder:grants-gov:364390</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Pediatric Pulmonary Centers (PPC) program is to provide interdisciplinary training to improve the health of infants, children, and adolescents with chronic respiratory conditions, sleep disorders, and other related special health care needs. PPCs promote chronic disease prevention by focusing on early intervention to optimize respiratory health, mitigate environmental exposures …</summary>
+  </entry>
+  <entry>
     <title>Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use</title>
     <link href="https://www.grants.gov/search-results-detail/363592"/>
     <id>urn:funding-finder:grants-gov:363592</id>
@@ -342,6 +398,16 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | CDC announces the availability of fiscal year (FY) 2027 funds to implement CDC-RFA-DP-27-0072, Promoting Population Health through Increased Capacity in Alcohol Epidemiology and the Prevention of Excessive Alcohol Use. The purpose of this NOFO is to build state capacity in alcohol epidemiology and provide the tools and information needed to perform core public health functions related to excessive…</summary>
+  </entry>
+  <entry>
+    <title>Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks)</title>
+    <link href="https://www.grants.gov/search-results-detail/363693"/>
+    <id>urn:funding-finder:grants-gov:363693</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Transportation"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) is to improve access to coordinated evidence-based comprehensive care for individuals with hemophilia and other related bleeding and clotting disorders. This program will expand access to comprehensive care, conduct quality improvement projects, train the workforce, provide ongoing educ…</summary>
   </entry>
   <entry>
     <title>Alheimer's Disease Programs Initiative (ADPI) - State Programs for Dementia Specific Respite</title>
@@ -544,72 +610,5 @@
     <author><name>Centers for Disease Control - NCCDPHP</name></author>
     <category term="Education and workforce"/>
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-26 | The NOFO will support three complementary components to (1) engage national, state, and community partners; (2) provide training and technical assistance to funded recipients and healthcare organizations to use data, conduct quality improvement, and support healthcare referral networks; and (3) support U.S. and territorial maternity hospitals to safely implement and sustain evidence-based breastfe…</summary>
-  </entry>
-  <entry>
-    <title>Infant-Toddler Court Program-State Awards</title>
-    <link href="https://www.grants.gov/search-results-detail/363512"/>
-    <id>urn:funding-finder:grants-gov:363512</id>
-    <updated>2027-01-21T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
-  </entry>
-  <entry>
-    <title>Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements</title>
-    <link href="https://www.grants.gov/search-results-detail/363450"/>
-    <id>urn:funding-finder:grants-gov:363450</id>
-    <updated>2027-01-18T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of the Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) program is to develop and deliver technical assistance (TA) that supports existing and potential Health Center Program award recipients and look-alikes (LALs), hereafter referred to as health centers, both directly and collaboratively with other HRSA-funded TA programs. PCAs will improve the health of medica…</summary>
-  </entry>
-  <entry>
-    <title>Strengthening U.S. Public Health Infrastructure Through Tailored Support</title>
-    <link href="https://www.grants.gov/search-results-detail/364314"/>
-    <id>urn:funding-finder:grants-gov:364314</id>
-    <updated>2027-01-10T00:00:00Z</updated>
-    <author><name>Centers for Disease Control-PHIC</name></author>
-    <category term="Data science"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
-  </entry>
-  <entry>
-    <title>Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems</title>
-    <link href="https://www.grants.gov/search-results-detail/364270"/>
-    <id>urn:funding-finder:grants-gov:364270</id>
-    <updated>2027-01-10T00:00:00Z</updated>
-    <author><name>Centers for Disease Control-PHIC</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Public health agencies across the United States continue to face persistent infrastructure gaps while responding to increasingly complex and evolving public health challenges. Strengthening public health infrastructure is essential to ensuring communities receive the foundational public health services they depend on and that health agencies are equipped to address current and emerging threats. Th…</summary>
-  </entry>
-  <entry>
-    <title>Limited Competition: BRAIN Initiative: Promoting Health for All Through BRAIN Technology Partnerships</title>
-    <link href="https://www.grants.gov/search-results-detail/363848"/>
-    <id>urn:funding-finder:grants-gov:363848</id>
-    <updated>2027-01-09T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Neuroscience"/>
-    <summary>National Institutes of Health | Estimated Application 2027-06-17 | The Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative, a collaboration of Federal and non-Federal partners led by NIH, intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to accelerate the scientific impact and broad research adoption of BRAIN Initiative-relevant neurotechologies at institutions with limited NIH Research Project Grant f…</summary>
-  </entry>
-  <entry>
-    <title>Health Workforce Research Center (HWRC)</title>
-    <link href="https://www.grants.gov/search-results-detail/363112"/>
-    <id>urn:funding-finder:grants-gov:363112</id>
-    <updated>2027-01-08T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-03-09 | The Health Workforce Research Centers support research that helps decision-makers at the federal, state, and local levels understand health workforce needs.</summary>
-  </entry>
-  <entry>
-    <title>National Center for Law and Elder Rights</title>
-    <link href="https://www.grants.gov/search-results-detail/364156"/>
-    <id>urn:funding-finder:grants-gov:364156</id>
-    <updated>2027-01-05T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Education and workforce"/>
-    <summary>Administration for Community Living | Estimated Application 2027-03-05 | Section 420(a)(1) of the Older Americans Act (OAA) requires a national legal assistance support system which provides, develops, and supports legal assistance activities for older individuals, including case consultations, training, the provision of substantive legal advice and assistance, and assistance in the design, implementation, and administration of legal assistance delivery systems to loca…</summary>
   </entry>
 </feed>
