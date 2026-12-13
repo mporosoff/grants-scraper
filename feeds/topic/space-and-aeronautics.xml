@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/space-and-aeronautics.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/space-and-aeronautics.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NASA Innovative Advanced Concepts (NIAC) Phase III</title>
@@ -98,6 +98,8 @@
     <author><name>Air Force Office of Scientific Research</name></author>
     <category term="Education and workforce"/>
     <category term="Space and aeronautics"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
     <summary>Air Force Office of Scientific Research | Application 2027-04-02 | The Air Force Office of Scientific Research, in partnership with the Air Force Research Lab (AFRL) Air Warfare Directorate (RA), intends to provide support for a multidisciplinary team of scientists and engineers at U.S. universities to establish a university-led Center for High-Speed Aerothermoelasticity. This multidisciplinary, basic research initiative focuses on investigating complex problem s…</summary>
   </entry>
   <entry>

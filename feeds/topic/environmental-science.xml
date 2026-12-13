@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-12T03:31:37Z</updated>
+  <updated>2026-12-13T02:07:56Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -103,6 +103,27 @@
     <category term="Environmental science"/>
     <category term="Infectious disease"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-05-20 | The proposed international hybrid Notice of Funding Opportunity (NOFO) will link non-research implementation with targeted research that advances CDC's mission to address antimicrobial resistance (AR) across multiple bacterial and fungal pathogens, healthcare-associated infections (HAIs), and emerging infectious disease threats including viral pathogens across healthcare, community, and environmen…</summary>
+  </entry>
+  <entry>
+    <title>Maternal and Child Health Encounters Networks (MCHEK)</title>
+    <link href="https://www.grants.gov/search-results-detail/363412"/>
+    <id>urn:funding-finder:grants-gov:363412</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Environmental science"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
+  </entry>
+  <entry>
+    <title>Pediatric Pulmonary Centers (PPC) Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364390"/>
+    <id>urn:funding-finder:grants-gov:364390</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Pediatric Pulmonary Centers (PPC) program is to provide interdisciplinary training to improve the health of infants, children, and adolescents with chronic respiratory conditions, sleep disorders, and other related special health care needs. PPCs promote chronic disease prevention by focusing on early intervention to optimize respiratory health, mitigate environmental exposures …</summary>
   </entry>
   <entry>
     <title>Rehabilitation Engineering Research Center on Technologies for People Who are Blind or have Low Vision</title>
@@ -237,15 +258,24 @@
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish a WTC Youth Research Coordinating Center ("Center") through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research cohort for emerging he…</summary>
   </entry>
   <entry>
-    <title>Maternal and Child Health Encounters Networks (MCHEK)</title>
-    <link href="https://www.grants.gov/search-results-detail/363412"/>
-    <id>urn:funding-finder:grants-gov:363412</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Artificial intelligence and machine learning"/>
+    <title>Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey</title>
+    <link href="https://www.grants.gov/search-results-detail/364378"/>
+    <id>urn:funding-finder:grants-gov:364378</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
     <category term="Environmental science"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
+    <summary>Environmental Protection Agency | Application 2027-02-05 | The U.S. Environmental Protection Agency’s (EPA) Chesapeake Bay Program Office (CBPO) is announcing a Notice of Funding Opportunity (NOFO) to conduct the annual aerial survey of submerged aquatic vegetation (SAV), which refers to underwater grasses, for the 2027 and 2028 survey seasons. Conducted since 1984, the annual SAV survey is one of the longest standing measures of ecological health of the …</summary>
+  </entry>
+  <entry>
+    <title>National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364383"/>
+    <id>urn:funding-finder:grants-gov:364383</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <author><name>DOC NOAA - ERA Production</name></author>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Water"/>
+    <summary>DOC NOAA - ERA Production | Application 2027-02-12 | The National Estuarine Research Reserve System (NERRS) consists of estuarine areas of the United States and its territories designated and managed for research and educational purposes (Reserve) as specified in 15 C.F.R. Part 921. By funding Reserve lead agencies and universities to conduct land acquisition and construction projects that support the NERRS mission, NOAA will strengthen protection o…</summary>
   </entry>
   <entry>
     <title>21st Century Conservation Service Corps - National Youth and Veteran Cooperative Agreements</title>
@@ -647,32 +677,5 @@
     <category term="Environmental science"/>
     <category term="Transportation"/>
     <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities for Community-wide Assessment Grants for States and Tribes include:• States (i.e., State agencies that are subject to the direct control of the governor or other elected executive officials such as …</summary>
-  </entry>
-  <entry>
-    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
-    <link href="https://www.grants.gov/search-results-detail/364198"/>
-    <id>urn:funding-finder:grants-gov:364198</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Environmental Protection Agency</name></author>
-    <category term="Environmental science"/>
-    <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
-  </entry>
-  <entry>
-    <title>FY27 Guidelines for Brownfield Cleanup Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364202"/>
-    <id>urn:funding-finder:grants-gov:364202</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Environmental Protection Agency</name></author>
-    <category term="Environmental science"/>
-    <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all threshold eligibility…</summary>
-  </entry>
-  <entry>
-    <title>FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364201"/>
-    <id>urn:funding-finder:grants-gov:364201</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Environmental Protection Agency</name></author>
-    <category term="Environmental science"/>
-    <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
   </entry>
 </feed>
