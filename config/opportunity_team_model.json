@@ -22021,7 +22021,7 @@
       "key": "36392ac3b6c760be6d6df6a5484c86bbcebb42027c018493643c14bb40705c85",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -22621,7 +22621,7 @@
       "key": "edd05240d47a57dfa14c7719525390c1562b0edc9865afccb38c0ef76d4fcaed",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -22635,7 +22635,7 @@
       "key": "3015de2cc0443edd432adaf7ce483a625554d73663194ed33428ba9c3faa8e23",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -22649,7 +22649,7 @@
       "key": "0a546940bd03910acbe6744f6988144387277b7062bc859f05b3761f7962d90d",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -25781,7 +25781,7 @@
       "key": "91b46ac67e09b525f96d2eb1212c94f7e433f8fb2d62150c51e70a9637a8e539",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -26123,7 +26123,7 @@
       "key": "d9912566803a0f11b8cbb96607015cc2ea0fb13880213319d06ab1b7c2e78fdc",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -26522,7 +26522,7 @@
       "key": "27202c5842423d47afca759e136f5e1a51d2c7fd82578385bf813b86684e279b",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -28697,7 +28697,7 @@
       "key": "f1a2432305afa1dd0f4476a60f2a24c5c760ea1beaeb8b93b631589c775ee9a9",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -32523,7 +32523,7 @@
       "key": "9eb462ad25ef34e146d04d6b3847de855baa7762608ac575716e7b38d8126806",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33573,7 +33573,7 @@
       "key": "e608dac6b29ca52f2582832646fc793b9cd56adb40152fc1bb414735f2a93778",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34105,7 +34105,7 @@
       "key": "2277ea62c95c47cffeefdf0f64c3af665caa2414d3890416ec0cc1ca21b03729",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34119,7 +34119,7 @@
       "key": "3545e6230346ddcd6458d05f28331ae006265813ca7a41195cf854c78cf88046",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "source_changed"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34413,7 +34413,7 @@
       "key": "7977f80f2337ca0709282311bd72c5906d837a9546325a2f965fd0f031458e8a",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34427,7 +34427,7 @@
       "key": "9797fe4119c1da3b9e27d149a4383e60bb37f54df3d62ca90d24fa5ad4a215e1",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34441,7 +34441,7 @@
       "key": "e0a4ca389a04f624d7bd4a02ec3cf6fb6e733c01593d1ec2ad983b0e16eb6d9a",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34455,7 +34455,7 @@
       "key": "bc6c992d0616b9ac4c2fdbe91adccaf100e6f2a4d163095cb254aaef81fa8d8a",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34469,7 +34469,7 @@
       "key": "94b298630313995daaab07cd82c3f346239ddf2f880fe753f0a8d13bd316f289",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34483,7 +34483,7 @@
       "key": "4b6dfd19a4227518113cf54e4ff61947ca01a24337fd86d94d14adea94bbc136",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34497,7 +34497,7 @@
       "key": "629082d1f05e6782dc7aa2d83ac5960673f0cd6199eb623137c9ac0e06177bff",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34511,7 +34511,7 @@
       "key": "e8118405e98c33568891df2591b255536464a9c8ab2cd5a68c7738d975775498",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34525,7 +34525,7 @@
       "key": "54af49c152b7cea224fee2172064751dad5f3903bd15a40bcc492e2bff3bf63e",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34539,7 +34539,7 @@
       "key": "37756014432ff3a1f0648ebb173a3461c61aedecc79425a91ba5cbc3af6a7674",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34553,7 +34553,7 @@
       "key": "18eb0b1b4ef0b2878aea76bd9105e2d0366fc5af761a7445c4d4a03c5e95628b",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34567,7 +34567,7 @@
       "key": "ceddd8b1548b376fe46779f973e3047f833f463f63aa4b4c40a79555326e9465",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34581,7 +34581,7 @@
       "key": "f719e15e68e2ebb5198b6518fea4142bf9e8e2ed9038c7f241c39db6b9f02119",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34595,7 +34595,7 @@
       "key": "6a587518d7b654e8b5f265dec9f6e1503ac499a3bcf477e707df459c31426370",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "new_since_accepted_snapshot"
+        "reason": "retryable_maintenance_failure"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -36221,7 +36221,7 @@
       "state": "deferred"
     }
   },
-  "generation_id": "2602c2aae3c60c2235d770f6fbc38bd5858bcfe8ae4f5bbbc57a2b69fdb4a40a",
+  "generation_id": "31019e54490ce7f27ff40ce5a2860dbb4fe5d62426c4c3867bdba160643c6792",
   "limitations": [
     "The directory may omit relevant researchers and does not imply availability or eligibility.",
     "Only bounded opportunity scopes receive proposals; broad parents require a specific child topic.",
