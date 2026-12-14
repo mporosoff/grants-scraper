@@ -4,8 +4,40 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-13T02:10:52Z</updated>
+  <updated>2026-12-14T02:03:36Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: Young Faculty Award (YFA) 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364129"/>
+    <id>urn:funding-finder:change:99e0d49b5c0520e32c5a</id>
+    <updated>2026-12-14T02:00:43.484273Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-13</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: National Digital Newspaper Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364030"/>
+    <id>urn:funding-finder:change:799f2165225d4639eaa1</id>
+    <updated>2026-12-14T02:00:43.484273Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-13</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Endowments for Advancing the Humanities</title>
+    <link href="https://www.grants.gov/search-results-detail/364195"/>
+    <id>urn:funding-finder:change:0c0b4c4bc72bbe8ba14e</id>
+    <updated>2026-12-14T02:00:43.484273Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-13</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/363696"/>
+    <id>urn:funding-finder:change:0b1dac4ca65d42668eb3</id>
+    <updated>2026-12-14T02:00:43.484273Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-13</summary>
+  </entry>
   <entry>
     <title>Deadline changed: Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/363217"/>
@@ -1573,37 +1605,5 @@
     <updated>2026-12-05T18:51:50.288878Z</updated>
     <category term="status_changed"/>
     <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: GLS Campus Suicide Prevention</title>
-    <link href="https://www.grants.gov/search-results-detail/363809"/>
-    <id>urn:funding-finder:change:e33f20a6b51e08879177</id>
-    <updated>2026-12-05T18:51:50.288878Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361448"/>
-    <id>urn:funding-finder:change:e263140181b7e098449d</id>
-    <updated>2026-12-05T18:51:50.288878Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-06-01 → 2029-06-26</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364348"/>
-    <id>urn:funding-finder:change:de2766eb205c82bd5631</id>
-    <updated>2026-12-05T18:51:50.288878Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/361522"/>
-    <id>urn:funding-finder:change:db0f9d84682ead8220bc</id>
-    <updated>2026-12-05T18:51:50.288878Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
   </entry>
 </feed>

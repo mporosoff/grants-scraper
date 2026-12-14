@@ -76,7 +76,7 @@ verified. Degradation exits visibly and opens or updates an owner-facing GitHub
 issue. UR InfoReady is a disabled shell pending a stable permissioned route.
 
 <!-- catalog-summary:start -->
-The December 13, 2026 build contains 1,181 open or current forecasted funding
+The December 14, 2026 build contains 1,181 open or current forecasted funding
 opportunities (867 posted and 314 forecasted) rather than the former 48-record
 engineering shortlist. It contains no record with a deadline before the catalog date.
 Current published sources are ARPA-H (8), Grants.gov (1,091), NASA ROSES (1), NYSERDA
@@ -602,7 +602,7 @@ presented as the FOA.
 ### Current evidence baseline
 
 <!-- catalog-evidence:start -->
-The December 13, 2026 catalog contains 1,181 current posted or forecasted opportunities:
+The December 14, 2026 catalog contains 1,181 current posted or forecasted opportunities:
 
 - 165 have a defensible direct announcement attachment (137 high confidence, 28 medium
   confidence);
