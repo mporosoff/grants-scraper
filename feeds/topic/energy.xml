@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-14T02:01:57Z</updated>
+  <updated>2026-12-15T07:47:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Communities and Local Government Program Implementation and Technical Support</title>
@@ -243,15 +243,6 @@
     <category term="Energy"/>
     <category term="Quantum science"/>
     <summary>Air Force Office of Scientific Research | Application 2027-02-19 | verify prerequisite | This is a special Notice of Funding Opportunity Announcement (NOFO) sponsored by the Air Force Office of Scientific Research (AFOSR) and Taiwan’s National Science and Technology Council (NSTC), which will hereafter generally be referred to as “we, us, our, or AFOSR.” We announce the solicitation for a three-year program entitled “Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quan…</summary>
-  </entry>
-  <entry>
-    <title>Integrated Energy Data Resource</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001EKS9GAAX"/>
-    <id>urn:funding-finder:nyserda:nyserda%3AIEDRRFI26</id>
-    <updated>2026-10-25T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2026-12-14 | Transforming New York’s electricity system to one that is cleaner, more resilient, and more affordable requires access to useful energy data. The New York State Public Service Commission (Commission) authorized the creation of an Integrated Energy Data Resource (IEDR) by NYSERDA that will securely collect, integrate, and provide access to a large and diverse set of energy-related information on on…</summary>
   </entry>
   <entry>
     <title>Genesis Mission Graduate Fellowship Pilot</title>
@@ -670,5 +661,17 @@
     <category term="Energy"/>
     <category term="Environmental science"/>
     <summary>Fish and Wildlife Service | Application 2027-04-30 | The National Fish Passage Program (NFPP) provides technical and financial assistance to partners to remove instream barriers and restore aquatic connectivity, improve community safety, and support local economies. Fish passage projects benefit communities by reducing flood risk, improving recreational opportunities, and improving roads while supporting native fish populations and aquatic ecosystem…</summary>
+  </entry>
+  <entry>
+    <title>Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)</title>
+    <link href="https://www.grants.gov/search-results-detail/363684"/>
+    <id>urn:funding-finder:grants-gov:363684</id>
+    <updated>2026-08-21T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Environmental science"/>
+    <category term="Materials science"/>
+    <category term="Energy"/>
+    <category term="Manufacturing"/>
+    <summary>U.S. National Science Foundation | Posted | The NSF Geosciences Research solicitation supports foundational research projects that advance the frontiers of knowledge across all areas of the geosciences. This solicitation calls for proposals in three programs: Atmospheric and Geospace Sciences (AGS) Program; Earth Sciences (EAR) Program; and Ocean Sciences (OCE) Program. These programs support projects that expand the frontiers of knowledge …</summary>
   </entry>
 </feed>

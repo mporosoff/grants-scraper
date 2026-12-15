@@ -1,8 +1,2731 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T02:03:36Z",
+  "generated_at": "2026-12-15T07:48:58Z",
   "retention_days": 90,
   "events": [
+    {
+      "id": "fa0dc19f992d1d16dac2",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "348260",
+      "detail": "Deadline 2027-01-14",
+      "record": {
+        "opportunity_id": "348260",
+        "opportunity_number": "23-568",
+        "title": "Human Networks and Data Science (HNDS)",
+        "agency": "U.S. National Science Foundation",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2023-05-20",
+        "close_date": "2027-01-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": "Deadline for direct submissions to Human Networks and Data Science - Core Research (HNDS-R) by permission only. Submissions with HNDS-R as secondary do not require permission and should follow the primary program's submission dates.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/348260",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-16T14:36:04.477737Z"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-14",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": "Deadline for direct submissions to Human Networks and Data Science - Core Research (HNDS-R) by permission only. Submissions with HNDS-R as secondary do not require permission and should follow the primary program's submission dates.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/348260",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-16T14:36:04.477737Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-15",
+        "version": "Synopsis 19",
+        "topic_areas": [
+          "Data science",
+          "Social and behavioral sciences"
+        ],
+        "disciplines": [
+          "Engineering and Physical Sciences"
+        ],
+        "applicant_types": [
+          "Unrestricted"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 10000,
+        "award_ceiling": 1200000,
+        "detail_page": "https://www.grants.gov/search-results-detail/348260",
+        "funding_opportunity_url": "https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf23568",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "ddd0fc436f613cbee54e",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "300997",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "300997",
+        "opportunity_number": "NNH18ZHA002N-MUSIC",
+        "title": "EONS 2018: Appendix E Minority University Research and Education Project (MUREP) for Sustainability and Innovation Collaborative – (MUSIC)",
+        "agency": "National Aeronautics and Space Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2018-02-22",
+        "close_date": null,
+        "deadlines": [],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2018-02-22",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Arts and culture",
+          "Education and workforce",
+          "Space and aeronautics",
+          "Technology development"
+        ],
+        "disciplines": [
+          "Education"
+        ],
+        "applicant_types": [
+          "Unrestricted"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 450000,
+        "detail_page": "https://www.grants.gov/search-results-detail/300997",
+        "funding_opportunity_url": "https://nspires.nasaprs.com",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "d4d428c93bbb09e42c47",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "nyserda:PON6246",
+      "detail": "Deadline 2027-01-14",
+      "record": {
+        "opportunity_id": "nyserda:PON6246",
+        "opportunity_number": "PON 6246",
+        "title": "Clean Energy Communities Cohort Track",
+        "agency": "NYSERDA",
+        "source": "NYSERDA",
+        "source_type": "State",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": "2027-01-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-14",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Education and workforce",
+          "Energy"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH",
+        "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001NEJmfAAH",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "cf2cb1a2bf60aaa79495",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "361554",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "361554",
+        "opportunity_number": "DFOP0017204",
+        "title": "Annual Program Statement for U.S. Presentation at International Art Biennales",
+        "agency": "Bureau Of Educational and Cultural Affairs",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-03-19",
+        "close_date": null,
+        "deadlines": [],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-03-19",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Arts and culture",
+          "Education and workforce"
+        ],
+        "disciplines": [
+          "Arts and Humanities"
+        ],
+        "applicant_types": [
+          "Nonprofits with 501(c)(3) status"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 375000,
+        "award_ceiling": 375000,
+        "detail_page": "https://www.grants.gov/search-results-detail/361554",
+        "funding_opportunity_url": "https://mygrants.servicenowservices.com/mygrants?id=mygrants_form&table=x_g_usd4_d_grant_funding_opportunity&sys_id=62f923901b91e6902405ea85624bcb6d&view=Default",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "c35ce7ff4d88f1121f24",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "358855",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "358855",
+        "opportunity_number": "RFA-HG-27-008",
+        "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-09",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/358855",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/358855",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-09",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Biology and biotechnology"
+        ],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 4000000,
+        "detail_page": "https://www.grants.gov/search-results-detail/358855",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "bff1b454f23ebbb401a2",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364368",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364368",
+        "opportunity_number": "O-SMART-2026-172841",
+        "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+        "agency": "SMART",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-12-10",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364368",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-12T03:30:31.219698Z",
+            "invitation_required": true,
+            "prerequisite": "invitation",
+            "invitation_evidence": {
+              "source_field": "title",
+              "quote": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+              "source_url": "https://www.grants.gov/search-results-detail/364368"
+            }
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364368",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-12T03:30:31.219698Z",
+            "invitation_required": true,
+            "prerequisite": "invitation",
+            "invitation_evidence": {
+              "source_field": "title",
+              "quote": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+              "source_url": "https://www.grants.gov/search-results-detail/364368"
+            }
+          },
+          "access": "invitation_required",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-10",
+        "version": "Synopsis 1",
+        "topic_areas": [],
+        "disciplines": [
+          "Community and Social Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": 1,
+        "award_ceiling": 1000000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364368",
+        "funding_opportunity_url": "https://smart.ojp.gov/funding/opportunities/o-smart-2025-172309",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "b15191579e157fbf1ac1",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364245",
+      "detail": "Deadline 2027-01-14",
+      "record": {
+        "opportunity_id": "364245",
+        "opportunity_number": "NEAPANS26",
+        "title": "National Services for State Arts Agencies and Regional Arts Organizations",
+        "agency": "National Endowment for the Arts",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-10",
+        "close_date": "2027-01-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": "11:59 p.m.",
+            "timezone": "Eastern",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364245",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-11T22:11:48.131372Z",
+            "document_evidence_id": "evidence-364245-f37d0c3c7f10",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              }
+            }
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-14",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": "11:59 p.m.",
+            "timezone": "Eastern",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364245",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-11T22:11:48.131372Z",
+            "document_evidence_id": "evidence-364245-f37d0c3c7f10",
+            "citation": {
+              "citation_url": "https://www.arts.gov/grants/national-services-state-arts-agencies-and-regional-arts-organizations",
+              "document_name": null,
+              "document_url": "https://www.arts.gov/grants/national-services-state-arts-agencies-and-regional-arts-organizations",
+              "extracted_at": "2026-11-11T17:59:15.163756Z",
+              "location": "section “Important Dates”",
+              "page": null,
+              "quote": "Important Dates Application Deadline: January 14, 2027, 11:59 p.m. Eastern Time.",
+              "section": "Important Dates",
+              "sha256": "df94ad57f817e4cb28c48f5a27085fff30dc868b2f5053dabf018519cb0773a0",
+              "structural_reference": {
+                "block_id": "html-22",
+                "heading_path": [
+                  "National Services for State Arts Agencies and Regional Arts Organizations",
+                  "Important Dates"
+                ],
+                "kind": "paragraph",
+                "source_position": [
+                  481,
+                  1450
+                ]
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              }
+            }
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-10",
+        "version": "Synopsis 2",
+        "topic_areas": [
+          "Arts and culture",
+          "Education and workforce"
+        ],
+        "disciplines": [
+          "Arts and Humanities"
+        ],
+        "applicant_types": [
+          "Nonprofits with 501(c)(3) status"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 850000,
+        "award_ceiling": 850000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364245",
+        "funding_opportunity_url": "https://www.arts.gov/grants/national-services-state-arts-agencies-and-regional-arts-organizations",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "af0d4d83a4b32bc563ec",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "359170",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "359170",
+        "opportunity_number": "RFA-HG-27-010",
+        "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-09",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/359170",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/359170",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-09",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Biology and biotechnology"
+        ],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 800000,
+        "detail_page": "https://www.grants.gov/search-results-detail/359170",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "aec4077e66f4819bdafa",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364307",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "364307",
+        "opportunity_number": "DOS-MANAMA-PD-2027-001",
+        "title": "U.S. Mission to the Kingdom of Bahrain Annual Program Statement (Public Diplomacy Small Grants Program)",
+        "agency": "U.S. Mission to Bahrain",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-25",
+        "close_date": "2027-08-15",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-08-15",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364307",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-15T07:46:40.812135Z",
+            "document_evidence_id": "evidence-364307-9cd279643069",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          {
+            "kind": "application",
+            "date": "2027-01-31",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355751",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364307-d0933bfc39ee",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2027-05-31",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355751",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364307-0221fe4ecf94",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-31",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-31",
+            "time": null,
+            "timezone": null,
+            "note": "…y Small Grants Program Bureau of Near Eastern Affairs, U.S. Embassy, Manama, Public Diplomacy Section Opportunity number: DOS -MA NAMA-PD -2027 -001 Application deadline(s): 01/31/2027, 05/31/2027 and 08/15/2027",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355751",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364307-d0933bfc39ee",
+            "citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355751",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355751#page=1",
+              "document_name": "FY27 - Annual Program Statement - DOS-MANAMA-PD-2027-001 - Final.pdf",
+              "sha256": "821146585490dc4c27d98a2c0aa3f8d60c62d6ded9c965c8d781afad04da0ec0",
+              "page": 1,
+              "section": null,
+              "location": "page 1",
+              "quote": "…y Small Grants Program Bureau of Near Eastern Affairs, U.S. Embassy, Manama, Public Diplomacy Section Opportunity number: DOS -MA NAMA-PD -2027 -001 Application deadline(s): 01/31/2027, 05/31/2027 and 08/15/2027",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "pdf-1-15",
+                "kind": "line",
+                "field_label": "Application deadline(s)",
+                "field_id": "cover:1:310"
+              }
+            },
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-13",
+        "version": "Synopsis 2",
+        "topic_areas": [
+          "Arts and culture"
+        ],
+        "disciplines": [],
+        "applicant_types": [
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 5000,
+        "award_ceiling": 80000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364307",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355751"
+      }
+    },
+    {
+      "id": "a2d74ed60b974e8511ba",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "vpr-email:23-615",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "vpr-email:23-615",
+        "opportunity_number": "23-615",
+        "title": "NSF Division of Physics: Investigator-Initiated Research Projects (PHY) 23-615",
+        "agency": "VPR funding digest (limited submissions & foundations)",
+        "source": "VPR funding digest (limited submissions & foundations)",
+        "source_type": "Internal",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": null,
+        "deadlines": [],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Quantum science",
+          "Energy"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://new.nsf.gov/funding/opportunities/division-physics-investigator-initiated-research",
+        "funding_opportunity_url": "https://new.nsf.gov/funding/opportunities/division-physics-investigator-initiated-research",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "9848cf0532d3742bd3e1",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "arpa-h:spectra",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "arpa-h:spectra",
+        "opportunity_number": "ARPA-H-SOL-26-163",
+        "title": "Systems for Phenotypic Evaluation, Clinical Trajectories, Response, and Agency (SPECTRA)",
+        "agency": "Advanced Research Projects Agency for Health (ARPA-H)",
+        "source": "ARPA-H",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": null,
+        "deadlines": [
+          {
+            "kind": "preapplication",
+            "date": null,
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official ARPA-H submission field",
+            "source_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+            "source_field": "notice submission section",
+            "confidence": "source_listed",
+            "stage": "preapplication",
+            "application_class": "unspecified",
+            "required": true,
+            "obligation": "required",
+            "invitation_required": null,
+            "prerequisite": null,
+            "date_status": "unknown",
+            "citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "document_name": null,
+              "sha256": "09a13fd240c0c8563bb142a387c247e075226bd2067508aef6e57d3b3a653a23",
+              "page": null,
+              "section": "Key Dates & Deliverables:",
+              "location": "section “Key Dates & Deliverables:”",
+              "quote": "Key Dates & Deliverables: 1) Solution Summary Due – Varies by technical area A Solution Summary is required to move forward with this opportunity. After submitting a summary, await feedback from ARPA-H before proceeding. TA4: October 21, 2026 (3:00PM ET) This deadline has passed. TA4 is…",
+              "extracted_at": null,
+              "structural_reference": {
+                "block_id": "html-38",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if everyone on the autism spectrum could be understood and supported as an individual across the lifespan, with precision care that improves health, independence, and quality of life?",
+                  "Solicitation Overview",
+                  "Key Dates & Deliverables:"
+                ],
+                "source_position": [
+                  439,
+                  152
+                ]
+              }
+            },
+            "requirement_citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "document_name": null,
+              "sha256": "09a13fd240c0c8563bb142a387c247e075226bd2067508aef6e57d3b3a653a23",
+              "page": null,
+              "section": "Key Dates & Deliverables:",
+              "location": "section “Key Dates & Deliverables:”",
+              "quote": "Key Dates & Deliverables: 1) Solution Summary Due – Varies by technical area A Solution Summary is required to move forward with this opportunity. After submitting a summary, await feedback from ARPA-H before proceeding. TA4: October 21, 2026 (3:00PM ET) This deadline has passed. TA4 is…",
+              "extracted_at": null,
+              "structural_reference": {
+                "block_id": "html-38",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if everyone on the autism spectrum could be understood and supported as an individual across the lifespan, with precision care that improves health, independence, and quality of life?",
+                  "Solicitation Overview",
+                  "Key Dates & Deliverables:"
+                ],
+                "source_position": [
+                  439,
+                  152
+                ]
+              }
+            }
+          }
+        ],
+        "submission_requirements": [
+          {
+            "kind": "preapplication",
+            "date": null,
+            "time": null,
+            "timezone": null,
+            "note": "Key Dates & Deliverables: 1) Solution Summary Due – Varies by technical area A Solution Summary is required to move forward with this opportunity. After submitting a summary, await feedback from ARPA-H before proceeding. TA4: October 21, 2026 (3:00PM ET) This deadline has passed. TA4 is…",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-arpa-h:spectra-166f23b326aa",
+            "citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "document_name": null,
+              "sha256": "9b68e8c6d42c3f426ad1fa016d51855c5c365dc7cd75cd5027426b8f6c9a3969",
+              "page": null,
+              "section": "Key Dates & Deliverables:",
+              "location": "section “Key Dates & Deliverables:”",
+              "quote": "Key Dates & Deliverables: 1) Solution Summary Due – Varies by technical area A Solution Summary is required to move forward with this opportunity. After submitting a summary, await feedback from ARPA-H before proceeding. TA4: October 21, 2026 (3:00PM ET) This deadline has passed. TA4 is…",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "html-38",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if everyone on the autism spectrum could be understood and supported as an individual across the lifespan, with precision care that improves health, independence, and quality of life?",
+                  "Solicitation Overview",
+                  "Key Dates & Deliverables:"
+                ],
+                "source_position": [
+                  436,
+                  152
+                ]
+              }
+            },
+            "required": true,
+            "subject": "submission",
+            "stage": "preapplication",
+            "application_class": "unspecified",
+            "obligation": "required",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+              "document_name": null,
+              "sha256": "9b68e8c6d42c3f426ad1fa016d51855c5c365dc7cd75cd5027426b8f6c9a3969",
+              "page": null,
+              "section": "Key Dates & Deliverables:",
+              "location": "section “Key Dates & Deliverables:”",
+              "quote": "Key Dates & Deliverables: 1) Solution Summary Due – Varies by technical area A Solution Summary is required to move forward with this opportunity. After submitting a summary, await feedback from ARPA-H before proceeding. TA4: October 21, 2026 (3:00PM ET) This deadline has passed. TA4 is…",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "html-38",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if everyone on the autism spectrum could be understood and supported as an individual across the lifespan, with precision care that improves health, independence, and quality of life?",
+                  "Solicitation Overview",
+                  "Key Dates & Deliverables:"
+                ],
+                "source_position": [
+                  436,
+                  152
+                ]
+              }
+            },
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Technology development"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://arpa-h.gov/explore-funding/programs/spectra",
+        "funding_opportunity_url": "https://arpa-h.gov/explore-funding/programs/spectra",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "969bd7a30238b98615f3",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "nyserda:IEDRRFI26",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "nyserda:IEDRRFI26",
+        "opportunity_number": "IEDR RFI26",
+        "title": "Integrated Energy Data Resource",
+        "agency": "NYSERDA",
+        "source": "NYSERDA",
+        "source_type": "State",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001EKS9GAAX",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001EKS9GAAX",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Energy"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001EKS9GAAX",
+        "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001EKS9GAAX",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "8d59063bc9abf9e07ead",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364247",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "364247",
+        "opportunity_number": "NNH26ZTR001N-26NSTGRO-B4",
+        "title": "NASA SPACE TECHNOLOGY GRADUATE RESEARCH OPPORTUNITIES – FALL 2027 (NSTGRO27)",
+        "agency": "NASA Headquarters",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-10",
+        "close_date": "2027-03-18",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-03-18",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364247",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-11T22:11:48.131372Z"
+          },
+          {
+            "kind": "preliminary",
+            "date": "2026-12-09",
+            "text": "preliminary proposals are due on or before December 9, 2026",
+            "required": true,
+            "confidence": "machine_extracted_needs_verification",
+            "estimated": false,
+            "source": "Grants.gov synopsis text",
+            "source_url": "https://www.grants.gov/search-results-detail/364247",
+            "detail_checked_at": "2026-11-11T22:11:48.131372Z"
+          },
+          {
+            "kind": "preproposal",
+            "date": "2026-12-09",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364247-a9fcdccfe289",
+            "required": true,
+            "subject": "submission",
+            "stage": "preproposal",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "required",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+              "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+              "document_name": null,
+              "sha256": "9de23f0fce9553309fee7ae9240f7ccba8163d4b6b589d033b0ebbd93279227f",
+              "page": null,
+              "section": "Notices",
+              "location": "section “Notices”",
+              "quote": "…tents on page ii, correct a year typo on page 4, and correct a typo in the Full Proposal Evaluation Criteria on page 31. All other items remain unchanged. Other Dates Title | Date Mandatory Preliminary Proposals Due | Dec 09, 2026 Documents",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "html-26",
+                "kind": "table_row",
+                "row": 1,
+                "table_id": "table-2",
+                "heading_path": [
+                  "Misconduct Policy",
+                  "NASA Space Technology Graduate Research Opportunities -- Fall 2027 (NSTGRO27) Close",
+                  "Notices"
+                ],
+                "source_position": [
+                  410,
+                  9
+                ]
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-03-18",
+          "event": {
+            "kind": "application",
+            "date": "2027-03-18",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364247",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-11T22:11:48.131372Z"
+          },
+          "access": "prerequisite_closed",
+          "prerequisites": [
+            {
+              "kind": "preproposal",
+              "date": "2026-12-09",
+              "time": null,
+              "timezone": null,
+              "note": "…on page 4, and correct a typo in the Full Proposal Evaluation Criteria on page 31. All other items remain unchanged. Other Dates Title | Date Mandatory Preliminary Proposals Due | Dec 09, 2026 Documents",
+              "estimated": false,
+              "source": "Official notice (machine extracted)",
+              "source_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+              "confidence": "machine_extracted_needs_verification",
+              "evidence_id": "evidence-364247-a9fcdccfe289",
+              "citation": {
+                "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+                "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+                "document_name": null,
+                "sha256": "9de23f0fce9553309fee7ae9240f7ccba8163d4b6b589d033b0ebbd93279227f",
+                "page": null,
+                "section": "Notices",
+                "location": "section “Notices”",
+                "quote": "…on page 4, and correct a typo in the Full Proposal Evaluation Criteria on page 31. All other items remain unchanged. Other Dates Title | Date Mandatory Preliminary Proposals Due | Dec 09, 2026 Documents",
+                "extracted_at": "2026-12-15T07:47:21.430168Z",
+                "structural_reference": {
+                  "block_id": "html-26",
+                  "kind": "table_row",
+                  "row": 1,
+                  "table_id": "table-2",
+                  "heading_path": [
+                    "Misconduct Policy",
+                    "NASA Space Technology Graduate Research Opportunities -- Fall 2027 (NSTGRO27) Close",
+                    "Notices"
+                  ],
+                  "source_position": [
+                    410,
+                    9
+                  ],
+                  "field_label": "Mandatory Preliminary Proposals Due",
+                  "field_id": "table-2:1:1"
+                }
+              },
+              "required": true,
+              "subject": "submission",
+              "stage": "preproposal",
+              "application_class": "unspecified",
+              "cycle": null,
+              "track": null,
+              "obligation": "required",
+              "invitation_required": null,
+              "prerequisite": null,
+              "requirement_citation": {
+                "document_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+                "citation_url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH26ZTR001N-26NSTGRO_B4",
+                "document_name": null,
+                "sha256": "9de23f0fce9553309fee7ae9240f7ccba8163d4b6b589d033b0ebbd93279227f",
+                "page": null,
+                "section": "Notices",
+                "location": "section “Notices”",
+                "quote": "…tents on page ii, correct a year typo on page 4, and correct a typo in the Full Proposal Evaluation Criteria on page 31. All other items remain unchanged. Other Dates Title | Date Mandatory Preliminary Proposals Due | Dec 09, 2026 Documents",
+                "extracted_at": "2026-12-15T07:47:21.430168Z",
+                "structural_reference": {
+                  "block_id": "html-26",
+                  "kind": "table_row",
+                  "row": 1,
+                  "table_id": "table-2",
+                  "heading_path": [
+                    "Misconduct Policy",
+                    "NASA Space Technology Graduate Research Opportunities -- Fall 2027 (NSTGRO27) Close",
+                    "Notices"
+                  ],
+                  "source_position": [
+                    410,
+                    9
+                  ]
+                }
+              },
+              "field_authority": "official_notice_field",
+              "parser_version": "submission-fields-21"
+            }
+          ]
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-10",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Education and workforce",
+          "Space and aeronautics"
+        ],
+        "disciplines": [
+          "Engineering and Physical Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": null,
+        "award_ceiling": 84000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364247",
+        "funding_opportunity_url": "https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "87cce04cba80fd0a9b39",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364253",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364253",
+        "opportunity_number": "NEAPS2604",
+        "title": "US-Greece & US-UK Artist Exchange, FY 2027",
+        "agency": "National Endowment for the Arts",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-12",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364253",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-13T17:52:16.526873Z"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364253",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-13T17:52:16.526873Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-12",
+        "version": "Synopsis 3",
+        "topic_areas": [
+          "Arts and culture"
+        ],
+        "disciplines": [
+          "Arts and Humanities"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Nonprofits with 501(c)(3) status",
+          "Private institutions of higher education"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": 1000000,
+        "award_ceiling": 1000000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364253",
+        "funding_opportunity_url": "https://www.arts.gov/grants/program-solicitation",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "7714ad8cba7bd889c5d9",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "vpr-email:vpr-e1612e2acba631d2",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "vpr-email:vpr-e1612e2acba631d2",
+        "opportunity_number": null,
+        "title": "Doctoral New Investigator (DNI) Grants",
+        "agency": "American Chemical Society Petroleum Research Fund",
+        "source": "VPR funding digest (limited submissions & foundations)",
+        "source_type": "Internal",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": null,
+        "deadlines": [],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Materials science"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": 110000,
+        "detail_page": "https://www.acs.org/funding/grants/petroleum-research-fund/programs/doctoral-new-investigator-grants.html",
+        "funding_opportunity_url": "https://www.acs.org/funding/grants/petroleum-research-fund/programs/doctoral-new-investigator-grants.html",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "5f57ac99fbab12861d4e",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364370",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364370",
+        "opportunity_number": "O-SMART-2026-172840",
+        "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+        "agency": "SMART",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-12-10",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364370",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-12T03:30:31.219698Z",
+            "invitation_required": true,
+            "prerequisite": "invitation",
+            "invitation_evidence": {
+              "source_field": "title",
+              "quote": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+              "source_url": "https://www.grants.gov/search-results-detail/364370"
+            }
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364370",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-12T03:30:31.219698Z",
+            "invitation_required": true,
+            "prerequisite": "invitation",
+            "invitation_evidence": {
+              "source_field": "title",
+              "quote": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+              "source_url": "https://www.grants.gov/search-results-detail/364370"
+            }
+          },
+          "access": "invitation_required",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-10",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Education and workforce"
+        ],
+        "disciplines": [
+          "Community and Social Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 1,
+        "award_ceiling": 2187462,
+        "detail_page": "https://www.grants.gov/search-results-detail/364370",
+        "funding_opportunity_url": "https://smart.ojp.gov/funding/opportunities/o-smart-2024-172099",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "56583196dd2fc41d000c",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364267",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364267",
+        "opportunity_number": "RFA-FD-27-001",
+        "title": "Research on Complex Generics",
+        "agency": "Food and Drug Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-13",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364267",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-15T19:54:57.447097Z",
+            "document_evidence_id": "evidence-364267-2a07bae45ca3",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              },
+              "clock_citation": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application",
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659#page=3",
+              "document_name": "Full Announcement RFA-FD-27-001.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659",
+              "extracted_at": "2026-11-15T19:56:10.008820Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "Page 3 of 15 Application Due Date(s) December 14, 2026 All applications are due by 11:59 PM local time of applicant organization. Applicants are encouraged to apply early to allow adequate time to make any corrections to errors found in the application during the submission process by the due date. No lat…",
+              "section": null,
+              "sha256": "c597fc039df62ff43e59a1546d953e23d4b7c1acbb63c8ed2149438af577c0a8",
+              "structural_reference": {
+                "block_id": "pdf-3-5",
+                "kind": "line"
+              }
+            }
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364267",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-15T19:54:57.447097Z",
+            "document_evidence_id": "evidence-364267-2a07bae45ca3",
+            "citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659#page=3",
+              "document_name": "Full Announcement RFA-FD-27-001.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659",
+              "extracted_at": "2026-11-15T19:56:10.008820Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "Page 3 of 15 Application Due Date(s) December 14, 2026 All applications are due by 11:59 PM local time of applicant organization. Applicants are encouraged to apply early to allow adequate time to make any corrections to errors foun…",
+              "section": null,
+              "sha256": "c597fc039df62ff43e59a1546d953e23d4b7c1acbb63c8ed2149438af577c0a8",
+              "structural_reference": {
+                "block_id": "pdf-3-4",
+                "field_id": "pdf-key-dates:3:14",
+                "field_label": "Application Due Date(s)",
+                "kind": "line"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              },
+              "stage": {
+                "present": false,
+                "value": null
+              },
+              "clock_citation": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application",
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659#page=3",
+              "document_name": "Full Announcement RFA-FD-27-001.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355659",
+              "extracted_at": "2026-11-15T19:56:10.008820Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "Page 3 of 15 Application Due Date(s) December 14, 2026 All applications are due by 11:59 PM local time of applicant organization. Applicants are encouraged to apply early to allow adequate time to make any corrections to errors found in the application during the submission process by the due date. No lat…",
+              "section": null,
+              "sha256": "c597fc039df62ff43e59a1546d953e23d4b7c1acbb63c8ed2149438af577c0a8",
+              "structural_reference": {
+                "block_id": "pdf-3-5",
+                "kind": "line"
+              }
+            }
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-13",
+        "version": "Synopsis 2",
+        "topic_areas": [
+          "Agriculture and food",
+          "Public health"
+        ],
+        "disciplines": [
+          "Environmental and Life Sciences",
+          "Community and Social Sciences",
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 2500000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364267",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355659"
+      }
+    },
+    {
+      "id": "467f22793cad1b232a24",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364303",
+      "detail": "Deadline 2027-01-14",
+      "record": {
+        "opportunity_id": "364303",
+        "opportunity_number": "NEAPS2605",
+        "title": "NEA Jazz Masters Tribute Concert and Related Events, FY 2027",
+        "agency": "National Endowment for the Arts",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-24",
+        "close_date": "2027-01-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364303",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-30T21:52:55.508039Z",
+            "document_evidence_id": "evidence-364303-249d816915f4",
+            "document_confidence": "machine_extracted_needs_verification"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-14",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364303",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-30T21:52:55.508039Z",
+            "document_evidence_id": "evidence-364303-249d816915f4",
+            "citation": {
+              "citation_url": "https://www.arts.gov/grants/2028-national-endowment-arts-jazz-masters-tribute-concert-and-related-events",
+              "document_name": null,
+              "document_url": "https://www.arts.gov/grants/2028-national-endowment-arts-jazz-masters-tribute-concert-and-related-events",
+              "extracted_at": "2026-11-30T21:54:19.446401Z",
+              "location": "section “2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events”",
+              "page": null,
+              "quote": "…mpt 501(c)(3), U.S. organizations; units of state or local government; federally-recognized tribal communities or tribes; and the six Regional Arts Organizations (RAOs). Deadline: January 14, 2027 To Apply: 2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events Program",
+              "section": "2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events",
+              "sha256": "b1479b20f02ca1aa421d8d5ab3685b4fcff059cd9f3014779a5b8e548ebeaa3a",
+              "structural_reference": {
+                "block_id": "html-14",
+                "heading_path": [
+                  "2028 National Endowment for the Arts Jazz Masters Tribute Concert and Related Events"
+                ],
+                "kind": "paragraph",
+                "source_position": [
+                  481,
+                  924
+                ]
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-24",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Arts and culture"
+        ],
+        "disciplines": [
+          "Arts and Humanities"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Nonprofits with 501(c)(3) status",
+          "Private institutions of higher education"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": 475000,
+        "award_ceiling": 475000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364303",
+        "funding_opportunity_url": "https://www.arts.gov/grants/2028-national-endowment-arts-jazz-masters-tribute-concert-and-related-events",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "3d8b89b60c4c96ba382b",
+      "type": "amended",
+      "label": "Opportunity amended",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "arpa-h:ehi",
+      "detail": "Official source record changed",
+      "record": {
+        "opportunity_id": "arpa-h:ehi",
+        "opportunity_number": "ARPA-H-SOL-26-150",
+        "title": "Emerging Health Innovators (EHI)",
+        "agency": "Advanced Research Projects Agency for Health (ARPA-H)",
+        "source": "ARPA-H",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": null,
+        "deadlines": [
+          {
+            "kind": "preapplication",
+            "date": null,
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official ARPA-H submission field",
+            "source_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+            "source_field": "notice submission section",
+            "confidence": "source_listed",
+            "stage": "preapplication",
+            "application_class": "unspecified",
+            "required": true,
+            "obligation": "required",
+            "invitation_required": null,
+            "prerequisite": null,
+            "date_status": "unknown",
+            "citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "document_name": null,
+              "sha256": "7483e311e32c3c4854acfef1e70b817729db27f3be35cb8a113df402970ad165",
+              "page": null,
+              "section": "Key Dates:",
+              "location": "section “Key Dates:”",
+              "quote": "…Event (Virtual) This is an optional event for the proposer community to learn more about this opportunity. Watch the recording. October 30, 2026 (2:00PM ET) - Solution Summary due Submitting a Solution Summary is required to move forward with this opportunity. February 10, 2027 (2:00PM ET) - Full Proposal due Accepting select applications based on meeting…",
+              "extracted_at": null,
+              "structural_reference": {
+                "block_id": "html-48",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if we trained the next generation in the ARPA model of innovation and bold thinking?",
+                  "EHI Solicitation: 2026 Cycle",
+                  "Key Dates:"
+                ],
+                "source_position": [
+                  422,
+                  533
+                ]
+              }
+            },
+            "requirement_citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "document_name": null,
+              "sha256": "7483e311e32c3c4854acfef1e70b817729db27f3be35cb8a113df402970ad165",
+              "page": null,
+              "section": "Key Dates:",
+              "location": "section “Key Dates:”",
+              "quote": "…Event (Virtual) This is an optional event for the proposer community to learn more about this opportunity. Watch the recording. October 30, 2026 (2:00PM ET) - Solution Summary due Submitting a Solution Summary is required to move forward with this opportunity. February 10, 2027 (2:00PM ET) - Full Proposal due Accepting select applications based on meeting…",
+              "extracted_at": null,
+              "structural_reference": {
+                "block_id": "html-48",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if we trained the next generation in the ARPA model of innovation and bold thinking?",
+                  "EHI Solicitation: 2026 Cycle",
+                  "Key Dates:"
+                ],
+                "source_position": [
+                  422,
+                  533
+                ]
+              }
+            }
+          }
+        ],
+        "submission_requirements": [
+          {
+            "kind": "preapplication",
+            "date": null,
+            "time": null,
+            "timezone": null,
+            "note": "…Event (Virtual) This is an optional event for the proposer community to learn more about this opportunity. Watch the recording. October 30, 2026 (2:00PM ET) - Solution Summary due Submitting a Solution Summary is required to move forward with this opportunity. February 10, 2027 (2:00PM ET) - Full Proposal due Accepting select applications based on meeting…",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-arpa-h:ehi-27a979f9b0f0",
+            "citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "document_name": null,
+              "sha256": "e3cec9b794ced332ebd2e0a13820abadaebc8763d0d8e8fa0f9a187599e9c610",
+              "page": null,
+              "section": "Key Dates:",
+              "location": "section “Key Dates:”",
+              "quote": "…Event (Virtual) This is an optional event for the proposer community to learn more about this opportunity. Watch the recording. October 30, 2026 (2:00PM ET) - Solution Summary due Submitting a Solution Summary is required to move forward with this opportunity. February 10, 2027 (2:00PM ET) - Full Proposal due Accepting select applications based on meeting…",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "html-48",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if we trained the next generation in the ARPA model of innovation and bold thinking?",
+                  "EHI Solicitation: 2026 Cycle",
+                  "Key Dates:"
+                ],
+                "source_position": [
+                  419,
+                  533
+                ]
+              }
+            },
+            "required": true,
+            "subject": "submission",
+            "stage": "preapplication",
+            "application_class": "unspecified",
+            "obligation": "required",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "citation_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+              "document_name": null,
+              "sha256": "e3cec9b794ced332ebd2e0a13820abadaebc8763d0d8e8fa0f9a187599e9c610",
+              "page": null,
+              "section": "Key Dates:",
+              "location": "section “Key Dates:”",
+              "quote": "…Event (Virtual) This is an optional event for the proposer community to learn more about this opportunity. Watch the recording. October 30, 2026 (2:00PM ET) - Solution Summary due Submitting a Solution Summary is required to move forward with this opportunity. February 10, 2027 (2:00PM ET) - Full Proposal due Accepting select applications based on meeting…",
+              "extracted_at": "2026-12-15T07:47:21.430168Z",
+              "structural_reference": {
+                "block_id": "html-48",
+                "kind": "paragraph",
+                "heading_path": [
+                  "What if we trained the next generation in the ARPA model of innovation and bold thinking?",
+                  "EHI Solicitation: 2026 Cycle",
+                  "Key Dates:"
+                ],
+                "source_position": [
+                  419,
+                  533
+                ]
+              }
+            },
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": null,
+          "event": null,
+          "access": "not_listed",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Technology development",
+          "Artificial intelligence and machine learning",
+          "Data science"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://arpa-h.gov/explore-funding/programs/ehi",
+        "funding_opportunity_url": "https://arpa-h.gov/explore-funding/programs/ehi",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "3a21dbb1c71d41d43d30",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "364223",
+      "detail": "Deadline 2027-01-14",
+      "record": {
+        "opportunity_id": "364223",
+        "opportunity_number": "PAR-27-017",
+        "title": "Flexible Funding Model - Advancing Domestic Mutual Reliance Through Strengthened Infrastructure Development and Maintenance for Manufactured Food Regulatory Programs",
+        "agency": "Food and Drug Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-05",
+        "close_date": null,
+        "deadlines": [
+          {
+            "kind": "letter_of_intent",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-c171a3ed95b4",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=16",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 16",
+              "page": 16,
+              "quote": "…Guide is required and strictly enforced. Applications that are out of compliance with these instructions may be delayed or not accepted for review. Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the po…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-16-22",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "letter_of_intent",
+            "date": "2027-12-14",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-de176fca6211",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=16",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 16",
+              "page": 16,
+              "quote": "…Guide is required and strictly enforced. Applications that are out of compliance with these instructions may be delayed or not accepted for review. Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the po…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-16-22",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "letter_of_intent",
+            "date": "2028-12-14",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-d3b90ca7a9ee",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=16",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 16",
+              "page": 16,
+              "quote": "…Guide is required and strictly enforced. Applications that are out of compliance with these instructions may be delayed or not accepted for review. Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the po…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-16-22",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "letter_of_intent",
+            "date": "2029-12-14",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-aadfcc14cea6",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=16",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 16",
+              "page": 16,
+              "quote": "…Guide is required and strictly enforced. Applications that are out of compliance with these instructions may be delayed or not accepted for review. Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the po…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-16-22",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-aaf4e3687fa8",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this Notice of Funding Opportunity (NOFO). Earliest Award Date May 1, 2027 La…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-25",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2028-01-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-17d9c52d3285",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this Notice of Funding Opportunity (NOFO). Earliest Award Date May 1, 2027 La…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-25",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2029-01-16",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-90c49937d1fa",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this Notice of Funding Opportunity (NOFO). Earliest Award Date May 1, 2027 La…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-25",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2030-01-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-d4eda4aa29d6",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this Notice of Funding Opportunity (NOFO). Earliest Award Date May 1, 2027 La…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-25",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-01-14",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-14",
+            "time": "11:59 PM",
+            "timezone": "applicant_local",
+            "note": "…st Submission Date) November 5, 2026 Letter of Intent Due Date(s) December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this N…",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364223-aaf4e3687fa8",
+            "citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…st Submission Date) November 5, 2026 Letter of Intent Due Date(s) December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this N…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-21",
+                "field_id": "pdf-key-dates:3:228",
+                "field_label": "Application Due Date(s)",
+                "kind": "line"
+              }
+            },
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "clock_citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562#page=3",
+              "document_name": "Full Announcement PAR-27-017.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355562",
+              "extracted_at": "2026-11-13T17:53:58.279884Z",
+              "location": "page 3",
+              "page": 3,
+              "quote": "…December 14, 2026 December 14, 2027 December 14, 2028 December 14, 2029 Application Due Date(s) January 14, 2027 January 14, 2028 January 16, 2029 January 14, 2030 All applications are due by 11:59 PM local time of applicant organization. No late applications will be accepted for this Notice of Funding Opportunity (NOFO). Earliest Award Date May 1, 2027 La…",
+              "section": null,
+              "sha256": "842f631f64bbf7f6ca4a1dbbd51a11fa3454287504abad69a5d45d946954c752",
+              "structural_reference": {
+                "block_id": "pdf-3-25",
+                "kind": "line"
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-12",
+        "version": "Synopsis 2",
+        "topic_areas": [
+          "Agriculture and food",
+          "Education and workforce",
+          "Manufacturing"
+        ],
+        "disciplines": [
+          "Environmental and Life Sciences",
+          "Community and Social Sciences",
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 450000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364223",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355562"
+      },
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "378c2e50184e396c7eb4",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "359277",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "359277",
+        "opportunity_number": "RFA-HG-27-009",
+        "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-09",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/359277",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/359277",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-09",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Biology and biotechnology",
+          "Environmental science"
+        ],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 1500000,
+        "detail_page": "https://www.grants.gov/search-results-detail/359277",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "2ce3772ae551d819c73b",
+      "type": "new",
+      "label": "New opportunity",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "nyserda:PON6256",
+      "detail": "First appeared in the public catalog",
+      "record": {
+        "opportunity_id": "nyserda:PON6256",
+        "opportunity_number": "PON 6256",
+        "title": "ClimateTech Expertise Network",
+        "agency": "NYSERDA",
+        "source": "NYSERDA",
+        "source_type": "State",
+        "status": "posted",
+        "posted_date": null,
+        "close_date": "2027-02-11",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-02-11",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001T9geoAAB",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-15",
+          "application_class": "new",
+          "date": "2027-02-11",
+          "event": {
+            "kind": "application",
+            "date": "2027-02-11",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "NYSERDA",
+            "source_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001T9geoAAB",
+            "source_field": "source listing",
+            "confidence": "source_listed"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": null,
+        "version": null,
+        "topic_areas": [
+          "Technology development"
+        ],
+        "disciplines": [],
+        "applicant_types": [],
+        "funding_instruments": [],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001T9geoAAB",
+        "funding_opportunity_url": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001T9geoAAB",
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "2220f49732f1827fff9e",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "358854",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "358854",
+        "opportunity_number": "RFA-HG-27-007",
+        "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-10-09",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/358854",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/358854",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-10-12T16:08:44.610204Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-10-09",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Biology and biotechnology"
+        ],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 2000000,
+        "detail_page": "https://www.grants.gov/search-results-detail/358854",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      }
+    },
+    {
+      "id": "0024769dde9c0a9ba2a0",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-15T07:46:27.696242Z",
+      "opportunity_id": "351404",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "351404",
+        "opportunity_number": "HM047623BAA0001",
+        "title": "Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)",
+        "agency": "National Geospatial-Intelligence Agency",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2023-12-15",
+        "close_date": "2026-12-14",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/351404",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-08-21T16:38:23.903640Z"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-14",
+          "application_class": "new",
+          "date": "2026-12-14",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-14",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/351404",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-08-21T16:38:23.903640Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-08-18",
+        "version": "Synopsis 22",
+        "topic_areas": [
+          "Artificial intelligence and machine learning",
+          "Environmental science",
+          "Data science"
+        ],
+        "disciplines": [
+          "Engineering and Physical Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement",
+          "Grant",
+          "Other",
+          "Procurement Contract"
+        ],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://www.grants.gov/search-results-detail/351404",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/354689"
+      }
+    },
     {
       "id": "99e0d49b5c0520e32c5a",
       "type": "closing_soon",
