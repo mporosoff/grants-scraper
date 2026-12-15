@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-14T02:01:57Z</updated>
+  <updated>2026-12-15T07:47:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -322,15 +322,6 @@
     <summary>National Endowment for the Arts | Application 2027-01-14 | The purpose of this Program Solicitation is to select an organization (“Cooperator”) to support the National Endowment for the Arts (Arts Endowment) with the 2028 National Endowment for the Arts Jazz Masters Tribute Concert and related events. The Cooperator is expected to coordinate a range of activities, including a live concert, webcast, video tributes, and other associated activities. This awa…</summary>
   </entry>
   <entry>
-    <title>US-Greece &amp; US-UK Artist Exchange, FY 2027</title>
-    <link href="https://www.grants.gov/search-results-detail/364253"/>
-    <id>urn:funding-finder:grants-gov:364253</id>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <author><name>National Endowment for the Arts</name></author>
-    <category term="Arts and culture"/>
-    <summary>National Endowment for the Arts | Application 2026-12-14 | This Program Solicitation seeks an organization (the Cooperator) to develop and administer two concurrent international artist exchanges that celebrate the connections between arts and sports in the lead-up to the 2028 Olympic and Paralympic Games in Los Angeles, California. Both the arts and sports demand skill and dedication, offer powerful forms of physical and emotional expression, and bring p…</summary>
-  </entry>
-  <entry>
     <title>National Services for State Arts Agencies and Regional Arts Organizations</title>
     <link href="https://www.grants.gov/search-results-detail/364245"/>
     <id>urn:funding-finder:grants-gov:364245</id>
@@ -634,5 +625,16 @@
     <category term="Arts and culture"/>
     <category term="Education and workforce"/>
     <summary>National Institutes of Health | Application 2027-06-14 | This Notice of Funding Opportunity (NOFO) encourages applications for support of resources that will provide access to state-of-the-art equipment, technologies, research tools, materials, organisms, software, and/or services to a substantial regional (multi-state) or national user base. Only those resources with technical capabilities that fall within the NIGMS-supported program areas are eligible…</summary>
+  </entry>
+  <entry>
+    <title>Staff Research Program</title>
+    <link href="https://www.grants.gov/search-results-detail/359236"/>
+    <id>urn:funding-finder:grants-gov:359236</id>
+    <updated>2025-06-03T00:00:00Z</updated>
+    <author><name>Dept of the Army -- Materiel Command</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <category term="Materials science"/>
+    <summary>Dept of the Army -- Materiel Command | Application 2030-06-02 | The ARO is soliciting proposals for Staff Research Program opportunities. The purpose of the program is to enable ARO scientific staff to maintain and expand professional competence in support of fulfilling the ARO mission through the conduct of hands-on, basic research. The staff research will be performed collaboratively with institutions external to ARO. Staff research efforts will involve scie…</summary>
   </entry>
 </feed>

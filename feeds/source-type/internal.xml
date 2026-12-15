@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/source-type/internal.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/source-type/internal.xml</id>
-  <updated>2026-12-14T02:01:57Z</updated>
+  <updated>2026-12-15T07:47:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Defense Advanced Research Projects Agency (DARPA)</title>
@@ -76,7 +76,6 @@ a high level of innovation and creativity. The goal is to support the best young
     <id>urn:funding-finder:vpr-funding-digest-limited-submissions-foundations:vpr-email%3Avpr-e1612e2acba631d2</id>
     <updated>2026-08-09T00:00:00Z</updated>
     <author><name>American Chemical Society Petroleum Research Fund</name></author>
-    <category term="Catalysis and reaction engineering"/>
     <category term="Materials science"/>
     <summary>American Chemical Society Petroleum Research Fund | Posted</summary>
   </entry>

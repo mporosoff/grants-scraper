@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml</id>
-  <updated>2026-12-14T02:01:57Z</updated>
+  <updated>2026-12-15T07:47:21Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Healthy Lifestyles in Youth</title>
@@ -200,16 +200,6 @@
     <summary>National Institute of Food and Agriculture | Application 2027-03-15 | The RFAP is listed in the Assistance Listings under number 10.246. RFAP is designed to provide financial assistance to qualifying institutions for the construction, alteration, acquisition, modernization, renovation, or remodeling of agricultural research facilities to conduct research in the fields of food and agricultural sciences (as defined in 7 U.S.C. 3103, see Appendix III for definition).</summary>
   </entry>
   <entry>
-    <title>Research on Complex Generics</title>
-    <link href="https://www.grants.gov/search-results-detail/364267"/>
-    <id>urn:funding-finder:grants-gov:364267</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <author><name>Food and Drug Administration</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Public health"/>
-    <summary>Food and Drug Administration | Application 2026-12-14 | The purpose of this funding opportunity is to expand access for Americans to high-quality, safe, and effective generic medicines, and help reduce the risk of drug shortages through a more competitive and multi-sourced generic drug market in the U.S., congruent with FDA’s Public Health Pillars.</summary>
-  </entry>
-  <entry>
     <title>Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit</title>
     <link href="https://www.grants.gov/search-results-detail/364231"/>
     <id>urn:funding-finder:grants-gov:364231</id>
@@ -249,7 +239,7 @@
     <category term="Agriculture and food"/>
     <category term="Education and workforce"/>
     <category term="Manufacturing"/>
-    <summary>Food and Drug Administration | Letter Of Intent 2026-12-14 | The purpose of this Notice of Funding Opportunity (NOFO) is to advance manufactured food regulatory program infrastructure capacity and capability to achieve and maintain conformance with the Manufactured Food Regulatory Program Standards (MFRPS) and advance mutual reliance in food safety. The primary objectives will assist new programs in developing foundational infrastructure necessary for effec…</summary>
+    <summary>Food and Drug Administration | Application 2027-01-14 | The purpose of this Notice of Funding Opportunity (NOFO) is to advance manufactured food regulatory program infrastructure capacity and capability to achieve and maintain conformance with the Manufactured Food Regulatory Program Standards (MFRPS) and advance mutual reliance in food safety. The primary objectives will assist new programs in developing foundational infrastructure necessary for effec…</summary>
   </entry>
   <entry>
     <title>Development and Maintenance of Human and Animal Food Rapid Response Teams</title>
@@ -632,7 +622,7 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Agriculture and food"/>
     <category term="Separations and membranes"/>
     <category term="Water"/>
-    <summary>Food and Drug Administration | Letter Of Intent 2026-12-14 | This cooperative agreement is intended to enhance the capacity and capabilities of state human and animal food testing laboratories in support of an integrated food safety system (IFSS). This is achieved through prioritized sample testing and food defense preparedness in the areas of microbiology, chemistry, and radiochemistry, as well as method development and capacity/capability development proj…</summary>
+    <summary>Food and Drug Administration | Letter Of Intent 2027-12-13 | This cooperative agreement is intended to enhance the capacity and capabilities of state human and animal food testing laboratories in support of an integrated food safety system (IFSS). This is achieved through prioritized sample testing and food defense preparedness in the areas of microbiology, chemistry, and radiochemistry, as well as method development and capacity/capability development proj…</summary>
   </entry>
   <entry>
     <title>Intervention Research to Improve Native American Health (R01 Clinical Trial Optional)</title>
@@ -689,5 +679,16 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2028-05-07 | The National Institutes of Health (NIH) will award Ruth L. Kirschstein National Research Service Award (NRSA) Short-Term Institutional Research Training Grants (T35) to eligible, domestic institutions to develop and/or enhance research training opportunities for predoctoral students interested in careers within biomedical, behavioral, or clinical research workforce. Many NIH Institutes and Centers…</summary>
+  </entry>
+  <entry>
+    <title>NIH Research Project Grant (Parent R01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357812"/>
+    <id>urn:funding-finder:grants-gov:357812</id>
+    <updated>2024-12-18T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <summary>National Institutes of Health | Application 2028-01-07 | The NIH Research Project Grant supports a discrete, specified, circumscribed project in areas representing the specific interests and competencies of the investigator(s). The proposed project must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions. This Notice of Funding Opportunity does not accept applic…</summary>
   </entry>
 </feed>

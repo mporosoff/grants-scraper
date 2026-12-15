@@ -436,7 +436,7 @@
       "254073": "4761caddb4f4a3e0bf5bcc1025a76db66023cf908d63d588e70528edfea81475",
       "275109": "5637a8a89aada07b0a8df4e48f591a224dccb75c69bad185e98f75e75c3f1ee6",
       "290351": "18f6b4c52937e8345de83d304949647457f586e7a3721da6887125be6f9c8943",
-      "300997": "2886c61e6ad5c2f807e2bb4b1a792f863378635eb83a99bd1f9d240cd3111045",
+      "300997": "8442fec530032827bfa5b8029fbdf8ec564f7e15fb4db264a846c3c37879f297",
       "302271": "52d49e4c0bf287f497398c4535119676692a3062422e1062836c8261f463560b",
       "308873": "65f1648214054a1ca5f2b87d59e8f736b7729a1cbf0256f0448ac7ab56bed422",
       "310029": "0c6451f501d85e0192b8f9eb6812225bde5bde32a9ca3e4ba9a42ed1ba688a7c",
@@ -859,8 +859,6 @@
       "358848": "056868c635c4191baead85678a0990bbbf83c7d3e7efc6b53cca2767dcb1b0c3",
       "358850": "9556cf24323ba6e794d0914021db6a9ada73c3633f12ec291bf724802ea15db9",
       "358851": "3da6830e9ba77eb51c7c8ee4b109b65bfa8da21c6235b7fe5bc08731a0b0a03d",
-      "358854": "da6de8272d074099f507f5df5760c136235699bfb3e4123bde822387854f7da8",
-      "358855": "0d0a2e0a99322bae1f97740a0a72f356ce5492326b87f2d94eef00fde1c9fcd7",
       "358859": "110e44bc3986f70abf8065437005e14e448dd252b9cf78f7849875a60b789f82",
       "358864": "3553d38b5653be1ded17efbe2bae26f2da37a15c14d995b69b0df6ca0e7f66eb",
       "358875": "8297dda35a840984308cffa1078daedcca448aab37832c93243937997604992e",
@@ -890,11 +888,9 @@
       "359155": "78d59ed883638b3c9bd9d7fba98dbe544de09db6bc2661acc86e45ec6a88388f",
       "359157": "db3268c6f67ca9d7b72ade6505f24c3126fb3ea7b2dca55f34484070db751e89",
       "359161": "58a80f5019bdc2a35f70904d95f3e119dcf4defefabb761192a0f6c549b08b9e",
-      "359170": "ecb08b0a004a7edb817d1bd07de0df7441859a4dfe2c478267e1d6d5b0af68bf",
       "359225": "df37eb3dd8fe04e7671c9adfd71c4ed60981b6b082e3fd26778b00e50206d953",
       "359236": "e13d7029370de0edaaa115dedcf08426d1d2c8e21da1cff4b5b0dff35e953ab9",
       "359274": "8adf0c71c4c7232bb77167b7e0a36d0a2a4fc68be4c10c4a7d38917f22ea030d",
-      "359277": "087c10d510f3eacc983dfd516c43a04756c30d530710946bbc74dd74882c32fc",
       "359325": "e7aaff78f26d22a63254056b3603fb7aef4f7b3fbfbe59f09253379238365598",
       "359499": "f9d20537c0ece9dddc9e8c58d183b3a7ed52a84891c1178c4b0ba1de2f12f89f",
       "359645": "0e1804513292486950b0d81ff4c714e7d680264e2548039a822636c936ab6780",
@@ -1157,7 +1153,7 @@
       "361526:i-9": "70f73640f96f7313fd9b30ba1e8f76889f2a85e19425147af5686c23f95b2272",
       "361526:j-9": "83b9952e0079a5ce4a4abe224ae4da69f4bdba264ba979dc2d8f3b95c47131d0",
       "361532": "692efe80da158df08d7c8841b721983c73c8bc7c691f1a3888a8ba853c2f35ee",
-      "361554": "0295b559f8362a840ced84f58baeb62e331f8465b3128ae3771b2e5122601830",
+      "361554": "04a65f97b608df3e7c899d28a6dcd2293c4c76e03c570f9a7f210737c99dbb6e",
       "361606": "be62813c4690ea2be51e7703e143f600fb115fbd30a7117f39649d10139efac1",
       "361754": "81de54c608a2c31db12d668a1b489c58056b8693895236006495981a69765d6b",
       "361769": "c029d5c66dc620101458ea1f38b4f3e2d4aa613c68894327277df2d9ba0f6a91",
@@ -1586,14 +1582,12 @@
       "364243": "b94af5b91d246199c25f2de6fb466e1c6e6679bb8a043388ffd7163cb0ddddc3",
       "364244": "d2947bf89240e01192c482d7ea62fa55299ab3962a0cbf1a28477fe5c1d348a6",
       "364245": "113805b41fd0c099fcca929537b369bca2b6488ebcde74cda2b2fa4ebbc69997",
-      "364247": "a2e4b6129ead89b1b515320d9d809eb558ccce89a2047664b1297db55ab17478",
+      "364247": "a6f3b590a7f7bb1826ea5038cc22d694002dd8422095407af80730b0011fcb93",
       "364251": "ddf4a5706716b4c507168638fc8345533cb904d90db6952077b3503635dd3294",
       "364252": "5f3b22c27ee836ba423a35a06c86d28e0d4e914f83be1d701d03a4ecc568bae9",
-      "364253": "fa0ece35924884eb7bd1dc130544494688cbceadf7ab5a9bb8cfd3d2c90437b8",
       "364255": "82dd747c8132f7f279238daf115d0e27fdfbdf489fbfc0b24545d0164f13eb70",
       "364263": "81688feb05505f663ff0e78c5f3fcaf7c09eb1441a5f4f8fde68ebbd3bbd3fd4",
       "364265": "dec8e9f3237156c0477dda6908ab111756fa299691c41adce91d0920b8ee73b3",
-      "364267": "38c098159e5131e4cf383a9e5a313139ea0a7cdbff1161e6ee829a34a30e7bce",
       "364268": "5ff9bda5787695cff947d81ddf7bc33fdfca567936c82d2dfc480fe2a99bcc89",
       "364269": "a4ba668f0681646fa23aa03db5aa752cac35fe781dc32a4bf59b3de5e257005b",
       "364270": "356fd27bdd4c995e3fcaea8ce65cfc810e00eef413407db18f90e37bf81d10dd",
@@ -1614,7 +1608,7 @@
       "364302:b-9": "bf302aac35d1b0b2d24a14b61a1ad8dd03c3d2161cda83bf0d8fbb09e76c593d",
       "364303": "67c1e128c07b21cac5361cb5869ffb58994c868fb7d4dae6bfecfad62d85ea60",
       "364305": "62e3e40e4a8df27a991522723c3a6f305637ca1210d70f16ce4ae292faa130e4",
-      "364307": "236c6401d8218e62b0051364455315c745a9d80af291c553770e9d87744532fb",
+      "364307": "df92764a3a6b40fd884020774d3d5ed71ca8f105c912e9a1912a7e4e3a0469db",
       "364308": "2985b794cb815777673e12d8b675ca001bf339ca1a7f8d1c0dc7e5cd0b3300a5",
       "364309": "71f57b70791b8270433c9c17bbbfd4bd679aca9964552cb72883c397d07418e0",
       "364310": "31141e7ebf6d3d35c95c6a1b08bfbffd8fc2b58e42d172fb23b568412b3c3abe",
@@ -1652,9 +1646,7 @@
       "364365": "3f7d07f510f6d8e52650310a2c7c6507bc40175ce8a80f42d6e12dfb150221c7",
       "364366": "ec6c1ada54de098c6cc78e86751633a1686dc2afbf8548de6f70b81628db756f",
       "364367": "ec88ffc48d885e050d59f48b606e22cb1ad611562611dea5e3bcdc3ff23fa5fb",
-      "364368": "a6076f2233c3eb4d04c60b07b69b73bf70cc5069b325de35787a98d7151eda9b",
       "364369": "8e0a7bedbd44e806df5b91aae9f304f45c234a65d3d35cd1512b01d1fdc654d4",
-      "364370": "2864b3e3a07ad73c2e17f01f08ba6439395fe92f1d1ab18e15cf20f2ba004687",
       "364371": "196287cd320b90eaa3c0c4b70cebe749ddbc5539bbe7eddfb90bff078618d566",
       "364375": "b6d2ead69955301a27aa0e2ce92c9c3bd4f2c855c5d627b251b25aac0d18114a",
       "364376": "cf0b0a88caf5af4e65bd614558979c30bb0b993bcd5d69f4fa442e0a61f29f82",
@@ -1678,13 +1670,12 @@
       "arpa-h:ARPA-H-SOL-24-104": "bdc090a2a4e64634b1bc79c010ae2cca1eab9973a01be6c3634c2b648b9094a1",
       "arpa-h:ARPA-H-SOL-24-105": "9358bd4740aa2411012c99bfb5fe80903c390e361b67bf3bd38554e18b317da7",
       "arpa-h:ARPA-H-SOL-24-106": "552d4299f5c586478bd4cd5e7eb7f4946a0e6235975ce8512cdbde44adda1e3b",
-      "arpa-h:ehi": "eb75b4e4045548bdca13480be001a4175b0b737f0e95a73d887cf46c75918513",
-      "arpa-h:spectra": "4cd11e9a9adeb6700ca01f951f0ec17cc27331a92a883da2fee30f5aef91ee94",
+      "arpa-h:ehi": "a3481e9b3b55a5ac813795b8963642d7a86b9748f69db0cb468463df9f5f5d71",
+      "arpa-h:spectra": "ff371c4b903044a9fcfe7575169b1b2e7e0adbd8ed1cfe3a82fcd98dbcb64585",
       "arpa-h:surpass": "eed26b7d5ea97d09396eecf536de60a56f1b7865632bde92bcd058c516027cf7",
       "arpa-h:unique": "01ebce426deff4d432b012c1123f9c707d5c2265bec8581e9f6e4639371c4218",
       "nasa-roses:25-D.3F-a0947606d9": "9dc826b25a459fba9db62c93fada8156bc092223a9a7c41240b8294e6501a045",
       "nsf-cbet:PD-26-370Y": "13081d76b933b884690b54863ad0971e94f2d541fa9df09f9bcca9ca8c2b98a8",
-      "nyserda:IEDRRFI26": "6c87c55d8baed6bafabedd9502b0c04bda86b5e1ed1a171a9136205aafe40257",
       "nyserda:ISCRFP26-1": "924b4e64ca5131681e1afeed389347e9ae9d144e795cc9243c89cf0dd76c9d18",
       "nyserda:NYT-VIP": "51ec659ade465bb7d8d8ee6a087fea6b461c453fb28cbff39146d96ade9cb8ec",
       "nyserda:OSWPON26-1": "1888644415bafe6b5a90a71f5483b79232808273bd31ce57238928581f18736a",
@@ -1715,6 +1706,7 @@
       "nyserda:PON6236": "d249774222fb7be6a0d6681591183e5a57b6e5cabec28dc0182d6822c5d42965",
       "nyserda:PON6242": "096477230e97e35b5366df3dfa36717149fea782a46efa0c1fa3f683180f8e93",
       "nyserda:PON6246": "695c359bd8e547842fb84cc2d96f95682abd746ae4ff15cc2a303d90e9fbc2d6",
+      "nyserda:PON6256": "572d20959672ccb2ed7fb9d5af974027f8cb24196273e0c0d65589c77a8b7434",
       "nyserda:RFP1": "2723d5bc04fb4ed477d433fc63d55dad0379f19a4bb7368c4d5a98cc769b6c72",
       "nyserda:RFP18": "f88358c7c8ce18a00099755b8fa159efc06b32cffdd9ea3bbee62c47c94677f1",
       "nyserda:RFP23": "92fe359ad05c94444e3c1ceeefb474cb5070de8c67bd51f858d5ab41db810cb8",
@@ -1729,13 +1721,13 @@
       "nyserda:RFQL6152": "c0a765562518e4ed9a3e1e71768237ce15e7d9dcb6975698322d847a58c09ba9",
       "sam-gov:4177337919ca4c9db8d9ddf1e58c24aa": "c3bf6cba2a5e01445b9f6437240522e58821910243ff89c661185309e67193d5",
       "sam-gov:aaef3e1141e74a12b1b75641f6c4cd7a": "421881080757c9496238e33fd40fb6fbf23178ad450b0e7d2978996a542ded0f",
-      "vpr-email:23-615": "80ab03d3f327329209e1c5adaf5e044d80ba6d558acaa9b0aace51c8b95d9a7c",
+      "vpr-email:23-615": "1e6a3ef719c7012d357b60024483b20743af7669ea2fc6df22252c7f34dda047",
       "vpr-email:infoready-2024058": "f18a4ab95df1bd18592ed8126a9a96a9982a68ca82b67b5da15357ee3afc4877",
       "vpr-email:infoready-2028504": "4282a4b5fd6ddd447c637b326863d6801f042421bdccfdd61cf06435a55a8ead",
       "vpr-email:vpr-0f186b990288c021": "5c0d042a5abbf8e589dbb8477c0edaeec0e59e9eefcefeafd61f918e12edfbc2",
       "vpr-email:vpr-63cc8866673bd1a1": "e009ee060134b952ea564beff557d51515025b9a93e9ece75078ca2d8f1da9cf",
       "vpr-email:vpr-aed7d81578b24028": "eb51d773466a96520310add88c36a42e5439179c144ba1e28e4ac76dcdf84ab5",
-      "vpr-email:vpr-e1612e2acba631d2": "a231d263637862e7517cc9707d80a7e273fa10aa1e1f3ad84ae7e1df1111389c"
+      "vpr-email:vpr-e1612e2acba631d2": "131d6cf2050082861f5e9ddd1bbee8f98490406ad416f07c6ff8eb5c62c121e9"
     },
     "version": 1
   },
@@ -14616,7 +14608,7 @@
       "key": "e881b0a366a9891450124a944c5e001ed56dc6df7cf80f0395226bd75f50abe3",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -24617,7 +24609,7 @@
       "key": "7c69025a7fd37d9571332411166a00a6f45585af2807a8802c8413612e828eab",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33377,7 +33369,7 @@
       "key": "386019cc8cac29ee2679651e66dd5c7b844b606bbb2f3364b3b2506897b77150",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -33797,7 +33789,7 @@
       "key": "10e1c9ac026972ee83654d6d291c0c747491037e6647590d45b07197d60ff9eb",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34725,7 +34717,7 @@
       "key": "6b7613968dd8577df7001eb258e1a958ec02f9185f53dc1bae6f4819dc708748",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -34767,7 +34759,7 @@
       "key": "795f409e31059215c5b873a4816032bad8f8e8e2809eb7f449d791e902d68358",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -35562,6 +35554,20 @@
       "stage": "queue",
       "state": "deferred"
     },
+    "nyserda:PON6256": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "6ea06ac4de469633aadbc573501aa89a2370fc0170bc3afa9e843ac6019af8c4",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "new_since_accepted_snapshot"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "new_since_accepted_snapshot",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
     "nyserda:RFP1": {
       "decision_contract": "63eb6d454f42697cadd5ebf65a5233a020474dac7b660ee4d37c2424add8fa53",
       "key": "ddd7d0fe653c83cdaefd7c219b5c93adf01848cc9a188d93c084482637aaec8e",
@@ -35917,7 +35923,7 @@
       "key": "04f4e9f677bf0a1d1a699a1b0847c33c0480e2e604ec3d5945a3b33e44ec0725",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -36169,7 +36175,7 @@
       "key": "a5f49915edd62a80b38d33e20c60a540b383686f7b32a51fbe542a6e70cebf3c",
       "maintenance_pending": {
         "next_action": "retry_maintenance",
-        "reason": "retryable_maintenance_failure"
+        "reason": "source_changed"
       },
       "mode": "maintenance",
       "next_action": "retry_maintenance",
@@ -36221,7 +36227,7 @@
       "state": "deferred"
     }
   },
-  "generation_id": "31019e54490ce7f27ff40ce5a2860dbb4fe5d62426c4c3867bdba160643c6792",
+  "generation_id": "abfa91479210366f8d09bab64bfeb5465ecc2d23c415f54a4f973dd545d378be",
   "limitations": [
     "The directory may omit relevant researchers and does not imply availability or eligibility.",
     "Only bounded opportunity scopes receive proposals; broad parents require a specific child topic.",
