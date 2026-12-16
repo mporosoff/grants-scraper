@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-15T07:47:21Z</updated>
+  <updated>2026-12-16T04:50:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Communities and Local Government Program Implementation and Technical Support</title>
@@ -156,15 +156,6 @@
     <category term="Energy"/>
     <category term="Materials science"/>
     <summary>Geological Survey | Application 2027-02-17 | The primary objective of the STATEMAP component of the National Cooperative Geologic Mapping Program (NCGMP) is to establish the geologic framework of areas determined to be vital to the economic, social, or scientific welfare of individual states and the nation. The state Geologist/Survey Director/Chief Scientist (or similar position) shall determine mapping priorities in consultation with a mult…</summary>
-  </entry>
-  <entry>
-    <title>Long-Term Contracts to Purchase Index Storage Credits (ISCs)</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001ScHx7AAF"/>
-    <id>urn:funding-finder:nyserda:nyserda%3AISCRFP26-1</id>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2026-12-15 | Procures Index Storage Credits (ISCs) from bulk energy storage projects that meet the eligibility requirements described in NYSERDA’s Request for Proposals (RFP) ISCRFP26-1. This RFP will be implemented through a two-step process, Step One Eligibility Application and Step Two Bid Proposal.</summary>
   </entry>
   <entry>
     <title>NYSERDA’s New York Business-Research Innovation &amp; Development Growth Exchange</title>
@@ -673,5 +664,14 @@
     <category term="Energy"/>
     <category term="Manufacturing"/>
     <summary>U.S. National Science Foundation | Posted | The NSF Geosciences Research solicitation supports foundational research projects that advance the frontiers of knowledge across all areas of the geosciences. This solicitation calls for proposals in three programs: Atmospheric and Geospace Sciences (AGS) Program; Earth Sciences (EAR) Program; and Ocean Sciences (OCE) Program. These programs support projects that expand the frontiers of knowledge …</summary>
+  </entry>
+  <entry>
+    <title>U.S. ARMY SPACE AND MISSILE DEFENSE COMMAND (USASMDC) SPACE AND MISSILE DEFENSE TECHNICAL CENTER (SMDTC) BROAD AGENCY ANNOUNCEMENT FOR SCIENCE, TECHNOLOGY, AND TEST AND EVALUATION RESEARCH</title>
+    <link href="https://sam.gov/opp/bd71f84068534e5680335d83e31fc9df/view"/>
+    <id>urn:funding-finder:sam-gov:sam-gov%3Abd71f84068534e5680335d83e31fc9df</id>
+    <updated>2026-08-20T00:00:00Z</updated>
+    <author><name>U.S. Army Space and Missile Defense Command (USASMDC)</name></author>
+    <category term="Energy"/>
+    <summary>U.S. Army Space and Missile Defense Command (USASMDC) | White Paper 2029-08-23 | Space, missile defense, sensing, directed energy and test/evaluation research. Cutting-edge scientific research supporting space and missile defense, not services. Required white paper precedes government invitation; basket placement is not an award. UARC submissions require primary-sponsor concurrence. Use the earlier explicit Rev 06 date rather than extending the window to the conflicting SAM da…</summary>
   </entry>
 </feed>
