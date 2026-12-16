@@ -4,8 +4,36 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Pay-for-Performance Incentive Payments Program Round 2</title>
+    <link href="https://www.grants.gov/search-results-detail/364411"/>
+    <id>urn:funding-finder:grants-gov:364411</id>
+    <updated>2027-02-01T00:00:00Z</updated>
+    <author><name>Employment and Training Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Manufacturing"/>
+    <category term="Transportation"/>
+    <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
+  </entry>
+  <entry>
+    <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
+    <link href="https://www.grants.gov/search-results-detail/364407"/>
+    <id>urn:funding-finder:grants-gov:364407</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Air Force Office of Scientific Research</name></author>
+    <category term="Arts and culture"/>
+    <category term="Quantum science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Materials science"/>
+    <category term="Manufacturing"/>
+    <category term="Cybersecurity"/>
+    <summary>Air Force Office of Scientific Research | Application 2027-04-02 | verify prerequisite | INQS program seeks revolutionary advancements in novel qubits to accelerate the realization of fault-tolerant quantum computing (FTQC). This program prioritizes investigating and addressing critical scientific questions that underpin the development of robust and scalable quantum computing technologies. Qubits for FTQC must meet stringent requirements due to the overhead imposed by quantum error c…</summary>
+  </entry>
   <entry>
     <title>Strengthening Community Colleges Training Grants (Round 7)</title>
     <link href="https://www.grants.gov/search-results-detail/364395"/>
@@ -764,32 +792,5 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2027-06-15 | This Notice of Funding Opportunity Announcement (NOFO) from the NIH Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative is intended to support establishment of facilities at minority-serving institutions (MSIs) and Institutional Development Award (IDeA)-eligible institutions for scaled production and distribution of brain cell type-specific access and manipulation reag…</summary>
-  </entry>
-  <entry>
-    <title>Computational and Data-Enabled Science and Engineering</title>
-    <link href="https://www.grants.gov/search-results-detail/356055"/>
-    <id>urn:funding-finder:grants-gov:356055</id>
-    <updated>2024-08-15T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Catalysis and reaction engineering"/>
-    <category term="Data science"/>
-    <category term="Environmental science"/>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <category term="Materials science"/>
-    <category term="Energy"/>
-    <summary>U.S. National Science Foundation | Posted | Large-scale simulations and the ability to accumulate massive amounts of data have revolutionized science and engineering. The goal of the Computational and Data-enabled Science and Engineering (CDS&amp;E) meta-program is to identify and capitalize on opportunities for major scientific and engineering breakthroughs through new computational and data-analysis approaches and best practices. The CDS&amp;E me…</summary>
-  </entry>
-  <entry>
-    <title>Experiments, Prototypes, Research, and Evaluation Supporting Systems (EXPRESS)</title>
-    <link href="https://sam.gov/opp/4177337919ca4c9db8d9ddf1e58c24aa/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3A4177337919ca4c9db8d9ddf1e58c24aa</id>
-    <updated>2024-07-19T00:00:00Z</updated>
-    <author><name>Air Force Research Laboratory</name></author>
-    <category term="Education and workforce"/>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>Air Force Research Laboratory | White Paper 2027-02-14 | Experimental evaluation, prototyping and transition of structural materials and manufacturing processes for Air Force and Space Force systems; emphasizes operational utility and demonstration rather than basic or applied research. US academic offerors are inferred eligible from the unrestricted solicitation and the expressly included educational-institution offeror certifications. This entry cover…</summary>
   </entry>
 </feed>
