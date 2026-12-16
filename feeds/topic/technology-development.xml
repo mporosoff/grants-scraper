@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -240,6 +240,22 @@
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+  </entry>
+  <entry>
+    <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
+    <link href="https://www.grants.gov/search-results-detail/364407"/>
+    <id>urn:funding-finder:grants-gov:364407</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Air Force Office of Scientific Research</name></author>
+    <category term="Arts and culture"/>
+    <category term="Quantum science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Materials science"/>
+    <category term="Manufacturing"/>
+    <category term="Cybersecurity"/>
+    <summary>Air Force Office of Scientific Research | Application 2027-04-02 | verify prerequisite | INQS program seeks revolutionary advancements in novel qubits to accelerate the realization of fault-tolerant quantum computing (FTQC). This program prioritizes investigating and addressing critical scientific questions that underpin the development of robust and scalable quantum computing technologies. Qubits for FTQC must meet stringent requirements due to the overhead imposed by quantum error c…</summary>
   </entry>
   <entry>
     <title>ClimateTech Expertise Network</title>
@@ -650,16 +666,5 @@
     <category term="Agriculture and food"/>
     <category term="Technology development"/>
     <summary>Rural Business-Cooperative Service | Application 2027-01-31 | The primary objective of the program is to provide grants to Agriculture Innovation Centers that will provide technical assistance to agricultural producers to market value-added agricultural products.</summary>
-  </entry>
-  <entry>
-    <title>Limited Competition: High Impact Specialized Innovation Programs in Clinical and Translational Science</title>
-    <link href="https://www.grants.gov/search-results-detail/363250"/>
-    <id>urn:funding-finder:grants-gov:363250</id>
-    <updated>2026-09-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-25 | The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration …</summary>
   </entry>
 </feed>

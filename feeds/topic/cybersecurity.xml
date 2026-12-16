@@ -4,8 +4,35 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/cybersecurity.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/cybersecurity.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Nuclear Reactor Safety Training and Workforce Development Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364410"/>
+    <id>urn:funding-finder:grants-gov:364410</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Idaho Field Office</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Cybersecurity"/>
+    <summary>Idaho Field Office | Application 2027-03-31 | To meet the future needs of the nuclear field, the nuclear energy workforce is estimated to require 375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet. The Nuclear Reactor Safety Training and Workforce Development Program round 2 targets university-led partnerships with industry, technical colleges,…</summary>
+  </entry>
+  <entry>
+    <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
+    <link href="https://www.grants.gov/search-results-detail/364407"/>
+    <id>urn:funding-finder:grants-gov:364407</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Air Force Office of Scientific Research</name></author>
+    <category term="Arts and culture"/>
+    <category term="Quantum science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Materials science"/>
+    <category term="Manufacturing"/>
+    <category term="Cybersecurity"/>
+    <summary>Air Force Office of Scientific Research | Application 2027-04-02 | verify prerequisite | INQS program seeks revolutionary advancements in novel qubits to accelerate the realization of fault-tolerant quantum computing (FTQC). This program prioritizes investigating and addressing critical scientific questions that underpin the development of robust and scalable quantum computing technologies. Qubits for FTQC must meet stringent requirements due to the overhead imposed by quantum error c…</summary>
+  </entry>
   <entry>
     <title>Annual Program Statement (APS) for Fiscal Year 2027</title>
     <link href="https://www.grants.gov/search-results-detail/364343"/>

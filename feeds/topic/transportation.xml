@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -67,6 +67,18 @@
     <category term="Education and workforce"/>
     <category term="Transportation"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) is to improve access to coordinated evidence-based comprehensive care for individuals with hemophilia and other related bleeding and clotting disorders. This program will expand access to comprehensive care, conduct quality improvement projects, train the workforce, provide ongoing educ…</summary>
+  </entry>
+  <entry>
+    <title>Pay-for-Performance Incentive Payments Program Round 2</title>
+    <link href="https://www.grants.gov/search-results-detail/364411"/>
+    <id>urn:funding-finder:grants-gov:364411</id>
+    <updated>2027-02-01T00:00:00Z</updated>
+    <author><name>Employment and Training Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Manufacturing"/>
+    <category term="Transportation"/>
+    <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
   </entry>
   <entry>
     <title>Homeless Veterans’ Reintegration Program (HVRP), Incarcerated Veterans’ Transition Program (IVTP), and the Homeless Women Veterans' and Homeless Veterans' with Children Reintegration Grant Program (HWVHVWC) (referred to collectively</title>
@@ -633,15 +645,5 @@
     <category term="Space and aeronautics"/>
     <category term="Transportation"/>
     <summary>NASA Headquarters | Posted | The National Aeronautics and Space Administration (NASA) Headquarters anticipates release of a solicitation, titled “NASA Innovative Advanced Concepts (NIAC), Phase II,” as an Appendix to the Space Technology Mission Directorate (STMD) NASA Research Announcement (NRA), titled “Space Technology Research, Development, Demonstration, and Infusion - 2026 (SpaceTech-REDDI-2026),” on or about May 11, 20…</summary>
-  </entry>
-  <entry>
-    <title>INCLUDE Project: Clinical Trials Phased Awards for Down syndrome Research (R61/R33 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/360655"/>
-    <id>urn:funding-finder:grants-gov:360655</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>National Institutes of Health | Application 2028-06-15 | The NIH INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE (INCLUDE) Project seeks to improve health and quality-of-life for individuals with Down syndrome. The purpose of this Notice of Funding Opportunity (NOFO) encourages Exploratory/Developmental Phased Innovation (R61/R33) grant applications to support development of clinical trials to treat critical and …</summary>
   </entry>
 </feed>

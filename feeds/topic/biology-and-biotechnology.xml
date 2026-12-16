@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -433,6 +433,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
   </entry>
   <entry>
+    <title>Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/360642"/>
+    <id>urn:funding-finder:grants-gov:360642</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <summary>National Institutes of Health | Application 2029-06-27 | This Notice of Funding Opportunity (NOFO) will establish new academic Centers of Excellence in Genomic Science (CEGS) to advance innovative genome research. Each CEGS will support a multi-investigator, interdisciplinary team to develop integrated, transformative genomic approaches addressing a significant biomedical problem. Projects must address a critical challenge in genomic science, genomic me…</summary>
+  </entry>
+  <entry>
     <title>Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/358827"/>
     <id>urn:funding-finder:grants-gov:358827</id>
@@ -631,15 +641,5 @@
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Application 2028-10-10 | This Notice of Funding Opportunity (NOFO) supports the translation of genome editing and other biologic therapies for Alzheimer's Disease-Related Dementias (ADRD). The program spans the full translational pipeline, from therapeutic lead optimization and drug product development through IND-enabling studies and early clinical evaluation. Supported activities may include optimization of editing cons…</summary>
-  </entry>
-  <entry>
-    <title>Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/360946"/>
-    <id>urn:funding-finder:grants-gov:360946</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <summary>National Institutes of Health | Application 2029-11-16 | The purpose of the Notice of Funding Opportunity (NOFO) is to support the analytical and clinical validation of molecular, cellular, and imaging biomarkers and assays for cancer detection, diagnosis, prognosis, monitoring, prediction of response or resistance to treatment, cancer prevention and control, as well as pharmacodynamic markers and markers of toxicity. Utilizing either a phased UH2/UH3 o…</summary>
   </entry>
 </feed>

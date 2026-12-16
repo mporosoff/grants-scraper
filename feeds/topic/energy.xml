@@ -4,8 +4,61 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-16T04:50:39Z</updated>
+  <updated>2026-12-16T20:00:29Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Pay-for-Performance Incentive Payments Program Round 2</title>
+    <link href="https://www.grants.gov/search-results-detail/364411"/>
+    <id>urn:funding-finder:grants-gov:364411</id>
+    <updated>2027-02-01T00:00:00Z</updated>
+    <author><name>Employment and Training Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Manufacturing"/>
+    <category term="Transportation"/>
+    <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
+  </entry>
+  <entry>
+    <title>Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)</title>
+    <link href="https://www.grants.gov/search-results-detail/364408"/>
+    <id>urn:funding-finder:grants-gov:364408</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Advanced Research Projects Agency Energy</name></author>
+    <category term="Energy"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <summary>Advanced Research Projects Agency Energy | Application 2027-01-19 | The Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) program seeks to unlock the abundant energy stored in solid carbon by supporting transformative, integrated carbon-fueled electricity generation systems. These systems would bypass the limitations of conventional heat engines to enable high-power, continuous, and cost-effective electricity generation from car…</summary>
+  </entry>
+  <entry>
+    <title>Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)</title>
+    <link href="https://www.grants.gov/search-results-detail/364409"/>
+    <id>urn:funding-finder:grants-gov:364409</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Advanced Research Projects Agency Energy</name></author>
+    <category term="Energy"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <summary>Advanced Research Projects Agency Energy | Application 2027-01-19 | The Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) program seeks to unlock the abundant energy stored in solid carbon by supporting transformative, integrated carbon-fueled electricity generation systems. These systems would bypass the limitations of conventional heat engines to enable high-power, continuous, and cost-effective electricity generation from car…</summary>
+  </entry>
+  <entry>
+    <title>Nuclear Reactor Safety Training and Workforce Development Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364410"/>
+    <id>urn:funding-finder:grants-gov:364410</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author><name>Idaho Field Office</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Cybersecurity"/>
+    <summary>Idaho Field Office | Application 2027-03-31 | To meet the future needs of the nuclear field, the nuclear energy workforce is estimated to require 375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet. The Nuclear Reactor Safety Training and Workforce Development Program round 2 targets university-led partnerships with industry, technical colleges,…</summary>
+  </entry>
   <entry>
     <title>Communities and Local Government Program Implementation and Technical Support</title>
     <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001ZaK20AAF"/>
@@ -630,48 +683,5 @@
     <category term="Energy"/>
     <category term="Space and aeronautics"/>
     <summary>NASA Headquarters | Application 2027-01-28 | prerequisite closed | The close date above is the date for the Step-2 proposal due date. The Step-1 proposal due date is October 8, 2026. Step-2 proposals cannot be submitted if a Step-1 proposal was not submitted. ﻿NOTICE: September 18, 2026. Several corrections have been made: (1) Information about the 2027-2028 winter field campaign has been updated in Section 5, (2) Details on the redacted and anonymized budget req…</summary>
-  </entry>
-  <entry>
-    <title>Egypt Annual Program Statement</title>
-    <link href="https://www.grants.gov/search-results-detail/363786"/>
-    <id>urn:funding-finder:grants-gov:363786</id>
-    <updated>2026-09-02T00:00:00Z</updated>
-    <author><name>Bureau of Near Eastern Affairs</name></author>
-    <category term="Education and workforce"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Transportation"/>
-    <summary>Bureau of Near Eastern Affairs | Posted | The Bureau of Near Eastern Affairs’ Office of Assistance Coordination (NEA/AC) seeks proposals for projects in Egypt that advance U.S. commercial diplomacy and put American interests first. Proposals must demonstrate how projects will leverage assistance as a tool of statecraft to advance U.S. economic, security, and diplomatic objectives. Programming should promote trade, not aid, by leveraging a…</summary>
-  </entry>
-  <entry>
-    <title>F26AS00105 National Fish Passage Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363699"/>
-    <id>urn:funding-finder:grants-gov:363699</id>
-    <updated>2026-08-24T00:00:00Z</updated>
-    <author><name>Fish and Wildlife Service</name></author>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <summary>Fish and Wildlife Service | Application 2027-04-30 | The National Fish Passage Program (NFPP) provides technical and financial assistance to partners to remove instream barriers and restore aquatic connectivity, improve community safety, and support local economies. Fish passage projects benefit communities by reducing flood risk, improving recreational opportunities, and improving roads while supporting native fish populations and aquatic ecosystem…</summary>
-  </entry>
-  <entry>
-    <title>Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)</title>
-    <link href="https://www.grants.gov/search-results-detail/363684"/>
-    <id>urn:funding-finder:grants-gov:363684</id>
-    <updated>2026-08-21T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Environmental science"/>
-    <category term="Materials science"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <summary>U.S. National Science Foundation | Posted | The NSF Geosciences Research solicitation supports foundational research projects that advance the frontiers of knowledge across all areas of the geosciences. This solicitation calls for proposals in three programs: Atmospheric and Geospace Sciences (AGS) Program; Earth Sciences (EAR) Program; and Ocean Sciences (OCE) Program. These programs support projects that expand the frontiers of knowledge …</summary>
-  </entry>
-  <entry>
-    <title>U.S. ARMY SPACE AND MISSILE DEFENSE COMMAND (USASMDC) SPACE AND MISSILE DEFENSE TECHNICAL CENTER (SMDTC) BROAD AGENCY ANNOUNCEMENT FOR SCIENCE, TECHNOLOGY, AND TEST AND EVALUATION RESEARCH</title>
-    <link href="https://sam.gov/opp/bd71f84068534e5680335d83e31fc9df/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Abd71f84068534e5680335d83e31fc9df</id>
-    <updated>2026-08-20T00:00:00Z</updated>
-    <author><name>U.S. Army Space and Missile Defense Command (USASMDC)</name></author>
-    <category term="Energy"/>
-    <summary>U.S. Army Space and Missile Defense Command (USASMDC) | White Paper 2029-08-23 | Space, missile defense, sensing, directed energy and test/evaluation research. Cutting-edge scientific research supporting space and missile defense, not services. Required white paper precedes government invitation; basket placement is not an award. UARC submissions require primary-sponsor concurrence. Use the earlier explicit Rev 06 date rather than extending the window to the conflicting SAM da…</summary>
   </entry>
 </feed>
