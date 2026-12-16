@@ -4,8 +4,20 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-12-15T07:47:21Z</updated>
+  <updated>2026-12-16T04:50:39Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Strengthening Community Colleges Training Grants (Round 7)</title>
+    <link href="https://www.grants.gov/search-results-detail/364395"/>
+    <id>urn:funding-finder:grants-gov:364395</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <author><name>Employment and Training Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Quantum science"/>
+    <category term="Manufacturing"/>
+    <category term="Materials science"/>
+    <summary>Employment and Training Administration | Application 2027-02-12 | Questions regarding this Funding Opportunity Announcement (FOA) may be emailed to SCC7_FOA-ETA-27-12@dol.gov. We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.</summary>
+  </entry>
   <entry>
     <title>BRAIN Initiative: Clinical Studies to Advance Next-Generation Devices for Recording and Modulation in the Human Central Nervous System</title>
     <link href="https://www.grants.gov/search-results-detail/363840"/>
@@ -165,20 +177,6 @@
     <category term="Materials science"/>
     <category term="Manufacturing"/>
     <summary>Bureau of Near Eastern Affairs | Application 2027-09-30 | The Regional Foreign Assistance Office RFA in Amman, Jordan announces an open competition to organizations to submit one or more statements of interest, SOIs, for funding from the U.S. Jordan Private Sector Innovation Fund. SOIs should propose projects that advance commercial deals, support innovation driven bilateral commercial cooperation and market expansion, and promote U.S. exports in Jordan.</summary>
-  </entry>
-  <entry>
-    <title>Young Faculty Award (YFA) 2027</title>
-    <link href="https://www.grants.gov/search-results-detail/364129"/>
-    <id>urn:funding-finder:grants-gov:364129</id>
-    <updated>2026-10-20T00:00:00Z</updated>
-    <author><name>DARPA - Defense Sciences Office</name></author>
-    <category term="Materials science"/>
-    <category term="Quantum science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Manufacturing"/>
-    <category term="Cybersecurity"/>
-    <summary>DARPA - Defense Sciences Office | Application 2027-01-13 | The Defense Advanced Research Projects Agency (DARPA) Young Faculty Award (YFA) program aims to identify and engage rising stars in junior research positions in academia and equivalent positions at non-profit research institutions, particularly those without prior DARPA funding, to expose them to Department of War (DoW) needs and DARPA’s mission to create and prevent technological surprise for nat…</summary>
   </entry>
   <entry>
     <title>Genesis Mission Graduate Fellowship Pilot</title>

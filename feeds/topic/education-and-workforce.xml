@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-15T07:47:21Z</updated>
+  <updated>2026-12-16T04:50:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -324,15 +324,6 @@
     <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
   </entry>
   <entry>
-    <title>Autism CARES Act National Interdisciplinary Training Resource Center</title>
-    <link href="https://www.grants.gov/search-results-detail/364385"/>
-    <id>urn:funding-finder:grants-gov:364385</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The Autism CARES Act National Interdisciplinary Training Resource Center ("Resource Center") provides technical assistance (TA) and resources to strengthen the capacity of MCHB Autism CARES funded interdisciplinary training programs. These programs train health professionals and others to screen, diagnose and rule out autism/developmental disabilities (DD) across the lifespan, and provide evidence…</summary>
-  </entry>
-  <entry>
     <title>Chronic Disease Education and Awareness</title>
     <link href="https://www.grants.gov/search-results-detail/364055"/>
     <id>urn:funding-finder:grants-gov:364055</id>
@@ -369,25 +360,6 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Education and workforce"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of this program is to improve the nutrition and overall well-being of mothers, children, and families. MCH Nutrition Training Programs will provide interdisciplinary graduate education to build a skilled workforce, provide technical assistance to state Title V and other MCH programs, expand nutrition education and career pathways, and improve access to high-quality nutrition services t…</summary>
-  </entry>
-  <entry>
-    <title>National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)</title>
-    <link href="https://www.grants.gov/search-results-detail/364387"/>
-    <id>urn:funding-finder:grants-gov:364387</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH) is to support hemophilia treatment centers (HTC) with improving access to coordinated evidence-based comprehensive care for individuals with hemophilia and other related bleeding and clotting disorders. The National Coordinating Center for Regional Excellence for Acce…</summary>
-  </entry>
-  <entry>
-    <title>Pediatric Pulmonary Centers (PPC) Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364390"/>
-    <id>urn:funding-finder:grants-gov:364390</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Pediatric Pulmonary Centers (PPC) program is to provide interdisciplinary training to improve the health of infants, children, and adolescents with chronic respiratory conditions, sleep disorders, and other related special health care needs. PPCs promote chronic disease prevention by focusing on early intervention to optimize respiratory health, mitigate environmental exposures …</summary>
   </entry>
   <entry>
     <title>Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use</title>
@@ -610,5 +582,34 @@
     <author><name>Centers for Disease Control - NCCDPHP</name></author>
     <category term="Education and workforce"/>
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-26 | The NOFO will support three complementary components to (1) engage national, state, and community partners; (2) provide training and technical assistance to funded recipients and healthcare organizations to use data, conduct quality improvement, and support healthcare referral networks; and (3) support U.S. and territorial maternity hospitals to safely implement and sustain evidence-based breastfe…</summary>
+  </entry>
+  <entry>
+    <title>Infant-Toddler Court Program-State Awards</title>
+    <link href="https://www.grants.gov/search-results-detail/363512"/>
+    <id>urn:funding-finder:grants-gov:363512</id>
+    <updated>2027-01-21T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
+  </entry>
+  <entry>
+    <title>Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements</title>
+    <link href="https://www.grants.gov/search-results-detail/363450"/>
+    <id>urn:funding-finder:grants-gov:363450</id>
+    <updated>2027-01-18T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of the Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) program is to develop and deliver technical assistance (TA) that supports existing and potential Health Center Program award recipients and look-alikes (LALs), hereafter referred to as health centers, both directly and collaboratively with other HRSA-funded TA programs. PCAs will improve the health of medica…</summary>
+  </entry>
+  <entry>
+    <title>Strengthening U.S. Public Health Infrastructure Through Tailored Support</title>
+    <link href="https://www.grants.gov/search-results-detail/364314"/>
+    <id>urn:funding-finder:grants-gov:364314</id>
+    <updated>2027-01-10T00:00:00Z</updated>
+    <author><name>Centers for Disease Control-PHIC</name></author>
+    <category term="Data science"/>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
   </entry>
 </feed>

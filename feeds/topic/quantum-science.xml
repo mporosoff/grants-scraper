@@ -4,8 +4,20 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml</id>
-  <updated>2026-12-15T07:47:21Z</updated>
+  <updated>2026-12-16T04:50:39Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Strengthening Community Colleges Training Grants (Round 7)</title>
+    <link href="https://www.grants.gov/search-results-detail/364395"/>
+    <id>urn:funding-finder:grants-gov:364395</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <author><name>Employment and Training Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Quantum science"/>
+    <category term="Manufacturing"/>
+    <category term="Materials science"/>
+    <summary>Employment and Training Administration | Application 2027-02-12 | Questions regarding this Funding Opportunity Announcement (FOA) may be emailed to SCC7_FOA-ETA-27-12@dol.gov. We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.</summary>
+  </entry>
   <entry>
     <title>FY 2027 Build to Scale Notice of Funding Opportunity</title>
     <link href="https://www.grants.gov/search-results-detail/364206"/>
@@ -23,19 +35,6 @@
     <summary>Economic Development Administration | Application 2027-02-26 | The Build to Scale (B2S) program strengthens America’s economic and technological leadership and increases the success of innovation-driven industry by turning U.S. breakthroughs into U.S.-built companies that attract private capital, create jobs, and keep the industries of the future anchored on American soil. Build to Scale aims to support technology- and innovation-based economic development in…</summary>
   </entry>
   <entry>
-    <title>Unifying​ Imaging with​ Quantum​ Entanglement (UNIQUE)</title>
-    <link href="https://arpa-h.gov/explore-funding/programs/unique"/>
-    <id>urn:funding-finder:arpa-h:arpa-h%3Aunique</id>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <author><name>Advanced Research Projects Agency for Health (ARPA-H)</name></author>
-    <category term="Quantum science"/>
-    <category term="Technology development"/>
-    <category term="Materials science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Advanced Research Projects Agency for Health (ARPA-H) | Application 2026-12-15 | prerequisite closed | Current ARPA-H program. UNIQUE | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); wind…</summary>
-  </entry>
-  <entry>
     <title>AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030</title>
     <link href="https://www.grants.gov/search-results-detail/364165"/>
     <id>urn:funding-finder:grants-gov:364165</id>
@@ -45,20 +44,6 @@
     <category term="Energy"/>
     <category term="Quantum science"/>
     <summary>Air Force Office of Scientific Research | Application 2027-02-19 | verify prerequisite | This is a special Notice of Funding Opportunity Announcement (NOFO) sponsored by the Air Force Office of Scientific Research (AFOSR) and Taiwan’s National Science and Technology Council (NSTC), which will hereafter generally be referred to as “we, us, our, or AFOSR.” We announce the solicitation for a three-year program entitled “Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quan…</summary>
-  </entry>
-  <entry>
-    <title>Young Faculty Award (YFA) 2027</title>
-    <link href="https://www.grants.gov/search-results-detail/364129"/>
-    <id>urn:funding-finder:grants-gov:364129</id>
-    <updated>2026-10-20T00:00:00Z</updated>
-    <author><name>DARPA - Defense Sciences Office</name></author>
-    <category term="Materials science"/>
-    <category term="Quantum science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Manufacturing"/>
-    <category term="Cybersecurity"/>
-    <summary>DARPA - Defense Sciences Office | Application 2027-01-13 | The Defense Advanced Research Projects Agency (DARPA) Young Faculty Award (YFA) program aims to identify and engage rising stars in junior research positions in academia and equivalent positions at non-profit research institutions, particularly those without prior DARPA funding, to expose them to Department of War (DoW) needs and DARPA’s mission to create and prevent technological surprise for nat…</summary>
   </entry>
   <entry>
     <title>Genesis Mission Graduate Fellowship Pilot</title>

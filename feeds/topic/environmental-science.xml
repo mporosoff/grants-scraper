@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-15T07:47:21Z</updated>
+  <updated>2026-12-16T04:50:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -114,16 +114,6 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Environmental science"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of this program is to improve maternal and infant outcomes by preventing contact with harmful materials before, during, and after pregnancy. This program aims to improve maternal and infant health outcomes by preventing harmful exposures before, during, and after pregnancy. It supports a national expert-staffed call center that provides timely, evidence-based information and personaliz…</summary>
-  </entry>
-  <entry>
-    <title>Pediatric Pulmonary Centers (PPC) Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364390"/>
-    <id>urn:funding-finder:grants-gov:364390</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Pediatric Pulmonary Centers (PPC) program is to provide interdisciplinary training to improve the health of infants, children, and adolescents with chronic respiratory conditions, sleep disorders, and other related special health care needs. PPCs promote chronic disease prevention by focusing on early intervention to optimize respiratory health, mitigate environmental exposures …</summary>
   </entry>
   <entry>
     <title>Rehabilitation Engineering Research Center on Technologies for People Who are Blind or have Low Vision</title>
@@ -677,5 +667,14 @@
     <category term="Environmental science"/>
     <category term="Transportation"/>
     <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities for Community-wide Assessment Grants for States and Tribes include:• States (i.e., State agencies that are subject to the direct control of the governor or other elected executive officials such as …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364198"/>
+    <id>urn:funding-finder:grants-gov:364198</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-21 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
   </entry>
 </feed>
