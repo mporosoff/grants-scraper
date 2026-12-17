@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { waitForHealth } from "../../tools/smoke_search_worker.mjs";
+import { requireCurrentRerank, waitForHealth } from "../../tools/smoke_search_worker.mjs";
 
 const worker = new URL("https://worker.example/");
 const generation = { corpus_sha256: "a".repeat(64), model_space_fingerprint: "b".repeat(64) };
@@ -49,5 +49,50 @@ test("persistent mismatch or denial terminates without provider dispatch or raw 
     });
     assert.equal(calls, 12);
     assert.equal(waits, 11);
+  }
+});
+
+const rejectedByPriorWorker = { status: 400, content_type: "application/json; charset=utf-8",
+  body: { error: { code: "invalid_candidates" } } };
+
+test("current rerank can outlast propagation after candidate health passes on another edge", async () => {
+  const waits = [];
+  const accepted = { status: 200, body: { rankings: [{ index: 0 }] } };
+  const replies = [rejectedByPriorWorker, accepted];
+  const result = await requireCurrentRerank(async () => replies.shift(), {
+    sleep: async ms => waits.push(ms),
+  });
+  assert.deepEqual(result, { ...accepted, pre_provider_retries: 1 });
+  assert.equal(replies.length, 0);
+  assert.deepEqual(waits, [5000]);
+});
+
+test("persistent pre-provider rejections fail after the bounded wait", async () => {
+  let calls = 0;
+  const waits = [];
+  await assert.rejects(requireCurrentRerank(async () => {
+    calls += 1;
+    return rejectedByPriorWorker;
+  }, { sleep: async ms => waits.push(ms) }), /invalid_candidates after 3 attempts/);
+  assert.equal(calls, 3);
+  assert.deepEqual(waits, [5000, 5000]);
+});
+
+test("current rerank does not repeat ambiguous or other failed requests", async () => {
+  const ambiguous = [
+    () => { throw new TypeError("transport interrupted"); },
+    () => ({ status: 200, body: { rankings: [] } }),
+    () => ({ status: 400, content_type: "text/html", body: rejectedByPriorWorker.body }),
+    () => ({ status: 400, content_type: "application/json", body: { error: { code: "invalid_json" } } }),
+    () => ({ status: 403, content_type: "application/json", body: rejectedByPriorWorker.body }),
+    () => ({ status: 503, content_type: "application/json", body: rejectedByPriorWorker.body }),
+  ];
+  for (const reply of ambiguous) {
+    let calls = 0;
+    await assert.rejects(requireCurrentRerank(async () => {
+      calls += 1;
+      return reply();
+    }, { sleep: async () => assert.fail("Unexpected retry") }), /failed with HTTP|transport interrupted/);
+    assert.equal(calls, 1);
   }
 });

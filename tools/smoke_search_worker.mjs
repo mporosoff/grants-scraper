@@ -93,6 +93,30 @@ export async function waitForHealth(worker, generation, {
   throw new Error(`Worker health does not match the release package: ${JSON.stringify(failures)}`);
 }
 
+export async function requireCurrentRerank(rerank, {
+  sleep = ms => new Promise(resolve => setTimeout(resolve, ms)),
+} = {}) {
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    const result = await rerank();
+    const rankings = result.body?.rankings;
+    if (result.status === 200 && Array.isArray(rankings) && rankings.length === 1) {
+      return { ...result, pre_provider_retries: attempt - 1 };
+    }
+
+    const jsonResponse = result.content_type?.split(";")[0].trim().toLowerCase() === "application/json";
+    const rejectedBeforeProvider = result.status === 400 && jsonResponse
+      && result.body?.error?.code === "invalid_candidates";
+    if (!rejectedBeforeProvider || attempt === 3) {
+      const detail = rejectedBeforeProvider ? ` (invalid_candidates after ${attempt} attempts)` : "";
+      throw new Error(`Current corpus rerank smoke failed with HTTP ${result.status}${detail}.`);
+    }
+
+    // Health can reach the new Worker before rerank does. This specific
+    // response is issued before the Worker reserves or calls the provider.
+    await sleep(5000);
+  }
+}
+
 async function main() {
   const worker = new URL(process.argv[2] || DEFAULT_WORKER);
   const [parentSource, childSource, hybridSource, allowlistSource] = await Promise.all([
@@ -150,11 +174,8 @@ async function main() {
     });
   }
 
-  const current = await rerank(allowlist.current);
+  const current = await requireCurrentRerank(() => rerank(allowlist.current));
   const previous = await rerank(allowlist.previous);
-  if (current.status !== 200 || current.body.rankings?.length !== 1) {
-    throw new Error(`Current corpus rerank smoke failed with HTTP ${current.status}.`);
-  }
   if (previous.status !== 200 || previous.body.rankings?.length !== 1) {
     throw new Error(`Previous corpus rerank smoke failed with HTTP ${previous.status}.`);
   }
@@ -184,6 +205,7 @@ async function main() {
     current_rerank_tokens: current.body.usage?.total_tokens || 0,
     previous_rerank_tokens: previous.body.usage?.total_tokens || 0,
     current_rerank_status: current.status,
+    current_rerank_pre_provider_retries: current.pre_provider_retries,
     previous_rerank_status: previous.status,
     unknown_corpus_status: unknown.status,
   }, null, 2)}\n`);
