@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-16T20:00:29Z</updated>
+  <updated>2026-12-17T16:44:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -539,15 +539,6 @@
     <summary>National Institutes of Health | Application 2030-12-01 | This Notice of Funding Opportunity (NOFO) is to encourage applications from investigators to advance the development and translation of next-generation technologies to prevent, monitor, diagnose, and treat disorders within the missions of the NIH Brain Research through Advancing Innovative Neurotechnologies (BRAIN) and The Helping to End Addiction Long-term (HEAL) Initiatives. Awarded activities w…</summary>
   </entry>
   <entry>
-    <title>Small Business Innovation Research (SBIR) program, Phase I</title>
-    <link href="https://www.grants.gov/search-results-detail/363966"/>
-    <id>urn:funding-finder:grants-gov:363966</id>
-    <updated>2026-10-16T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Technology development"/>
-    <summary>Administration for Community Living | Estimated Application 2026-12-16 | The purpose of the Federal SBIR program is to stimulate technological innovation in the private sector, strengthen the role of small business in meeting Federal research or research and development (R/R&amp;D) needs, and improve the return on investment from Federally-funded research for economic and social benefits to the nation. The specific purpose of ACL's SBIR program is to improve the lives of p…</summary>
-  </entry>
-  <entry>
     <title>Accelerating Research and Development of Next Generation Vaccines against Malaria - a Model for Mosquito-Borne Diseases (R61/R33 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/361832"/>
     <id>urn:funding-finder:grants-gov:361832</id>
@@ -666,5 +657,16 @@
     <category term="Agriculture and food"/>
     <category term="Technology development"/>
     <summary>Rural Business-Cooperative Service | Application 2027-01-31 | The primary objective of the program is to provide grants to Agriculture Innovation Centers that will provide technical assistance to agricultural producers to market value-added agricultural products.</summary>
+  </entry>
+  <entry>
+    <title>Limited Competition: High Impact Specialized Innovation Programs in Clinical and Translational Science</title>
+    <link href="https://www.grants.gov/search-results-detail/363250"/>
+    <id>urn:funding-finder:grants-gov:363250</id>
+    <updated>2026-09-01T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <category term="Technology development"/>
+    <summary>National Institutes of Health | Estimated Application 2027-01-25 | The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration …</summary>
   </entry>
 </feed>
