@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:00:29Z",
-  "excluded_noncurrent": 1,
+  "generated_at": "2026-12-17T16:44:01Z",
+  "excluded_noncurrent": 0,
   "feeds": [
     {
       "title": "All new opportunities",
@@ -35,7 +35,7 @@
     {
       "title": "Funding Finder | Arts and culture",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml",
-      "count": 94
+      "count": 93
     },
     {
       "title": "Funding Finder | Biology and biotechnology",
@@ -85,12 +85,12 @@
     {
       "title": "Funding Finder | Energy",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml",
-      "count": 112
+      "count": 113
     },
     {
       "title": "Funding Finder | Environmental science",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml",
-      "count": 207
+      "count": 208
     },
     {
       "title": "Funding Finder | Health equity",
@@ -145,7 +145,7 @@
     {
       "title": "Funding Finder | Technology development",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml",
-      "count": 159
+      "count": 158
     },
     {
       "title": "Funding Finder | Transportation",
@@ -155,7 +155,7 @@
     {
       "title": "Funding Finder | Water",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/water.xml",
-      "count": 21
+      "count": 22
     },
     {
       "title": "Opportunity changes",

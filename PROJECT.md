@@ -76,7 +76,7 @@ verified. Degradation exits visibly and opens or updates an owner-facing GitHub
 issue. UR InfoReady is a disabled shell pending a stable permissioned route.
 
 <!-- catalog-summary:start -->
-The December 16, 2026 build contains 1,170 open or current forecasted funding
+The December 17, 2026 build contains 1,170 open or current forecasted funding
 opportunities (864 posted and 306 forecasted) rather than the former 48-record
 engineering shortlist. It contains no record with a deadline before the catalog date.
 Current published sources are ARPA-H (7), Grants.gov (1,082), NASA ROSES (1), NYSERDA
@@ -602,17 +602,17 @@ presented as the FOA.
 ### Current evidence baseline
 
 <!-- catalog-evidence:start -->
-The December 16, 2026 catalog contains 1,170 current posted or forecasted opportunities:
+The December 17, 2026 catalog contains 1,170 current posted or forecasted opportunities:
 
-- 167 have a defensible direct announcement attachment (139 high confidence, 28 medium
+- 168 have a defensible direct announcement attachment (140 high confidence, 28 medium
   confidence);
-- another 523 use an official source page as their primary route;
-- the remaining 480 use the official Grants.gov record as their primary route;
-- 594 contain an agency notice URL across all route types;
-- 325 preserve an official deadline time or timezone;
+- another 521 use an official source page as their primary route;
+- the remaining 481 use the official Grants.gov record as their primary route;
+- 591 contain an agency notice URL across all route types;
+- 331 preserve an official deadline time or timezone;
 - 77 carry a preliminary-stage signal, including 1 narrative dates visibly marked for
   verification;
-- 528 (45.1%) have an official per-award floor or ceiling;
+- 527 (45.0%) have an official per-award floor or ceiling;
 - 703 (60.1%) have at least one structured funding amount; and
 - zero have a past structured close date and zero have a detected XML/detail-API
   deadline conflict in this build.

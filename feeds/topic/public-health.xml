@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-16T20:00:29Z</updated>
+  <updated>2026-12-17T16:44:01Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -566,6 +566,15 @@
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish the 9/11 Center for Research in Survivors with Early Life Exposure (RISE) through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research …</summary>
   </entry>
   <entry>
+    <title>Public Health Crisis Response Cooperative Agreement</title>
+    <link href="https://www.grants.gov/search-results-detail/364430"/>
+    <id>urn:funding-finder:grants-gov:364430</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <author><name>Centers for Disease Control - ORR</name></author>
+    <category term="Public health"/>
+    <summary>Centers for Disease Control - ORR | Estimated Application 2027-02-15 | This CDC notice of funding opportunity (NOFO) is designed to strengthen the nation's ability to respond quickly to public health emergencies. It establishes a list of approved but unfunded (ABU) eligible jurisdictions, Tribal governments and organizations that may receive rapid funding when federal funds become available for a public health emergency or when CDC determines one is imminent. Congres…</summary>
+  </entry>
+  <entry>
     <title>Capacity Building for Global, Regional, and National Immunization Programs</title>
     <link href="https://www.grants.gov/search-results-detail/363591"/>
     <id>urn:funding-finder:grants-gov:363591</id>
@@ -629,14 +638,5 @@
     <author><name>National Institutes of Health</name></author>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2030-01-25 | The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications respon…</summary>
-  </entry>
-  <entry>
-    <title>Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/362101"/>
-    <id>urn:funding-finder:grants-gov:362101</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Application 2030-03-16 | This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies inclu…</summary>
   </entry>
 </feed>
