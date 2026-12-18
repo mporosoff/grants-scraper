@@ -189,6 +189,7 @@ class CurrentListingTests(unittest.TestCase):
     def test_spectra_keeps_technical_areas_and_exposes_the_new_applicant_window(self):
         record = self.records["arpa-h:spectra"]
         self.assertEqual(record["opportunity_number"], "ARPA-H-SOL-26-163")
+        self.assertIsNone(record["close_date"])
         stages = {(event["track"], event["kind"]): event for event in record["deadlines"]}
         self.assertEqual(len(stages), 8)
         self.assertEqual(len(record["deadlines"]), 8)
@@ -214,6 +215,12 @@ class CurrentListingTests(unittest.TestCase):
         next_step = next_submission(record, "2027-01-04")
         self.assertEqual((next_step["date"], next_step["access"]), ("2027-01-19", "open"))
         self.assertEqual(next_step["event"]["track"], "TA3")
+
+    def test_spectra_remains_current_after_the_summary_when_proposals_are_undated(self):
+        record = self.records["arpa-h:spectra"]
+        self.assertEqual(record_is_current(record, date(2027, 1, 20)), (True, "undated_verify_status"))
+        next_step = next_submission(record, "2027-01-20")
+        self.assertEqual((next_step["date"], next_step["access"]), (None, "continuation_only"))
 
     def test_select_only_programs_keep_qualified_proposal_windows(self):
         for slug, number, summary_date, proposal_date, clock, estimated in (

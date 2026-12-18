@@ -385,10 +385,10 @@ class ArpaHAdapter(SourceAdapter):
             if scoped:
                 number, additional = _scoped_schedule(row, html)
                 final = [item for item in additional if item["kind"] == "application"]
-                # An individually assigned proposal date does not inherit its
-                # already completed preliminary deadline as the lifecycle date.
-                candidates = final if row["group"] == "select" else additional
-                close_date = max((event["date"] for event in candidates if event.get("date")), default=None)
+                # A dated summary or another area's proposal cannot close a
+                # notice that still has assigned or unannounced proposal dates.
+                close_date = (max(event["date"] for event in final)
+                              if final and all(event.get("date") for event in final) else None)
             else:
                 notice = _NOTICE_RE.search(detail)
                 number = row.get("opportunity_number")
