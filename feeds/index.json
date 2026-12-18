@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T16:37:09Z",
+  "generated_at": "2026-12-18T17:38:04Z",
   "excluded_noncurrent": 0,
   "feeds": [
     {
       "title": "All new opportunities",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/all.xml",
-      "count": 1173
+      "count": 1175
     },
     {
       "title": "Funding Finder | Federal",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml",
-      "count": 1121
+      "count": 1123
     },
     {
       "title": "Funding Finder | Internal",
@@ -145,7 +145,7 @@
     {
       "title": "Funding Finder | Technology development",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml",
-      "count": 160
+      "count": 162
     },
     {
       "title": "Funding Finder | Transportation",
