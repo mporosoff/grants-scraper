@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -157,6 +157,34 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
+  </entry>
+  <entry>
+    <title>NSWCDD NEEC NOFO N00178-27-0001</title>
+    <link href="https://www.grants.gov/search-results-detail/364422"/>
+    <id>urn:funding-finder:grants-gov:364422</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>NSWC Dahlgren</name></author>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Separations and membranes"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Cybersecurity"/>
+    <summary>NSWC Dahlgren | Application 2027-01-30 | This NOFO is open only to colleges and universities. On behalf of the Naval Sea Systems Command (NAVSEA) Warfare Centers, NSWC DD is soliciting research of interest in support of the NEEC. The topics of interest are listed in the NSWCDD NEEC NOFO N00178-27-0001 Document under Related Documents.</summary>
+  </entry>
+  <entry>
+    <title>Fire Science Innovations through Research and Education (FIRE)</title>
+    <link href="https://www.grants.gov/search-results-detail/364440"/>
+    <id>urn:funding-finder:grants-gov:364440</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <summary>U.S. National Science Foundation | Posted | Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to tra…</summary>
   </entry>
   <entry>
     <title>Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)</title>
@@ -742,34 +770,5 @@
     <category term="Data science"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2029-02-09 | The goal of this notice of funding opportunity (NOFO) is to address the opioid crisis and/or overdose events by supporting action-oriented research, accelerating the translation of addiction epidemiology, prevention, treatment services, and recovery research to practice. Proposed studies may target the individual, provider, organizational, community, or system level. This initiative prioritizes re…</summary>
-  </entry>
-  <entry>
-    <title>Research Interests of the Air Force Office of Scientific Research</title>
-    <link href="https://www.grants.gov/search-results-detail/362681"/>
-    <id>urn:funding-finder:grants-gov:362681</id>
-    <updated>2026-06-04T00:00:00Z</updated>
-    <author><name>Air Force Office of Scientific Research</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Transportation"/>
-    <category term="Catalysis and reaction engineering"/>
-    <category term="Materials science"/>
-    <category term="Quantum science"/>
-    <category term="Energy"/>
-    <category term="Data science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <summary>Air Force Office of Scientific Research | Posted | AFOSR plans, coordinates, and executes the Air Force Research Laboratory’s (AFRL) basic research program in response to technical guidance from AFRL and requirements of the Air Force. Additionally, the office fosters, supports, and conducts research within Air Force, university, and industry laboratories; and ensures transition of research results to support U.S. Air Force needs. The focus of AFOS…</summary>
-  </entry>
-  <entry>
-    <title>Early-Stage Development of Informatics Technologies for Cancer Research and Management (U01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/359892"/>
-    <id>urn:funding-finder:grants-gov:359892</id>
-    <updated>2026-05-21T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Cancer"/>
-    <category term="Data science"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Application 2027-10-19 | This Notice of Funding Opportunity (NOFO) solicits applications for the development of enabling informatics technologies to improve the acquisition, management, analysis, and dissemination of data and knowledge across the cancer research continuum including cancer biology, cancer treatment and diagnosis, early cancer detection, risk assessment and prevention, cancer control and epidemiology. As a …</summary>
   </entry>
 </feed>

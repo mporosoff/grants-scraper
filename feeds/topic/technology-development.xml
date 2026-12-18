@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -240,6 +240,31 @@
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+  </entry>
+  <entry>
+    <title>Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center</title>
+    <link href="https://www.grants.gov/search-results-detail/363532"/>
+    <id>urn:funding-finder:grants-gov:363532</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Technology development"/>
+    <category term="Cybersecurity"/>
+    <summary>Health Resources and Services Administration | Application 2027-01-26 | The purpose of the Alliance for Innovation on Maternal Health (AIM) program is to provide technical assistance to support all 50 states, the District of Columbia (D.C.), jurisdictions, U.S. territories, tribal communities, and birthing facilities that are participating in the AIM program. AIM is a quality improvement initiative to support best practices that make birth safer, improve maternal heal…</summary>
+  </entry>
+  <entry>
+    <title>Fire Science Innovations through Research and Education (FIRE)</title>
+    <link href="https://www.grants.gov/search-results-detail/364440"/>
+    <id>urn:funding-finder:grants-gov:364440</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <summary>U.S. National Science Foundation | Posted | Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to tra…</summary>
   </entry>
   <entry>
     <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
@@ -647,26 +672,5 @@
     <author><name>Advanced Research Projects Agency for Health (ARPA-H)</name></author>
     <category term="Technology development"/>
     <summary>Advanced Research Projects Agency for Health (ARPA-H) | Posted | Current ARPA-H program. SPECTRA | ARPA-H (function(w, d, s, l, i){w[l]=w[l]||[]; w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'}); var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&amp;l='+l:''; j.async=true; j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl; f.parentNode.insertBefore(j, f); })(window, document,'script','dataLayer','GTM-W5GM3DT9'); win…</summary>
-  </entry>
-  <entry>
-    <title>Agriculture Innovation Center Grant Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363833"/>
-    <id>urn:funding-finder:grants-gov:363833</id>
-    <updated>2026-09-09T00:00:00Z</updated>
-    <author><name>Rural Business-Cooperative Service</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Technology development"/>
-    <summary>Rural Business-Cooperative Service | Application 2027-01-31 | The primary objective of the program is to provide grants to Agriculture Innovation Centers that will provide technical assistance to agricultural producers to market value-added agricultural products.</summary>
-  </entry>
-  <entry>
-    <title>Limited Competition: High Impact Specialized Innovation Programs in Clinical and Translational Science</title>
-    <link href="https://www.grants.gov/search-results-detail/363250"/>
-    <id>urn:funding-finder:grants-gov:363250</id>
-    <updated>2026-09-01T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>National Institutes of Health | Estimated Application 2027-01-25 | The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration …</summary>
   </entry>
 </feed>

@@ -4,8 +4,21 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/catalysis-and-reaction-engineering.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/catalysis-and-reaction-engineering.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>NSWCDD NEEC NOFO N00178-27-0001</title>
+    <link href="https://www.grants.gov/search-results-detail/364422"/>
+    <id>urn:funding-finder:grants-gov:364422</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>NSWC Dahlgren</name></author>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Separations and membranes"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Cybersecurity"/>
+    <summary>NSWC Dahlgren | Application 2027-01-30 | This NOFO is open only to colleges and universities. On behalf of the Naval Sea Systems Command (NAVSEA) Warfare Centers, NSWC DD is soliciting research of interest in support of the NEEC. The topics of interest are listed in the NSWCDD NEEC NOFO N00178-27-0001 Document under Related Documents.</summary>
+  </entry>
   <entry>
     <title>Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)</title>
     <link href="https://www.grants.gov/search-results-detail/364408"/>
