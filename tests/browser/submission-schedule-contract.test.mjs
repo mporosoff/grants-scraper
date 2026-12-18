@@ -53,6 +53,15 @@ test("saved windows retain opening dates and full source track identity", () => 
   assert.equal(event.track, track);
 });
 
+test("saved continuation stages retain an explicit undated conditional deadline", () => {
+  const item = cases.find(entry => entry.name.startsWith("ASCENT Track 2 continuation"));
+  const saved = globalThis.FUNDING_SAVED.sanitizeItem({title: "ASCENT Track 2", opportunity_id: "arpa-h:ascent-track-2", ...item.record});
+  const actual = api.nextSubmission(saved, item.as_of);
+  assert.deepEqual({date: actual.date, access: actual.access, kind: actual.event?.kind ?? null}, item.expected);
+  assert.equal(actual.event.date_status, "unknown");
+  assert.equal(actual.prerequisites[0].date, "2026-10-15");
+});
+
 test("saved anticipated schedules retain uncertainty before and after the forecast date", () => {
   const saved = globalThis.FUNDING_SAVED.sanitizeItem({opportunity_id: "forecast", title: "Forecast",
     deadlines: [{kind: "application", date: "2026-07-31", date_qualifier: "anticipated", estimated: true}]});

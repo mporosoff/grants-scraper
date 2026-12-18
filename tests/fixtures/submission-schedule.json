@@ -2359,5 +2359,85 @@
       "access": "closed",
       "kind": null
     }
+  },
+  {
+    "name": "SPECTRA before the TA3 window opens",
+    "as_of": "2027-01-03",
+    "record": {
+      "status": "posted",
+      "close_date": "2027-01-19",
+      "close_date_kind": "submission_window_end",
+      "deadlines": [
+        {"kind": "proposal", "date": "2027-01-06", "track": "TA4", "application_class": "continuation", "prerequisite": "preapplication", "obligation": "conditional"},
+        {"kind": "preapplication", "date": "2027-01-19", "track": "TA3", "application_class": "new", "window_start": "2027-01-04", "required": true}
+      ]
+    },
+    "expected": {"date": "2027-01-19", "access": "not_yet_open", "kind": "preapplication"}
+  },
+  {
+    "name": "SPECTRA on the TA3 opening day",
+    "as_of": "2027-01-04",
+    "record": {
+      "status": "posted",
+      "close_date": "2027-01-19",
+      "close_date_kind": "submission_window_end",
+      "deadlines": [
+        {"kind": "proposal", "date": "2027-01-06", "track": "TA4", "application_class": "continuation", "prerequisite": "preapplication", "obligation": "conditional"},
+        {"kind": "preapplication", "date": "2027-01-19", "track": "TA3", "application_class": "new", "window_start": "2027-01-04", "required": true}
+      ]
+    },
+    "expected": {"date": "2027-01-19", "access": "open", "kind": "preapplication"}
+  },
+  {
+    "name": "EHI estimated deadline for continuing applicants",
+    "as_of": "2027-02-01",
+    "record": {
+      "status": "posted",
+      "close_date": "2027-02-10",
+      "close_date_kind": "submission_window_end",
+      "deadlines": [
+        {"kind": "preapplication", "date": "2026-10-30", "application_class": "continuation", "required": true},
+        {"kind": "proposal", "date": "2027-02-10", "application_class": "continuation", "prerequisite": "preapplication", "obligation": "conditional", "estimated": true}
+      ]
+    },
+    "expected": {"date": "2027-02-10", "access": "continuation_only", "kind": "proposal"}
+  },
+  {
+    "name": "ASCENT Track 2 continuation with an individually assigned deadline",
+    "as_of": "2026-12-18",
+    "record": {
+      "status": "posted",
+      "close_date": null,
+      "close_date_kind": "submission_window_end",
+      "deadlines": [
+        {"kind": "preapplication", "date": "2026-10-15", "track": "Track 2", "application_class": "continuation", "required": true},
+        {"kind": "proposal", "date": null, "date_status": "unknown", "track": "Track 2", "application_class": "continuation", "prerequisite": "preapplication", "obligation": "conditional"}
+      ]
+    },
+    "expected": {"date": null, "access": "continuation_only", "kind": "proposal"}
+  },
+  {
+    "name": "ASCENT Track 3 after the required summary deadline",
+    "as_of": "2027-01-22",
+    "record": {
+      "status": "posted",
+      "close_date": "2027-02-18",
+      "close_date_kind": "submission_window_end",
+      "deadlines": [
+        {"kind": "preapplication", "date": "2027-01-21", "track": "Track 3", "application_class": "new", "required": true},
+        {"kind": "proposal", "date": "2027-02-18", "track": "Track 3", "application_class": "new"}
+      ]
+    },
+    "expected": {"date": "2027-02-18", "access": "prerequisite_closed", "kind": "proposal"}
+  },
+  {
+    "name": "An inconsistent opening date cannot qualify a submission",
+    "as_of": "2026-12-18",
+    "record": {
+      "deadlines": [
+        {"kind": "application", "date": "2027-01-02", "window_start": "2027-01-04"}
+      ]
+    },
+    "expected": {"date": "2027-01-02", "access": "open", "kind": "application"}
   }
 ]

@@ -156,6 +156,17 @@ def next_submission(record, as_of=None, *, application_class='new'):
     if not future:
         future = sorted((event for event in relevant if event.get('kind') in FULL and event.get('rolling') is True
                          and event.get('date') is None), key=lambda event: (event.get('cycle') or '', event.get('track') or ''))
+    if not future and application_class in {'new', 'continuation'}:
+        continuation = [event for event in all_events if event.get('application_class') == 'continuation']
+        future = sorted((event for event in continuation if event.get('kind') in FULL
+                         and valid_date(event.get('date')) and event['date'] >= today),
+                        key=lambda event: (event['date'], event['kind'], event.get('cycle') or '', event.get('track') or ''))
+        if not future:
+            future = [event for event in continuation if event.get('kind') in FULL and event.get('date') is None
+                      and event.get('date_status') == 'unknown' and (event.get('obligation') == 'conditional'
+                      or event.get('invitation_required') is True or event.get('prerequisite') == 'invitation')]
+        if future:
+            relevant = continuation
     result = {'version': VERSION, 'as_of': today, 'application_class': application_class,
               'date': None, 'event': None, 'access': 'not_listed', 'prerequisites': []}
     if not future:
@@ -202,6 +213,12 @@ def next_submission(record, as_of=None, *, application_class='new'):
             or any(event.get('kind') in FULL and event.get('date') is None and compatible(event, chosen)
                    and event.get('invitation_required') is True for event in relevant)):
             result['access'] = 'invitation_required'
+    opening = chosen.get('window_start')
+    if chosen.get('application_class') == 'continuation':
+        result['access'] = 'continuation_only'
+    elif (result['access'] == 'open' and valid_date(opening) and valid_date(chosen.get('date'))
+          and today < opening <= chosen['date']):
+        result['access'] = 'not_yet_open'
     return result
 
 

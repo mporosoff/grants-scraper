@@ -1,8 +1,10 @@
 """Current source structures: preliminary stages and topic-owned package dates."""
 from copy import deepcopy
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import unittest
+from urllib.parse import urlsplit
 
 from scripts import extract_document_evidence as e
 from scripts.submission_schedule import next_submission
@@ -29,6 +31,41 @@ def values(facts):
 
 
 class ArpaSubmissionTests(unittest.TestCase):
+    def test_owned_schedules_survive_fresh_and_retained_document_projection(self):
+        from tests.test_arpa_h_adapter import adapter, current_payload
+
+        source_fixture = current_payload()
+        programs = {'ascent', 'ascent-ibo', 'spectra', 'ehi', 'surpass'}
+        for opportunity in adapter().parse(source_fixture):
+            if opportunity.external_id not in programs:
+                continue
+            record = opportunity.to_record(slug='arpa-h', source='ARPA-H', source_type='Federal')
+            source = e.source_for_record(record)
+            source_html = source_fixture['detail_pages'][urlsplit(source['url']).path]
+            for retained in (False, True):
+                with self.subTest(opportunity=opportunity.external_id, retained=retained):
+                    html = source_html
+                    if retained:
+                        html += '<h3>Cost Sharing</h3><p>Cost sharing is not required.</p>'
+                    response = {'url': source['url'], 'content_type': 'text/html', 'content': html.encode()}
+                    entry, _ = e.build_document_entry(record, source, response, None,
+                        datetime(2026, 12, 17 if retained else 18, tzinfo=timezone.utc))
+                    if retained:
+                        entry = json.loads(json.dumps(entry))
+                    source_hash = record['deadlines'][0]['citation']['sha256']
+                    self.assertEqual(entry['document']['sha256'] == source_hash, not retained)
+                    self.assertTrue(any(fact['type'] in {'deadline', 'submission_requirement'}
+                                        for fact in entry['facts']))
+                    published = e.merge_document_entry(record, entry)
+                    self.assertEqual(published['deadlines'], record['deadlines'])
+                    self.assertEqual(published['submission_requirements'], [])
+                    self.assertEqual(next_submission(published, '2026-12-18'),
+                                     next_submission(record, '2026-12-18'))
+                    self.assertEqual(e.merge_document_entry(published, entry), published)
+                    if retained:
+                        self.assertTrue(any(fact['type'] == 'cost_share'
+                                            for fact in published['document_evidence']['facts']))
+
     def test_source_fields_fresh_and_legacy_revalidation(self):
         for case in CASES:
             key = case['opportunity_id']

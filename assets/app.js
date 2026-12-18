@@ -378,7 +378,7 @@
     pill.innerHTML = `<span class="status-dot" aria-hidden="true"></span>
       <span class="catalog-pill-copy"><strong>${recordCount.toLocaleString()} records</strong><small>updated ${escapeHtml(dateText)}</small></span>`;
     $("catalog-detail").textContent =
-      `${recordCount.toLocaleString()} published catalog records (${Number(counts.posted || 0).toLocaleString()} open, ${Number(counts.forecasted || 0).toLocaleString()} forecasted). Updated ${dateText}. The full catalog loads only when a search or catalog action needs it.`;
+      `${recordCount.toLocaleString()} published catalog records (${Number(counts.posted || 0).toLocaleString()} posted, ${Number(counts.forecasted || 0).toLocaleString()} forecasted). Updated ${dateText}. The full catalog loads only when a search or catalog action needs it.`;
   }
 
   function catalogLifecycleChanged(snapshot) {
@@ -606,10 +606,13 @@
 
   function deadlineLabel(record) {
     const selected = nextSubmission(record);
-    const qualifier = globalThis.FUNDING_SUBMISSION_SCHEDULE?.ACCESS_LABELS?.[selected.access] || "";
+    const qualifier = selected.access === "not_yet_open"
+      ? `Opens ${formatDate(selected.event.window_start)}`
+      : globalThis.FUNDING_SUBMISSION_SCHEDULE?.ACCESS_LABELS?.[selected.access] || "";
+    if (!selected.date && selected.access === "continuation_only") return `Date not listed · ${qualifier}`;
     if (!selected.date) return qualifier || (record.rolling ? "Rolling / open until superseded" : "Date not listed");
     const formatted = formatDate(selected.date);
-    const label = record.status === "forecasted" && selected.date
+    const label = record.status === "forecasted" || selected.event?.estimated === true
       ? `Estimated ${formatted}`
       : formatted;
     return qualifier ? `${label} · ${qualifier}` : label;
@@ -757,7 +760,7 @@
       ? ` Citation-backed notice evidence is currently available for ${evidenceCount.toLocaleString()} records and expands incrementally.`
       : " Citation-backed notice processing is queued and expands incrementally.";
     $("catalog-detail").textContent =
-      `${liveCount.toLocaleString()} current records (${(state.runtimeCatalog.statusCounts.posted || 0).toLocaleString()} open, ${(state.runtimeCatalog.statusCounts.forecasted || 0).toLocaleString()} forecasted). ${archivedCount.toLocaleString()} NSF-verified archived records are available through the Archived filter. ${state.runtimeCatalog.excluded.toLocaleString()} other non-current or informational records were hidden at runtime. Catalog generated ${generatedText}.${evidenceText}`;
+      `${liveCount.toLocaleString()} current records (${(state.runtimeCatalog.statusCounts.posted || 0).toLocaleString()} posted, ${(state.runtimeCatalog.statusCounts.forecasted || 0).toLocaleString()} forecasted). ${archivedCount.toLocaleString()} NSF-verified archived records are available through the Archived filter. ${state.runtimeCatalog.excluded.toLocaleString()} other non-current or informational records were hidden at runtime. Catalog generated ${generatedText}.${evidenceText}`;
   }
 
   function renderFacet(name, search = "") {
@@ -2630,10 +2633,11 @@
         : "";
       const timing = [
         deadline.window_start ? `Window opens ${formatDate(deadline.window_start, { long: true })}` : "",
-        deadline.date ? formatDate(deadline.date, { long: true }) : "",
+        deadline.date ? `${deadline.estimated ? "Estimated " : ""}${formatDate(deadline.date, { long: true })}` : "",
         deadline.time || "",
         deadline.timezone || "",
       ].filter(Boolean).join(" · ") || "Date not listed";
+      const access = deadline.application_class === "continuation" ? " · Continuing applicants only" : "";
       const verification = deadline.confidence === "machine_extracted_needs_verification"
         ? " · verify in the official notice"
         : "";
@@ -2644,7 +2648,7 @@
         : "";
       return `<div>
         <dt>${escapeHtml(dateStatus)}${escapeHtml(deadline.date_qualifier === "administrative" ? "Administrative close" : deadline.date_qualifier === "recommended" ? `Recommended ${deadlineKindLabel(deadline.kind).toLowerCase().replace("deadline", "submission")}` : deadline.date_qualifier === "anticipated" ? `Anticipated ${deadlineKindLabel(deadline.kind).toLowerCase()}` : deadlineKindLabel(deadline.kind))}${deadline.track ? ` · ${escapeHtml(deadline.track)}` : ""}</dt>
-        <dd>${escapeHtml(timing)}${escapeHtml(verification)}${note ? `<small class="deadline-note">${escapeHtml(note)}</small>` : ""}${citation ? `<span class="inline-citation">${citation}</span>` : ""}</dd>
+        <dd>${escapeHtml(`${timing}${access}${verification}`)}${note ? `<small class="deadline-note">${escapeHtml(note)}</small>` : ""}${citation ? `<span class="inline-citation">${citation}</span>` : ""}</dd>
       </div>`;
     }).join("");
   }
@@ -3064,13 +3068,20 @@
       && record.document_evidence_status === "current",
     );
     const listedDate = record.posted_date || record.source_first_seen_date || "";
+    const postedAccess = {
+      continuation_only: "Continuation only",
+      invitation_required: "Invitation required",
+      not_yet_open: "Upcoming",
+      prerequisite_closed: "Entry closed",
+      resubmission_only: "Resubmissions only",
+    }[nextSubmission(record).access];
     const statusClass = record.status === "posted"
-      ? "open"
+      ? (postedAccess ? "warning" : "open")
       : record.status === "archived"
         ? "archived"
         : "forecasted";
     const statusLabel = record.status === "posted"
-      ? "Open"
+      ? (postedAccess || "Open")
       : record.status === "archived"
         ? "Archived"
         : "Forecasted";
