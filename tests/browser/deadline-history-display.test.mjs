@@ -10,7 +10,7 @@ function context(asOf = "2026-09-28") {
   const scope = { URL, formatDate: value => value };
   installSubmissionSchedule(scope, app, asOf);
   for (const name of ["escapeHtml", "escapeAttribute", "safeUrl", "isoDateOrdinal", "deadlineKindLabel",
-    "evidenceCitation", "deadlineCitation", "deadlineRows", "calendarEvents"]) {
+    "evidenceCitation", "deadlineCitation", "deadlineLabel", "deadlineRows", "calendarEvents"]) {
     const start = app.indexOf(`  function ${name}(`);
     assert.ok(start >= 0, name);
     vm.runInContext(app.slice(start, app.indexOf("\n  }", start) + 4), scope);
@@ -84,6 +84,20 @@ test("historical prerequisite rows remain visible and continue blocking new full
   assert.equal(rows[1].label, "Application deadline");
   assert.equal(scope.nextSubmission(record).access, "prerequisite_closed");
   assert.equal(scope.nextSubmission(record).prerequisites[0].date, "2026-09-27");
+});
+
+test("deadline displays distinguish future entry, estimated continuation, and assigned dates", () => {
+  const cases = JSON.parse(readFileSync(new URL("../fixtures/submission-schedule.json", import.meta.url), "utf8"));
+  for (const [prefix, label] of [
+    ["SPECTRA before", "2027-01-19 · Opens 2027-01-04"],
+    ["SPECTRA on", "2027-01-19"],
+    ["EHI estimated", "Estimated 2027-02-10 · Continuing applicants only"],
+    ["ASCENT Track 2 continuation", "Date not listed · Continuing applicants only"],
+    ["ASCENT Track 3 after", "2027-02-18 · Required submission step has closed"],
+  ]) {
+    const item = cases.find(entry => entry.name.startsWith(prefix));
+    assert.equal(context(item.as_of).deadlineLabel(item.record), label, prefix);
+  }
 });
 
 test("DARPA Abstract and Proposal display and calendar retain exact stages and prerequisite uncertainty", () => {

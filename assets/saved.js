@@ -55,11 +55,13 @@
       ...Object.fromEntries(["deadlines", "submission_requirements"].filter(key => Array.isArray(record[key])).map(key => [key,
         record[key].slice(0, 50).filter(event => event && typeof event === "object").map(event => ({
         kind: cleanString(event.kind, 40), date: cleanString(event.date, 10) || null,
+        date_status: event.date_status === "unknown" ? "unknown" : null,
         window_start: cleanString(event.window_start, 10) || null,
         time: cleanString(event.time, 40) || null, timezone: cleanString(event.timezone, 80) || null,
         application_class: cleanString(event.application_class, 40) || null,
         cycle: cleanString(event.cycle, 60) || null, track: cleanString(event.track, 500) || null,
         required: typeof event.required === "boolean" ? event.required : null,
+        obligation: event.obligation === "conditional" ? "conditional" : null,
         invitation_required: event.invitation_required === true,
         prerequisite: cleanString(event.prerequisite, 60) || null,
         rolling: event.rolling === true,

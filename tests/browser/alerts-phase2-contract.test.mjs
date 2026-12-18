@@ -2878,6 +2878,36 @@ test("unchanged feed generations still evaluate each 30, 14, and 7 day reminder 
   });
 });
 
+test("closing reminders wait for new-applicant windows and skip continuation stages", async () => {
+  const cases = JSON.parse(await readFile(new URL("../fixtures/submission-schedule.json", import.meta.url), "utf8"));
+  const records = [
+    ["arpa-h:spectra", "SPECTRA before"],
+    ["arpa-h:ehi", "EHI estimated"],
+  ].map(([opportunity_id, prefix]) => ({
+    opportunity_id, ...cases.find(item => item.name.startsWith(prefix)).record,
+  }));
+  const database = databaseThrough();
+  insertSubscriber(database);
+  insertSubscription(database, {
+    active: 1, type: "opportunity", cadence: "immediate",
+    definition: { opportunity_ids: records.map(record => record.opportunity_id), triggers: ["closing_reminders"] },
+    lastEvaluatedAt: "2026-12-18T16:36:00.000Z",
+  });
+  const store = new D1AlertStore(new SqliteD1(database));
+  const assets = {
+    catalog: { opportunities: records },
+    changes: { schema_version: 1, generated_at: "2026-12-18T16:36:00.000Z", events: [] },
+    matcher: { matchIds: () => new Set() },
+  };
+  for (const day of ["2026-12-20", "2027-01-05", "2027-02-03"]) {
+    const origin = `${day}T13:15:00.000Z`;
+    await evaluateSubscriptions({ store, assets, env, now: new Date(origin),
+      evaluationWindowStartedAt: origin, evaluationInputGeneratedAt: assets.changes.generated_at });
+  }
+  const reminders = database.prepare("SELECT event_key FROM notification_events WHERE event_kind='closing_reminder'").all();
+  assert.deepEqual(reminders.map(row => row.event_key), ["closing:arpa-h:spectra:2027-01-19:14"]);
+});
+
 test("a daily trigger consumed by an older continuation durably queues its reminder window", async () => {
   const database = databaseThrough();
   insertSubscriber(database);

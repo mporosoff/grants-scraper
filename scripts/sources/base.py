@@ -181,6 +181,7 @@ class CanonicalOpportunity:
             if not isinstance(item, dict):
                 continue
             item_date = to_iso_date(item.get("date"))
+            window_start = to_iso_date(item.get("window_start"))
             item_kind = clean_text(item.get("kind")) or "application"
             identity = (item_kind, item_date, item.get('application_class'), item.get('cycle'), item.get('track'))
             if not item_date and item.get('date_status') != 'unknown':
@@ -190,6 +191,8 @@ class CanonicalOpportunity:
                 for key in ("time", "timezone", "note"):
                     if not existing.get(key) and item.get(key):
                         existing[key] = clean_text(item[key])
+                if window_start and not existing.get('window_start'):
+                    existing['window_start'] = window_start
                 continue
             seen_deadlines.add(identity)
             deadlines.append(
@@ -208,6 +211,7 @@ class CanonicalOpportunity:
                     or "source listing",
                     "confidence": clean_text(item.get("confidence"))
                     or "source_listed",
+                    **({'window_start': window_start} if window_start else {}),
                     **{key: item[key] for key in ('stage', 'application_class', 'cycle', 'track', 'required', 'obligation',
                         'invitation_required', 'prerequisite', 'date_status', 'citation', 'field_authority',
                         'requirement_citation', 'prerequisite_citation') if key in item},

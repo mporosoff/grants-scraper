@@ -126,10 +126,20 @@ def summarize(record: dict, as_of=None) -> str:
     if record.get("agency"):
         bits.append(str(record["agency"]))
     submission = next_submission(record, as_of)
-    if submission['date']:
-        stage = (submission['event'].get('kind') or 'submission').replace('_', ' ')
-        bits.append(f"{stage.title()} {submission['date']}")
-        if submission['access'] != 'open':
+    event = submission['event'] or {}
+    if submission['date'] or submission['access'] == 'continuation_only':
+        kind = event.get('kind') or 'submission'
+        stage = kind.replace('_', ' ').title()
+        if submission['date']:
+            estimate = ' (estimated)' if event.get('estimated') and kind != 'estimated_application' else ''
+            bits.append(f"{stage} {submission['date']}{estimate}")
+        else:
+            bits.append(f'{stage} date not publicly listed')
+        if submission['access'] == 'not_yet_open':
+            bits.append(f"Opens {event['window_start']}")
+        elif submission['access'] == 'continuation_only':
+            bits.append('Continuing applicants only')
+        elif submission['access'] != 'open':
             bits.append(submission['access'].replace('_', ' '))
     elif record.get("status"):
         bits.append(str(record["status"]).title())

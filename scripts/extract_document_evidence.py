@@ -3189,6 +3189,34 @@ def withhold_nonprimary_entry(entry):
     return True
 
 
+def has_owned_arpa_schedule(record, deadlines):
+    """Recognize paired submission stages owned by the ARPA-H source."""
+    page_url = record.get('funding_opportunity_url')
+    if record.get('source') != 'ARPA-H' or not page_url:
+        return False
+    stages = {}
+    for event in deadlines:
+        cohort, track = event.get('application_class'), event.get('track')
+        citation = event.get('citation') or {}
+        page_hash = citation.get('sha256') or ''
+        if (event.get('source_field') != 'notice submission section'
+                or event.get('confidence') != 'source_listed'
+                or not (track or cohort == 'continuation')
+                or event.get('source_url') != page_url or citation.get('document_url') != page_url
+                or not re.fullmatch('[a-f0-9]{64}', page_hash)
+                or not (citation.get('structural_reference') or {}).get('block_id')):
+            continue
+        scope = (cohort, track, page_hash)
+        owned_field = event.get('field_authority') == 'official_notice_field'
+        if event.get('kind') == 'preapplication' and event.get('required') is True and owned_field:
+            stages.setdefault(scope, set()).add('preapplication')
+        elif (event.get('kind') == 'application' and event.get('obligation') == 'conditional'
+                and event.get('prerequisite') == 'preapplication'
+                and (owned_field or (event.get('date') is None and event.get('date_status') == 'unknown'))):
+            stages.setdefault(scope, set()).add('application')
+    return bool(stages) and all(fields == {'preapplication', 'application'} for fields in stages.values())
+
+
 def merge_document_entry(record, entry):
     if entry:
         withhold_nonprimary_entry(entry)
@@ -3251,6 +3279,16 @@ def merge_document_entry(record, entry):
         return output
 
     facts = deepcopy(entry.get("facts") or [])
+    prior_review = entry.get('review_queue') or []
+    if has_owned_arpa_schedule(output, deadlines):
+        # A shared program page can describe other tracks and earlier calls.
+        # Only the source owns the complete schedule for this record's scope.
+        schedule_types = {'deadline', 'submission_requirement'}
+        withheld = {fact['id'] for fact in facts if fact['type'] in schedule_types and fact.get('id')}
+        facts = [fact for fact in facts if fact['type'] not in schedule_types]
+        prior_review = [item for item in prior_review
+                        if not str(item.get('type') or '').startswith('deadline_')
+                        and not withheld.intersection(item.get('evidence_ids') or [])]
     refine_preliminary_close_date(output, facts, entry.get('document') or {})
     for fact in facts:
         conflicts = structured_fact_conflicts(output, fact) + structured_deadline_conflicts(output, fact, facts)
@@ -3280,7 +3318,7 @@ def merge_document_entry(record, entry):
         },
         "extraction": entry.get("extraction") or {},
         "facts": facts,
-        "review_queue": deepcopy(entry.get("review_queue") or []),
+        "review_queue": deepcopy(prior_review),
     }
     award_reconciliation = notice_awards.reconcile_program_total(output, entry)
     if award_reconciliation:
@@ -3294,7 +3332,7 @@ def merge_document_entry(record, entry):
         # These explain extraction-time exclusions, which cannot be rebuilt
         # from the remaining facts. Keep them through repeated projections.
         output["document_evidence"]["review_queue"].extend(deepcopy([
-            item for item in entry.get("review_queue") or []
+            item for item in prior_review
             if item.get("type") in {"deadline_stage_order_conflict", "deadline_evidence_withheld", "deadline_source_conflict", "parser_revalidation_pending"}
         ]))
 

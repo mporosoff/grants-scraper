@@ -8,6 +8,7 @@ from scripts.submission_schedule import events, next_submission, project, projec
 from scripts.build_changes import diff_catalogs
 from scripts.build_feeds import summarize
 from scripts.currentness import record_is_current
+from scripts.sources.base import CanonicalOpportunity
 from tests.test_build_changes import rec, catalog
 
 FIXTURE = Path(__file__).parent / 'fixtures/submission-schedule.json'
@@ -70,6 +71,31 @@ class SubmissionScheduleTests(unittest.TestCase):
                 actual = {'date': result['date'], 'access': result['access'], 'kind': (result['event'] or {}).get('kind')}
                 self.assertEqual(actual, case['expected'])
                 self.assertEqual(original, case['record'])
+
+    def test_source_windows_and_continuations_remain_current_without_open_reminders(self):
+        cases = {case['name']: case for case in json.loads(FIXTURE.read_text(encoding='utf8'))}
+        for name, summary in (
+            ('SPECTRA before the TA3 window opens', 'Preapplication 2027-01-19 | Opens 2027-01-04'),
+            ('EHI estimated deadline for continuing applicants', 'Proposal 2027-02-10 (estimated) | Continuing applicants only'),
+            ('ASCENT Track 2 continuation with an individually assigned deadline', 'Proposal date not publicly listed | Continuing applicants only'),
+        ):
+            with self.subTest(name=name):
+                case = cases[name]
+                as_of = date.fromisoformat(case['as_of'])
+                record = rec('arpa', **case['record'])
+                self.assertIn(summary, summarize(record, as_of))
+                self.assertTrue(record_is_current(record, as_of)[0])
+                changes = diff_catalogs(catalog([]), catalog([record]), as_of=as_of, closing_days=20)
+                self.assertNotIn('closing_soon', [event['type'] for event in changes])
+
+        case = cases['SPECTRA on the TA3 opening day']
+        canonical = CanonicalOpportunity(title='SPECTRA', close_date=case['record']['close_date'],
+            extra={'close_date_kind': 'submission_window_end'}, additional_deadlines=case['record']['deadlines'])
+        record = canonical.to_record(slug='arpa-h', source='ARPA-H', source_type='Federal')
+        self.assertEqual(record['deadlines'][1]['window_start'], '2027-01-04')
+        changes = diff_catalogs(catalog([record]), catalog([record]),
+                               as_of=date.fromisoformat(case['as_of']), closing_days=20)
+        self.assertEqual([event['type'] for event in changes], ['closing_soon'])
 
     def test_source_access_projection_matches_shared_typed_records_without_mutation(self):
         for case in json.loads(FIXTURE.read_text(encoding='utf8')):

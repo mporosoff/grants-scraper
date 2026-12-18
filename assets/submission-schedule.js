@@ -8,6 +8,7 @@
     open: "", prerequisite_closed: "Required submission step has closed",
     invitation_required: "Invitation required for the full application", verify_prerequisite: "Verify the required submission step",
     verify_stage: "Verify the submission stage", resubmission_only: "Remaining dates are for resubmissions only",
+    continuation_only: "Continuing applicants only", not_yet_open: "Submission window has not opened",
     closed: "No upcoming submission date", rolling: "Rolling / open until superseded", not_listed: "Date not listed",
   });
   function validDate(value) {
@@ -115,12 +116,22 @@
   function nextSubmission(record, asOf = new Date().toISOString().slice(0, 10), applicationClass = "new") {
     if (!validDate(asOf)) throw new Error("Submission selection requires an ISO calendar date");
     const allEvents = events(record);
-    const relevant = allEvents.filter(event => !event.application_class || ["unspecified", applicationClass].includes(event.application_class));
+    let relevant = allEvents.filter(event => !event.application_class || ["unspecified", applicationClass].includes(event.application_class));
     const compare = (a, b) => a < b ? -1 : a > b ? 1 : 0;
+    const compareDated = (a, b) => compare(a.date, b.date) || compare(a.kind, b.kind) || compare(a.cycle || "", b.cycle || "") || compare(a.track || "", b.track || "");
     let future = relevant.filter(event => validDate(event.date) && event.date >= asOf)
-      .sort((a, b) => compare(a.date, b.date) || compare(a.kind, b.kind) || compare(a.cycle || "", b.cycle || "") || compare(a.track || "", b.track || ""));
+      .sort(compareDated);
     if (!future.length) future = relevant.filter(event => FULL.has(event.kind) && event.rolling === true && event.date == null)
       .sort((a, b) => compare(a.cycle || "", b.cycle || "") || compare(a.track || "", b.track || ""));
+    if (!future.length && ["new", "continuation"].includes(applicationClass)) {
+      const continuation = allEvents.filter(event => event.application_class === "continuation");
+      future = continuation.filter(event => FULL.has(event.kind) && validDate(event.date) && event.date >= asOf)
+        .sort(compareDated);
+      if (!future.length) future = continuation.filter(event => FULL.has(event.kind) && event.date == null
+        && event.date_status === "unknown" && (event.obligation === "conditional"
+          || event.invitation_required === true || event.prerequisite === "invitation"));
+      if (future.length) relevant = continuation;
+    }
     const result = {version: 2, as_of: asOf, application_class: applicationClass, date: null, event: null, access: "not_listed", prerequisites: []};
     if (!future.length) {
       const full = relevant.filter(event => FULL.has(event.kind) && validDate(event.date));
@@ -154,6 +165,10 @@
         || relevant.some(event => FULL.has(event.kind) && event.date == null && compatible(event, chosen)
           && event.invitation_required === true))) result.access = "invitation_required";
     }
+    if (chosen.application_class === "continuation") result.access = "continuation_only";
+    else if (result.access === "open" && chosen.estimated !== true
+      && validDate(chosen.window_start) && validDate(chosen.date)
+      && asOf < chosen.window_start && chosen.window_start <= chosen.date) result.access = "not_yet_open";
     return result;
   }
   function administrativeSubmissionClosed(record, asOf = new Date().toISOString().slice(0, 10)) {

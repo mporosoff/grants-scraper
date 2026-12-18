@@ -204,8 +204,9 @@ def diff_catalogs(
         submission = next_submission(record, as_of)
         deadline = parse_date(submission['date']) if submission['access'] == 'open' else None
         if deadline and as_of <= deadline <= as_of + timedelta(days=closing_days):
-            old_deadline = parse_date(next_submission(old or {}, as_of)['date'])
             previous_day = as_of - timedelta(days=1)
+            old_submission = next_submission(old or {}, previous_day)
+            old_deadline = parse_date(old_submission['date']) if old_submission['access'] == 'open' else None
             already_close = bool(
                 old_deadline
                 and previous_day
