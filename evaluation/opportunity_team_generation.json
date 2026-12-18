@@ -1,18 +1,16 @@
 {
-  "run_id": "50103735629",
-  "run_attempt": "1",
+  "run_id": "50336577036",
+  "run_attempt": "2",
   "generation_requested": true,
-  "started_at": "2026-12-17T16:46:09.988977+00:00",
+  "started_at": "2026-12-18T16:39:36.404205+00:00",
   "response_contract": "team-response-1",
-  "input_generation": "4d1dd125e3c2df69ce3b7901fb054c4eafeba4e71af4b1a3f198213e3b97ac4c",
+  "input_generation": "b48a299a5cb4641e0f532f57be171059bee690b1b8ec476a46cd0e7544775f6b",
   "mode": "maintenance",
   "queue_counts": {
-    "maintenance": 994,
-    "backfill": 291
+    "maintenance": 1006,
+    "backfill": 284
   },
   "queue_reasons": {
-    "364143": "source_changed",
-    "364008": "retryable_maintenance_failure",
     "364288": "retryable_maintenance_failure",
     "363413": "historical_unassessed_backfill",
     "364293": "retryable_maintenance_failure",
@@ -86,7 +84,7 @@
     "364195": "retryable_maintenance_failure",
     "363696": "historical_unassessed_backfill",
     "364030": "retryable_maintenance_failure",
-    "363729": "source_changed",
+    "363729": "retryable_maintenance_failure",
     "364129": "retryable_maintenance_failure",
     "nyserda:PON6246": "retryable_maintenance_failure",
     "348260": "retryable_maintenance_failure",
@@ -100,7 +98,7 @@
     "45812": "retryable_maintenance_failure",
     "364358": "retryable_maintenance_failure",
     "344634": "retryable_maintenance_failure",
-    "364425": "new_since_accepted_snapshot",
+    "364425": "retryable_maintenance_failure",
     "363167": "historical_unassessed_backfill",
     "vpr-email:infoready-2024058": "retryable_maintenance_failure",
     "348058": "retryable_maintenance_failure",
@@ -110,12 +108,12 @@
     "364408": "retryable_maintenance_failure",
     "364409": "retryable_maintenance_failure",
     "364291": "retryable_maintenance_failure",
-    "nyserda:RFP3928-Rd7": "source_changed",
+    "nyserda:RFP3928-Rd7": "retryable_maintenance_failure",
     "358004": "retryable_maintenance_failure",
     "344124": "retryable_maintenance_failure",
     "364290": "retryable_maintenance_failure",
     "363414": "historical_unassessed_backfill",
-    "nyserda:PON6121": "source_changed",
+    "nyserda:PON6121": "retryable_maintenance_failure",
     "364199": "retryable_maintenance_failure",
     "364200": "retryable_maintenance_failure",
     "364198": "retryable_maintenance_failure",
@@ -123,10 +121,10 @@
     "364201": "retryable_maintenance_failure",
     "344608": "retryable_maintenance_failure",
     "363936": "retryable_maintenance_failure",
-    "nyserda:RFQL4922": "source_changed",
+    "nyserda:RFQL4922": "retryable_maintenance_failure",
     "364329": "retryable_maintenance_failure",
     "363692": "retryable_maintenance_failure",
-    "arpa-h:surpass": "source_changed",
+    "arpa-h:surpass": "retryable_maintenance_failure",
     "363159": "retryable_maintenance_failure",
     "360393": "historical_unassessed_backfill",
     "361532": "historical_unassessed_backfill",
@@ -137,15 +135,16 @@
     "363250": "historical_unassessed_backfill",
     "363248": "historical_unassessed_backfill",
     "363246": "historical_unassessed_backfill",
-    "352810": "source_changed",
+    "352810": "retryable_maintenance_failure",
     "362353": "historical_unassessed_backfill",
     "362647": "historical_unassessed_backfill",
     "361206": "retryable_maintenance_failure",
     "357554": "retryable_maintenance_failure",
     "361606": "retryable_maintenance_failure",
     "363253": "historical_unassessed_backfill",
-    "356309": "source_changed",
-    "356310": "source_changed",
+    "356309": "retryable_maintenance_failure",
+    "356310": "retryable_maintenance_failure",
+    "363532": "new_since_accepted_snapshot",
     "354269": "retryable_maintenance_failure",
     "360366": "retryable_maintenance_failure",
     "360048": "retryable_maintenance_failure",
@@ -155,11 +154,11 @@
     "356902": "retryable_maintenance_failure",
     "359145": "historical_unassessed_backfill",
     "361216": "retryable_maintenance_failure",
-    "355987": "source_changed",
+    "355987": "retryable_maintenance_failure",
     "363840": "retryable_maintenance_failure",
-    "314743": "source_changed",
+    "314743": "retryable_maintenance_failure",
     "363037": "historical_unassessed_backfill",
-    "nasa-roses:25-D.3F-a0947606d9": "source_changed",
+    "nasa-roses:25-D.3F-a0947606d9": "retryable_maintenance_failure",
     "356903": "stale_published_team",
     "362979": "historical_unassessed_backfill",
     "362978": "historical_unassessed_backfill",
@@ -170,14 +169,15 @@
     "362954": "stale_published_team",
     "363036": "historical_unassessed_backfill",
     "363039": "historical_unassessed_backfill",
+    "364422": "new_since_accepted_snapshot",
     "358100": "retryable_maintenance_failure",
     "363833": "retryable_maintenance_failure",
     "363715": "historical_unassessed_backfill",
-    "344001": "source_changed",
+    "344001": "retryable_maintenance_failure",
     "363055": "historical_unassessed_backfill",
-    "350561": "source_changed",
+    "350561": "retryable_maintenance_failure",
     "364347": "retryable_maintenance_failure",
-    "352455": "source_changed",
+    "352455": "retryable_maintenance_failure",
     "363332": "historical_unassessed_backfill",
     "364188": "retryable_maintenance_failure",
     "364205": "retryable_maintenance_failure",
@@ -193,15 +193,15 @@
     "363473": "historical_unassessed_backfill",
     "363967": "retryable_maintenance_failure",
     "364150": "retryable_maintenance_failure",
-    "364426": "new_since_accepted_snapshot",
+    "364426": "retryable_maintenance_failure",
     "363501": "historical_unassessed_backfill",
     "364196": "retryable_maintenance_failure",
     "363272": "historical_unassessed_backfill",
     "364333": "retryable_maintenance_failure",
     "364330": "retryable_maintenance_failure",
-    "328573": "source_changed",
+    "328573": "retryable_maintenance_failure",
     "363415": "historical_unassessed_backfill",
-    "343285": "source_changed",
+    "343285": "retryable_maintenance_failure",
     "364346": "retryable_maintenance_failure",
     "363113": "historical_unassessed_backfill",
     "nyserda:PON6225": "retryable_maintenance_failure",
@@ -210,16 +210,16 @@
     "364215": "retryable_maintenance_failure",
     "364344": "retryable_maintenance_failure",
     "357542": "retryable_maintenance_failure",
-    "357543": "source_changed",
+    "357543": "retryable_maintenance_failure",
     "364345": "retryable_maintenance_failure",
     "364380": "retryable_maintenance_failure",
-    "nyserda:PON5437": "source_changed",
+    "nyserda:PON5437": "retryable_maintenance_failure",
     "360149": "retryable_maintenance_failure",
     "364212": "retryable_maintenance_failure",
     "363855": "retryable_maintenance_failure",
     "364378": "retryable_maintenance_failure",
     "363204": "historical_unassessed_backfill",
-    "364039:b-8": "source_changed",
+    "364039:b-8": "retryable_maintenance_failure",
     "357137": "stale_published_team",
     "362097": "historical_unassessed_backfill",
     "363971": "retryable_maintenance_failure",
@@ -254,62 +254,65 @@
     "363622": "stale_published_team",
     "361134": "retryable_maintenance_failure",
     "364363": "retryable_maintenance_failure",
-    "356018": "source_changed",
+    "356018": "retryable_maintenance_failure",
     "361318": "retryable_maintenance_failure",
     "337086": "retryable_maintenance_failure",
     "363958": "retryable_maintenance_failure",
     "363591": "retryable_maintenance_failure",
     "363245": "historical_unassessed_backfill",
-    "vpr-email:infoready-2028504": "source_changed",
+    "vpr-email:infoready-2028504": "retryable_maintenance_failure",
     "364383": "retryable_maintenance_failure",
     "364395": "retryable_maintenance_failure",
     "363912": "retryable_maintenance_failure",
     "sam-gov:4177337919ca4c9db8d9ddf1e58c24aa": "retryable_maintenance_failure",
-    "364430": "new_since_accepted_snapshot",
+    "363533": "source_changed",
+    "364430": "retryable_maintenance_failure",
     "363475": "historical_unassessed_backfill",
     "363474": "historical_unassessed_backfill",
+    "364432": "new_since_accepted_snapshot",
     "363713": "historical_unassessed_backfill",
-    "362731": "retryable_maintenance_failure",
+    "362731": "source_changed",
     "363251": "historical_unassessed_backfill",
     "363025": "historical_unassessed_backfill",
     "342475": "stale_published_team",
     "362666": "historical_unassessed_backfill",
+    "363523": "source_changed",
     "363148": "historical_unassessed_backfill",
     "364265": "retryable_maintenance_failure",
     "363392": "historical_unassessed_backfill",
     "364280:d-11": "retryable_maintenance_failure",
     "362952": "retryable_maintenance_failure",
-    "353633": "source_changed",
+    "353633": "retryable_maintenance_failure",
     "364165": "retryable_maintenance_failure",
     "361452": "retryable_maintenance_failure",
     "361282": "retryable_maintenance_failure",
     "361284": "retryable_maintenance_failure",
     "361281": "retryable_maintenance_failure",
     "363356": "historical_unassessed_backfill",
-    "nyserda:PON6201": "source_changed",
+    "nyserda:PON6201": "retryable_maintenance_failure",
     "364393": "retryable_maintenance_failure",
     "364124": "retryable_maintenance_failure",
     "364206": "retryable_maintenance_failure",
-    "357744": "source_changed",
+    "357744": "retryable_maintenance_failure",
     "364322": "retryable_maintenance_failure",
     "361104": "historical_unassessed_backfill",
     "363650": "historical_unassessed_backfill",
     "363107": "historical_unassessed_backfill",
-    "364424": "new_since_accepted_snapshot",
-    "341086": "retryable_maintenance_failure",
+    "364424": "retryable_maintenance_failure",
+    "341086": "source_changed",
     "363653": "historical_unassessed_backfill",
     "364312": "retryable_maintenance_failure",
     "364313": "retryable_maintenance_failure",
     "363940": "retryable_maintenance_failure",
     "357498": "retryable_maintenance_failure",
-    "361333": "retryable_maintenance_failure",
+    "361333": "source_changed",
     "364341": "retryable_maintenance_failure",
     "364113": "retryable_maintenance_failure",
     "363281": "retryable_maintenance_failure",
     "362752": "historical_unassessed_backfill",
-    "357606": "retryable_maintenance_failure",
-    "362551": "retryable_maintenance_failure",
-    "364255": "retryable_maintenance_failure",
+    "357606": "source_changed",
+    "362551": "source_changed",
+    "364255": "source_changed",
     "363555": "historical_unassessed_backfill",
     "363556": "historical_unassessed_backfill",
     "361208": "retryable_maintenance_failure",
@@ -321,9 +324,9 @@
     "360623": "retryable_maintenance_failure",
     "360621": "retryable_maintenance_failure",
     "363222": "retryable_maintenance_failure",
-    "355867": "retryable_maintenance_failure",
+    "355867": "source_changed",
     "359659": "historical_unassessed_backfill",
-    "357713": "retryable_maintenance_failure",
+    "357713": "source_changed",
     "361997": "historical_unassessed_backfill",
     "361831": "stale_published_team",
     "363398": "retryable_maintenance_failure",
@@ -356,8 +359,8 @@
     "363389": "historical_unassessed_backfill",
     "364271": "retryable_maintenance_failure",
     "363163": "historical_unassessed_backfill",
-    "357800": "retryable_maintenance_failure",
-    "364032:b-7": "retryable_maintenance_failure",
+    "357800": "source_changed",
+    "364032:b-7": "source_changed",
     "363580": "historical_unassessed_backfill",
     "363166": "historical_unassessed_backfill",
     "363946": "retryable_maintenance_failure",
@@ -408,7 +411,7 @@
     "363516": "historical_unassessed_backfill",
     "359757": "historical_unassessed_backfill",
     "359671": "historical_unassessed_backfill",
-    "355196": "retryable_maintenance_failure",
+    "355196": "source_changed",
     "364003": "retryable_maintenance_failure",
     "363782": "historical_unassessed_backfill",
     "364241": "retryable_maintenance_failure",
@@ -420,31 +423,30 @@
     "363781": "retryable_maintenance_failure",
     "363290": "historical_unassessed_backfill",
     "363291": "historical_unassessed_backfill",
-    "351923": "retryable_maintenance_failure",
+    "351923": "source_changed",
     "353413": "retryable_maintenance_failure",
     "364377": "retryable_maintenance_failure",
-    "358036": "retryable_maintenance_failure",
+    "358036": "source_changed",
     "356888": "stale_published_team",
     "363973": "retryable_maintenance_failure",
     "363329": "historical_unassessed_backfill",
-    "353623": "retryable_maintenance_failure",
+    "353623": "source_changed",
     "363917": "retryable_maintenance_failure",
-    "357121": "retryable_maintenance_failure",
+    "357121": "source_changed",
     "363582": "historical_unassessed_backfill",
     "363511": "historical_unassessed_backfill",
     "363512": "historical_unassessed_backfill",
     "364332": "retryable_maintenance_failure",
     "363974": "retryable_maintenance_failure",
     "363313": "historical_unassessed_backfill",
-    "353822": "retryable_maintenance_failure",
-    "353821": "retryable_maintenance_failure",
+    "353822": "source_changed",
+    "353821": "source_changed",
     "363407": "historical_unassessed_backfill",
     "363694": "historical_unassessed_backfill",
     "364055": "retryable_maintenance_failure",
     "364120": "retryable_maintenance_failure",
     "363699": "retryable_maintenance_failure",
     "363409": "historical_unassessed_backfill",
-    "363533": "retryable_maintenance_failure",
     "363410": "historical_unassessed_backfill",
     "332894": "retryable_maintenance_failure",
     "363411": "historical_unassessed_backfill",
@@ -454,7 +456,6 @@
     "363693": "historical_unassessed_backfill",
     "363600": "historical_unassessed_backfill",
     "363686": "retryable_maintenance_failure",
-    "363523": "historical_unassessed_backfill",
     "363277": "historical_unassessed_backfill",
     "364114": "retryable_maintenance_failure",
     "364115": "retryable_maintenance_failure",
@@ -465,13 +466,13 @@
     "363683": "historical_unassessed_backfill",
     "364310": "retryable_maintenance_failure",
     "364309": "retryable_maintenance_failure",
-    "357378": "retryable_maintenance_failure",
-    "357377": "retryable_maintenance_failure",
-    "352635": "retryable_maintenance_failure",
-    "352636": "retryable_maintenance_failure",
-    "352273": "retryable_maintenance_failure",
-    "352270": "retryable_maintenance_failure",
-    "357288": "retryable_maintenance_failure",
+    "357378": "source_changed",
+    "357377": "source_changed",
+    "352635": "source_changed",
+    "352636": "source_changed",
+    "352273": "source_changed",
+    "352270": "source_changed",
+    "357288": "source_changed",
     "363945": "retryable_maintenance_failure",
     "364031": "retryable_maintenance_failure",
     "363687": "retryable_maintenance_failure",
@@ -494,7 +495,6 @@
     "363926": "retryable_maintenance_failure",
     "364065": "retryable_maintenance_failure",
     "362025": "retryable_maintenance_failure",
-    "363826": "retryable_maintenance_failure",
     "362638": "historical_unassessed_backfill",
     "363862": "retryable_maintenance_failure",
     "361271": "historical_unassessed_backfill",
@@ -517,12 +517,13 @@
     "361050": "stale_published_team",
     "362950": "retryable_maintenance_failure",
     "362948": "stale_published_team",
-    "357622": "retryable_maintenance_failure",
+    "363826": "source_changed",
+    "357622": "source_changed",
     "363601": "retryable_maintenance_failure",
     "364232": "retryable_maintenance_failure",
     "363519": "historical_unassessed_backfill",
     "363976": "retryable_maintenance_failure",
-    "357893": "retryable_maintenance_failure",
+    "357893": "source_changed",
     "364339": "retryable_maintenance_failure",
     "360582": "retryable_maintenance_failure",
     "364252": "retryable_maintenance_failure",
@@ -532,8 +533,8 @@
     "363142": "historical_unassessed_backfill",
     "363874": "retryable_maintenance_failure",
     "364338": "retryable_maintenance_failure",
-    "356927": "retryable_maintenance_failure",
-    "356925": "retryable_maintenance_failure",
+    "356927": "source_changed",
+    "356925": "source_changed",
     "363168": "historical_unassessed_backfill",
     "363169": "historical_unassessed_backfill",
     "363289": "historical_unassessed_backfill",
@@ -546,7 +547,9 @@
     "364279": "retryable_maintenance_failure",
     "363350": "historical_unassessed_backfill",
     "363942": "retryable_maintenance_failure",
-    "358934": "retryable_maintenance_failure",
+    "358934": "source_changed",
+    "356811": "stale_published_team",
+    "356530": "stale_published_team",
     "364027": "retryable_maintenance_failure",
     "363349": "retryable_maintenance_failure",
     "363327": "historical_unassessed_backfill",
@@ -557,9 +560,9 @@
     "364302:b-9": "retryable_maintenance_failure",
     "364371": "retryable_maintenance_failure",
     "364369": "retryable_maintenance_failure",
-    "nyserda:PON5862": "retryable_maintenance_failure",
-    "nyserda:PON6037-PhaseI": "retryable_maintenance_failure",
-    "nyserda:PON6037-PhaseII": "retryable_maintenance_failure",
+    "nyserda:PON5862": "source_changed",
+    "nyserda:PON6037-PhaseI": "source_changed",
+    "nyserda:PON6037-PhaseII": "source_changed",
     "364152": "retryable_maintenance_failure",
     "364151": "retryable_maintenance_failure",
     "363860": "retryable_maintenance_failure",
@@ -567,16 +570,16 @@
     "363859": "retryable_maintenance_failure",
     "363857": "retryable_maintenance_failure",
     "362753": "historical_unassessed_backfill",
-    "357570": "retryable_maintenance_failure",
+    "357570": "source_changed",
     "361270": "historical_unassessed_backfill",
     "363679": "historical_unassessed_backfill",
     "364337": "retryable_maintenance_failure",
     "364213": "retryable_maintenance_failure",
-    "355354": "historical_unassessed_backfill",
-    "355399": "historical_unassessed_backfill",
-    "355395": "historical_unassessed_backfill",
-    "355353": "historical_unassessed_backfill",
-    "357725": "retryable_maintenance_failure",
+    "355354": "source_changed",
+    "355399": "source_changed",
+    "355395": "source_changed",
+    "355353": "source_changed",
+    "357725": "source_changed",
     "364116": "retryable_maintenance_failure",
     "363623": "retryable_maintenance_failure",
     "361915": "retryable_maintenance_failure",
@@ -585,7 +588,7 @@
     "357724": "retryable_maintenance_failure",
     "357941": "retryable_maintenance_failure",
     "364307": "retryable_maintenance_failure",
-    "356610": "historical_unassessed_backfill",
+    "356610": "source_changed",
     "348985": "retryable_maintenance_failure",
     "363799": "historical_unassessed_backfill",
     "362396": "retryable_maintenance_failure",
@@ -594,16 +597,16 @@
     "363446": "retryable_maintenance_failure",
     "363802": "historical_unassessed_backfill",
     "357186": "stale_published_team",
-    "357187": "retryable_maintenance_failure",
-    "357019": "retryable_maintenance_failure",
+    "357187": "source_changed",
+    "357019": "source_changed",
     "328902": "retryable_maintenance_failure",
     "364013": "retryable_maintenance_failure",
-    "357572": "retryable_maintenance_failure",
-    "356617": "retryable_maintenance_failure",
+    "357572": "source_changed",
+    "356617": "source_changed",
     "362394": "retryable_maintenance_failure",
     "363801": "historical_unassessed_backfill",
     "359325": "retryable_maintenance_failure",
-    "357712": "retryable_maintenance_failure",
+    "357712": "source_changed",
     "363800": "historical_unassessed_backfill",
     "363233": "retryable_maintenance_failure",
     "343653": "retryable_maintenance_failure",
@@ -612,9 +615,9 @@
     "362098": "historical_unassessed_backfill",
     "364028": "retryable_maintenance_failure",
     "364367": "retryable_maintenance_failure",
-    "356517": "retryable_maintenance_failure",
+    "356517": "source_changed",
     "363695": "historical_unassessed_backfill",
-    "356316": "historical_unassessed_backfill",
+    "356316": "source_changed",
     "357632": "historical_unassessed_backfill",
     "357838": "retryable_maintenance_failure",
     "357836": "retryable_maintenance_failure",
@@ -1197,6 +1200,7 @@
     "331306": "historical_unassessed_backfill",
     "363225": "historical_unassessed_backfill",
     "361554": "retryable_maintenance_failure",
+    "364433": "new_since_accepted_snapshot",
     "363811": "historical_unassessed_backfill",
     "332052": "retryable_maintenance_failure",
     "343875": "retryable_maintenance_failure",
@@ -1229,6 +1233,7 @@
     "300997": "retryable_maintenance_failure",
     "352339": "retryable_maintenance_failure",
     "358403": "retryable_maintenance_failure",
+    "364440": "new_since_accepted_snapshot",
     "364173": "retryable_maintenance_failure",
     "364223": "retryable_maintenance_failure",
     "364294": "retryable_maintenance_failure",
@@ -1494,9 +1499,9 @@
     "max_seconds": 900,
     "max_provider_requests": 300
   },
-  "eligible_scopes": 1296,
-  "pending_scopes": 1285,
-  "due_scopes": 994,
+  "eligible_scopes": 1299,
+  "pending_scopes": 1290,
+  "due_scopes": 1006,
   "eligibility": [
     {
       "scope_id": "359782",
@@ -2244,6 +2249,7 @@
     "357337",
     "357137",
     "357748",
+    "356530",
     "357334",
     "361831",
     "356879",
@@ -2266,6 +2272,7 @@
     "356935",
     "357186",
     "356680",
+    "356811",
     "363622",
     "361008",
     "363179",
@@ -2623,6 +2630,12 @@
         "reason": "source_changed"
       },
       {
+        "scope_id": "356530",
+        "state": "pending",
+        "provider_requests": 0,
+        "reason": "claim_retirement_proof_mismatch"
+      },
+      {
         "scope_id": "357334",
         "state": "pending",
         "provider_requests": 0,
@@ -2717,6 +2730,12 @@
         "state": "pending",
         "provider_requests": 0,
         "reason": "claim_retirement_proof_mismatch"
+      },
+      {
+        "scope_id": "356811",
+        "state": "pending",
+        "provider_requests": 0,
+        "reason": "source_changed"
       },
       {
         "scope_id": "363622",
@@ -2816,12 +2835,12 @@
       }
     ],
     "recovery_only": false,
-    "selected_pending_scopes": 994
+    "selected_pending_scopes": 1006
   },
   "coverage_before": {
-    "scopes": 11,
-    "parent_calls": 11,
-    "team_combinations": 29
+    "scopes": 9,
+    "parent_calls": 9,
+    "team_combinations": 24
   },
   "results": [],
   "processing_failure": {
@@ -2839,11 +2858,1009 @@
   },
   "embedding_reuse_permitted": true,
   "llm_usage": {
-    "logical_id": "offline-50103735629",
+    "logical_id": "offline-50336577036",
     "limit_usd": 2.0,
-    "charged_usd": 0.0,
-    "by_provider_model_stage": {},
+    "charged_usd": 0.403606,
+    "by_provider_model_stage": {
+      "anthropic/claude-sonnet-5/cov4": {
+        "attempts": 68,
+        "retries": 1,
+        "valid_completions": 66,
+        "failures": 2,
+        "unknown_usage_requests": 0,
+        "charged_microusd": 403606,
+        "latency_ms": 121333,
+        "input_tokens": 162493,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 7862,
+        "reasoning_tokens": null,
+        "reasoning_usage_unknown": 68,
+        "known_usage_totals": {
+          "input_tokens": 162493,
+          "cached_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 7862,
+          "reasoning_tokens": 0
+        }
+      }
+    },
     "events": [
+      {
+        "event": "cache_miss",
+        "key": "e29c400055c45dba7ef7c1c5b3e9d4c0bded0f5abc20efe48d8f83118c4bfbe7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "60885d96d3d36afb341d9f18e89debd407e01e5a05a9316c561a85d0b692ebbe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "a9198309a04400c52504adccf161f0709104c8608d8d67adde8c9e4890bd463b",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "fbe6501905744c59e0df1a49a46658af9804c4ef40b9d95e53bb9ce49f40cdc8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "236dcaf3684ee46a0e8e5a86f7258f02c4e3017e5411ad0b705714539bac788c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "2156ec1a057c803baac0ee8322d12cf1fd0dbd9e516316d8b3a3f13e9824d1b0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "8b38df5c0f9cd0fa3cd53e1eb4c30b2062a709474db5783d240a868bc587ed42",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "72d4829ed443da998bd339ad190ae336b6249f082af6c1f3a690e92f19ff8a49",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "b8df741c22bddf1d7bf2f7b120478aa992144da99d1812128a0b2c9afea81f32",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "8b641351ab523f4c3d49cf0f0a8a515c85b492f10376009f39877eb0bb3e49b0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "6d4190e6490a83964aecbf37a7f30f4814756f75c09717d501a517dfa3789257",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ac0e1d746f4461562817e125e3c240e5e501b855c223d8b3d250852a9b7ed3f4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "fe80c1e9c48132662a97ef4adfed5652903651a47228806f838d80528284706a",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ab76e3a4337014e426f0fc36e5ae9f1ebad70dc305553bb6f0402f1ee05a9a29",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "b3705b777497355948a0ec8a224de0b9aaa16c6648893719e3e64cd0d5fa4165",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "4c2db7dfde4add94a40c8c2331c62de5c8a88c1f292722a4b1121149e7dc2942",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "4801444a43ecb7a490e6c4f05753fdf996083dc374c28426e4b442a279544de6",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "8420c2d72f24f858404575d3400056fb93f3bb9573e476e648a2430e4a80b3e4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ac3af008fcf0fd409f551c0b36f37c1cffa43f59a20411b28b58d2e1b6fb72a5",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "515de352a93e0d47319427bda7d92fe9a70acff561e9fa0a1fb5ff4a684b547f",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "bf1c563428e25ec67137c9d067a6f3c80dbd9b4afced04d77b3b6693a716c241",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "19bd772776abc88194a86585886b701b1eae6e5bfbf632264b49a99107f251f5",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "606793f07f2fa265efe4330a055f983ac22069790f96a38b19aa32d2a6f3df20",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "a16ac5fbba6848c2f05734c35e0ca4c4a4285bdbd8ab0f86ccf47d98757774e9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "590937c9a569bb7207c09131a8e3b61c1ce5421f9e71aaf6ca22dafe406a90ef",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "aa06144b5887f05ddd8d587af545b54e271fdf0e7d6d3843e6046fcb472277fe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "c609f9c7231f09ac2416a57314a21828c39c3d3e7890f9e7cead4e7bdeda6d65",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "22ade15759b1040c4cbfab5134fe72daf0c9451a8806010848459288ec69bffd",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "1b0228422b6f7e73266259307c67297414a07a454fb2ec76098328218ef1f16a",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "52a25fe78f3ba8bb9603b2f1088bc2a496ba59111cd6c2e4de26d584b51988f8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ccea5225c8b4efed9319a729c2fdcc43819aef154cdcf74ae7439fba7a69386d",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "b30beff18438a2b31796ce491309b993f1125de066d769e34fc56c4cb344bdb9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "f8ccec742ffb116bd7ac5af81fe1d1821e6bfd96d7d2ebf07d3e39d991011914",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "c4574533bc392b2a9bad8ddec044be45747cfa80b4a31c197117330cf3a48660",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "e5c42ec669a78acff6e2ab8ff1fa722d73a595f550a4944098f6377753a9a984",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "efa75a809629510174ef1d86e13f3cee1402a239eb88e61c4e1aed40717d4382",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "b7bdd30bacbf969570a3e6d7cd29fca94d6f88ed8fc01076966e685026f20ab9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "1b27801cdb47fe23fe0d9c379f4b09bb967b1996cf9f72372600370479d920c0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "e7097d4aabf30480cb98c4ca9d7474638917dac0e2f6d593ec4072d1f2d72e99",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "6264a505e0c6d13db52593c556e613308f285d41807456e640a3a650fc3a1053",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "0e9aa127565825fff14be83e63d50139f2a76192e0c36a9eeeb9cfd705ef020c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "d13ea21b2ca81be4471e290bfc979e26c89529c58d81ad4c36bdfa24ff7f14eb",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "8063f8b4b01a445c9d1946d886317a79aef23c6ee46846b5d85d3cb9ebc4e9f7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ea3ef1edf10ed45491970c86a54a3055beb1235a28c1cbc590dd503c56c64ac4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "f0fd1893e1f6e9a1d936838f8d6072416efc3a5942a76a7a57eae806ccbd2486",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "723934d3c3a54fa6e9304757511281ed5456fd0702ef795befbb8f3ed9f99dcd",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "5bfee9fb4fe32ae57aea649158a61b7811a5007fa433aed8e1832c71ca244c45",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "963d5fd130200d10b47adce965c03effceb464288b2bbe2069faf72a9f546650",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "b1ec58a4901c54d953839f52eb75d829d8957db5a0e5cea93298629041dbd932",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "d0ec68c5e8f87fd4f0b9bf3cd8e59b80a9b13fe4ff857e6da6532f4e3aa5d7b8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "f2379866b1a383cd0653c15f3bb39c31a77c06b9c356be682dd6e643dc9a5cef",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "c2562347f5649972f9aafea0c7787f2dcd0696b20a3f2a8c341bea000c6b0130",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "dda1182e6c6f604573006ab0661cd5859928875bf700675b396c809ec78ccb52",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "5d5e39c5c072a346e12d02aa26b37d12d8d0cae0d9cf69ce6e54f48e199be2a9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "18a13ccb367964e26efe6d60d282d719189e12742d110b50bfd80e390b2ac5fa",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "0a8485a86e73185b5339cbf1450e324c719895b52ebf8cb1768bac63465026ac",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "e053f1bc8d21803d1ad6db108a10a0a9dc07722e5f010b7a9b4c06eb0fee0697",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "023839abd1b86ca8e0d46dffd84ac5115eafc063c07a91bc1c13d43d4db84738",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "d6ce63b3459c11b47aef2d0310bebbeeaba2dfe5df94913bca726c1f5a9c5ebe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "77b2491a1280693c9e5a7cca86b68f61723c38f45cb8f18cc78701b39c9187f7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "9206532ad1f2ea67ad35dfd0fb13f1d21f76911b426415786382a0332515eb4c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "93b451c9ae3438d64dd72678afa30a93de0c89f2123b7fe46b930c4bd14ebdd3",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "f90104386135fc0da413e40ff9c0b04aa4757c3ad584a26be6af51a2f81e5321",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ce3d6c5268a8be9ae79afd01e04c0d83edd53f8c7817da3881fd65ad497cb363",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "725d3494f5400fde8a7945ab5a8b5fcb4d81b779d8ab17937e9c5ea49784b886",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "3c86cdd1e6191782c4e34506a4c45b16dcbaaf15ac18501c0dcac4568af5236e",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "kind": "service_stop",
+        "reason": "quality_gate_pending",
+        "service": "teams"
+      },
+      {
+        "event": "cache_hit",
+        "key": "e29c400055c45dba7ef7c1c5b3e9d4c0bded0f5abc20efe48d8f83118c4bfbe7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "60885d96d3d36afb341d9f18e89debd407e01e5a05a9316c561a85d0b692ebbe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "a9198309a04400c52504adccf161f0709104c8608d8d67adde8c9e4890bd463b",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "fbe6501905744c59e0df1a49a46658af9804c4ef40b9d95e53bb9ce49f40cdc8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "236dcaf3684ee46a0e8e5a86f7258f02c4e3017e5411ad0b705714539bac788c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "2156ec1a057c803baac0ee8322d12cf1fd0dbd9e516316d8b3a3f13e9824d1b0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "8b38df5c0f9cd0fa3cd53e1eb4c30b2062a709474db5783d240a868bc587ed42",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "72d4829ed443da998bd339ad190ae336b6249f082af6c1f3a690e92f19ff8a49",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "b8df741c22bddf1d7bf2f7b120478aa992144da99d1812128a0b2c9afea81f32",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "8b641351ab523f4c3d49cf0f0a8a515c85b492f10376009f39877eb0bb3e49b0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "6d4190e6490a83964aecbf37a7f30f4814756f75c09717d501a517dfa3789257",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "ac0e1d746f4461562817e125e3c240e5e501b855c223d8b3d250852a9b7ed3f4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "fe80c1e9c48132662a97ef4adfed5652903651a47228806f838d80528284706a",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "ab76e3a4337014e426f0fc36e5ae9f1ebad70dc305553bb6f0402f1ee05a9a29",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "b3705b777497355948a0ec8a224de0b9aaa16c6648893719e3e64cd0d5fa4165",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "4c2db7dfde4add94a40c8c2331c62de5c8a88c1f292722a4b1121149e7dc2942",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "4801444a43ecb7a490e6c4f05753fdf996083dc374c28426e4b442a279544de6",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "8420c2d72f24f858404575d3400056fb93f3bb9573e476e648a2430e4a80b3e4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "ac3af008fcf0fd409f551c0b36f37c1cffa43f59a20411b28b58d2e1b6fb72a5",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "515de352a93e0d47319427bda7d92fe9a70acff561e9fa0a1fb5ff4a684b547f",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "bf1c563428e25ec67137c9d067a6f3c80dbd9b4afced04d77b3b6693a716c241",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "19bd772776abc88194a86585886b701b1eae6e5bfbf632264b49a99107f251f5",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "606793f07f2fa265efe4330a055f983ac22069790f96a38b19aa32d2a6f3df20",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "a16ac5fbba6848c2f05734c35e0ca4c4a4285bdbd8ab0f86ccf47d98757774e9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "590937c9a569bb7207c09131a8e3b61c1ce5421f9e71aaf6ca22dafe406a90ef",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "aa06144b5887f05ddd8d587af545b54e271fdf0e7d6d3843e6046fcb472277fe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "c609f9c7231f09ac2416a57314a21828c39c3d3e7890f9e7cead4e7bdeda6d65",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "22ade15759b1040c4cbfab5134fe72daf0c9451a8806010848459288ec69bffd",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "1b0228422b6f7e73266259307c67297414a07a454fb2ec76098328218ef1f16a",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "52a25fe78f3ba8bb9603b2f1088bc2a496ba59111cd6c2e4de26d584b51988f8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "ccea5225c8b4efed9319a729c2fdcc43819aef154cdcf74ae7439fba7a69386d",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "b30beff18438a2b31796ce491309b993f1125de066d769e34fc56c4cb344bdb9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "f8ccec742ffb116bd7ac5af81fe1d1821e6bfd96d7d2ebf07d3e39d991011914",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "c4574533bc392b2a9bad8ddec044be45747cfa80b4a31c197117330cf3a48660",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "e5c42ec669a78acff6e2ab8ff1fa722d73a595f550a4944098f6377753a9a984",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "efa75a809629510174ef1d86e13f3cee1402a239eb88e61c4e1aed40717d4382",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "b7bdd30bacbf969570a3e6d7cd29fca94d6f88ed8fc01076966e685026f20ab9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "1b27801cdb47fe23fe0d9c379f4b09bb967b1996cf9f72372600370479d920c0",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "e7097d4aabf30480cb98c4ca9d7474638917dac0e2f6d593ec4072d1f2d72e99",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "6264a505e0c6d13db52593c556e613308f285d41807456e640a3a650fc3a1053",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "0e9aa127565825fff14be83e63d50139f2a76192e0c36a9eeeb9cfd705ef020c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "d13ea21b2ca81be4471e290bfc979e26c89529c58d81ad4c36bdfa24ff7f14eb",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "8063f8b4b01a445c9d1946d886317a79aef23c6ee46846b5d85d3cb9ebc4e9f7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_miss",
+        "key": "ea3ef1edf10ed45491970c86a54a3055beb1235a28c1cbc590dd503c56c64ac4",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "reason": "missing_or_invalid_exact_contract",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "f0fd1893e1f6e9a1d936838f8d6072416efc3a5942a76a7a57eae806ccbd2486",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "723934d3c3a54fa6e9304757511281ed5456fd0702ef795befbb8f3ed9f99dcd",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "5bfee9fb4fe32ae57aea649158a61b7811a5007fa433aed8e1832c71ca244c45",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "963d5fd130200d10b47adce965c03effceb464288b2bbe2069faf72a9f546650",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "b1ec58a4901c54d953839f52eb75d829d8957db5a0e5cea93298629041dbd932",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "d0ec68c5e8f87fd4f0b9bf3cd8e59b80a9b13fe4ff857e6da6532f4e3aa5d7b8",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "f2379866b1a383cd0653c15f3bb39c31a77c06b9c356be682dd6e643dc9a5cef",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "c2562347f5649972f9aafea0c7787f2dcd0696b20a3f2a8c341bea000c6b0130",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "dda1182e6c6f604573006ab0661cd5859928875bf700675b396c809ec78ccb52",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "5d5e39c5c072a346e12d02aa26b37d12d8d0cae0d9cf69ce6e54f48e199be2a9",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "18a13ccb367964e26efe6d60d282d719189e12742d110b50bfd80e390b2ac5fa",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "0a8485a86e73185b5339cbf1450e324c719895b52ebf8cb1768bac63465026ac",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "e053f1bc8d21803d1ad6db108a10a0a9dc07722e5f010b7a9b4c06eb0fee0697",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "023839abd1b86ca8e0d46dffd84ac5115eafc063c07a91bc1c13d43d4db84738",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "d6ce63b3459c11b47aef2d0310bebbeeaba2dfe5df94913bca726c1f5a9c5ebe",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "77b2491a1280693c9e5a7cca86b68f61723c38f45cb8f18cc78701b39c9187f7",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "9206532ad1f2ea67ad35dfd0fb13f1d21f76911b426415786382a0332515eb4c",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "93b451c9ae3438d64dd72678afa30a93de0c89f2123b7fe46b930c4bd14ebdd3",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
+      {
+        "event": "cache_hit",
+        "key": "f90104386135fc0da413e40ff9c0b04aa4757c3ad584a26be6af51a2f81e5321",
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "stage": "cov4"
+      },
       {
         "kind": "service_stop",
         "reason": "quality_gate_pending",
@@ -2858,30 +3875,12 @@
     "llm": 0
   },
   "coverage_after": {
-    "scopes": 11,
-    "parent_calls": 11,
-    "team_combinations": 29
+    "scopes": 9,
+    "parent_calls": 9,
+    "team_combinations": 24
   },
-  "pending_after": 1285,
+  "pending_after": 1290,
   "deferred": [
-    {
-      "scope_id": "364143",
-      "parent_id": "364143",
-      "stage": "queue",
-      "input_fingerprint": "63cde6fa1dcc5eeabfde1667962f22607c3bcf4b41915af9c46422695a1b913d",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "364008",
-      "parent_id": "364008",
-      "stage": "queue",
-      "input_fingerprint": "b8a7ec248ea6837744ec6f72ab9a1bc5da71390ef4ab17191d68c79448035621",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
     {
       "scope_id": "364288",
       "parent_id": "364288",
@@ -4080,6 +5079,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "363532",
+      "parent_id": "363532",
+      "stage": "queue",
+      "input_fingerprint": "ab00330b86f7e8af4eeee6433536999ab4d51db3dcc977e1f768cebd90898b38",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "354269",
       "parent_id": "354269",
       "stage": "queue",
@@ -4291,6 +5299,15 @@
       "parent_id": "363039",
       "stage": "queue",
       "input_fingerprint": "81f206eae6f91d29fa2d39c9a0f8a59e0bfada634854bca6cf28a82eca71894b",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364422",
+      "parent_id": "364422",
+      "stage": "queue",
+      "input_fingerprint": "bd5fbc1d5e78057b4866e76792ffae6fcc8bd4983a2fcf834286276d27234eb3",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5151,6 +6168,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "363533",
+      "parent_id": "363533",
+      "stage": "queue",
+      "input_fingerprint": "c1c2df80a7348d4b246390b142a61ca90193029eec814e4876165171cf6fa47e",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "364430",
       "parent_id": "364430",
       "stage": "queue",
@@ -5178,6 +6204,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364432",
+      "parent_id": "364432",
+      "stage": "queue",
+      "input_fingerprint": "d3fc3aaa72d48cf7cd595bdbd747ab83b0f34b2955c8f1c78217ae99048a758c",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "363713",
       "parent_id": "363713",
       "stage": "queue",
@@ -5190,7 +6225,7 @@
       "scope_id": "362731",
       "parent_id": "362731",
       "stage": "queue",
-      "input_fingerprint": "91b46ac67e09b525f96d2eb1212c94f7e433f8fb2d62150c51e70a9637a8e539",
+      "input_fingerprint": "5ad5bebac6242a54a0b37efedd2dbe3b12dd6b1e9768094e0b416ebcb1cfde5b",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5227,6 +6262,15 @@
       "parent_id": "362666",
       "stage": "queue",
       "input_fingerprint": "285ec27a936cf8be4e3db0961c8f4603201275c656e05d3ef9e23c447722004f",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "363523",
+      "parent_id": "363523",
+      "stage": "queue",
+      "input_fingerprint": "5f0ec4fac8712855fdb64dddc50cd81323e2d69955c22e06f725b0d0cf02df7a",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5433,7 +6477,7 @@
       "scope_id": "341086",
       "parent_id": "341086",
       "stage": "queue",
-      "input_fingerprint": "9ff0b694c6ffcc2ebeccf6befea22fd09f274b4acd595f8ac92a2e99613caa7a",
+      "input_fingerprint": "870917c33355807f73e1f2e7cbaca8f90a9d920fd6ae69ccc14bd181d1ab2690",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5487,7 +6531,7 @@
       "scope_id": "361333",
       "parent_id": "361333",
       "stage": "queue",
-      "input_fingerprint": "cde10a4c21c77507516a39d5ee486fb4bc93e154b28bbda91d53bb6c3e6d36c9",
+      "input_fingerprint": "ee834d013097e3114d527b72e185e2a2f51e02007795a871ff56e4b6dbb4cbf9",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5532,7 +6576,7 @@
       "scope_id": "357606",
       "parent_id": "357606",
       "stage": "queue",
-      "input_fingerprint": "15778beccfa38378c966e94b4b90a82f14be0af5d94672caaa2a2afbf14342c6",
+      "input_fingerprint": "b8176aeff30f76d2cfd5d0713355f21e1aa9986dca72bfc0f168ccb38ba31953",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5541,7 +6585,7 @@
       "scope_id": "362551",
       "parent_id": "362551",
       "stage": "queue",
-      "input_fingerprint": "79f105fc2f0f768c618adb872ca1e7db47e93b6430f193c5fd5f859986a3f086",
+      "input_fingerprint": "70acade1372342d5aa640935bfcdea6e2cbb872271d886c84c71dbc7a2740289",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5550,7 +6594,7 @@
       "scope_id": "364255",
       "parent_id": "364255",
       "stage": "queue",
-      "input_fingerprint": "b9d4d1fa732302ec576d45c09e441a2ca6b88cbea7225213192590c5b16de3b7",
+      "input_fingerprint": "61baa82be53fc887a123f08b09d0c5a2e84092cf23d2bf0a197c3cbb5074e3ee",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5658,7 +6702,7 @@
       "scope_id": "355867",
       "parent_id": "355867",
       "stage": "queue",
-      "input_fingerprint": "d75497dc7801b5060ecc1f3ce1eb1da98f1ef300fcae1728f840e3ccc3af9e83",
+      "input_fingerprint": "7c4553d72443bbdc3d234a6c5bfd824b1f8697248234096194edf8a728c05b48",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5676,7 +6720,7 @@
       "scope_id": "357713",
       "parent_id": "357713",
       "stage": "queue",
-      "input_fingerprint": "4081a3bb36bf67cfa759638482f4a3ab1385bf1032edb11b45ac64f8045e823d",
+      "input_fingerprint": "3162545e23602f09a4cbdc559f4b329dad4895612d217538e60161cae7bd8b47",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5973,7 +7017,7 @@
       "scope_id": "357800",
       "parent_id": "357800",
       "stage": "queue",
-      "input_fingerprint": "aee060f45f582487b191f8d3320aa15f36f2f150e8fbf5f281c7a06bda95122c",
+      "input_fingerprint": "c0b24d11b80f381e00141eea84eec676cb5f705247719c38bcb9db2b701556dd",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -5982,7 +7026,7 @@
       "scope_id": "364032:b-7",
       "parent_id": "364032",
       "stage": "queue",
-      "input_fingerprint": "2450f72136d78ac3ca8924a57d27e50c905a4e5ab392568d3a257b148a0966bd",
+      "input_fingerprint": "fee4611cd75d9b2f1f945effb2bfd0931b21c43e56e64193e1a1382e9869b35f",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6441,7 +7485,7 @@
       "scope_id": "355196",
       "parent_id": "355196",
       "stage": "queue",
-      "input_fingerprint": "027d9e8e5d78dd829b99834aeb79bc4cb5776362a26b5b39d0165fc2b68c9315",
+      "input_fingerprint": "2762982356bf33b008e1bc26073ed553d911d0cafebe718d1e1b32d136c0ba69",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6549,7 +7593,7 @@
       "scope_id": "351923",
       "parent_id": "351923",
       "stage": "queue",
-      "input_fingerprint": "63f8b32751c8c92702e6478056d629b11659a0fbf753b7d17854e16472e67cb8",
+      "input_fingerprint": "933b552a6de0ec1ae8e9c37318155f286ee2d944dabb5c160c258c4ea79dcb2c",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6576,7 +7620,7 @@
       "scope_id": "358036",
       "parent_id": "358036",
       "stage": "queue",
-      "input_fingerprint": "f8cb183a11aebab46be66e01bc878a0d1ee73cdc42b3ddf22440ee076edfbb57",
+      "input_fingerprint": "4a7ee16901ff04588047af212005dbb102cf08eb16c9e60ff215c8c300ae35b7",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6612,7 +7656,7 @@
       "scope_id": "353623",
       "parent_id": "353623",
       "stage": "queue",
-      "input_fingerprint": "1ce78e247f28ee6bf7794eb4a831b75d0e34c93e48e76ef369c7a60787044f14",
+      "input_fingerprint": "05edce3d67a9bd30b94bad06e9b3b8833e9295d75cdb1529926cf4425351cbf6",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6630,7 +7674,7 @@
       "scope_id": "357121",
       "parent_id": "357121",
       "stage": "queue",
-      "input_fingerprint": "ea3e6b5387149ef1f0b97475954be213e34ee11cc4beff963154836f33825007",
+      "input_fingerprint": "ef8fa4b0452d64c07551118bef25c06de69a6b01d42cf7d292f8eaa1e8c925cb",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6693,7 +7737,7 @@
       "scope_id": "353822",
       "parent_id": "353822",
       "stage": "queue",
-      "input_fingerprint": "9276dbad74ca72fa6db0c784d7515410f80755e1da9e0016e5113535d5d5d400",
+      "input_fingerprint": "62094249d8eeb91319d052b3c7ef27ba1d052b8015c8821605e1aa3ad67e855d",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6702,7 +7746,7 @@
       "scope_id": "353821",
       "parent_id": "353821",
       "stage": "queue",
-      "input_fingerprint": "378904ab2311b0a74d7e11927aa719764948fd1e9b0cf820f36c8ce457f44a17",
+      "input_fingerprint": "f6943f2758358c63111578fe1c6c15ba9a1a68e404aa19bb46f5c0d0a5585c85",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6757,15 +7801,6 @@
       "parent_id": "363409",
       "stage": "queue",
       "input_fingerprint": "9357501b6371fc70d9fb99a2ad44cfc3e8224503c1d8e442a65c6b5a30f951cb",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "363533",
-      "parent_id": "363533",
-      "stage": "queue",
-      "input_fingerprint": "8cedb50620e90236233ccb30918301cbbea0c5a57a8fe82480c7acc13a0b065e",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6847,15 +7882,6 @@
       "parent_id": "363686",
       "stage": "queue",
       "input_fingerprint": "85734f352635a0d69c0060d2a287992be94c08b41323c50356bd47d249ac2718",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
-      "scope_id": "363523",
-      "parent_id": "363523",
-      "stage": "queue",
-      "input_fingerprint": "fc2dcfb3591a53672bf3e917c92672c6a0e2c0198d61293092c1186707b35ad8",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6954,7 +7980,7 @@
       "scope_id": "357378",
       "parent_id": "357378",
       "stage": "queue",
-      "input_fingerprint": "ff2baf140e3e652c830954417377afc049b70650eaafba606ddb0bdf91169136",
+      "input_fingerprint": "da37456c8435bc55fa1ba685ea16496a3d191cf76cdcf4bc2e13fe4a9a0810a0",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6963,7 +7989,7 @@
       "scope_id": "357377",
       "parent_id": "357377",
       "stage": "queue",
-      "input_fingerprint": "e3056ae1a8220c5ce59c72aadd64182dd0d796143edb8e7f311e03e7e875530c",
+      "input_fingerprint": "0016c7b8adc1cd8e75600e80045db1fc228308b7be4cbbe4387fbc74063792e2",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6972,7 +7998,7 @@
       "scope_id": "352635",
       "parent_id": "352635",
       "stage": "queue",
-      "input_fingerprint": "4ddf6f2347b30356f6eab8e888559e6a98c88acfae7e4fdaa23d51135bd83003",
+      "input_fingerprint": "e91912018174da0221bb503a88b61f92fcbfe02e5dd65c2e70c5f7a453f8d927",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6981,7 +8007,7 @@
       "scope_id": "352636",
       "parent_id": "352636",
       "stage": "queue",
-      "input_fingerprint": "c49e8dd9fdc6b716491ac2bb96d154833bd0e69a9f8f7e953f27691b1764df57",
+      "input_fingerprint": "950365c6d7152439f07100d4f97f8f289d3418647907bfb5ac69a5b447907bca",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6990,7 +8016,7 @@
       "scope_id": "352273",
       "parent_id": "352273",
       "stage": "queue",
-      "input_fingerprint": "60f95d048d3e14e28900fca3cf68a8c0c2e60d28aa59ed02e46a08972c561605",
+      "input_fingerprint": "ae63c8e67da781f3278fa7d874fe10b9534c455c14bc86fde20bbbc429c85f23",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -6999,7 +8025,7 @@
       "scope_id": "352270",
       "parent_id": "352270",
       "stage": "queue",
-      "input_fingerprint": "619dc094b0f4b958b6598b6fa11f336ceca86232e89c6aa2b8d60a91ffefad67",
+      "input_fingerprint": "8d04c925fde83cd929f82d5db40ee5956aa64c9b960c0cde11ff548e1bd2d644",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7008,7 +8034,7 @@
       "scope_id": "357288",
       "parent_id": "357288",
       "stage": "queue",
-      "input_fingerprint": "9c203c9f727984e44f4782f066b805a0e3994780267aafe62421bd96187d70bc",
+      "input_fingerprint": "8100913957ce8771dd60be87aea3bde997be31b364d7449f44902029b73c29d4",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7212,15 +8238,6 @@
       "reason_code": "pending_work"
     },
     {
-      "scope_id": "363826",
-      "parent_id": "363826",
-      "stage": "queue",
-      "input_fingerprint": "9f66b4406a967ac073066d7efda377b94ea4f8d46899f4ce164fc3c2f4d3f86f",
-      "state": "deferred",
-      "retry_eligible": true,
-      "reason_code": "pending_work"
-    },
-    {
       "scope_id": "362638",
       "parent_id": "362638",
       "stage": "queue",
@@ -7419,10 +8436,19 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "363826",
+      "parent_id": "363826",
+      "stage": "queue",
+      "input_fingerprint": "e87c94938c4e1c064d42022dd47e97d39c5e858a2506cf3e47723b84e48eca45",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "357622",
       "parent_id": "357622",
       "stage": "queue",
-      "input_fingerprint": "41a4ddcdf8f03ffdcdacce49d0548b96b080747c1eb9637cac8aa17bc574074f",
+      "input_fingerprint": "eee90b1b60abc530c95cf29a75c9d80b3507e1ad3cead2939c45302da9f6e0c2",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7467,7 +8493,7 @@
       "scope_id": "357893",
       "parent_id": "357893",
       "stage": "queue",
-      "input_fingerprint": "4d6f8dfc577144fc8c26b3af6b6da402d0cfc4999653a727536167281a6c52cd",
+      "input_fingerprint": "2fd5870e20ecdaf51c3c3f0eaefe0af69a6f8c6e51320dab94ac03bd89fa9be5",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7557,7 +8583,7 @@
       "scope_id": "356927",
       "parent_id": "356927",
       "stage": "queue",
-      "input_fingerprint": "28d95ece3f57ea74a50e65ec69f0e52b45159cc0387454f87a7f6808ebadbb19",
+      "input_fingerprint": "aef4020d05b0ab9330556724230863a5bcce085b8ac32a06166e68628aba2357",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7566,7 +8592,7 @@
       "scope_id": "356925",
       "parent_id": "356925",
       "stage": "queue",
-      "input_fingerprint": "6d86242304d8d18ef2ea4cc89503e1949ed3c86eaf765038673ce9260170bbab",
+      "input_fingerprint": "e1e15cbd07d29b38f8a90169e118b087e1e5c33b8211fc984da7eb2a54681cd2",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7683,7 +8709,25 @@
       "scope_id": "358934",
       "parent_id": "358934",
       "stage": "queue",
-      "input_fingerprint": "1627b3d93106f85b613defb80082f47c517a8d26d62f570d91ba6ec04668fe94",
+      "input_fingerprint": "4126a2bb4cae4f3a1d3e798f82ee1c49df5812ada59a29d7d5909206447e9453",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "356811",
+      "parent_id": "356811",
+      "stage": "queue",
+      "input_fingerprint": "0fdf436ee61d7a7798549150b47d8af88312b74a3b8bc7c0bfd612887449e331",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "356530",
+      "parent_id": "356530",
+      "stage": "queue",
+      "input_fingerprint": "a4a31247d6a10c319775557d88eee18b92ad56f896bc0e88eefa10b6938516b7",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7782,7 +8826,7 @@
       "scope_id": "nyserda:PON5862",
       "parent_id": "nyserda:PON5862",
       "stage": "queue",
-      "input_fingerprint": "4b258a89b795e12754987758c76c1d8d239f1710144f01ba784776e738e58331",
+      "input_fingerprint": "a72b52ddd237de7a5dd603cd18d907b7df545bd5c3b940e572d442ccaad427b5",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7791,7 +8835,7 @@
       "scope_id": "nyserda:PON6037-PhaseI",
       "parent_id": "nyserda:PON6037-PhaseI",
       "stage": "queue",
-      "input_fingerprint": "10f8472e3eb905d204a81e379eaa552bf0ceffefbcfea0a51777cf54700d0cc4",
+      "input_fingerprint": "cbe6b958649222f3532707d8ebdcf5db68d05c6623b983453fc854ba1e121f82",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7800,7 +8844,7 @@
       "scope_id": "nyserda:PON6037-PhaseII",
       "parent_id": "nyserda:PON6037-PhaseII",
       "stage": "queue",
-      "input_fingerprint": "a77d2d385a6fae1c8f0b1fadb539b5c25ad334d58185de9b8a708c96307fd4de",
+      "input_fingerprint": "6ee75d3c34f3063ec778f751f496ad24cf250d1486fd9aabbd47b9d9df3ae457",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7872,7 +8916,7 @@
       "scope_id": "357570",
       "parent_id": "357570",
       "stage": "queue",
-      "input_fingerprint": "b97d98a3558a9a02982f4fa3771a02e6f36ae092b29ebab860dab24eb1f1c3ee",
+      "input_fingerprint": "8d48a661e289a29e676b85f9777b5715883c044685fa34b9e7fc1d6f2eb437c7",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7917,7 +8961,7 @@
       "scope_id": "355354",
       "parent_id": "355354",
       "stage": "queue",
-      "input_fingerprint": "5cdd2924abbb0480e2ce8b17b5f31d414ba94f048cfd9b30b0d894ea5bdc653c",
+      "input_fingerprint": "ccf04f7d42751a2f9a7112345378868d39d44ae9bed15652cd56d781e8a6b6d2",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7926,7 +8970,7 @@
       "scope_id": "355399",
       "parent_id": "355399",
       "stage": "queue",
-      "input_fingerprint": "de835bd9d8c96057bffcb3f758eb384aee05558a5a45bfae512cfbaa27fb9be8",
+      "input_fingerprint": "afda878fd9d070649c049f75f46054ed70aed60b790139fa2d9c676c511c09ce",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7935,7 +8979,7 @@
       "scope_id": "355395",
       "parent_id": "355395",
       "stage": "queue",
-      "input_fingerprint": "091bced90ad8977977a6cf0fc75811033ade01c2dfef706de3dab8542ca8e807",
+      "input_fingerprint": "6c212b0ed75509f8248efc9148a6443d59d1a2ed9bb01abb24f0a0c0cbaa7d80",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7944,7 +8988,7 @@
       "scope_id": "355353",
       "parent_id": "355353",
       "stage": "queue",
-      "input_fingerprint": "f410c45ae314b4e7a786629bb39b4d79671a875dd9ab6ab3355c4733e9d4c5f5",
+      "input_fingerprint": "d4b2bba16405320a6f829312cb798838e16b747f2ad7bbb78ca54b4ea4189f32",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -7953,7 +8997,7 @@
       "scope_id": "357725",
       "parent_id": "357725",
       "stage": "queue",
-      "input_fingerprint": "e09e6fdac488d2428ebb4c6a003875957444d7828aad6f422439b1ee8914dfd3",
+      "input_fingerprint": "8e9b42daf4fea0bd8f4a16fbac1ba485a15efb841b142dfaae6bf6a4e1bbfb18",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8034,7 +9078,7 @@
       "scope_id": "356610",
       "parent_id": "356610",
       "stage": "queue",
-      "input_fingerprint": "33e88da31161c47ed16df20d566295c22e558c7d5347a487a9d38e57043dfa51",
+      "input_fingerprint": "c0ca257501be0af37b91f5e93c2d01f112504893e7ffa9966d597800349e5300",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8106,7 +9150,7 @@
       "scope_id": "357186",
       "parent_id": "357186",
       "stage": "queue",
-      "input_fingerprint": "11c8cbbc0552773b21d51778e30b5460651a57d732f35bb6e6190a04aa8f3716",
+      "input_fingerprint": "0d2d6989c4a23c8ba5f9a85c42e082f32cd9cc56c2afa15a27d0af57ccd829d9",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8115,7 +9159,7 @@
       "scope_id": "357187",
       "parent_id": "357187",
       "stage": "queue",
-      "input_fingerprint": "fa0dee63246535d0f49da5854efa92a7d56a75dd8cb95f6d2f441f66072c6584",
+      "input_fingerprint": "c285cdbab1d9a0fbbf6163e2e5cdd2cb8ebe4f5ac677d584d9e1f7ce41679a81",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8124,7 +9168,7 @@
       "scope_id": "357019",
       "parent_id": "357019",
       "stage": "queue",
-      "input_fingerprint": "d69ee84698e0bb85407c0c5b37c0e2d38d463fe1f3031afcdca510e7bd69287b",
+      "input_fingerprint": "7f402d91a4baacad616ad0ce36e4a515beec4985257826ea247c869f81afd9ae",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8151,7 +9195,7 @@
       "scope_id": "357572",
       "parent_id": "357572",
       "stage": "queue",
-      "input_fingerprint": "e2e962d3d1f25a65a158401edb0358e1c3e9943bf0b78aea968b6ce817840983",
+      "input_fingerprint": "c9fb3a51b8790026234bc3d9805d17c8d9f5dfa58271efd5da23a9c1881586a4",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8160,7 +9204,7 @@
       "scope_id": "356617",
       "parent_id": "356617",
       "stage": "queue",
-      "input_fingerprint": "8c36c084f7fccaf4b42755d174a033390115bbb9a17973193e02e90933e2d32b",
+      "input_fingerprint": "df8827ae9c130067de4c13f5d3415985e0a8bfa9a15d5f129d948fc2917c3b57",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8196,7 +9240,7 @@
       "scope_id": "357712",
       "parent_id": "357712",
       "stage": "queue",
-      "input_fingerprint": "75df20448810dcbb6096a483706fa22353aa9a7f6be4f3b395c47205609960fb",
+      "input_fingerprint": "5bb715a116442123254fd52720717d8cb29e5f61f3546d090fc36a03db0f1409",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8277,7 +9321,7 @@
       "scope_id": "356517",
       "parent_id": "356517",
       "stage": "queue",
-      "input_fingerprint": "590bba54296e0e417be0fc2d6cf1cbcfe248dc6a359628a3e16c79a187baa3e7",
+      "input_fingerprint": "b2ecc2467378e52b593a8bb5cc462e459b447a4e6fe98698afed9342ba9e46d4",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -8295,7 +9339,7 @@
       "scope_id": "356316",
       "parent_id": "356316",
       "stage": "queue",
-      "input_fingerprint": "73a7eee688005a481afb13dce0b8fa633024d123d425542a0db4f58f6569bc60",
+      "input_fingerprint": "c719b0c3ee037e371b0ebe80ce66f82679f37b6882a66b30a0230c8c41586462",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -13539,6 +14583,15 @@
       "reason_code": "pending_work"
     },
     {
+      "scope_id": "364433",
+      "parent_id": "364433",
+      "stage": "queue",
+      "input_fingerprint": "330b87bf2f72d50590fc122008e24b9e1053b5e9eaa79cdf6344fd564e29af8b",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
       "scope_id": "363811",
       "parent_id": "363811",
       "stage": "queue",
@@ -13822,6 +14875,15 @@
       "parent_id": "358403",
       "stage": "queue",
       "input_fingerprint": "3d4b4896157b21b0bed6792be3a5c7169f9ba305a567f28ea6f97700c066105d",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "364440",
+      "parent_id": "364440",
+      "stage": "queue",
+      "input_fingerprint": "0e14e42fb55228c37fb45f808e1ef5884e8371b848da34f4f7c1060ac9354f6f",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -14432,6 +15494,6 @@
   ],
   "assessed_scopes": 0,
   "outcomes": {},
-  "elapsed_seconds": 3.142,
+  "elapsed_seconds": 3.368,
   "status": "completed"
 }

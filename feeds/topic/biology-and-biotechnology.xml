@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -433,6 +433,33 @@
     <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
   </entry>
   <entry>
+    <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
+    <link href="https://www.grants.gov/search-results-detail/364433"/>
+    <id>urn:funding-finder:grants-gov:364433</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>Food and Drug Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <category term="Public health"/>
+    <summary>Food and Drug Administration | Forecasted | The goal of this funding opportunity announcement is to improve outcomes for older adults with cancer. Specific areas of interest include: Epidemiology and clinical context. Studies to investigate the prevalence of cancer in older adults by different disease type and line of therapy to provide clinical and scientific context to inform the design and interpretation of clinical trials. This work cou…</summary>
+  </entry>
+  <entry>
+    <title>Fire Science Innovations through Research and Education (FIRE)</title>
+    <link href="https://www.grants.gov/search-results-detail/364440"/>
+    <id>urn:funding-finder:grants-gov:364440</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <summary>U.S. National Science Foundation | Posted | Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to tra…</summary>
+  </entry>
+  <entry>
     <title>Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/360642"/>
     <id>urn:funding-finder:grants-gov:360642</id>
@@ -619,27 +646,5 @@
     <category term="Environmental science"/>
     <category term="Infectious disease"/>
     <summary>Geological Survey | Application 2027-01-05 | The Eastern Ecological Science Center of the U.S. Geological Survey (USGS) is soliciting applications from CESU partners for research focused on the bioinformatic analysis of existing and upcoming avian microbiome metatranscriptomic datasets. These datasets have already been generated or are in the process of being generated under ongoing projects conducted in collaboration with the U.S. Fish and …</summary>
-  </entry>
-  <entry>
-    <title>Systems Biology of Infection and Inflammation in Chronic Diseases (U19 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/362952"/>
-    <id>urn:funding-finder:grants-gov:362952</id>
-    <updated>2026-11-04T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Infectious disease"/>
-    <summary>National Institutes of Health | Application 2027-02-18 | The purpose of this notice of funding opportunity (NOFO) is to support the advancement of systems-level understanding of the link between infectious pathogens and inflammatory pathways that result in predisposition, onset and progression of chronic diseases. The NOFO will stimulate integration of clinical and patient data, large-scale omics datasets, advanced Artificial Intelligence (AI) and compu…</summary>
-  </entry>
-  <entry>
-    <title>Genomic and Biologic Therapies for ADRD (U01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361287"/>
-    <id>urn:funding-finder:grants-gov:361287</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Manufacturing"/>
-    <category term="Neuroscience"/>
-    <summary>National Institutes of Health | Application 2028-10-10 | This Notice of Funding Opportunity (NOFO) supports the translation of genome editing and other biologic therapies for Alzheimer's Disease-Related Dementias (ADRD). The program spans the full translational pipeline, from therapeutic lead optimization and drug product development through IND-enabling studies and early clinical evaluation. Supported activities may include optimization of editing cons…</summary>
   </entry>
 </feed>

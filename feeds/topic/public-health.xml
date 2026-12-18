@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -156,17 +156,6 @@
     <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-05-31 | STIs represent a serious public health and economic burden in the United States (U.S.), with approximately 2.2 million new infections occurring each year. As the nation's lead public health agency, the Centers for Disease Control and Prevention (CDC) has a unique responsibility to provide national leadership in STI prevention and control. To meet this challenge, CDC supports a comprehensive and in…</summary>
   </entry>
   <entry>
-    <title>Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/363826"/>
-    <id>urn:funding-finder:grants-gov:363826</id>
-    <updated>2027-03-25T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Education and workforce"/>
-    <category term="Health equity"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-05-25 | As authorized under section 464z-3(h) of the Public Health Service Act, the purpose of the John Lewis NIMHD Research Endowment Program is to strengthen the research infrastructure and training capacity at eligible institutions of higher education to facilitate health disparities research. Specific strategic objectives include: 1) improving the institutional physical infrastructure and acquisition …</summary>
-  </entry>
-  <entry>
     <title>NIH Research Center Core Grants</title>
     <link href="https://www.grants.gov/search-results-detail/364268"/>
     <id>urn:funding-finder:grants-gov:364268</id>
@@ -206,16 +195,6 @@
     <category term="Education and workforce"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-04-30 | This NOFO will support organizations to strengthen national chronic disease education and awareness for chronic diseases that are not supported through disease-specific CDC funding by implementing activities that enhance surveillance, address priority evidence gaps, develop and disseminate evidence-based educational resources, strengthen strategic partnerships, and promote the adoption of evidence…</summary>
-  </entry>
-  <entry>
-    <title>Healthy Tomorrows Partnership for Children Program (HTPCP)</title>
-    <link href="https://www.grants.gov/search-results-detail/363533"/>
-    <id>urn:funding-finder:grants-gov:363533</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to c…</summary>
   </entry>
   <entry>
     <title>Promoting Population Health through Increased Capacity in Alcohol Epidemiology &amp; the Prevention of Excessive Alcohol Use</title>
@@ -564,6 +543,28 @@
     <category term="Environmental science"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish the 9/11 Center for Research in Survivors with Early Life Exposure (RISE) through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research …</summary>
+  </entry>
+  <entry>
+    <title>Healthy Tomorrows Partnership for Children Program (HTPCP)</title>
+    <link href="https://www.grants.gov/search-results-detail/363533"/>
+    <id>urn:funding-finder:grants-gov:363533</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <category term="Public health"/>
+    <summary>Health Resources and Services Administration | Application 2027-02-15 | The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to c…</summary>
+  </entry>
+  <entry>
+    <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
+    <link href="https://www.grants.gov/search-results-detail/364433"/>
+    <id>urn:funding-finder:grants-gov:364433</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>Food and Drug Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <category term="Public health"/>
+    <summary>Food and Drug Administration | Forecasted | The goal of this funding opportunity announcement is to improve outcomes for older adults with cancer. Specific areas of interest include: Epidemiology and clinical context. Studies to investigate the prevalence of cancer in older adults by different disease type and line of therapy to provide clinical and scientific context to inform the design and interpretation of clinical trials. This work cou…</summary>
   </entry>
   <entry>
     <title>Public Health Crisis Response Cooperative Agreement</title>

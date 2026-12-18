@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/cancer.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)</title>
@@ -155,6 +155,18 @@
     <category term="Biology and biotechnology"/>
     <category term="Cancer"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-04 | The National Mesothelioma Virtual Bank (NMVB) was established in 2006 to serve as a resource for malignant mesothelioma research. This funding opportunity will advance biomedical research for malignant mesothelioma by adding more biospecimens together with demographic data and clinical data. Examples of biospecimens include fresh frozen tumor and control tissues, paraffin embedded tissues, blood, …</summary>
+  </entry>
+  <entry>
+    <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
+    <link href="https://www.grants.gov/search-results-detail/364433"/>
+    <id>urn:funding-finder:grants-gov:364433</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>Food and Drug Administration</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Cancer"/>
+    <category term="Public health"/>
+    <summary>Food and Drug Administration | Forecasted | The goal of this funding opportunity announcement is to improve outcomes for older adults with cancer. Specific areas of interest include: Epidemiology and clinical context. Studies to investigate the prevalence of cancer in older adults by different disease type and line of therapy to provide clinical and scientific context to inform the design and interpretation of clinical trials. This work cou…</summary>
   </entry>
   <entry>
     <title>Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)</title>
@@ -521,7 +533,7 @@ a high level of innovation and creativity. The goal is to support the best young
     <author><name>National Institutes of Health</name></author>
     <category term="Cancer"/>
     <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Application 2027-09-10 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) intends to support extramural research to investigate and mitigate challenges facing clinical assay development and subsequent analytical validation due to preanalytical variability in tumor tissue biopsies, blood biospecimens utilized as liquid biopsies", or other biospecimens as described in this NOFO. Extramu…</summary>
+    <summary>National Institutes of Health | Application 2027-02-04 | Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) intends to support extramural research to investigate and mitigate challenges facing clinical assay development and subsequent analytical validation due to preanalytical variability in tumor tissue biopsies, blood biospecimens utilized as liquid biopsies", or other biospecimens as described in this NOFO. Extramu…</summary>
   </entry>
   <entry>
     <title>Exploratory/Developmental Bioengineering Research Grants (EBRG) (R21 Clinical Trial Not Allowed)</title>
@@ -633,19 +645,5 @@ a high level of innovation and creativity. The goal is to support the best young
     <category term="Education and workforce"/>
     <category term="Infectious disease"/>
     <summary>National Institutes of Health | Application 2027-01-07 | Through this Notice of Funding Opportunity, the National Cancer Institute (NCI) seeks research projects that implement early phase (Phase 0, I, and II) investigator-initiated clinical trials focused on cancer-targeted diagnostic and therapeutic interventions of direct relevance to the research mission of DCTD and OHAM. The proposed project must involve at least 1 clinical trial related to the scie…</summary>
-  </entry>
-  <entry>
-    <title>Exploratory Grants in Cancer Control (R21 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357067"/>
-    <id>urn:funding-finder:grants-gov:357067</id>
-    <updated>2024-11-12T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Cancer"/>
-    <category term="Education and workforce"/>
-    <category term="Public health"/>
-    <category term="Social and behavioral sciences"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>National Institutes of Health | Application 2028-09-07 | This funding opportunity announcement (FOA) encourages the submission of exploratory/developmental research grant (R21) applications that focus on different aspects of cancer control by modifying behavior, screening, and understanding etiologic factors contributing to the development of cancer, and developing ways to control cancer. The overarching goal is to provide support to promote the early a…</summary>
   </entry>
 </feed>

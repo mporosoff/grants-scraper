@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-17T16:44:01Z</updated>
+  <updated>2026-12-18T16:37:09Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -194,6 +194,21 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-27 | The CDC announces the availability of FY 2027 funds for a cooperative agreement to continue enhanced national surveillance for human prion diseases, also known as transmissible spongiform encephalopathies (TSEs), in the United States. The purpose is to continue an active surveillance program to help confirm suspected and clinically diagnosed cases of human prion disease and to monitor the occurren…</summary>
+  </entry>
+  <entry>
+    <title>Fire Science Innovations through Research and Education (FIRE)</title>
+    <link href="https://www.grants.gov/search-results-detail/364440"/>
+    <id>urn:funding-finder:grants-gov:364440</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author><name>U.S. National Science Foundation</name></author>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Data science"/>
+    <summary>U.S. National Science Foundation | Posted | Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to tra…</summary>
   </entry>
   <entry>
     <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
@@ -629,15 +644,5 @@
     <category term="Education and workforce"/>
     <category term="Materials science"/>
     <summary>Dept of the Army -- Materiel Command | Application 2030-06-02 | The ARO is soliciting proposals for Staff Research Program opportunities. The purpose of the program is to enable ARO scientific staff to maintain and expand professional competence in support of fulfilling the ARO mission through the conduct of hands-on, basic research. The staff research will be performed collaboratively with institutions external to ARO. Staff research efforts will involve scie…</summary>
-  </entry>
-  <entry>
-    <title>The Research on Research Security Program (RoRS)</title>
-    <link href="https://www.grants.gov/search-results-detail/358684"/>
-    <id>urn:funding-finder:grants-gov:358684</id>
-    <updated>2025-04-16T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Arts and culture"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>U.S. National Science Foundation | Posted | NSF is committed to securing the nation's research enterprise as part of its core mission. The Research on Research Security (RoRS) program will advance the understanding of the full scope, potential, challenges, and nature of the research on research security field through scholarly evidence. Background The following activities provide background and context for developing proposals to submit to …</summary>
   </entry>
 </feed>
