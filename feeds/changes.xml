@@ -4,8 +4,608 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-18T16:39:41Z</updated>
+  <updated>2026-12-18T17:40:31Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Deadline changed: Limited Competition: Mentored Research Career Development Program Award in Clinical and Translational Science Awards (CTSA) Program (K12 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357632"/>
+    <id>urn:funding-finder:change:feee0b4b79029150c394</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-09-28 → 2027-01-28</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Priority HIV/AIDS Research within the Mission of NIDDK (R01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358086"/>
+    <id>urn:funding-finder:change:fdf1a36161e1e63ae3e5</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NCI Pathway to Independence Award (K99/R00 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/358202"/>
+    <id>urn:funding-finder:change:fd4c4d12ec82a18db950</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Accelerating Safe Clinical Evaluation of Novel Treatments for Serious Mental Illness: Track 3 (ASCENT-3)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/ascent"/>
+    <id>urn:funding-finder:change:f4ddfc79542401112b59</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Early Stage Testing of Pharmacologic or Neuromodulatory Device-based Interventions for the Treatment of Mental Disorders (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357433"/>
+    <id>urn:funding-finder:change:eee2255c784d2ba6bf09</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NCI Pathway to Independence Award (K99/R00 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357259"/>
+    <id>urn:funding-finder:change:eccdde3cd7ed50e9edfe</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-14 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: National Cooperative Drug/Device Discovery/Development Groups (NCDDG) for the Treatment of Mental Disorders (U19 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358230"/>
+    <id>urn:funding-finder:change:e7c4797a47dde27569fe</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-25 → 2027-02-25</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Independent Scientist Award (Parent K02 - Independent Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/353756"/>
+    <id>urn:funding-finder:change:e14ab0722a46578420fd</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Cancer Prevention and Control Clinical Trials Planning Grant Program (R34 Clinical Trials Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356979"/>
+    <id>urn:funding-finder:change:e05c157e77e837b65b45</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-25 → 2027-02-25</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NIA Academic Leadership Career Award (K07 Independent Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357000"/>
+    <id>urn:funding-finder:change:e024492c360ad7b64d50</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Accelerating Safe Clinical Evaluation of Novel Treatments for Serious Mental Illness: Track 2 (ASCENT-IBO)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/ascent"/>
+    <id>urn:funding-finder:change:de2b00c19603fbfdf33d</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NIDCD Cooperative Agreement for Clinical Trials in Communication Disorders (U01 - Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/358023"/>
+    <id>urn:funding-finder:change:da0ba6b0615f0bd1291f</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Postdoctoral Research Training Grant for the Clinical and Translational Science Awards (CTSA) Program (T32 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357838"/>
+    <id>urn:funding-finder:change:d701eaea0c9cb20ca715</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Mentored Patient-Oriented Research Career Development Award (Parent K23 Independent Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/353458"/>
+    <id>urn:funding-finder:change:d654897c9472764e4ec1</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Predoctoral Research Training Grant for the Clinical and Translational Science Awards (CTSA) Program (T32 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357836"/>
+    <id>urn:funding-finder:change:c3b4ecb09d35d19897c6</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-09-28 → 2027-01-28</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NCI Pathway to Independence Award (K99/R00 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357259"/>
+    <id>urn:funding-finder:change:c289776036c09bdb10a3</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Pilot Health Services and Economic Research on the Treatment of Drug, Alcohol, and Tobacco Use Disorders (R34 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357573"/>
+    <id>urn:funding-finder:change:bfb7c6e5931fcb5b0a88</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Utilizing the PLCO Biospecimens Resource to Bridge Gaps in Cancer Etiology and Early Detection Research (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357307"/>
+    <id>urn:funding-finder:change:bef40665483fb282d403</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-08 → 2027-02-10</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Career Transition Award for NINDS Intramural Clinician-Scientists (K22 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357476"/>
+    <id>urn:funding-finder:change:bceeba657cb5e42d198b</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-11-12 → 2027-02-12</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: National Cooperative Drug/Device Discovery/Development Groups (NCDDG) for the Treatment of Mental Disorders (U19 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358230"/>
+    <id>urn:funding-finder:change:bbf952d07b9dd39b25ba</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356953"/>
+    <id>urn:funding-finder:change:ba7c885ac59472436e40</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-20 → 2027-02-18</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Full-Scale Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 - Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357421"/>
+    <id>urn:funding-finder:change:b7c2d1e0c12789244649</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Early Stage Testing of Pharmacologic or Neuromodulatory Device-based Interventions for the Treatment of Mental Disorders (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357433"/>
+    <id>urn:funding-finder:change:b727fb9009ec724c47df</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Cancer Prevention and Control Clinical Trials Planning Grant Program (U34 Clinical Trials Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356978"/>
+    <id>urn:funding-finder:change:b718264588b7d1966008</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Development of Psychosocial Therapeutic and Preventive Interventions for Mental Disorders (R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357426"/>
+    <id>urn:funding-finder:change:b6c04087031cfef6758d</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357434"/>
+    <id>urn:funding-finder:change:b360d3de4e679e985e0e</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Development of Psychosocial Therapeutic and Preventive Interventions for Mental Disorders (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357427"/>
+    <id>urn:funding-finder:change:ad009ddf446fed85fa09</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NIDCD Cooperative Agreement for Clinical Trials in Communication Disorders (U01 - Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/358023"/>
+    <id>urn:funding-finder:change:a793ddc62e9ea9e07ae4</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-18 → 2027-02-18</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NIA Academic Leadership Career Award (K07 Independent Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357000"/>
+    <id>urn:funding-finder:change:a6d136b6c6da400b265a</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-11-12 → 2027-02-12</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Translational Efforts to Advance Gene-based Therapies for Ultra-Rare Neurological and Neuromuscular Disorders (U01 - Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357817"/>
+    <id>urn:funding-finder:change:a203bc3faacd265d9200</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-08 → 2027-02-09</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Utilizing the PLCO Biospecimens Resource to Bridge Gaps in Cancer Etiology and Early Detection Research (U01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357307"/>
+    <id>urn:funding-finder:change:a09e05b6e644eb714f87</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: BRAIN Initiative: Theories, Models and Methods for Analysis of Complex Data from the Brain (R01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359068"/>
+    <id>urn:funding-finder:change:9fec7d73d10cc42f2b7b</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-11-08 → 2027-10-06</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Development of Psychosocial Therapeutic and Preventive Interventions for Mental Disorders (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357427"/>
+    <id>urn:funding-finder:change:9cb0273998b9fd5b5b05</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NCI Pathway to Independence Award (K99/R00 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/358202"/>
+    <id>urn:funding-finder:change:9a2aa7e77b265ce33a4c</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-14 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: National Cooperative Drug/Device Discovery/Development Groups (NCDDG) for the Treatment of Mental Disorders (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358229"/>
+    <id>urn:funding-finder:change:9458a2a90627bc4b0453</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Cancer Prevention and Control Clinical Trials Planning Grant Program (R34 Clinical Trials Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356979"/>
+    <id>urn:funding-finder:change:8a4af73886acaae333c3</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Pilot Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357422"/>
+    <id>urn:funding-finder:change:8757c0370c96408697bc</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Independent Scientist Award (Parent K02 - Independent Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/353758"/>
+    <id>urn:funding-finder:change:863c82d90d81d14c2d44</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Simulation-augmented, real-time Platform Adaptive Seamless Trials (SURPASS)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/surpass"/>
+    <id>urn:funding-finder:change:86207a66f55112ee45f0</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-01-22 → 2027-02-01</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Career Transition Award for NINDS Intramural Clinician-Scientists (K22 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357474"/>
+    <id>urn:funding-finder:change:7d1563cb3847690bffa5</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NEI Research Grant for Vision-Related Secondary Data Analysis (R21 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357979"/>
+    <id>urn:funding-finder:change:7a6fb576b58dee2fd848</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-16 → 2027-02-16</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Career Transition Award for NINDS Intramural Clinician-Scientists (K22 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357476"/>
+    <id>urn:funding-finder:change:78ee45300870bb192b6b</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NIDCD Early Career Research(ECR) Award (R21 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356763"/>
+    <id>urn:funding-finder:change:7171090991bcb8d9a06e</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Cancer Prevention and Control Clinical Trials Planning Grant Program (U34 Clinical Trials Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356978"/>
+    <id>urn:funding-finder:change:6c61fff44dd62404bded</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-25 → 2027-02-25</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)</title>
+    <link href="https://www.grants.gov/search-results-detail/363268"/>
+    <id>urn:funding-finder:change:6c0e0e7c2406bb6cb6d3</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: BRAIN Initiative: Theories, Models and Methods for Analysis of Complex Data from the Brain (R01 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/359068"/>
+    <id>urn:funding-finder:change:69dd6700fe867c68c103</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Translational Efforts to Advance Gene-based Therapies for Ultra-Rare Neurological and Neuromuscular Disorders (U01 - Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357817"/>
+    <id>urn:funding-finder:change:65913c0d41e8226badc8</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Mentored Clinical Scientist Research Career Development Award (Parent K08 Independent Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/353746"/>
+    <id>urn:funding-finder:change:602c6c0432c8c2cd9731</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Development of Psychosocial Therapeutic and Preventive Interventions for Mental Disorders (R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357426"/>
+    <id>urn:funding-finder:change:5ceec428a039ee063c6d</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Postdoctoral Research Training Grant for the Clinical and Translational Science Awards (CTSA) Program (T32 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357838"/>
+    <id>urn:funding-finder:change:580f1738f9961583f04f</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-09-28 → 2027-01-28</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Systems for Phenotypic Evaluation, Clinical Trajectories, Response, and Agency (SPECTRA)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/spectra"/>
+    <id>urn:funding-finder:change:57064a0f8b3dbc7d4fb5</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>not listed → 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NIDCD Early Career Research(ECR) Award (R21 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356763"/>
+    <id>urn:funding-finder:change:563920e1dca1c6fcb379</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Limited Competition: Renewal of Existing NINDS-Supported Clinical Trial Cooperative Agreement Awards (U01 - Clinical Trials Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/356870"/>
+    <id>urn:funding-finder:change:5573c3f438f0c44623dd</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-11-05 → not listed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Confirmatory Efficacy Clinical Trials of Non-Pharmacological and Pharmacological Interventions for Mental Disorders (R01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357423"/>
+    <id>urn:funding-finder:change:547fe5fcbb2a9d5252b2</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Early Stage Testing of Pharmacologic or Neuromodulatory Device-based Interventions for the Treatment of Mental Disorders (R33- Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357430"/>
+    <id>urn:funding-finder:change:539fa13658adc96cb8d9</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Full-Scale Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 - Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357421"/>
+    <id>urn:funding-finder:change:4cdf1b595a67613661dc</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Emerging Health Innovators (EHI)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/ehi"/>
+    <id>urn:funding-finder:change:47ee1297111d0da74bf8</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>not listed → 2027-02-10</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Historically Black Colleges and Universities - Excellence in Research (HBCU - EiR)</title>
+    <link href="https://www.grants.gov/search-results-detail/348599"/>
+    <id>urn:funding-finder:change:45122d5fd312efcd2c66</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Mentored Patient-Oriented Research Career Development Award (Parent K23 Independent Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/353461"/>
+    <id>urn:funding-finder:change:4238ee9beea5774e8c7b</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Limited Competition: Renewal of Existing NINDS-Supported Clinical Trial Cooperative Agreement Awards (U01 - Clinical Trials Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/356870"/>
+    <id>urn:funding-finder:change:3cf200f836382257a92e</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357434"/>
+    <id>urn:funding-finder:change:37e6a416d98409246026</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Predoctoral Research Training Grant for the Clinical and Translational Science Awards (CTSA) Program (T32 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357836"/>
+    <id>urn:funding-finder:change:329f80a66e1d0ee29fe2</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: National Cooperative Drug/Device Discovery/Development Groups (NCDDG) for the Treatment of Mental Disorders (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358229"/>
+    <id>urn:funding-finder:change:2d66a6bb32c4a70df5ce</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-25 → 2027-02-25</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Career Transition Award for NINDS Intramural Clinician-Scientists (K22 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357474"/>
+    <id>urn:funding-finder:change:29977f76a0b087173571</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-11-12 → 2027-02-12</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NEI Research Grant for Vision-Related Secondary Data Analysis (R21 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/357979"/>
+    <id>urn:funding-finder:change:2060c84290a9982efa1c</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Mentored Clinical Scientist Research Career Development Award (Parent K08 Independent Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/353745"/>
+    <id>urn:funding-finder:change:1a33efea68fda5a4adb4</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Pilot Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357422"/>
+    <id>urn:funding-finder:change:14b35bbef65e9dd9076e</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Limited Competition: Mentored Research Career Development Program Award in Clinical and Translational Science Awards (CTSA) Program (K12 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357632"/>
+    <id>urn:funding-finder:change:115b54a5bdcaa47ff98c</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: U.S. National Science Foundation State and Regional Artificial Intelligence Infrastructure Hubs:</title>
+    <link href="https://www.grants.gov/search-results-detail/363481"/>
+    <id>urn:funding-finder:change:1111cd21dc69eeb6ede0</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: First in Human and Early Stage Clinical Trials of Novel Investigational Drugs or Neuromodulatory Device-based Interventions for Psychiatric Disorders (U01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357424"/>
+    <id>urn:funding-finder:change:0fa2c8950a16f01ea722</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Early Stage Testing of Pharmacologic or Neuromodulatory Device-based Interventions for the Treatment of Mental Disorders (R33- Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357430"/>
+    <id>urn:funding-finder:change:0db46c8360941906b6ca</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356953"/>
+    <id>urn:funding-finder:change:0976a8edc2cf09b270c0</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Confirmatory Efficacy Clinical Trials of Non-Pharmacological and Pharmacological Interventions for Mental Disorders (R01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357423"/>
+    <id>urn:funding-finder:change:093228c3f89a5d720dab</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Port Infrastructure</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000XCAa9AAH"/>
+    <id>urn:funding-finder:change:07be878fe0182c6a3565</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: First in Human and Early Stage Clinical Trials of Novel Investigational Drugs or Neuromodulatory Device-based Interventions for Psychiatric Disorders (U01 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/357424"/>
+    <id>urn:funding-finder:change:00c0ab6bd8178c4e3923</id>
+    <updated>2026-12-18T17:36:50.923841Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-10-15 → 2027-02-17</summary>
+  </entry>
   <entry>
     <title>Deadline changed: Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363826"/>
@@ -1005,605 +1605,5 @@
     <updated>2026-12-16T19:59:26.343977Z</updated>
     <category term="new"/>
     <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/360645"/>
-    <id>urn:funding-finder:change:f90c21becd5a80a333a5</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
-    <link href="https://www.grants.gov/search-results-detail/364407"/>
-    <id>urn:funding-finder:change:f016d97da72ad35b9c2a</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: F26AS00088 Endangered Species Conservation - Wolf Livestock Loss Compensation and Prevention</title>
-    <link href="https://www.grants.gov/search-results-detail/364133"/>
-    <id>urn:funding-finder:change:ee3272e38e1b07e3937f</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: 9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)</title>
-    <link href="https://www.grants.gov/search-results-detail/363417"/>
-    <id>urn:funding-finder:change:debd69543a0b7891744e</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Nuclear Reactor Safety Training and Workforce Development Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364410"/>
-    <id>urn:funding-finder:change:d1d892273d999b75bf25</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: HEAL Initiative: Studies to Enable Analgesic Discovery (R61/R33 - Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356460"/>
-    <id>urn:funding-finder:change:ba805c29c3f683026561</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026</title>
-    <link href="https://www.grants.gov/search-results-detail/362718"/>
-    <id>urn:funding-finder:change:b59e42c7b59c1fdfe03d</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2026-12-16 → 2027-04-01</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Social Psychology</title>
-    <link href="https://www.grants.gov/search-results-detail/344634"/>
-    <id>urn:funding-finder:change:a7c0184e1ed2cfc0e947</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Arctic Research Opportunities</title>
-    <link href="https://www.grants.gov/search-results-detail/349724"/>
-    <id>urn:funding-finder:change:a6f80a6f65595e72d1b2</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026</title>
-    <link href="https://www.grants.gov/search-results-detail/362718"/>
-    <id>urn:funding-finder:change:a3d61a56f4e5ee2ec646</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/360642"/>
-    <id>urn:funding-finder:change:8ce23b6dff6c687d739d</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/362722"/>
-    <id>urn:funding-finder:change:76b1d5194c219a67fb7b</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-25 → 2029-09-25</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Human-Environment and Geographical Sciences Program (HEGS)</title>
-    <link href="https://www.grants.gov/search-results-detail/356943"/>
-    <id>urn:funding-finder:change:5c82ccad400605cf0360</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Linguistics</title>
-    <link href="https://www.grants.gov/search-results-detail/45812"/>
-    <id>urn:funding-finder:change:56d6d414deea3c577b36</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: State Biomonitoring Cooperative Agreement</title>
-    <link href="https://www.grants.gov/search-results-detail/363917"/>
-    <id>urn:funding-finder:change:44fcfe50f55af45e0828</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Computational Approaches to Curation at Scale for Biomedical Research Assets (R01 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356888"/>
-    <id>urn:funding-finder:change:3f1f4b088b39825b8ff1</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/362722"/>
-    <id>urn:funding-finder:change:3de0232d8e5b442fc445</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)</title>
-    <link href="https://www.grants.gov/search-results-detail/364409"/>
-    <id>urn:funding-finder:change:3cab2a3d86b99939ca45</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/363222"/>
-    <id>urn:funding-finder:change:3057eaa8b57fe5ccf466</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Cultural Anthropology Program Senior Research Awards (CA-SR)</title>
-    <link href="https://www.grants.gov/search-results-detail/356659"/>
-    <id>urn:funding-finder:change:2f5f0becd098e8f4c937</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Pay-for-Performance Incentive Payments Program Round 2</title>
-    <link href="https://www.grants.gov/search-results-detail/364411"/>
-    <id>urn:funding-finder:change:1adc655848bf114596d9</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Status changed: National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/362722"/>
-    <id>urn:funding-finder:change:1580674b7382f7ff3655</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Infrastructure Innovation for Biological Research (Innovation)</title>
-    <link href="https://www.grants.gov/search-results-detail/347680"/>
-    <id>urn:funding-finder:change:125dcc67d34f68dedb56</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Antarctic Research Not Requiring U.S. Antarctic Program (USAP) Field Support</title>
-    <link href="https://www.grants.gov/search-results-detail/357826"/>
-    <id>urn:funding-finder:change:0ad8598e2e17ee2ea2e4</id>
-    <updated>2026-12-16T19:59:26.343977Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Damon Runyon Cancer Research Foundation Clinical Investigator Award 2027</title>
-    <link href="http://rochester.infoready4.com/CompetitionSpace/"/>
-    <id>urn:funding-finder:change:fd5cd24c20f8a22ec197</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: National Space Grant College and Fellowship Program - Opportunities in NASA STEM FY 2020 - 2024</title>
-    <link href="https://www.grants.gov/search-results-detail/318918"/>
-    <id>urn:funding-finder:change:f774b6dac719b1b09fd0</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361439"/>
-    <id>urn:funding-finder:change:f131187a7f604d7e9bf1</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030</title>
-    <link href="https://www.grants.gov/search-results-detail/364165"/>
-    <id>urn:funding-finder:change:eefaaea56d44c2a054e4</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364348"/>
-    <id>urn:funding-finder:change:edf77f1cbb838aca6241</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)</title>
-    <link href="https://www.grants.gov/search-results-detail/364387"/>
-    <id>urn:funding-finder:change:eda31706d13af904fcf9</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Autism CARES Act National Interdisciplinary Training Resource Center</title>
-    <link href="https://www.grants.gov/search-results-detail/364385"/>
-    <id>urn:funding-finder:change:e5aae0ed2409c0dfb97a</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Developing novel theory and methods for understanding the genetic architecture of complex human traits (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357136"/>
-    <id>urn:funding-finder:change:e39aae1caef1a53e43e7</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Appliance Upgrade Program- Application for Retailer and Contractor Enrollment</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0r8z000000IrwXAAS"/>
-    <id>urn:funding-finder:change:e351b91fa4e9d3e0244c</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361439"/>
-    <id>urn:funding-finder:change:e1e4b61334e3a8af3413</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-01-25 → 2029-09-25</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Intervention Research to Improve Native American Health (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358375"/>
-    <id>urn:funding-finder:change:de77d05485704b2e0cd2</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis Resource (U24 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358942"/>
-    <id>urn:funding-finder:change:d87335ba101f3ac9fae9</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Tribal Healthy Start Initiative</title>
-    <link href="https://www.grants.gov/search-results-detail/364386"/>
-    <id>urn:funding-finder:change:d52bb22ceaf9139e5f22</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites (U01 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358940"/>
-    <id>urn:funding-finder:change:d493975b014d49a0cdf5</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: BJA FY26 State Criminal Alien Assistance Program (SCAAP)</title>
-    <link href="https://www.grants.gov/search-results-detail/364224"/>
-    <id>urn:funding-finder:change:cf524fcd451f04fabd43</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Charge Ready NY 2.0 Equipment and Network Qualification Process</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0r8z000000CBXPAA4"/>
-    <id>urn:funding-finder:change:cdc0a409141e7c7757b0</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards</title>
-    <link href="https://www.grants.gov/search-results-detail/363160"/>
-    <id>urn:funding-finder:change:cc8b70220e14db11ea8e</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Interventions to expand cancer screening and preventive services to ADVANCE health in populations that experience health disparities (R01, Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/356690"/>
-    <id>urn:funding-finder:change:c561c43cf609006e1b95</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Long-Term Contracts to Purchase Index Storage Credits (ISCs)</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001ScHx7AAF"/>
-    <id>urn:funding-finder:change:c2922f0584b77285fdc1</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Human-Environment and Geographical Sciences Program (HEGS)</title>
-    <link href="https://www.grants.gov/search-results-detail/356943"/>
-    <id>urn:funding-finder:change:bdeee33d2580d7c6a7d5</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions</title>
-    <link href="https://www.grants.gov/search-results-detail/363275"/>
-    <id>urn:funding-finder:change:bcfa4c805f51212c76a6</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Decision, Risk and Management Sciences (DRMS)</title>
-    <link href="https://www.grants.gov/search-results-detail/348058"/>
-    <id>urn:funding-finder:change:bcb93c9fff057bda310a</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Autism Secondary Data Analysis Research (Autism SDAR)</title>
-    <link href="https://www.grants.gov/search-results-detail/364391"/>
-    <id>urn:funding-finder:change:b87d38ef92e5d8361031</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Intervention Research to Improve Native American Health (R34 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358373"/>
-    <id>urn:funding-finder:change:b74bed70ac9fbf1c2967</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Status changed: Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/361439"/>
-    <id>urn:funding-finder:change:b1bff54319e7eaddea84</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357021"/>
-    <id>urn:funding-finder:change:af19da6b283c58f8d66e</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NYSERDA’s New York Business-Research Innovation &amp; Development Growth Exchange</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001FcKkYAAV"/>
-    <id>urn:funding-finder:change:aa2ede402706681d096e</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Antarctic Research Not Requiring U.S. Antarctic Program (USAP) Field Support</title>
-    <link href="https://www.grants.gov/search-results-detail/357826"/>
-    <id>urn:funding-finder:change:a844f49e5433ff558c79</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358941"/>
-    <id>urn:funding-finder:change:a6f2057be82dcdfd931a</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Young Faculty Award (YFA) 2027</title>
-    <link href="https://www.grants.gov/search-results-detail/364129"/>
-    <id>urn:funding-finder:change:a1427af6f486f0e17341</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Prevention and Intervention Approaches for Fetal Alcohol Spectrum Disorders (R34 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357376"/>
-    <id>urn:funding-finder:change:939a766431754d7b88db</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Cultural Anthropology Program Senior Research Awards (CA-SR)</title>
-    <link href="https://www.grants.gov/search-results-detail/356659"/>
-    <id>urn:funding-finder:change:8dcba2b7a98c6c189529</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Mechanisms that Impact Cancer Risk with Use of Incretin Mimetics (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357202"/>
-    <id>urn:funding-finder:change:84074f204db166472733</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: ROSES 2025: A.18 Geosphere</title>
-    <link href="https://www.grants.gov/search-results-detail/364021"/>
-    <id>urn:funding-finder:change:8048e70c2b5e4ab480ea</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Social Psychology</title>
-    <link href="https://www.grants.gov/search-results-detail/344634"/>
-    <id>urn:funding-finder:change:6c3fcf8dd4d3f505a74c</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Statistics</title>
-    <link href="https://www.grants.gov/search-results-detail/302271"/>
-    <id>urn:funding-finder:change:5e2df0e50987d6456bdc</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: New York State Flexible Energy Technical Analysis</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0r8z000000Dk3yAAC"/>
-    <id>urn:funding-finder:change:59a845dedcc5a05cc4d6</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Strengthening Community Colleges Training Grants (Round 7)</title>
-    <link href="https://www.grants.gov/search-results-detail/364395"/>
-    <id>urn:funding-finder:change:54cbbd3b584b3f1f7f20</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Pediatric Pulmonary Centers (PPC) Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364390"/>
-    <id>urn:funding-finder:change:52aff8f46b202eeedc02</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Research on the Science and Technology Enterprise: Indicators, Statistics, and Methods (NCSES S&amp;T)</title>
-    <link href="https://www.grants.gov/search-results-detail/355219"/>
-    <id>urn:funding-finder:change:527f77ba301df48ee35b</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Charge Ready NY 2.0</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0r8z000000CVOdAAO"/>
-    <id>urn:funding-finder:change:4cb411d1e2f3f93bd316</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement</title>
-    <link href="https://www.grants.gov/search-results-detail/364388"/>
-    <id>urn:funding-finder:change:433093f012b9eca96709</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Designing Materials to Revolutionize and Engineer our Future (DMREF)</title>
-    <link href="https://www.grants.gov/search-results-detail/364347"/>
-    <id>urn:funding-finder:change:41d64c16f114f0cd9457</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIH https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities New PA posted June 1, 2026.</title>
-    <link href="https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities"/>
-    <id>urn:funding-finder:change:3fece25b7ee22a3803da</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Cultural Property Agreement Implementation Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364393"/>
-    <id>urn:funding-finder:change:3eac79ac8a605f9572ab</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Mechanisms that Impact Cancer Risk with Use of Incretin Mimetics (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357203"/>
-    <id>urn:funding-finder:change:3e58e471b2579c942c96</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NSF Ongoing - New requirement for providing e-mail documentation of Program Officer approval for the submission of RAPID and EAGER proposals</title>
-    <link href="https://new.nsf.gov/policies/pappg/24-1"/>
-    <id>urn:funding-finder:change:3e3883f567592554a9f2</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357524"/>
-    <id>urn:funding-finder:change:381ee55700883abf848a</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Linguistics</title>
-    <link href="https://www.grants.gov/search-results-detail/45812"/>
-    <id>urn:funding-finder:change:361d4db8809eb579ef65</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Unifying​ Imaging with​ Quantum​ Entanglement (UNIQUE)</title>
-    <link href="https://arpa-h.gov/explore-funding/programs/unique"/>
-    <id>urn:funding-finder:change:2e8e5cb3217e0bce380c</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG) Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)</title>
-    <link href="https://www.grants.gov/search-results-detail/361896"/>
-    <id>urn:funding-finder:change:2b84dff41e5e635983e3</id>
-    <updated>2026-12-16T04:49:35.836765Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
   </entry>
 </feed>
