@@ -166,7 +166,8 @@
           && event.invitation_required === true))) result.access = "invitation_required";
     }
     if (chosen.application_class === "continuation") result.access = "continuation_only";
-    else if (result.access === "open" && validDate(chosen.window_start) && validDate(chosen.date)
+    else if (result.access === "open" && chosen.estimated !== true
+      && validDate(chosen.window_start) && validDate(chosen.date)
       && asOf < chosen.window_start && chosen.window_start <= chosen.date) result.access = "not_yet_open";
     return result;
   }

@@ -216,7 +216,8 @@ def next_submission(record, as_of=None, *, application_class='new'):
     opening = chosen.get('window_start')
     if chosen.get('application_class') == 'continuation':
         result['access'] = 'continuation_only'
-    elif (result['access'] == 'open' and valid_date(opening) and valid_date(chosen.get('date'))
+    elif (result['access'] == 'open' and chosen.get('estimated') is not True
+          and valid_date(opening) and valid_date(chosen.get('date'))
           and today < opening <= chosen['date']):
         result['access'] = 'not_yet_open'
     return result

@@ -2431,6 +2431,17 @@
     "expected": {"date": "2027-02-18", "access": "prerequisite_closed", "kind": "proposal"}
   },
   {
+    "name": "An estimated synopsis window remains advisory",
+    "as_of": "2026-09-07",
+    "record": {
+      "status": "forecasted",
+      "deadlines": [
+        {"kind": "letter_of_intent", "date": "2026-10-09", "window_start": "2026-09-08", "estimated": true}
+      ]
+    },
+    "expected": {"date": "2026-10-09", "access": "open", "kind": "letter_of_intent"}
+  },
+  {
     "name": "An inconsistent opening date cannot qualify a submission",
     "as_of": "2026-12-18",
     "record": {
