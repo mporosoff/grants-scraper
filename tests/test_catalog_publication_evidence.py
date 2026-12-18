@@ -9,6 +9,8 @@ import unittest
 from scripts.build_changes import _snapshot
 from scripts.build_feeds import build_feeds
 from scripts.extract_document_evidence import source_for_record, source_signature
+from scripts.notice_schedule import ARPA_SUMMARY_VERSION
+from tests.test_arpa_h_adapter import adapter, current_payload
 from tools.catalog_publication_evidence import (
     change_snapshot_findings, changed_record_findings, static_feed_findings)
 
@@ -95,6 +97,32 @@ class CatalogPublicationEvidenceTests(unittest.TestCase):
                 self.assertEqual(findings[0]['full_dates'], ['2027-02-08'])
         cache['records']['364174']['source_signature'] = 'older notice version'
         self.assertEqual(changed_record_findings(catalog(record), cache, catalog(prior), AUDIT_DAY), [])
+
+    def test_changed_arpa_record_keeps_its_source_owned_schedule(self):
+        parsed = adapter().parse(current_payload())
+        record = next(row for row in parsed if row.external_id == 'surpass').to_record(
+            slug='arpa-h', source='ARPA-H', source_type='Federal')
+        identifier = record['opportunity_id']
+        url = record['funding_opportunity_url']
+        stale_document = {'url': url, 'sha256': 'a' * 64}
+        citation = {'document_url': url, 'sha256': stale_document['sha256']}
+        fact = {'type': 'deadline', 'arpa_summary_version': ARPA_SUMMARY_VERSION, 'citation': citation}
+        cache = {'records': {identifier: {
+            'status': 'current', 'document': stale_document,
+            'source_signature': source_signature(record, source_for_record(record)),
+            'facts': [
+                {**fact, 'id': 'old-summary', 'deadline_kind': 'preapplication', 'date': '2026-11-30',
+                 'required': True, 'requirement_citation': citation},
+                {**fact, 'id': 'old-proposal', 'deadline_kind': 'application', 'date': '2027-01-22'},
+            ],
+        }}}
+        self.assertEqual(record['close_date'], '2027-02-01')
+        self.assertEqual(changed_record_findings(catalog(record), cache, catalog(), AUDIT_DAY), [])
+
+        incomplete = {**record, 'deadlines': [row for row in record['deadlines'] if row['kind'] == 'application']}
+        findings = changed_record_findings(catalog(incomplete), cache, catalog(record), AUDIT_DAY)
+        self.assertEqual([row['reason'] for row in findings], ['official_prerequisite_differs_from_catalog'])
+        self.assertEqual(findings[0]['full_dates'], ['2027-01-22'])
 
     def test_published_funding_fact_uses_its_owned_amount_basis(self):
         fixture = Path(__file__).parent / 'fixtures/parsing/document-fact-guards.json'

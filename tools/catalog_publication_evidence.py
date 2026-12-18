@@ -79,6 +79,11 @@ def _mandatory_prerequisites(record, cached):
     if (not source or cached.get('status') != 'current'
             or cached.get('source_signature') != evidence.source_signature(record, source)):
         return []
+    scheduled = events(record)
+    # Use the schedule authority applied during document projection. A cached
+    # page-level extraction can include earlier or differently scoped dates.
+    if evidence.has_owned_arpa_schedule(record, scheduled):
+        return []
     if (record.get('source') == 'ARPA-H'
             and any(fact.get('type') == 'deadline' and not fact.get('arpa_summary_version')
                     for fact in cached.get('facts') or [])):
@@ -87,7 +92,6 @@ def _mandatory_prerequisites(record, cached):
     document = cached.get('document') or {}
     facts = [fact for fact in cached.get('facts') or [] if fact.get('type') == 'deadline'
              and valid_date(fact.get('date')) and _owned(fact.get('citation') or {}, document)]
-    scheduled = events(record)
     findings = []
     for fact in facts:
         stage, deadline, scope = fact.get('deadline_kind'), fact['date'], _scope(fact)
