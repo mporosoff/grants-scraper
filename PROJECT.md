@@ -76,10 +76,10 @@ verified. Degradation exits visibly and opens or updates an owner-facing GitHub
 issue. UR InfoReady is a disabled shell pending a stable permissioned route.
 
 <!-- catalog-summary:start -->
-The December 18, 2026 build contains 1,175 open or current forecasted funding
-opportunities (871 posted and 304 forecasted) rather than the former 48-record
+The December 19, 2026 build contains 1,187 open or current forecasted funding
+opportunities (875 posted and 312 forecasted) rather than the former 48-record
 engineering shortlist. It contains no record with a deadline before the catalog date.
-Current published sources are ARPA-H (9), Grants.gov (1,085), NASA ROSES (1), NYSERDA
+Current published sources are ARPA-H (9), Grants.gov (1,097), NASA ROSES (1), NYSERDA
 (42), SAM.gov (27), U.S. National Science Foundation (1), VPR funding digest (limited
 submissions & foundations) (10); additional sources are enabled only after a sustainable
 public ingestion path and health bounds are verified.
@@ -602,18 +602,18 @@ presented as the FOA.
 ### Current evidence baseline
 
 <!-- catalog-evidence:start -->
-The December 18, 2026 catalog contains 1,175 current posted or forecasted opportunities:
+The December 19, 2026 catalog contains 1,187 current posted or forecasted opportunities:
 
-- 173 have a defensible direct announcement attachment (142 high confidence, 31 medium
+- 176 have a defensible direct announcement attachment (145 high confidence, 31 medium
   confidence);
-- another 523 use an official source page as their primary route;
-- the remaining 479 use the official Grants.gov record as their primary route;
-- 594 contain an agency notice URL across all route types;
-- 371 preserve an official deadline time or timezone;
-- 76 carry a preliminary-stage signal, including 1 narrative dates visibly marked for
+- another 524 use an official source page as their primary route;
+- the remaining 487 use the official Grants.gov record as their primary route;
+- 597 contain an agency notice URL across all route types;
+- 395 preserve an official deadline time or timezone;
+- 79 carry a preliminary-stage signal, including 2 narrative dates visibly marked for
   verification;
-- 529 (45.0%) have an official per-award floor or ceiling;
-- 705 (60.0%) have at least one structured funding amount; and
+- 534 (45.0%) have an official per-award floor or ceiling;
+- 718 (60.5%) have at least one structured funding amount; and
 - zero have a past structured close date and zero have a detected XML/detail-API
   deadline conflict in this build.
 <!-- catalog-evidence:end -->
