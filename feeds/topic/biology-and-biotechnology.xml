@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-18T17:38:04Z</updated>
+  <updated>2026-12-19T15:33:33Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -433,6 +433,16 @@
     <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
   </entry>
   <entry>
+    <title>F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance</title>
+    <link href="https://www.grants.gov/search-results-detail/364459"/>
+    <id>urn:funding-finder:grants-gov:364459</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <author><name>Fish and Wildlife Service</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Cybersecurity"/>
+    <summary>Fish and Wildlife Service | Application 2027-02-16 | The Yukon River Salmon Research and Management Assistance (R&amp;M Fund) is administered by the Fisheries Program of Region 7. The U.S. Fish and Wildlife Service (Service) receives funds for implementation of the Yukon River Salmon Agreement of 2000 (Agreement) with Canada. The Agreement authorizes funds for the implementation of the Agreement including funds for cooperative research and management pr…</summary>
+  </entry>
+  <entry>
     <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
     <link href="https://www.grants.gov/search-results-detail/364433"/>
     <id>urn:funding-finder:grants-gov:364433</id>
@@ -443,21 +453,6 @@
     <category term="Cancer"/>
     <category term="Public health"/>
     <summary>Food and Drug Administration | Forecasted | The goal of this funding opportunity announcement is to improve outcomes for older adults with cancer. Specific areas of interest include: Epidemiology and clinical context. Studies to investigate the prevalence of cancer in older adults by different disease type and line of therapy to provide clinical and scientific context to inform the design and interpretation of clinical trials. This work cou…</summary>
-  </entry>
-  <entry>
-    <title>Fire Science Innovations through Research and Education (FIRE)</title>
-    <link href="https://www.grants.gov/search-results-detail/364440"/>
-    <id>urn:funding-finder:grants-gov:364440</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Arts and culture"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <category term="Technology development"/>
-    <category term="Data science"/>
-    <summary>U.S. National Science Foundation | Posted | Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to tra…</summary>
   </entry>
   <entry>
     <title>Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)</title>

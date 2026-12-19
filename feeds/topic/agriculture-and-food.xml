@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml</id>
-  <updated>2026-12-18T17:38:04Z</updated>
+  <updated>2026-12-19T15:33:33Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Healthy Lifestyles in Youth</title>
@@ -57,6 +57,15 @@
     <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-04-17 | This forecast is for CDC's Comprehensive Suicide Prevention Program for States, a cooperative agreement intended to support implementation and evaluation of a comprehensive public health approach to suicide prevention in the United States. Funded recipients will focus on one or more Focus Prevention Areas (FPAs), groups or settings identified through available data as experiencing a significant su…</summary>
   </entry>
   <entry>
+    <title>Fiscal Year 2027 Regional Nutrition Hubs</title>
+    <link href="https://www.grants.gov/search-results-detail/363392"/>
+    <id>urn:funding-finder:grants-gov:363392</id>
+    <updated>2027-01-07T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Agriculture and food"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-03-22 | Fiscal Year (FY) 2027 Regional Nutrition Hubs (RNH) will support region-specific technical assistance (TA) on expanding high-quality nutrition services to the Health Resources and Services Administration's (HRSA) Health Center Program (H80) award recipients and look-alikes (health centers). Nutrition services prevent, manage, and treat diseases and conditions through nutritional and food-based int…</summary>
+  </entry>
+  <entry>
     <title>NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)</title>
     <link href="https://www.grants.gov/search-results-detail/363195"/>
     <id>urn:funding-finder:grants-gov:363195</id>
@@ -88,15 +97,6 @@
     <category term="Infectious disease"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-21 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Asthma and Allergic Diseases Cooperative Research Centers (AADCRC). The AADCRC program serves as the cornerstone of NIAID's efforts to promote clinical and basic research in diseases including asthma, upper airway allergic/inflammatory diseases, food and drug allergie…</summary>
-  </entry>
-  <entry>
-    <title>Fiscal Year 2027 Regional Nutrition Hubs</title>
-    <link href="https://www.grants.gov/search-results-detail/363392"/>
-    <id>urn:funding-finder:grants-gov:363392</id>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Agriculture and food"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-02-18 | Fiscal Year (FY) 2027 Regional Nutrition Hubs (RNH) will support region-specific technical assistance (TA) on expanding high-quality nutrition services to the Health Resources and Services Administration's (HRSA) Health Center Program (H80) award recipients and look-alikes (health centers). Nutrition services prevent, manage, and treat diseases and conditions through nutritional and food-based int…</summary>
   </entry>
   <entry>
     <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
@@ -273,7 +273,7 @@
     <updated>2026-11-04T00:00:00Z</updated>
     <author><name>Food and Drug Administration</name></author>
     <category term="Agriculture and food"/>
-    <summary>Food and Drug Administration | Letter Of Intent 2026-12-18 | This funding opportunity aims to improve the safety of fresh produce and prevent produce-related illnesses.</summary>
+    <summary>Food and Drug Administration | Application 2027-01-19 | This funding opportunity aims to improve the safety of fresh produce and prevent produce-related illnesses.</summary>
   </entry>
   <entry>
     <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
