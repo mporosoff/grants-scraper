@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T15:33:33Z",
+  "generated_at": "2026-12-20T15:47:42Z",
   "excluded_noncurrent": 0,
   "feeds": [
     {
       "title": "All new opportunities",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/all.xml",
-      "count": 1187
+      "count": 1185
     },
     {
       "title": "Funding Finder | Federal",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml",
-      "count": 1135
+      "count": 1133
     },
     {
       "title": "Funding Finder | Internal",
@@ -30,7 +30,7 @@
     {
       "title": "Funding Finder | Artificial intelligence and machine learning",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml",
-      "count": 153
+      "count": 152
     },
     {
       "title": "Funding Finder | Arts and culture",
@@ -75,12 +75,12 @@
     {
       "title": "Funding Finder | Data science",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml",
-      "count": 165
+      "count": 164
     },
     {
       "title": "Funding Finder | Education and workforce",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml",
-      "count": 443
+      "count": 441
     },
     {
       "title": "Funding Finder | Energy",
@@ -90,7 +90,7 @@
     {
       "title": "Funding Finder | Environmental science",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml",
-      "count": 207
+      "count": 206
     },
     {
       "title": "Funding Finder | Health equity",
@@ -145,7 +145,7 @@
     {
       "title": "Funding Finder | Technology development",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml",
-      "count": 162
+      "count": 161
     },
     {
       "title": "Funding Finder | Transportation",

@@ -4,8 +4,88 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-19T15:36:17Z</updated>
+  <updated>2026-12-20T15:49:43Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: National Produce Safety Partnership Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364218"/>
+    <id>urn:funding-finder:change:f02e26a99fc88d698379</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Decision, Risk and Management Sciences (DRMS)</title>
+    <link href="https://www.grants.gov/search-results-detail/348058"/>
+    <id>urn:funding-finder:change:e73a1ab033a52069ca6d</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: NASA Innovative Advanced Concepts (NIAC) Phase III</title>
+    <link href="https://www.grants.gov/search-results-detail/364332"/>
+    <id>urn:funding-finder:change:dda6b54be5bf29e0faa0</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)</title>
+    <link href="https://www.grants.gov/search-results-detail/364408"/>
+    <id>urn:funding-finder:change:bdeaaa47653f61bd9f9b</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Family-to-Family Health Information Centers (F2F HIC)</title>
+    <link href="https://www.grants.gov/search-results-detail/363413"/>
+    <id>urn:funding-finder:change:8f15e02f7783e8208685</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Facilitating Behavior Change Training for Trainers</title>
+    <link href="https://www.grants.gov/search-results-detail/364298"/>
+    <id>urn:funding-finder:change:78ebbf6f0209780e7dac</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Fiscal Years 2025 and 2026 Congestion Relief Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364277"/>
+    <id>urn:funding-finder:change:7416057841d070c2c66a</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)</title>
+    <link href="https://www.grants.gov/search-results-detail/364409"/>
+    <id>urn:funding-finder:change:6c5bb8e3eb3f084966f3</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Findable Accessible Interoperable Reusable Open Science (FAIROS)</title>
+    <link href="https://www.grants.gov/search-results-detail/358036"/>
+    <id>urn:funding-finder:change:31b7d11aeb29573878aa</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Research on the Science and Technology Enterprise: Indicators, Statistics, and Methods (NCSES S&amp;T)</title>
+    <link href="https://www.grants.gov/search-results-detail/355219"/>
+    <id>urn:funding-finder:change:01916503f29f4300ca4e</id>
+    <updated>2026-12-20T15:46:34.318322Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-19</summary>
+  </entry>
   <entry>
     <title>Opportunity amended: Catalyze: Product Definition Medical Device Prototype Optimization (R33 - Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/357340"/>
@@ -1525,85 +1605,5 @@
     <updated>2026-12-18T16:36:03.271199Z</updated>
     <category term="deadline_changed"/>
     <summary>2027-04-30 → 2027-02-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Preclinical Proof of Concept Studies for Rare Diseases (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357570"/>
-    <id>urn:funding-finder:change:8922ba939bb437c85876</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: BRAIN Initiative: Brain Behavior Quantification and Synchronization- Next Generation Sensor Technology Development (U01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356811"/>
-    <id>urn:funding-finder:change:86a510c8b8e6c4226495</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Status changed: The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)</title>
-    <link href="https://www.grants.gov/search-results-detail/363523"/>
-    <id>urn:funding-finder:change:8471a03e289342c8d3bd</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NHLBI Clinical Trial Pilot Studies (R34 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357800"/>
-    <id>urn:funding-finder:change:80ded27f6dfc458667e2</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NHLBI Career Transition Award for Intramural Postdoctoral Fellows and Research Trainees (K22 Independent Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/355395"/>
-    <id>urn:funding-finder:change:7fe29b8d78559bef3d49</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Interventions to Reduce Sleep Health Disparities (R01 - Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357572"/>
-    <id>urn:funding-finder:change:7c5c3ef3e33e54f69fe4</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Clinical and Translational Science Award (UM1 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356316"/>
-    <id>urn:funding-finder:change:7b6f972c2e032f832cf8</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/363826"/>
-    <id>urn:funding-finder:change:7936d0000748be6b268b</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Enhancing Mechanistic Research on Precision Probiotic Therapies (R33 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356927"/>
-    <id>urn:funding-finder:change:76da9fbb73f272f85d50</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIDCD Mentored Career Development Award for Postdoctorate Au. D./Ph. D. Audiologists (K01 Independent Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/352636"/>
-    <id>urn:funding-finder:change:73e2e665fcfec77bab3a</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
   </entry>
 </feed>
