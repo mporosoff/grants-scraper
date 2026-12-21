@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "current": {
-    "corpus_sha256": "e874c8f6a19e8e5127d7b59fcdcac369afd98be224f3d995cfee292908be3040",
+    "corpus_sha256": "28b0f74523c39b750df46079bb9c0040864b08c3c93ce2c7cdbc98ebba1f7406",
     "model": "voyage-4-lite",
     "dimension": 1024,
     "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
@@ -9,8 +9,8 @@
     "input_type": "document",
     "source_output_dtype": "float",
     "vector_dtype": "float16-le",
-    "published_at": "2026-12-20T15:49:59.021Z",
-    "passage_count": 1393,
+    "published_at": "2026-12-21T19:58:57.258Z",
+    "passage_count": 1394,
     "passages": [
       {
         "passage_id": "child:344592:ab-0001",
@@ -5277,6 +5277,10 @@
         "text_sha256": "f0243ab56ef6c23e1e0f48c7a8732d64b7255d98954f42980f993edf13b755fc"
       },
       {
+        "passage_id": "parent:nyserda:PON2",
+        "text_sha256": "f5c66c03c03db8f979c649577afb6a6483e2af04419abdbcfd9642efb7710b8d"
+      },
+      {
         "passage_id": "parent:nyserda:PON2112",
         "text_sha256": "b6bd266dd13d8891f02271e4d01997bdfb1abda0bfd6f250288aa47afec2c240"
       },
@@ -5587,7 +5591,7 @@
     ]
   },
   "previous": {
-    "corpus_sha256": "ceba22109ca5d7d50881d53ae0b9ea422bf2fe6d870abff7ab67bc3f041828ce",
+    "corpus_sha256": "e874c8f6a19e8e5127d7b59fcdcac369afd98be224f3d995cfee292908be3040",
     "model": "voyage-4-lite",
     "dimension": 1024,
     "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
@@ -5595,8 +5599,8 @@
     "input_type": "document",
     "source_output_dtype": "float",
     "vector_dtype": "float16-le",
-    "published_at": "2026-12-19T15:36:36.577Z",
-    "passage_count": 1395,
+    "published_at": "2026-12-20T15:49:59.021Z",
+    "passage_count": 1393,
     "passages": [
       {
         "passage_id": "child:344592:ab-0001",
@@ -7763,10 +7767,6 @@
         "text_sha256": "29c561dafb177fd964b224ba0801e1215b47167296a0dd27f63980277f148506"
       },
       {
-        "passage_id": "parent:358036",
-        "text_sha256": "bb379684c10975546a238d1f0b0faea8bcd4e6abd4ae306d4d9f135f6f6134e0"
-      },
-      {
         "passage_id": "parent:358082",
         "text_sha256": "ec17a72430a244c8e9e816a3caa7d4d6077f41b83e8566dfa32cccc7b349e355"
       },
@@ -9341,10 +9341,6 @@
       {
         "passage_id": "parent:363412",
         "text_sha256": "bdec4b0ccae79ed1c2a9127e8ace6aa00620d5dac5b4b92c47ac94aa4a252f84"
-      },
-      {
-        "passage_id": "parent:363413",
-        "text_sha256": "112f64263b166f42aaca53e6d8c14a2f301dab102b5287b14fd8d52bd46e9b1a"
       },
       {
         "passage_id": "parent:363414",

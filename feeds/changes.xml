@@ -4,8 +4,64 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-20T15:49:43Z</updated>
+  <updated>2026-12-21T19:58:31Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures</title>
+    <link href="https://www.grants.gov/search-results-detail/364291"/>
+    <id>urn:funding-finder:change:e8b2e294856b5155de28</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Cybersecurity Innovation for Cyberinfrastructure (CICI)</title>
+    <link href="https://www.grants.gov/search-results-detail/358004"/>
+    <id>urn:funding-finder:change:db9a9879a5ea4d5b8e7b</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance</title>
+    <link href="https://www.grants.gov/search-results-detail/363414"/>
+    <id>urn:funding-finder:change:9c94f7b6fa90623ce609</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Lending Capacity Enhancement Grant Program</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001VRgIYAA1"/>
+    <id>urn:funding-finder:change:7e5ff5bed14ac3343d46</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Buildings of Excellence Competition</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rt000000WH8uAAAT"/>
+    <id>urn:funding-finder:change:38af5c30c2d0453bf2f2</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Research for PFAS Destruction in Environmental Media</title>
+    <link href="https://www.grants.gov/search-results-detail/364290"/>
+    <id>urn:funding-finder:change:2f36284487e91af7d5c6</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Improving Undergraduate STEM Education: Directorate for STEM Education (IUSE: EDU)</title>
+    <link href="https://www.grants.gov/search-results-detail/344124"/>
+    <id>urn:funding-finder:change:1c84b9d16e850a43bb5a</id>
+    <updated>2026-12-21T19:54:35.313451Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
   <entry>
     <title>Closing soon: National Produce Safety Partnership Program</title>
     <link href="https://www.grants.gov/search-results-detail/364218"/>
@@ -1549,61 +1605,5 @@
     <updated>2026-12-18T16:36:03.271199Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIDCD Research Career Enhancement Award for Established Investigators (K18 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/352270"/>
-    <id>urn:funding-finder:change:a9f487ece128a2acbd6e</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NHLBI Emerging Investigator Award (EIA) (R35 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/353822"/>
-    <id>urn:funding-finder:change:a7da4ef99bdd33404e08</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)</title>
-    <link href="https://www.grants.gov/search-results-detail/363523"/>
-    <id>urn:funding-finder:change:9cd93ad581d5ea3c3ef3</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-04-30 → 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement</title>
-    <link href="https://www.grants.gov/search-results-detail/364008"/>
-    <id>urn:funding-finder:change:959c4905815ac36719cd</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NSF Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: A Pilot Emphasis on Scientific Instrumentation</title>
-    <link href="https://www.grants.gov/search-results-detail/362551"/>
-    <id>urn:funding-finder:change:94720b62f389681b3ac1</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Mid-Career Advancement (MCA)</title>
-    <link href="https://www.grants.gov/search-results-detail/341086"/>
-    <id>urn:funding-finder:change:8cf7a986b6af9de1a669</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Healthy Tomorrows Partnership for Children Program (HTPCP)</title>
-    <link href="https://www.grants.gov/search-results-detail/363533"/>
-    <id>urn:funding-finder:change:89a58692ec4bd624f56d</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-04-30 → 2027-02-15</summary>
   </entry>
 </feed>

@@ -1,13 +1,13 @@
 {
-  "run_id": "50645442616",
+  "run_id": "50884826951",
   "run_attempt": "1",
   "generation_requested": true,
-  "started_at": "2026-12-20T15:49:39.543742+00:00",
+  "started_at": "2026-12-21T19:58:25.729632+00:00",
   "response_contract": "team-response-1",
-  "input_generation": "55cd76cb33f84999949cbc1acf57500baacc85f072190fc040970594f9ca2c7a",
+  "input_generation": "b51077de034f6a5e093d24a25025e9b0453372026c4ecc2b0ec444f2e224b031",
   "mode": "maintenance",
   "queue_counts": {
-    "maintenance": 1032,
+    "maintenance": 1033,
     "backfill": 271
   },
   "queue_reasons": {
@@ -275,6 +275,7 @@
     "364459": "retryable_maintenance_failure",
     "363713": "historical_unassessed_backfill",
     "362731": "retryable_maintenance_failure",
+    "nyserda:PON2": "new_since_accepted_snapshot",
     "363251": "historical_unassessed_backfill",
     "363025": "historical_unassessed_backfill",
     "342475": "stale_published_team",
@@ -1512,9 +1513,9 @@
     "max_seconds": 900,
     "max_provider_requests": 300
   },
-  "eligible_scopes": 1311,
-  "pending_scopes": 1303,
-  "due_scopes": 1032,
+  "eligible_scopes": 1312,
+  "pending_scopes": 1304,
+  "due_scopes": 1033,
   "eligibility": [
     {
       "scope_id": "359782",
@@ -2855,7 +2856,7 @@
       }
     ],
     "recovery_only": false,
-    "selected_pending_scopes": 1032
+    "selected_pending_scopes": 1033
   },
   "coverage_before": {
     "scopes": 8,
@@ -2878,7 +2879,7 @@
   },
   "embedding_reuse_permitted": true,
   "llm_usage": {
-    "logical_id": "offline-50645442616",
+    "logical_id": "offline-50884826951",
     "limit_usd": 2.0,
     "charged_usd": 0.0,
     "by_provider_model_stage": {},
@@ -2901,7 +2902,7 @@
     "parent_calls": 8,
     "team_combinations": 21
   },
-  "pending_after": 1303,
+  "pending_after": 1304,
   "deferred": [
     {
       "scope_id": "364293",
@@ -5275,6 +5276,15 @@
       "parent_id": "362731",
       "stage": "queue",
       "input_fingerprint": "5ad5bebac6242a54a0b37efedd2dbe3b12dd6b1e9768094e0b416ebcb1cfde5b",
+      "state": "deferred",
+      "retry_eligible": true,
+      "reason_code": "pending_work"
+    },
+    {
+      "scope_id": "nyserda:PON2",
+      "parent_id": "nyserda:PON2",
+      "stage": "queue",
+      "input_fingerprint": "bd1c4197fcf604512ab04354493780e71c59bcfea2317753630d0942933c2488",
       "state": "deferred",
       "retry_eligible": true,
       "reason_code": "pending_work"
@@ -14633,6 +14643,6 @@
   ],
   "assessed_scopes": 0,
   "outcomes": {},
-  "elapsed_seconds": 2.842,
+  "elapsed_seconds": 3.836,
   "status": "completed"
 }

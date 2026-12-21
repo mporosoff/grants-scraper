@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T15:47:42Z",
+  "generated_at": "2026-12-21T19:56:18Z",
   "excluded_noncurrent": 0,
   "feeds": [
     {
       "title": "All new opportunities",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/all.xml",
-      "count": 1185
+      "count": 1186
     },
     {
       "title": "Funding Finder | Federal",
@@ -20,7 +20,7 @@
     {
       "title": "Funding Finder | State",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/source-type/state.xml",
-      "count": 42
+      "count": 43
     },
     {
       "title": "Funding Finder | Agriculture and food",
@@ -50,7 +50,7 @@
     {
       "title": "Funding Finder | Carbon management",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/carbon-management.xml",
-      "count": 12
+      "count": 13
     },
     {
       "title": "Funding Finder | Catalysis and reaction engineering",
@@ -60,7 +60,7 @@
     {
       "title": "Funding Finder | Climate change",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/climate-change.xml",
-      "count": 19
+      "count": 20
     },
     {
       "title": "Funding Finder | Community development",

@@ -4,8 +4,18 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/climate-change.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/climate-change.xml</id>
-  <updated>2026-12-20T15:47:42Z</updated>
+  <updated>2026-12-21T19:56:18Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Lending Capacity Enhancement Grant Program</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001VRgIYAA1"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON2</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Climate change"/>
+    <category term="Carbon management"/>
+    <summary>NYSERDA | Application 2027-02-16 | NY Green Bank (“NYGB”) is seeking applications for lending capacity enhancement grants from NYGB’s existing borrowers under RFP 19 - Mezzanine Financing for Disadvantaged Community Lenders and RFP 23 - Financing for Disadvantaged Community Lenders (Community Decarbonization Fund).</summary>
+  </entry>
   <entry>
     <title>Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)</title>
     <link href="https://www.grants.gov/search-results-detail/364408"/>
