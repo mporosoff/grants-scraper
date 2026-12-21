@@ -1692,6 +1692,7 @@
       "nsf-cbet:PD-26-370Y": "13081d76b933b884690b54863ad0971e94f2d541fa9df09f9bcca9ca8c2b98a8",
       "nyserda:NYT-VIP": "51ec659ade465bb7d8d8ee6a087fea6b461c453fb28cbff39146d96ade9cb8ec",
       "nyserda:OSWPON26-1": "1888644415bafe6b5a90a71f5483b79232808273bd31ce57238928581f18736a",
+      "nyserda:PON2": "00cd445fc25060fd11f8d5e74238e875667362f6e0f255534b07c7a6ab2e5cdc",
       "nyserda:PON2112": "e4d40ac2baf5284d0a99ee244961bfe3056a0ca072cdf23bd8443f75f0089b20",
       "nyserda:PON3082": "09917eb237573d60546aa9a74f1de847d41df756bc0a224f6f0a5eb2c17630fb",
       "nyserda:PON3414": "705ec8768164c43441534e67f00b2b2ae80b7c4d2351ce6de18d0015fcc1f4cc",
@@ -35909,6 +35910,20 @@
       "stage": "queue",
       "state": "deferred"
     },
+    "nyserda:PON2": {
+      "decision_contract": "78eb465a79b1c2311282da41e7d879977b66153c31c7217911650cd3a7b0d503",
+      "key": "bd1c4197fcf604512ab04354493780e71c59bcfea2317753630d0942933c2488",
+      "maintenance_pending": {
+        "next_action": "retry_maintenance",
+        "reason": "new_since_accepted_snapshot"
+      },
+      "mode": "maintenance",
+      "next_action": "retry_maintenance",
+      "reason": "new_since_accepted_snapshot",
+      "retry_after": 0,
+      "stage": "queue",
+      "state": "deferred"
+    },
     "nyserda:PON2112": {
       "decision_contract": "63eb6d454f42697cadd5ebf65a5233a020474dac7b660ee4d37c2424add8fa53",
       "key": "ba85987c6b0c3f323e34371bf577b0ef7de57d54b7ee73cd8d804813c379c04e",
@@ -37044,7 +37059,7 @@
       "state": "deferred"
     }
   },
-  "generation_id": "8eea4b896fc52d307a22520ea6887271d8119b3a29b08dec6025749913ff1e59",
+  "generation_id": "b02469a09bb67aa25c513bc6acbbbbccb9ed530cdce79f4905eebe64a0d065e8",
   "limitations": [
     "The directory may omit relevant researchers and does not imply availability or eligibility.",
     "Only bounded opportunity scopes receive proposals; broad parents require a specific child topic.",
