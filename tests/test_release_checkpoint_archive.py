@@ -54,6 +54,7 @@ def artifact(identifier, name, raw, run=RUN):
 
 class CheckpointArchiveContracts(unittest.TestCase):
     def setUp(self):
+        self.sleep = self.enterContext(patch.object(archive, 'sleep'))
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
@@ -335,6 +336,28 @@ class CheckpointArchiveContracts(unittest.TestCase):
         self.assertNotIn(99, {row['id'] for row in rows})
         self.assertEqual(next(row for row in rows if row['id'] == 12)['_checkpoint_archive']['backup_artifact_id'], 1001)
 
+    def test_short_final_page_across_minutes_restarts_from_scratch_until_counts_converge(self):
+        # Run 51124628774 saw 1,358 of 1,360, then 1,359 of 1,361.
+        # A later complete listing had 1,359 rows with a new first page.
+        elapsed, pages = 0, []
+        def wait(seconds):
+            nonlocal elapsed
+            elapsed += seconds
+        def read(path):
+            page = int(path.split('page=')[-1])
+            pages.append(page)
+            total = 1360 if elapsed < 60 else 1361 if elapsed < 240 else 1359
+            count = total - 2 if elapsed < 240 else total
+            offset = (page - 1) * 100
+            rows = [{'id': elapsed * 10000 + index + 1} for index in range(offset, min(offset + 100, count))]
+            return json.dumps({'artifacts': rows, 'total_count': total})
+        self.sleep.side_effect = wait
+        with self.assertLogs(archive.__name__, level='WARNING'):
+            rows = archive.repository_inventory(read)
+        self.assertEqual(elapsed, 300)
+        self.assertEqual(pages, list(range(1, 15)) * 5)
+        self.assertEqual([row['id'] for row in rows], list(range(3000001, 3001360)))
+
     def test_repeated_pages_exhaust_the_bound_without_using_a_partial_archive(self):
         outer = self.backup()
         first, second = (f'actions/artifacts?per_page=100&page={page}' for page in (1, 2))
@@ -346,6 +369,7 @@ class CheckpointArchiveContracts(unittest.TestCase):
                 self.assertRaisesRegex(ValueError, 'Incomplete checkpoint artifact inventory'):
             archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
         self.assertEqual(self.calls, [first, second] * archive.REPOSITORY_INVENTORY_ATTEMPTS)
+        self.assertEqual([call.args[0] for call in self.sleep.call_args_list], [5, 25, 90, 180])
 
     def test_conflicting_metadata_for_one_artifact_never_retries_or_downloads(self):
         outer = self.backup()
@@ -355,6 +379,7 @@ class CheckpointArchiveContracts(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Conflicting checkpoint artifact identities'):
             archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
         self.assertEqual(self.calls, [first])
+        self.sleep.assert_not_called()
 
     def test_repeated_independent_archives_coalesce_the_same_original_ids(self):
         outer = self.backup()

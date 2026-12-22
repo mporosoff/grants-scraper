@@ -14,6 +14,7 @@ from pathlib import Path, PurePosixPath
 import re
 import stat
 import subprocess
+from time import sleep
 import zipfile
 
 
@@ -21,7 +22,10 @@ SOURCE_WORKFLOW = '.github/workflows/refresh-opportunities.yml'
 BACKUP_WORKFLOW = '.github/workflows/preserve-release-checkpoints.yml'
 SCHEMA_VERSION = 1
 MAX_PAGES = 100
-REPOSITORY_INVENTORY_ATTEMPTS = 3
+# The repository total can lag the last page for minutes as artifacts expire.
+# Space full reads across five minutes, never splice pages from different reads.
+REPOSITORY_INVENTORY_DELAYS = (5, 25, 90, 180)
+REPOSITORY_INVENTORY_ATTEMPTS = 1 + len(REPOSITORY_INVENTORY_DELAYS)
 MAX_ARTIFACTS = 200
 MAX_ZIP_BYTES = 512 * 1024 * 1024
 MAX_BUNDLE_BYTES = 1024 * 1024 * 1024
@@ -154,8 +158,10 @@ def repository_inventory(read):
         except _IncompleteRepositoryInventory as error:
             if attempt == REPOSITORY_INVENTORY_ATTEMPTS:
                 raise
-            logging.getLogger(__name__).warning('%s; restarting inventory read (%s/%s)',
-                                                error, attempt + 1, REPOSITORY_INVENTORY_ATTEMPTS)
+            delay = REPOSITORY_INVENTORY_DELAYS[attempt - 1]
+            logging.getLogger(__name__).warning('%s; restarting inventory read in %ss (%s/%s)',
+                                                error, delay, attempt + 1, REPOSITORY_INVENTORY_ATTEMPTS)
+            sleep(delay)
 
 
 def _run_identity(repository, meta, run, attempt=None, *, backup=False):
@@ -272,15 +278,19 @@ def capture(repository, run, attempt, output, *, api=None):
         raise ValueError('Source run changed before checkpoint capture')
     inventory = _pages(read, f'actions/runs/{run}/artifacts', 'artifacts')
     if not inventory:
-        if (attempt != 1 or meta['conclusion'] != 'cancelled'
-                or _pages(read, f'actions/runs/{run}/attempts/{attempt}/jobs', 'jobs', require_total=True)):
+        jobs = _pages(read, f'actions/runs/{run}/attempts/{attempt}/jobs', 'jobs', require_total=True)
+        if attempt == 1 and meta['conclusion'] == 'cancelled' and not jobs:
+            pass  # A queued cancellation with no runner work.
+        elif (meta['event'] == 'schedule' and meta['conclusion'] in ('failure', 'cancelled')
+              and any(job.get('name') == 'plan' for job in jobs)):
+            from tools.release_attempt_history import require_empty_planning_history
+            require_empty_planning_history(repository, meta, api=read)
+        else:
             raise ValueError('Completed release has no retained checkpoint artifacts')
-        # GitHub may cancel a queued first attempt before any job starts. This
-        # narrow no-op cannot conceal a generation reservation or runner work.
         after = _decode(read(f'actions/runs/{run}'))
-        if (_run_identity(repository, after, run, attempt) != source or after['conclusion'] != 'cancelled'
-                or _pages(read, f'actions/runs/{run}/artifacts', 'artifacts')):
-            raise ValueError('Cancelled empty release changed during checkpoint capture')
+        if (_run_identity(repository, after, run, attempt) != source or after['conclusion'] != meta['conclusion']
+                or _pages(read, f'actions/runs/{run}/artifacts', 'artifacts', require_total=True)):
+            raise ValueError('Empty release changed during checkpoint capture')
         _output_name('')
         return {'schema_version': SCHEMA_VERSION, 'artifact_name': '', 'source': source,
                 'source_conclusion': meta['conclusion'], 'artifacts': []}
