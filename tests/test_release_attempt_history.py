@@ -155,6 +155,33 @@ class AttemptHistoryContracts(unittest.TestCase):
         with patch.object(history.candidate, 'git', return_value=raw), self.assertRaisesRegex(ValueError, 'missing declared'):
             self.prove()
 
+    def test_failed_restore_requires_exact_read_error_and_untouched_reservation_tail(self):
+        raw, steps = self.public_prefix_failure()
+        restore = next(i for i, s in enumerate(steps) if s['name'] == 'Restore the logical spend checkpoint')
+        steps[restore - 1]['conclusion'] = 'success'
+        steps[restore]['conclusion'] = 'failure'
+        decl = yaml.safe_load(raw)['jobs']['generate']['steps'][restore - 1]
+        log = ('##[group]Run ' + decl['run'].strip() + '\n##[endgroup]\nTraceback (most recent call last):\n'
+               '  File "/tools/generation_spend_checkpoint.py", line 63, in prepare\n'
+               '  File "/tools/release_checkpoint_archive.py", line 134, in _repository_inventory_once\n'
+               'tools.release_checkpoint_archive._IncompleteRepositoryInventory: Incomplete checkpoint artifact inventory: page 14\n'
+               '##[error]Process completed with exit code 1.\n').encode()
+        def check(data):
+            with patch.object(history.candidate, 'git', return_value=raw):
+                return history.require_preflight_only_before_allocation(REPOSITORY, self.meta, 2, self.artifacts,
+                    api=self.api, log_reader=lambda _: data)
+        proof = check(log)['prior_attempts'][0]['generate_preallocation_stop']
+        self.assertEqual(proof['inventory_failure_log_sha256'], history.candidate.digest(log))
+        self.assertEqual(proof['allocation_step_number'], steps[restore + 1]['number'])
+        for changed in (b'', log + log, log.replace(b'_IncompleteRepositoryInventory', b'ValueError')):
+            with self.assertRaises(ValueError):
+                check(changed)
+        for step in (steps[restore + 1], next(s for s in steps if s['name'] == 'Build compatible production document vectors')):
+            step['conclusion'] = 'success'
+            with self.assertRaises(ValueError):
+                check(log)
+            step['conclusion'] = 'skipped'
+
     def test_missing_ambiguous_or_started_allocation_and_source_steps_fail_closed(self):
         for change in ('missing', 'duplicate', 'duplicate-number', 'active', 'allocation', 'source', 'provider', 'no-prefix-failure'):
             with self.subTest(change=change):

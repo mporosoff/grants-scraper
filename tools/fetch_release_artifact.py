@@ -65,8 +65,19 @@ def merge_artifacts(native, preserved):
 
 def repository_artifacts(repository, api, *, candidate=None, task_prefix=None):
     """Order native and preserved receipts together before selecting a result."""
-    from tools.release_checkpoint_archive import preserved_artifacts, repository_inventory
-    artifacts = repository_inventory(api)
+    from tools import release_candidate as c
+    from tools.release_checkpoint_archive import preserved_artifacts, repository_inventory, workflow_inventory
+    def published_receipts():
+        # Only the exact protected manifest can bound the history for a
+        # candidate. Other candidates and cross-run budgets need the full list.
+        manifest = c.read_json(c.ROOT / 'release/candidate.json')
+        if manifest.get('candidate_id') != candidate:
+            return None
+        if c.digest(c.encoded({k: v for k, v in manifest.items() if k != 'candidate_id'})) != candidate:
+            raise ValueError('Invalid protected candidate for scoped receipt discovery')
+        return workflow_inventory(repository, manifest['generation_run_id'], api, receipts=True)
+    alternate = published_receipts if candidate and task_prefix is None else None
+    artifacts = repository_inventory(api, alternate=alternate)
     preserved = preserved_artifacts(repository, candidate=candidate, task_prefix=task_prefix,
                                     inventory=artifacts, api=api)
     return merge_artifacts(artifacts, preserved)

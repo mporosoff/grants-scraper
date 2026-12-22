@@ -106,6 +106,10 @@ class _IncompleteRepositoryInventory(ValueError):
     """Only this error can justify a fresh repository inventory read."""
 
 
+class _ShortRepositoryTail(_IncompleteRepositoryInventory):
+    """A stable total outlived the visible final page."""
+
+
 def _repository_inventory_once(read):
     rows, seen, counted, total = [], {}, None, None
     for page in range(1, MAX_PAGES + 1):
@@ -130,10 +134,6 @@ def _repository_inventory_once(read):
             continue
         if reported > MAX_PAGES * 100:
             raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
-        if reported != total or len(chunk) != min(100, total - len(rows)):
-            raise _IncompleteRepositoryInventory(
-                f'Incomplete checkpoint artifact inventory: page {page}, '
-                f'reported {reported}, initial total {total}, page rows {len(chunk)}, prior rows {len(rows)}')
         for row in chunk:
             if not isinstance(row, dict):
                 raise ValueError('Invalid checkpoint artifact inventory row')
@@ -144,24 +144,120 @@ def _repository_inventory_once(read):
                 raise _IncompleteRepositoryInventory(
                     f'Incomplete checkpoint artifact inventory: repeated artifact on page {page}')
             seen[identifier] = row
+        remaining = total - len(rows)
+        if reported != total or len(chunk) != min(100, remaining):
+            error = (_ShortRepositoryTail if reported == total and len(chunk) < remaining <= 100
+                     else _IncompleteRepositoryInventory)
+            raise error(f'Incomplete checkpoint artifact inventory: page {page}, '
+                        f'reported {reported}, initial total {total}, page rows {len(chunk)}, prior rows {len(rows)}')
         rows.extend(chunk)
         if len(rows) == total:
             return rows
     raise ValueError('Checkpoint artifact inventory exceeds bounded lookup')
 
 
-def repository_inventory(read):
-    """Read the mutable repository listing as one complete inventory or fail closed."""
+def repository_inventory(read, *, alternate=None):
+    """Never use a partial listing. A scoped reader may independently prove its set."""
     for attempt in range(1, REPOSITORY_INVENTORY_ATTEMPTS + 1):
         try:
             return _repository_inventory_once(read)
         except _IncompleteRepositoryInventory as error:
+            if attempt >= 2 and isinstance(error, _ShortRepositoryTail) and alternate is not None:
+                logging.getLogger(__name__).warning('%s; checking independent workflow histories', error)
+                try:
+                    rows = alternate()
+                    if rows is not None:
+                        return rows
+                except _IncompleteRepositoryInventory as changed:
+                    if attempt == REPOSITORY_INVENTORY_ATTEMPTS:
+                        raise
+                    logging.getLogger(__name__).warning('%s', changed)
             if attempt == REPOSITORY_INVENTORY_ATTEMPTS:
                 raise
             delay = REPOSITORY_INVENTORY_DELAYS[attempt - 1]
             logging.getLogger(__name__).warning('%s; restarting inventory read in %ss (%s/%s)',
                                                 error, delay, attempt + 1, REPOSITORY_INVENTORY_ATTEMPTS)
             sleep(delay)
+
+
+def _complete_list(read, path, field):
+    """Require exact, stable totals and unique positive IDs on every page."""
+    rows, total = {}, None
+    for page in range(1, MAX_PAGES + 1):
+        value = _decode(read(f'{path}?per_page=100&page={page}'))
+        batch, count = value.get(field), value.get('total_count')
+        if (not isinstance(batch, list) or type(count) is not int or not 0 <= count <= MAX_PAGES * 100
+                or len(batch) > 100):
+            raise ValueError('Invalid scoped workflow inventory')
+        if total is None:
+            total = count
+        if count != total or len(batch) != min(100, total - len(rows)):
+            raise _IncompleteRepositoryInventory('Incomplete scoped workflow inventory')
+        for row in batch:
+            if not isinstance(row, dict):
+                raise ValueError('Invalid scoped workflow item')
+            identifier = _positive(row.get('id'))
+            if identifier in rows:
+                raise ValueError('Duplicate scoped workflow item')
+            rows[identifier] = row
+        if len(rows) == total:
+            return rows
+    raise ValueError('Scoped inventory exceeds bounded lookup')
+
+
+def workflow_inventory(repository, run, read, *, receipts=False):
+    """Enumerate possible producers independently of the repository artifact count.
+
+    A backup cannot precede the original run. A receipt can come from an
+    older workflow rerun, so use its last update and include all active runs.
+    """
+    from tools.artifact_chronology import created
+    run = _positive(run)
+    source = _decode(read(f'actions/runs/{run}'))
+    if (source.get('id') != run or source.get('path') != SOURCE_WORKFLOW
+            or source.get('head_branch') != 'main'
+            or (source.get('repository') or {}).get('full_name') != repository
+            or (source.get('head_repository') or {}).get('full_name') != repository):
+        raise ValueError('Untrusted scoped release origin')
+    floor = created(source)
+
+    def producers():
+        result = {}
+        for workflow in ((SOURCE_WORKFLOW, BACKUP_WORKFLOW) if receipts else (BACKUP_WORKFLOW,)):
+            path = f'actions/workflows/{Path(workflow).name}/runs'
+            runs = _complete_list(read, path, 'workflow_runs')
+            if workflow == SOURCE_WORKFLOW and run not in runs:
+                raise _IncompleteRepositoryInventory('Missing generation run in workflow history')
+            for identifier, row in runs.items():
+                start = created(row)
+                updated = created({'created_at': row.get('updated_at')})
+                if updated < start:
+                    raise ValueError('Inconsistent scoped workflow dates')
+                if (start < floor and (workflow == BACKUP_WORKFLOW or
+                                       row.get('status') == 'completed' and updated < floor)):
+                    continue
+                if (identifier in result or row.get('path') != workflow
+                        or (row.get('repository') or {}).get('full_name') != repository):
+                    raise ValueError('Conflicting scoped workflow origin')
+                result[identifier] = (workflow, _positive(row.get('run_attempt')), row.get('head_sha'),
+                                      start, updated, row.get('status'), row.get('conclusion'))
+        if len(result) > MAX_ARTIFACTS:
+            raise ValueError('Scoped workflow history exceeds bounded lookup')
+        return result
+
+    before = producers()
+    artifacts = {}
+    for identifier in before:
+        batch = _complete_list(read, f'actions/runs/{identifier}/artifacts', 'artifacts')
+        for key, row in batch.items():
+            if key in artifacts or (row.get('workflow_run') or {}).get('id') != identifier:
+                raise ValueError('Conflicting scoped artifact origin')
+            artifacts[key] = row
+        if len(artifacts) > MAX_PAGES * 100:
+            raise ValueError('Scoped artifact inventory exceeds bounded lookup')
+    if producers() != before:
+        raise _IncompleteRepositoryInventory('Scoped workflow history changed during discovery')
+    return list(artifacts.values())
 
 
 def _run_identity(repository, meta, run, attempt=None, *, backup=False):
@@ -414,7 +510,8 @@ def preserved_artifacts(repository, run=None, *, candidate=None, task_prefix=Non
         raise ValueError('Invalid checkpoint task selector')
     task_digest = _sha(task_prefix.encode()) if task_prefix is not None else None
     read = (lambda path: globals()['api'](repository, path)) if api is None else api
-    rows = repository_inventory(read) if inventory is None else inventory
+    alternate = (lambda: workflow_inventory(repository, run, read)) if run is not None else None
+    rows = repository_inventory(read, alternate=alternate) if inventory is None else inventory
     if not isinstance(rows, list) or len(rows) > MAX_PAGES * 100:
         raise ValueError('Checkpoint archive discovery exceeds its limit')
     selected = {}
