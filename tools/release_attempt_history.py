@@ -241,6 +241,11 @@ def require_cancelled_before_planning(repository, run_meta, artifacts, *, api):
     if not jobs:
         return proof | {'kind': 'queued'}
 
+    return proof | _planning_stop(raw, jobs, during_resolution=False)
+
+
+def _planning_stop(raw, jobs, *, during_resolution):
+    """Distinguish an interrupted read-only resolver from a setup cancellation."""
     workflow = yaml.safe_load(raw)
     declared = workflow['jobs']
     require(set(jobs) == set(declared), 'missing declared workflow jobs before planning')
@@ -270,6 +275,8 @@ def require_cancelled_before_planning(repository, run_meta, artifacts, *, api):
             and 1 <= len(native) <= 20, 'native planning stop evidence')
     by_name, numbers = {}, set()
     allowed = set(names) | {'Set up job', 'Complete job', 'Post Run actions/checkout@v6'}
+    if during_resolution:
+        allowed.add('Post Run actions/setup-python@v6')
     for step in native:
         require(isinstance(step, dict) and step.get('name') in allowed and step['name'] not in by_name
                 and type(step.get('number')) is int and step['number'] > 0 and step['number'] not in numbers
@@ -279,9 +286,16 @@ def require_cancelled_before_planning(repository, run_meta, artifacts, *, api):
         numbers.add(step['number'])
     require(all(name in by_name for name in names), 'missing planning step evidence')
     ordered = [by_name[name]['number'] for name in names]
-    require(ordered == sorted(ordered) and all(by_name[name]['conclusion'] == 'skipped' for name in names[3:])
-            and any(step['number'] < ordered[3] and step['conclusion'] in ('failure', 'cancelled')
-                    for step in native), 'planner started or no preceding setup stop')
+    require(ordered == sorted(ordered) and by_name[names[4]]['conclusion'] == 'skipped',
+            'unordered planning steps or plan upload started')
+    if during_resolution:
+        require(all(by_name[name]['conclusion'] == 'success' for name in names[:3])
+                and by_name[names[3]]['conclusion'] == jobs['plan']['conclusion'],
+                'missing failed or cancelled resolver')
+    else:
+        require(by_name[names[3]]['conclusion'] == 'skipped'
+                and any(step['number'] < ordered[3] and step['conclusion'] in ('failure', 'cancelled')
+                        for step in native), 'planner started or no preceding setup stop')
     for name, job in jobs.items():
         if name not in ('plan', 'closeout'):
             require(job['conclusion'] in ('cancelled', 'skipped') and job.get('steps') == [],
@@ -311,8 +325,30 @@ def require_cancelled_before_planning(repository, run_meta, artifacts, *, api):
                 and step.get('status') == 'completed' and step.get('conclusion') in TERMINAL,
                 'unexpected closeout execution')
         seen.add(step['name']); numbers.add(step['number'])
-    return proof | {'kind': 'plan-setup',
-                    'plan_steps_sha256': hashlib.sha256(candidate.encoded(native)).hexdigest()}
+    return {'kind': 'plan-resolution' if during_resolution else 'plan-setup',
+            'plan_steps_sha256': hashlib.sha256(candidate.encoded(native)).hexdigest()}
+
+
+def _resolver_stop(attempt, jobs, artifacts):
+    """Require the complete original attempt, never inherited job placeholders."""
+    require(attempt['event'] == 'schedule' and attempt['conclusion'] in ('failure', 'cancelled')
+            and jobs.get('plan', {}).get('conclusion') == attempt['conclusion'],
+            'expected interrupted scheduled planner')
+    require(not any(item['name'].endswith(f"-{attempt['run_attempt']}") for item in artifacts),
+            'interrupted planner has conflicting artifacts')
+    raw = candidate.git(candidate.ROOT, 'show', attempt['head_sha'] + ':' + WORKFLOW)
+    return _planning_stop(raw, jobs, during_resolution=True)
+
+
+def require_empty_planning_history(repository, run_meta, *, api):
+    """No archive or retry request is due when every attempt stopped in planning."""
+    _trusted_meta(run_meta)
+    require(run_meta.get('status') == 'completed', 'unfinished planning history')
+    for number in range(1, run_meta['run_attempt'] + 1):
+        attempt = authenticate_attempt(repository, run_meta, number, api=api)
+        if number == run_meta['run_attempt']:
+            require(attempt['conclusion'] == run_meta['conclusion'], 'planning conclusion changed')
+        _resolver_stop(attempt, _jobs(run_meta, attempt, api=api, full=True), [])
 
 
 def _generate_stopped_before_allocation(head_sha, job):
@@ -359,7 +395,7 @@ def _generate_stopped_before_allocation(head_sha, job):
 
 
 def require_preflight_only_before_allocation(repository, run_meta, current_attempt, artifacts, *, api):
-    """Prove this is the first reservation despite earlier preflight-only attempts."""
+    """Prove the first reservation follows only planning or preflight stops."""
     _trusted_meta(run_meta)
     require(type(current_attempt) is int and 1 < current_attempt == run_meta['run_attempt'] <= MAX_ATTEMPTS
             and run_meta.get('status') == 'in_progress', 'current first-allocation attempt')
@@ -379,6 +415,13 @@ def require_preflight_only_before_allocation(repository, run_meta, current_attem
         # seed inherited outcomes; each later returned job replaces its old row.
         jobs = _jobs(run_meta, prior, api=api, full=number == 1)
         inherited.update(jobs)
+        evidence = {'attempt': number, 'head_sha': prior['head_sha'],
+                    'jobs': {name: {'id': job['id'], 'conclusion': job['conclusion']}
+                             for name, job in sorted(jobs.items())}}
+        if jobs.get('plan', {}).get('conclusion') in ('failure', 'cancelled'):
+            attempts.append(evidence | {'planning_stop': _resolver_stop(prior, jobs, artifacts)})
+            generate_stop = None
+            continue
         preflight = inherited.get('sam-preflight', {}).get('conclusion')
         if 'generate' in jobs:
             generate_stop = (_generate_stopped_before_allocation(prior['head_sha'], jobs['generate'])
@@ -390,10 +433,9 @@ def require_preflight_only_before_allocation(repository, run_meta, current_attem
                 and all(job['conclusion'] == 'skipped' for name, job in inherited.items()
                         if name not in ('plan', 'sam-preflight', 'generate', 'closeout')),
                 'prior generation or downstream work started')
-        attempts.append({'attempt': number, 'head_sha': prior['head_sha'],
-                         'jobs': {name: {'id': job['id'], 'conclusion': job['conclusion']}
-                                  for name, job in sorted(jobs.items())},
-                         **({'generate_preallocation_stop': generate_stop} if generate_stop else {})})
+        if generate_stop:
+            evidence['generate_preallocation_stop'] = generate_stop
+        attempts.append(evidence)
     return {'version': 'first-allocation-after-preflight-1', 'run_id': str(run_meta['id']),
             'current_attempt': current_attempt, 'head_sha': run_meta['head_sha'], 'prior_attempts': attempts,
             'artifact_inventory_sha256': hashlib.sha256(candidate.encoded(inventory)).hexdigest(),
@@ -401,7 +443,7 @@ def require_preflight_only_before_allocation(repository, run_meta, current_attem
 
 
 def require_no_generation(repository, run_meta, artifacts, *, api):
-    """Prove every attempt only continued an existing candidate downstream."""
+    """Prove each attempt stopped during planning or only continued downstream."""
     _trusted_meta(run_meta)
     require(run_meta.get('status') == 'completed' and run_meta.get('conclusion') in TERMINAL,
             'latest downstream attempt is not terminal')
@@ -416,6 +458,9 @@ def require_no_generation(repository, run_meta, artifacts, *, api):
     for number in range(1, run_meta['run_attempt'] + 1):
         attempt = authenticate_attempt(repository, run_meta, number, api=api)
         jobs = _jobs(run_meta, attempt, api=api, full=number == 1)
+        if not artifacts and run_meta['event'] == 'schedule' and jobs.get('plan', {}).get('conclusion') in ('failure', 'cancelled'):
+            _resolver_stop(attempt, jobs, artifacts)
+            continue
         require(all(job['conclusion'] == 'skipped' or name in DOWNSTREAM for name, job in jobs.items()),
                 'generation, correction or preflight work started')
 

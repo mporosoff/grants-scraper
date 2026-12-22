@@ -292,6 +292,14 @@ def prepare(root, environment, caller, caller_attempt, directory, *, read=None, 
     protected_run(meta)
     require(meta['run_attempt'] == int(caller_attempt) and meta.get('event') == 'schedule'
             and meta.get('status') == 'completed' and meta.get('conclusion') == 'failure', 'queueing release has not completed and freed its lock')
+    # A resolver failure cannot have queued a source retry. Prove that from
+    # the original jobs before consulting the same unavailable repository list.
+    if not pages(read, f'actions/runs/{caller}/artifacts', 'artifacts'):
+        latest = attempts.authenticate_attempt(repository, meta, int(caller_attempt), api=read)
+        jobs = attempts._jobs(meta, latest, api=read, full=False)
+        if jobs.get('plan', {}).get('conclusion') == 'failure':
+            attempts.require_empty_planning_history(repository, meta, api=read)
+            return None
     rows = run_artifacts(caller, read, repository=repository)
     plans = [(int(row['name'].removeprefix('release-plan-')), row) for row in rows
              if re.fullmatch(r'release-plan-[1-9][0-9]*', row['name'])
