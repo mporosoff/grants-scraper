@@ -371,6 +371,62 @@ class CheckpointArchiveContracts(unittest.TestCase):
         self.assertEqual(self.calls, [first, second] * archive.REPOSITORY_INVENTORY_ATTEMPTS)
         self.assertEqual([call.args[0] for call in self.sleep.call_args_list], [5, 25, 90, 180])
 
+    def scoped_history(self):
+        outer = self.backup()
+        stamp = '2026-12-22T17:34:49Z'
+        source = self.values[f'actions/runs/{RUN}']
+        source.update(created_at=stamp, updated_at=stamp)
+        backup = self.values[f'actions/runs/{BACKUP}']
+        backup.update(created_at=stamp, updated_at=stamp)
+        # One old workflow reran after generation. A creation-date filter
+        # would silently revive an earlier receipt in place of this one.
+        older = dict(source, id=90, created_at='2026-11-01T00:00:00Z')
+        for path, rows in ((archive.SOURCE_WORKFLOW, [source, older]), (archive.BACKUP_WORKFLOW, [backup])):
+            route = f'actions/workflows/{Path(path).name}/runs?per_page=100&page=1'
+            self.values[route] = {'total_count': len(rows), 'workflow_runs': rows}
+        self.values[f'actions/runs/{BACKUP}/artifacts?per_page=100&page=1'] = {'total_count': 1, 'artifacts': [outer]}
+        newer = artifact(400, f'validation-{CANDIDATE}-2', b'later', '90')
+        self.values['actions/runs/90/artifacts?per_page=100&page=1'] = {'total_count': 1, 'artifacts': [newer]}
+        self.values['actions/artifacts?per_page=100&page=1'] = {'total_count': 6, 'artifacts': [{'id': 777}]}
+        self.calls.clear()
+        return outer
+
+    def test_short_repository_tail_proves_run_via_independent_backup_inventory(self):
+        self.scoped_history()
+        with self.assertLogs(archive.__name__, level='WARNING'):
+            rows = archive.preserved_artifacts(REPOSITORY, RUN, api=self.read)
+        self.assertEqual([item['id'] for item in rows], [11, 12])
+        self.sleep.assert_called_once_with(5)
+        self.assertEqual(self.calls.count('actions/artifacts/1001/zip'), 1)
+        self.assertEqual(self.calls.count('actions/workflows/preserve-release-checkpoints.yml/runs?per_page=100&page=1'), 2)
+
+    def test_short_tail_receipt_discovery_includes_older_reruns_and_never_splices_pages(self):
+        from tools import fetch_release_artifact as transport, release_candidate as c
+        self.scoped_history()
+        manifest = {'generation_run_id': RUN}
+        cid = c.digest(c.encoded(manifest))
+        with patch.object(c, 'read_json', return_value=manifest | {'candidate_id': cid}), \
+                self.assertLogs(archive.__name__, level='WARNING'):
+            rows = transport.repository_artifacts(REPOSITORY, self.read, candidate=cid)
+        self.assertEqual({r['id'] for r in rows}, {11, 12, 400, 1001})
+
+    def test_incomplete_or_conflicting_scoped_inventory_cannot_authorize_absence(self):
+        outer = self.scoped_history()
+        path = f'actions/runs/{BACKUP}/artifacts?per_page=100&page=1'
+        for rows in ([], [dict(outer, workflow_run={'id': 2})], [outer, outer]):
+            with self.subTest(rows=len(rows)), self.assertRaises(ValueError):
+                self.values[path] = {'total_count': max(1, len(rows)), 'artifacts': rows}
+                archive.workflow_inventory(REPOSITORY, RUN, self.read)
+        self.values[path] = {'total_count': 1, 'artifacts': [outer]}
+        route = 'actions/workflows/preserve-release-checkpoints.yml/runs?per_page=100&page=1'
+        first = self.values[route]
+        second = deepcopy(first)
+        second['workflow_runs'][0]['run_attempt'] += 1
+        replies = iter((first, second))
+        self.values[route] = lambda: next(replies)
+        with self.assertRaisesRegex(ValueError, 'history changed'):
+            archive.workflow_inventory(REPOSITORY, RUN, self.read)
+
     def test_conflicting_metadata_for_one_artifact_never_retries_or_downloads(self):
         outer = self.backup()
         first = 'actions/artifacts?per_page=100&page=1'
