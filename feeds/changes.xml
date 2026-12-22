@@ -4,8 +4,304 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-21T19:58:31Z</updated>
+  <updated>2026-12-22T19:21:26Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: OJJDP FY 2026 Second Chance Act Youth Reentry Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363961"/>
+    <id>urn:funding-finder:change:f5d73d696817e3fedf21</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2026-12-22</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363753"/>
+    <id>urn:funding-finder:change:f5b819553d8f24534190</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Institute of Education Sciences (IES): National Center for Education Research (NCER): Education Evidence Hubs, Assistance Listing Number (ALN) 84.305E</title>
+    <link href="https://www.grants.gov/search-results-detail/364434"/>
+    <id>urn:funding-finder:change:f572cfb585219f0e14a3</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364470"/>
+    <id>urn:funding-finder:change:f3af8ed0afe8ee0499e6</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356920"/>
+    <id>urn:funding-finder:change:f2e1e536402f75337c3b</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Clean Energy Career Pathways Training</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr000012uHhNAAU"/>
+    <id>urn:funding-finder:change:ee9eef0271da6ef4c38e</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: FY27 Guidelines for Brownfield Cleanup Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364202"/>
+    <id>urn:funding-finder:change:e8df67549b8ec4ead843</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance</title>
+    <link href="https://www.grants.gov/search-results-detail/364459"/>
+    <id>urn:funding-finder:change:e4720f3e3674ba6c6103</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2027-02-16 → 2027-03-18</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
+    <link href="https://www.grants.gov/search-results-detail/363777"/>
+    <id>urn:funding-finder:change:e174f8c0e952502a003a</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364469"/>
+    <id>urn:funding-finder:change:dd4d96b1c3b18e3f8568</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance</title>
+    <link href="https://www.grants.gov/search-results-detail/364459"/>
+    <id>urn:funding-finder:change:d901caa8612378f760d1</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: OJJDP FY 2026 Second Chance Act Youth Reentry Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363961"/>
+    <id>urn:funding-finder:change:cd8e1bb465ce6e342f07</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Facilitator Training for Victim Offender Dialogue</title>
+    <link href="https://www.grants.gov/search-results-detail/364293"/>
+    <id>urn:funding-finder:change:cca37f05b34d3b9bcb5a</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/356920"/>
+    <id>urn:funding-finder:change:c839b3c61d0b6a42bdf1</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2028-01-07 → 2027-02-16</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: BJA FY 2026 Invited to Apply - Second Chance Act Training and Technical Assistance Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364463"/>
+    <id>urn:funding-finder:change:c5500d285b35aecc1560</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364470"/>
+    <id>urn:funding-finder:change:bfa6c6e7000394f6d0bf</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)</title>
+    <link href="https://www.grants.gov/search-results-detail/364200"/>
+    <id>urn:funding-finder:change:b9347e2cef1188ef7cec</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364199"/>
+    <id>urn:funding-finder:change:b9176adc3d92b18e222a</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364469"/>
+    <id>urn:funding-finder:change:b685b4e800f591fc7115</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-20</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364198"/>
+    <id>urn:funding-finder:change:b114a248ebcf37d7aed8</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363242"/>
+    <id>urn:funding-finder:change:ab72d172bdaef6493e79</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Accelerating Safe Clinical Evaluation of Novel Treatments for Serious Mental Illness: Track 3 (ASCENT-3)</title>
+    <link href="https://arpa-h.gov/explore-funding/programs/ascent"/>
+    <id>urn:funding-finder:change:ab2e4c6fbac73d5c4c6c</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Information and Planning: Understanding the Capacity of the Aging Network</title>
+    <link href="https://www.grants.gov/search-results-detail/364462"/>
+    <id>urn:funding-finder:change:a71f76d574168a299628</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: BJA FY 2026 Invited to Apply- Crime Gun Intelligence Center Training and Technical Assistance Initiative</title>
+    <link href="https://www.grants.gov/search-results-detail/364464"/>
+    <id>urn:funding-finder:change:a52ce612cdc6d4c09bc7</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research</title>
+    <link href="https://www.grants.gov/search-results-detail/352741"/>
+    <id>urn:funding-finder:change:9f9cb3fd2bfb3076bdc9</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Great Lakes Restoration Initiative: Forest Restoration Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363737"/>
+    <id>urn:funding-finder:change:8dcc0c09776b5b70c8d0</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: OJJDP FY 2026 Strategies to Support Children Exposed to Violence</title>
+    <link href="https://www.grants.gov/search-results-detail/364056"/>
+    <id>urn:funding-finder:change:8718062c5334716639a0</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2026-12-22</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: OJJDP FY 2026 Strategies to Support Children Exposed to Violence</title>
+    <link href="https://www.grants.gov/search-results-detail/364056"/>
+    <id>urn:funding-finder:change:83ba63577e7f007034bb</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling</title>
+    <link href="https://www.grants.gov/search-results-detail/364301"/>
+    <id>urn:funding-finder:change:82a4b7cc2b87ba256c33</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Opportunity amended: Annual Program Statement (APS) for Fiscal Year 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364343"/>
+    <id>urn:funding-finder:change:6a29c55d97e1364985ea</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="amended"/>
+    <summary>Official source record changed</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Special Education Evidence Hubs, Assistance Listing Number (ALN) 84.324E</title>
+    <link href="https://www.grants.gov/search-results-detail/364435"/>
+    <id>urn:funding-finder:change:68542f8ad0bbd9363820</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Re-thinking Evidence-Based Practice Publications</title>
+    <link href="https://www.grants.gov/search-results-detail/364468"/>
+    <id>urn:funding-finder:change:4bf3113c761b61fae708</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364201"/>
+    <id>urn:funding-finder:change:4b2325c34bdbb31483b1</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Strategic Inmate Management (SIM): The Administrator’s Role Curriculum Revision</title>
+    <link href="https://www.grants.gov/search-results-detail/364465"/>
+    <id>urn:funding-finder:change:41e85dcdc4d541c41b3e</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Training-based Workforce Development for Advanced Cyberinfrastructure</title>
+    <link href="https://www.grants.gov/search-results-detail/344608"/>
+    <id>urn:funding-finder:change:394f8d1845579c8be5b3</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-21</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: U.S. Ambassadors Fund for Cultural Preservation 2027</title>
+    <link href="https://www.grants.gov/search-results-detail/364394"/>
+    <id>urn:funding-finder:change:25f43dbf81a88f3cc60a</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Deadline changed: NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research</title>
+    <link href="https://www.grants.gov/search-results-detail/352741"/>
+    <id>urn:funding-finder:change:1470a8d8569a0a9fa81f</id>
+    <updated>2026-12-22T19:17:35.579158Z</updated>
+    <category term="deadline_changed"/>
+    <summary>2026-12-30 → 2027-09-30</summary>
+  </entry>
   <entry>
     <title>Closing soon: Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures</title>
     <link href="https://www.grants.gov/search-results-detail/364291"/>
@@ -1307,302 +1603,6 @@
     <link href="https://www.grants.gov/search-results-detail/353745"/>
     <id>urn:funding-finder:change:1a33efea68fda5a4adb4</id>
     <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Pilot Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357422"/>
-    <id>urn:funding-finder:change:14b35bbef65e9dd9076e</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Limited Competition: Mentored Research Career Development Program Award in Clinical and Translational Science Awards (CTSA) Program (K12 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357632"/>
-    <id>urn:funding-finder:change:115b54a5bdcaa47ff98c</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: U.S. National Science Foundation State and Regional Artificial Intelligence Infrastructure Hubs:</title>
-    <link href="https://www.grants.gov/search-results-detail/363481"/>
-    <id>urn:funding-finder:change:1111cd21dc69eeb6ede0</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: First in Human and Early Stage Clinical Trials of Novel Investigational Drugs or Neuromodulatory Device-based Interventions for Psychiatric Disorders (U01 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357424"/>
-    <id>urn:funding-finder:change:0fa2c8950a16f01ea722</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Early Stage Testing of Pharmacologic or Neuromodulatory Device-based Interventions for the Treatment of Mental Disorders (R33- Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357430"/>
-    <id>urn:funding-finder:change:0db46c8360941906b6ca</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-10-15 → 2027-02-17</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356953"/>
-    <id>urn:funding-finder:change:0976a8edc2cf09b270c0</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Confirmatory Efficacy Clinical Trials of Non-Pharmacological and Pharmacological Interventions for Mental Disorders (R01 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357423"/>
-    <id>urn:funding-finder:change:093228c3f89a5d720dab</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-10-15 → 2027-02-17</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Port Infrastructure</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000XCAa9AAH"/>
-    <id>urn:funding-finder:change:07be878fe0182c6a3565</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: First in Human and Early Stage Clinical Trials of Novel Investigational Drugs or Neuromodulatory Device-based Interventions for Psychiatric Disorders (U01 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357424"/>
-    <id>urn:funding-finder:change:00c0ab6bd8178c4e3923</id>
-    <updated>2026-12-18T17:36:50.923841Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-10-15 → 2027-02-17</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/363826"/>
-    <id>urn:funding-finder:change:feb2ac5af7de1b6279a6</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-05-25 → 2027-05-28</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Pathways to Enable Secure Open-Source Ecosystems (PESOSE)</title>
-    <link href="https://www.grants.gov/search-results-detail/361333"/>
-    <id>urn:funding-finder:change:feacd72f215afec1b445</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Window Heat Pump Demonstration Program - Phase I</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000Xse5XAAR"/>
-    <id>urn:funding-finder:change:fbbee31aae14c40931d6</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Status changed: Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/363826"/>
-    <id>urn:funding-finder:change:facc9cba9fa131880eb1</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="status_changed"/>
-    <summary>forecasted → posted</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Blueprint Neurotherapeutics Network (BPN): Biologic-based Drug Discovery and Development for Disorders of the Nervous System (UG3/UH3 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356610"/>
-    <id>urn:funding-finder:change:ebd989f39161bfa686d2</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-08-18 → 2027-01-15</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIH Support for Conferences and Scientific Meetings (Parent R13 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356617"/>
-    <id>urn:funding-finder:change:e6a77ef1238d6d599719</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center</title>
-    <link href="https://www.grants.gov/search-results-detail/363532"/>
-    <id>urn:funding-finder:change:e5b1f5dc43270f5697cd</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Clinical and Translational Science Award (UM1 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356316"/>
-    <id>urn:funding-finder:change:df7cd18890b615aa0580</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-09-28 → 2027-01-28</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Window Heat Pump Demonstration Program - Phase II</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000iqxxLAAQ"/>
-    <id>urn:funding-finder:change:d51a4a302acdf9f51a16</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: High Priority HIV and Substance Use Research (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/355867"/>
-    <id>urn:funding-finder:change:d4f113b41a9e6cb1560d</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NHLBI Career Transition Award for Intramural Postdoctoral Fellows and Research Trainees (K22 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/355399"/>
-    <id>urn:funding-finder:change:d4e5bb9ad9e7c54b4dcb</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Blueprint Neurotherapeutics Network (BPN): Biologic-based Drug Discovery and Development for Disorders of the Nervous System (UG3/UH3 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356610"/>
-    <id>urn:funding-finder:change:d2c8dfe4807c6a812cff</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: NICHD Resource Program Grants in Bioinformatics (P41 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356517"/>
-    <id>urn:funding-finder:change:d2124a5cc3e3af6a2262</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-09-25 → 2027-01-25</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NICHD Resource Program Grants in Bioinformatics (P41 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356517"/>
-    <id>urn:funding-finder:change:d0f9b022971b72e027d2</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Environmental Health Sciences Core Centers Program (P30 Clinical Trials Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357121"/>
-    <id>urn:funding-finder:change:cfa62e43fed1344d4e5e</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
-    <link href="https://www.grants.gov/search-results-detail/364433"/>
-    <id>urn:funding-finder:change:cf1ae8e220cb96c253fb</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Advancement and Innovation in Measurement of Language Development and Predictors (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357187"/>
-    <id>urn:funding-finder:change:cbf775e8ab58a46f3b8c</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-09-07 → 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIDCD Research Career Enhancement Award for Established Investigators (K18 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/352273"/>
-    <id>urn:funding-finder:change:c3751259228b845ed175</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: NHLBI Career Transition Award for Intramural Postdoctoral Fellows and Research Trainees (K22 Independent Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/355395"/>
-    <id>urn:funding-finder:change:c208f95f411e7612b078</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-07-12 → 2027-02-12</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Municipal Permitting Modernization Program</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001CXCB6AAP"/>
-    <id>urn:funding-finder:change:c15c651ab3a1d983ab4a</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Screening, Brief Intervention and Referral to Treatment or Prevention (SBIRT/P) for alcohol, tobacco, and other drugs (ATOD) use and misuse in adult populations that experience health disparities (R01, Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357288"/>
-    <id>urn:funding-finder:change:bf5135de945eb415eef6</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Defense Sciences Office (DSO) Office-wide BAA</title>
-    <link href="https://www.grants.gov/search-results-detail/363738"/>
-    <id>urn:funding-finder:change:be951a8f106dd0b40299</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Bioengineering Partnerships with Industry (U01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357019"/>
-    <id>urn:funding-finder:change:bc6243468d2328f13050</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-09-07 → 2027-01-27</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Limited Competition: NCATS Clinical and Translational Science Award (CTSA) Program Research Education Grants Programs (R25 - Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357622"/>
-    <id>urn:funding-finder:change:bc30f2cad9a311abc274</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Celebrating 250 years of bilateral U.S. - Morocco relations</title>
-    <link href="https://www.grants.gov/search-results-detail/364432"/>
-    <id>urn:funding-finder:change:baa3ebf9961e62c0ee0e</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIAMS Clinical Trial Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/357606"/>
-    <id>urn:funding-finder:change:b93f0fb5a25cf9ffa8f3</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: NIGMS National and Regional Resources (R24 - Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358934"/>
-    <id>urn:funding-finder:change:b5c7fb5ed6f17d1f80d2</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Antarctic Research Requiring U.S. Antarctic Program (USAP) Support for Fieldwork</title>
-    <link href="https://www.grants.gov/search-results-detail/357893"/>
-    <id>urn:funding-finder:change:ae6b59d73df5fddb1551</id>
-    <updated>2026-12-18T16:36:03.271199Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
   </entry>

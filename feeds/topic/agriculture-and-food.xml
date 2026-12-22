@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml</id>
-  <updated>2026-12-21T19:56:18Z</updated>
+  <updated>2026-12-22T19:18:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Healthy Lifestyles in Youth</title>
@@ -97,6 +97,44 @@
     <category term="Infectious disease"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-05-21 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Asthma and Allergic Diseases Cooperative Research Centers (AADCRC). The AADCRC program serves as the cornerstone of NIAID's efforts to promote clinical and basic research in diseases including asthma, upper airway allergic/inflammatory diseases, food and drug allergie…</summary>
+  </entry>
+  <entry>
+    <title>Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363753"/>
+    <id>urn:funding-finder:grants-gov:363753</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Forest Service</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Environmental science"/>
+    <summary>Forest Service | Application 2027-04-05 | The interagency Great Lakes Restoration Initiative (GLRI) targets improvements to address the most significant environmental problems within the Great Lakes Basin. Through an agreement with the Environmental Protection Agency (EPA), the United States Department of Agriculture (USDA) Forest Service receives funds for competitive grant programs. This program supports projects that implement strategi…</summary>
+  </entry>
+  <entry>
+    <title>Great Lakes Restoration Initiative: Forest Restoration Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363737"/>
+    <id>urn:funding-finder:grants-gov:363737</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Forest Service</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Environmental science"/>
+    <summary>Forest Service | Application 2027-04-05 | The interagency Great Lakes Restoration Initiative (GLRI) targets improvements to address the most significant environmental problems within the Great Lakes Basin. Through an agreement with the Environmental Protection Agency (EPA), the United States Department of Agriculture (USDA) Forest Service receives funds for competitive grant programs. This program supports projects that implement strategi…</summary>
+  </entry>
+  <entry>
+    <title>Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364469"/>
+    <id>urn:funding-finder:grants-gov:364469</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author><name>Farm Service Agency</name></author>
+    <category term="Agriculture and food"/>
+    <summary>Farm Service Agency | Application 2027-01-20 | FSA is announcing the opportunity for State agencies to apply for grant awards to administer the Organic Certification Cost Share Program (OCCSP). OCCSP provides cost share assistance to producers and handlers of agricultural products for the costs of obtaining or maintaining organic certification under the National Organic Program. Fiscal year (FY) 2026 awards will provide cost share assistance f…</summary>
+  </entry>
+  <entry>
+    <title>Organic Certification Cost Share Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364470"/>
+    <id>urn:funding-finder:grants-gov:364470</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author><name>Farm Service Agency</name></author>
+    <category term="Agriculture and food"/>
+    <summary>Farm Service Agency | Application 2027-01-20 | FSA is announcing the opportunity for State agencies to apply for grant awards to administer the Organic Certification Cost Share Program (OCCSP). OCCSP provides cost share assistance to producers and handlers of agricultural products for the costs of obtaining or maintaining organic certification under the National Organic Program. Fiscal year (FY) 2026 awards will provide cost share assistance f…</summary>
   </entry>
   <entry>
     <title>Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer</title>
@@ -646,50 +684,5 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Application 2027-01-07 | Not available</summary>
-  </entry>
-  <entry>
-    <title>Limited Competition: Small Grant Program for NIDDK K01/K08/K23/K25 Recipients (R03 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358116"/>
-    <id>urn:funding-finder:grants-gov:358116</id>
-    <updated>2025-01-10T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Transportation"/>
-    <summary>National Institutes of Health | Application 2027-02-16 | The National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) announces a program that provides NIDDK-supported K01, K08, K23, and K25 recipients the opportunity to apply for Small Grant (R03) support at some point during the latter years of their award period of their K award. Through the use of this mechanism, the NIDDK is seeking to enhance the capability of its K01, K08, K23, an…</summary>
-  </entry>
-  <entry>
-    <title>Priority HIV/AIDS Research within the Mission of NIDDK (R01 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358086"/>
-    <id>urn:funding-finder:grants-gov:358086</id>
-    <updated>2025-01-08T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Infectious disease"/>
-    <summary>National Institutes of Health | Application 2027-11-05 | This Notice of Funding Opportunity (NOFO) seeks to stimulate HIV/AIDS research within the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) that align with the HIV/AIDS research priorities outlined by the NIH Office of AIDS Research (OAR). These priorities were most recently described in NOT-OD-20-018 UPDATE: NIH HIV/AIDS Research Priorities and Guidelines for…</summary>
-  </entry>
-  <entry>
-    <title>Pilot Studies of Biological, Behavioral and Social Mechanisms Contributing to HIV Pathogenesis Within the Mission of NIDDK (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358082"/>
-    <id>urn:funding-finder:grants-gov:358082</id>
-    <updated>2025-01-08T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Health equity"/>
-    <category term="Infectious disease"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>National Institutes of Health | Application 2027-11-16 | This Notice of Funding Opportunity (NOFO) invites applications for innovative basic and translational pilot research projects within the mission of the NIDDK that are aligned with NIH HIV/AIDS research priorities. These priorities were most recently outlined by the NIH Office of AIDS Research (OAR) in NOT-20-018, UPDATE: NIH HIV/AIDS Research Priorities and Guidelines for Determining HIV/AIDS Fund…</summary>
-  </entry>
-  <entry>
-    <title>Ruth L. Kirschstein National Research Service Award (NRSA) Short-Term Institutional Research Training Grant (Parent T35)</title>
-    <link href="https://www.grants.gov/search-results-detail/357996"/>
-    <id>urn:funding-finder:grants-gov:357996</id>
-    <updated>2025-01-02T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>National Institutes of Health | Application 2028-05-07 | The National Institutes of Health (NIH) will award Ruth L. Kirschstein National Research Service Award (NRSA) Short-Term Institutional Research Training Grants (T35) to eligible, domestic institutions to develop and/or enhance research training opportunities for predoctoral students interested in careers within biomedical, behavioral, or clinical research workforce. Many NIH Institutes and Centers…</summary>
   </entry>
 </feed>

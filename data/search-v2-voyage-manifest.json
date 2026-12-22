@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:58:57.258Z",
+  "generated_at": "2026-12-22T19:21:54.524Z",
   "model": "voyage-4-lite",
   "provider_revision": "not exposed by the real-time embedding API",
   "response_model": "voyage-4-lite",
@@ -9,12 +9,12 @@
   "dimension": 1024,
   "dtype": "float16-le",
   "byte_order": "little-endian",
-  "passage_count": 1394,
-  "parent_passage_count": 1170,
+  "passage_count": 1406,
+  "parent_passage_count": 1182,
   "child_passage_count": 224,
-  "corpus_sha256": "28b0f74523c39b750df46079bb9c0040864b08c3c93ce2c7cdbc98ebba1f7406",
-  "vector_sha256": "5a01ce397198c93d1deeccf35ece029058f3242a5a1560fa12750b82a2d2110e",
-  "vector_bytes": 2854912,
+  "corpus_sha256": "33b75d0618012c32d357db2a66945e1968397e0001d9219e393360bd36ab8219",
+  "vector_sha256": "bba5aa1f99226823247c4cc4a3560db881f37c42ae283f20c79033822489c109",
+  "vector_bytes": 2879488,
   "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
   "model_space": {
     "canary_set_version": 1,
@@ -55,7 +55,7 @@
   },
   "configuration_sha256": "2df16f187fa8c688c436522ae3be762f64a85cde06b992497e1e9fa2216f47b6",
   "reuse_space_identity": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
-  "canary_sha256": "d55cbea241fd70153385482cf0a732ee6cfe4c3de0ca615626c4cec502b4f944",
+  "canary_sha256": "b7978c45b9ce8b8405f8d7a30ab3728b85143d47af87a130c7d4c048bbd3396b",
   "stable_passage_id_contract": "parent:<opportunity_id> or child:<subtopic_id>",
   "passages": [
     {
@@ -2655,7 +2655,7 @@
       "parent_id": "352741",
       "passage_kind": "parent",
       "record_id": "352741",
-      "text_sha256": "48c276083313e576f80a445e42ea19601d9a9b12220eb6c754d66ad2ffacf836",
+      "text_sha256": "1bd84c5aadc3b3a1aee8526e30ae6da570736232c57aa42957a13aa933a5e7ee",
       "vector_row": 324
     },
     {
@@ -3359,7 +3359,7 @@
       "parent_id": "356920",
       "passage_kind": "parent",
       "record_id": "356920",
-      "text_sha256": "56de4b4d38f90002aee4e7fc5c66e6cbf80083f34e671498d3f6e00f6bab19c2",
+      "text_sha256": "d5b9abb81a43d3f74430ac3295e849a3b139fd93cdee289adbf09c722291eea5",
       "vector_row": 412
     },
     {
@@ -7155,12 +7155,20 @@
       "vector_row": 886
     },
     {
+      "passage_id": "parent:363242",
+      "parent_id": "363242",
+      "passage_kind": "parent",
+      "record_id": "363242",
+      "text_sha256": "154afa307f9f9fb892865efeb49278f967dbddb57bc7d471e44d2e9824c4f5ad",
+      "vector_row": 887
+    },
+    {
       "passage_id": "parent:363244",
       "parent_id": "363244",
       "passage_kind": "parent",
       "record_id": "363244",
       "text_sha256": "6148bb4c152e0c4a0f040827393601cdf515d5b1e35492fcd8f66238a834145c",
-      "vector_row": 887
+      "vector_row": 888
     },
     {
       "passage_id": "parent:363245",
@@ -7168,7 +7176,7 @@
       "passage_kind": "parent",
       "record_id": "363245",
       "text_sha256": "4ee73a5cb6143364d9cedfc71dc21b5850ba8717460d15ee12e4691330a00cd6",
-      "vector_row": 888
+      "vector_row": 889
     },
     {
       "passage_id": "parent:363246",
@@ -7176,7 +7184,7 @@
       "passage_kind": "parent",
       "record_id": "363246",
       "text_sha256": "a91644c612e81cbf2cfc8b5e9082424120e13d19333903548a4e0cbf921304ae",
-      "vector_row": 889
+      "vector_row": 890
     },
     {
       "passage_id": "parent:363248",
@@ -7184,7 +7192,7 @@
       "passage_kind": "parent",
       "record_id": "363248",
       "text_sha256": "9dea8bda64089174b592ef25c60756f81a18a0c8e79891898b9f6c504b676856",
-      "vector_row": 890
+      "vector_row": 891
     },
     {
       "passage_id": "parent:363250",
@@ -7192,7 +7200,7 @@
       "passage_kind": "parent",
       "record_id": "363250",
       "text_sha256": "1be1f8b1f45b15c7f700e7986e1593471546227e470e3425350c6ff064655562",
-      "vector_row": 891
+      "vector_row": 892
     },
     {
       "passage_id": "parent:363251",
@@ -7200,7 +7208,7 @@
       "passage_kind": "parent",
       "record_id": "363251",
       "text_sha256": "996bfe79b8f8709d65efc176db0561c1be4b2625d0c58f31144436fabcfd9145",
-      "vector_row": 892
+      "vector_row": 893
     },
     {
       "passage_id": "parent:363253",
@@ -7208,7 +7216,7 @@
       "passage_kind": "parent",
       "record_id": "363253",
       "text_sha256": "d11f075fed3bd7e6524c2ac453dd164fae137db52f4f43785b70e7403dedf024",
-      "vector_row": 893
+      "vector_row": 894
     },
     {
       "passage_id": "parent:363268",
@@ -7216,7 +7224,7 @@
       "passage_kind": "parent",
       "record_id": "363268",
       "text_sha256": "9063e7447f5e85b4fd27974e7c3434b62746dc440b2fb39173736a65b4445209",
-      "vector_row": 894
+      "vector_row": 895
     },
     {
       "passage_id": "parent:363272",
@@ -7224,7 +7232,7 @@
       "passage_kind": "parent",
       "record_id": "363272",
       "text_sha256": "bedf9be8186425e336381f40533cfcb2eb39d39a4550c49eb232a9c48a7995f1",
-      "vector_row": 895
+      "vector_row": 896
     },
     {
       "passage_id": "parent:363274",
@@ -7232,7 +7240,7 @@
       "passage_kind": "parent",
       "record_id": "363274",
       "text_sha256": "bae5a450902c970f08ecd52272cf6bc20957f1e7841f6346781bb5f3e2c28516",
-      "vector_row": 896
+      "vector_row": 897
     },
     {
       "passage_id": "parent:363275",
@@ -7240,7 +7248,7 @@
       "passage_kind": "parent",
       "record_id": "363275",
       "text_sha256": "b4236ac8e5a6e7824ef2f6a454b91ed28c83a9112acd09754d2702399574612c",
-      "vector_row": 897
+      "vector_row": 898
     },
     {
       "passage_id": "parent:363277",
@@ -7248,7 +7256,7 @@
       "passage_kind": "parent",
       "record_id": "363277",
       "text_sha256": "138d3d1a2f800853031e64a2cbc642eba85a565ea151ff60826d36c19331fdc4",
-      "vector_row": 898
+      "vector_row": 899
     },
     {
       "passage_id": "parent:363281",
@@ -7256,7 +7264,7 @@
       "passage_kind": "parent",
       "record_id": "363281",
       "text_sha256": "df3004c71c763c506c415c6931aa2958dd3662b7fab635a86cfd1727e1e5eb21",
-      "vector_row": 899
+      "vector_row": 900
     },
     {
       "passage_id": "parent:363289",
@@ -7264,7 +7272,7 @@
       "passage_kind": "parent",
       "record_id": "363289",
       "text_sha256": "cbc695c1f2598a1c3826da0c7381df5ff2dbb5abf4ec587cc15b035f9a199ece",
-      "vector_row": 900
+      "vector_row": 901
     },
     {
       "passage_id": "parent:363290",
@@ -7272,7 +7280,7 @@
       "passage_kind": "parent",
       "record_id": "363290",
       "text_sha256": "84b868d94a5fb7cda8ea78e62c7c9a68b54358c4bf515cd8cafde2d99913f671",
-      "vector_row": 901
+      "vector_row": 902
     },
     {
       "passage_id": "parent:363291",
@@ -7280,7 +7288,7 @@
       "passage_kind": "parent",
       "record_id": "363291",
       "text_sha256": "dfc43d5322ace8438798f1a508fc1bc42faea2c45ebeda852231df527b2de417",
-      "vector_row": 902
+      "vector_row": 903
     },
     {
       "passage_id": "parent:363292",
@@ -7288,7 +7296,7 @@
       "passage_kind": "parent",
       "record_id": "363292",
       "text_sha256": "8c8a06fdc74a6408ac04b91f7ea93b7f03ad9abca9f808acd9c45e006f2275d5",
-      "vector_row": 903
+      "vector_row": 904
     },
     {
       "passage_id": "parent:363299",
@@ -7296,7 +7304,7 @@
       "passage_kind": "parent",
       "record_id": "363299",
       "text_sha256": "e579dc89e2a31691ad2f0acd7b1a5dc4c1834e8ea1fc170b8928733d934d2458",
-      "vector_row": 904
+      "vector_row": 905
     },
     {
       "passage_id": "parent:363309",
@@ -7304,7 +7312,7 @@
       "passage_kind": "parent",
       "record_id": "363309",
       "text_sha256": "03231da5cedb3ca7fd46e2280370a33ef1e272d2636f647c73b1d5e625adcf8b",
-      "vector_row": 905
+      "vector_row": 906
     },
     {
       "passage_id": "parent:363310",
@@ -7312,7 +7320,7 @@
       "passage_kind": "parent",
       "record_id": "363310",
       "text_sha256": "6ab147f43dda1d2a906bf8dbde7cc6ca695c60ed144d5ae677e1ed977a66c90e",
-      "vector_row": 906
+      "vector_row": 907
     },
     {
       "passage_id": "parent:363313",
@@ -7320,7 +7328,7 @@
       "passage_kind": "parent",
       "record_id": "363313",
       "text_sha256": "cb4fa16122803c000edcb5f5312219ee9d208245d78dee03933a9858d515e5f7",
-      "vector_row": 907
+      "vector_row": 908
     },
     {
       "passage_id": "parent:363323",
@@ -7328,7 +7336,7 @@
       "passage_kind": "parent",
       "record_id": "363323",
       "text_sha256": "70a265c6acc1ee2b9ca42a52a40040e430730f67538c1807489679851f5fde17",
-      "vector_row": 908
+      "vector_row": 909
     },
     {
       "passage_id": "parent:363327",
@@ -7336,7 +7344,7 @@
       "passage_kind": "parent",
       "record_id": "363327",
       "text_sha256": "01c7088536b6dc2f9f3f15134f85ac82ca736f9f14dda4c3dc4af7dd19c105fa",
-      "vector_row": 909
+      "vector_row": 910
     },
     {
       "passage_id": "parent:363329",
@@ -7344,7 +7352,7 @@
       "passage_kind": "parent",
       "record_id": "363329",
       "text_sha256": "dcf89b39f148b05ada839f4693580330abec21af2f53838790dbe8619dbc8e6e",
-      "vector_row": 910
+      "vector_row": 911
     },
     {
       "passage_id": "parent:363330",
@@ -7352,7 +7360,7 @@
       "passage_kind": "parent",
       "record_id": "363330",
       "text_sha256": "71a52dcb50a2b7e1cd82bca4f7116c0f78c4ae8f724b8876eb4e32db0b33cf27",
-      "vector_row": 911
+      "vector_row": 912
     },
     {
       "passage_id": "parent:363332",
@@ -7360,7 +7368,7 @@
       "passage_kind": "parent",
       "record_id": "363332",
       "text_sha256": "7f8299dd1ea53482d298003661db387878ffcd7b5a55ccd48ae39f66a89a152a",
-      "vector_row": 912
+      "vector_row": 913
     },
     {
       "passage_id": "parent:363341",
@@ -7368,7 +7376,7 @@
       "passage_kind": "parent",
       "record_id": "363341",
       "text_sha256": "d1daad8c866dc961d96408b68f02fd0890b21a8caae6861178fc111202c7c5ec",
-      "vector_row": 913
+      "vector_row": 914
     },
     {
       "passage_id": "parent:363342",
@@ -7376,7 +7384,7 @@
       "passage_kind": "parent",
       "record_id": "363342",
       "text_sha256": "dddeea4a5926d6fdf3a0b891f611f87c408731bcccf4b394e59337cebd75e3ad",
-      "vector_row": 914
+      "vector_row": 915
     },
     {
       "passage_id": "parent:363343",
@@ -7384,7 +7392,7 @@
       "passage_kind": "parent",
       "record_id": "363343",
       "text_sha256": "74bf3d08880e60fda47b2a196046a04748111652fee50f3fdc775c6640cffa7a",
-      "vector_row": 915
+      "vector_row": 916
     },
     {
       "passage_id": "parent:363349",
@@ -7392,7 +7400,7 @@
       "passage_kind": "parent",
       "record_id": "363349",
       "text_sha256": "01ba8edeb5535a11593d085107f39e1979962e1fff0a7a67c705a7c7f13127a1",
-      "vector_row": 916
+      "vector_row": 917
     },
     {
       "passage_id": "parent:363350",
@@ -7400,7 +7408,7 @@
       "passage_kind": "parent",
       "record_id": "363350",
       "text_sha256": "2ad2036b7d9d8153789f7a3a2a9ca629aba3db2bac2234c50e486f3adea498d3",
-      "vector_row": 917
+      "vector_row": 918
     },
     {
       "passage_id": "parent:363353",
@@ -7408,7 +7416,7 @@
       "passage_kind": "parent",
       "record_id": "363353",
       "text_sha256": "5ae5d1b8b58402717a9440d26a903a6c5dbedac728c848151db06073f9206fd1",
-      "vector_row": 918
+      "vector_row": 919
     },
     {
       "passage_id": "parent:363354",
@@ -7416,7 +7424,7 @@
       "passage_kind": "parent",
       "record_id": "363354",
       "text_sha256": "c8913d02bce455ee189d933796ce8db20699e39577795f679f023ab384b6a882",
-      "vector_row": 919
+      "vector_row": 920
     },
     {
       "passage_id": "parent:363356",
@@ -7424,7 +7432,7 @@
       "passage_kind": "parent",
       "record_id": "363356",
       "text_sha256": "e3c5d4e1135f8d3cf44ee159409b010d88f6aa2944ce32d4f469be17ab6f4e69",
-      "vector_row": 920
+      "vector_row": 921
     },
     {
       "passage_id": "parent:363360",
@@ -7432,7 +7440,7 @@
       "passage_kind": "parent",
       "record_id": "363360",
       "text_sha256": "885547b914ab1c3c4f50317fdfbbbf25653ed7f6bc1f075dbf0c806e34724e67",
-      "vector_row": 921
+      "vector_row": 922
     },
     {
       "passage_id": "parent:363369",
@@ -7440,7 +7448,7 @@
       "passage_kind": "parent",
       "record_id": "363369",
       "text_sha256": "278861df38bd7a3381c3eb14dee63a4cb3b2c316232fa341cf267411269ff2dd",
-      "vector_row": 922
+      "vector_row": 923
     },
     {
       "passage_id": "parent:363381",
@@ -7448,7 +7456,7 @@
       "passage_kind": "parent",
       "record_id": "363381",
       "text_sha256": "8b10b15a7ad01a2288bbeb040227c503ae9014e8f8357358b42da4a41c1539f7",
-      "vector_row": 923
+      "vector_row": 924
     },
     {
       "passage_id": "parent:363383",
@@ -7456,7 +7464,7 @@
       "passage_kind": "parent",
       "record_id": "363383",
       "text_sha256": "16a23753c0be272d7169cb29fac398a7cfb843a07a4d08d9065b72950ca2b44b",
-      "vector_row": 924
+      "vector_row": 925
     },
     {
       "passage_id": "parent:363384",
@@ -7464,7 +7472,7 @@
       "passage_kind": "parent",
       "record_id": "363384",
       "text_sha256": "f85e1488f270b77296198b069b6e76e6b41fd1fa65a8d89af4f080d00f5ea3d9",
-      "vector_row": 925
+      "vector_row": 926
     },
     {
       "passage_id": "parent:363389",
@@ -7472,7 +7480,7 @@
       "passage_kind": "parent",
       "record_id": "363389",
       "text_sha256": "c0fecbf2343900fb4796a0443c30800a510a412a93d44aa6a2a01ef571b34e01",
-      "vector_row": 926
+      "vector_row": 927
     },
     {
       "passage_id": "parent:363391",
@@ -7480,7 +7488,7 @@
       "passage_kind": "parent",
       "record_id": "363391",
       "text_sha256": "8bcb81ec2c4c2dd5091b3916afae610bf970f7fac07c9f984d1f0f09d2482265",
-      "vector_row": 927
+      "vector_row": 928
     },
     {
       "passage_id": "parent:363392",
@@ -7488,7 +7496,7 @@
       "passage_kind": "parent",
       "record_id": "363392",
       "text_sha256": "fadd8932a117d7053aed30df53991dfd8c1df3735cc2c373351f0b055bbc9da2",
-      "vector_row": 928
+      "vector_row": 929
     },
     {
       "passage_id": "parent:363398",
@@ -7496,7 +7504,7 @@
       "passage_kind": "parent",
       "record_id": "363398",
       "text_sha256": "64c5dbd862311f834b88ecf0876c1fb02aecd15bd8f6661e5b4f50731b92c3f9",
-      "vector_row": 929
+      "vector_row": 930
     },
     {
       "passage_id": "parent:363407",
@@ -7504,7 +7512,7 @@
       "passage_kind": "parent",
       "record_id": "363407",
       "text_sha256": "6affa8a5950647293a69ce395a854d4a281c5104818c2b4a527da0bc578a3fa1",
-      "vector_row": 930
+      "vector_row": 931
     },
     {
       "passage_id": "parent:363409",
@@ -7512,7 +7520,7 @@
       "passage_kind": "parent",
       "record_id": "363409",
       "text_sha256": "066591834db6aea9146060b12e761dad1506c00ba47fc5ff66e1936db8d9989c",
-      "vector_row": 931
+      "vector_row": 932
     },
     {
       "passage_id": "parent:363410",
@@ -7520,7 +7528,7 @@
       "passage_kind": "parent",
       "record_id": "363410",
       "text_sha256": "0d1408b457e9d9d7004dd42d69c94f005f2776294d338e011d74986a4e510481",
-      "vector_row": 932
+      "vector_row": 933
     },
     {
       "passage_id": "parent:363411",
@@ -7528,7 +7536,7 @@
       "passage_kind": "parent",
       "record_id": "363411",
       "text_sha256": "64652dbe8afde3e39876a7b977a56734d4b4ffab3b54e6c286e3e020df50ac3a",
-      "vector_row": 933
+      "vector_row": 934
     },
     {
       "passage_id": "parent:363412",
@@ -7536,7 +7544,7 @@
       "passage_kind": "parent",
       "record_id": "363412",
       "text_sha256": "bdec4b0ccae79ed1c2a9127e8ace6aa00620d5dac5b4b92c47ac94aa4a252f84",
-      "vector_row": 934
+      "vector_row": 935
     },
     {
       "passage_id": "parent:363414",
@@ -7544,7 +7552,7 @@
       "passage_kind": "parent",
       "record_id": "363414",
       "text_sha256": "8b5ff4dcc38f1fd253ca0a4f68a10d523b9b587b3c342b6cdad57f098cd04133",
-      "vector_row": 935
+      "vector_row": 936
     },
     {
       "passage_id": "parent:363415",
@@ -7552,7 +7560,7 @@
       "passage_kind": "parent",
       "record_id": "363415",
       "text_sha256": "be253c13f8c53d6ba439118129ee43a6677954fa98ff2688ddc93f02c5333558",
-      "vector_row": 936
+      "vector_row": 937
     },
     {
       "passage_id": "parent:363416",
@@ -7560,7 +7568,7 @@
       "passage_kind": "parent",
       "record_id": "363416",
       "text_sha256": "d3258a00a0e06bfec5c6509980230458de931effbeffada25fb4c534f89669f2",
-      "vector_row": 937
+      "vector_row": 938
     },
     {
       "passage_id": "parent:363417",
@@ -7568,7 +7576,7 @@
       "passage_kind": "parent",
       "record_id": "363417",
       "text_sha256": "820c876cec63ad30003770bb51d46807165988c98fb4eec424fa44461e1c8fec",
-      "vector_row": 938
+      "vector_row": 939
     },
     {
       "passage_id": "parent:363419",
@@ -7576,7 +7584,7 @@
       "passage_kind": "parent",
       "record_id": "363419",
       "text_sha256": "e8f6a7d90a9e9b3eaea82e363ad5a469b556176e847bd2a80823b721b7f1abae",
-      "vector_row": 939
+      "vector_row": 940
     },
     {
       "passage_id": "parent:363420",
@@ -7584,7 +7592,7 @@
       "passage_kind": "parent",
       "record_id": "363420",
       "text_sha256": "e8f6a7d90a9e9b3eaea82e363ad5a469b556176e847bd2a80823b721b7f1abae",
-      "vector_row": 940
+      "vector_row": 941
     },
     {
       "passage_id": "parent:363421",
@@ -7592,7 +7600,7 @@
       "passage_kind": "parent",
       "record_id": "363421",
       "text_sha256": "e8f6a7d90a9e9b3eaea82e363ad5a469b556176e847bd2a80823b721b7f1abae",
-      "vector_row": 941
+      "vector_row": 942
     },
     {
       "passage_id": "parent:363431",
@@ -7600,7 +7608,7 @@
       "passage_kind": "parent",
       "record_id": "363431",
       "text_sha256": "cea3a81906110aa79cede3442dd60b0b4263b4d74d0fae1219edc1826e270ab6",
-      "vector_row": 942
+      "vector_row": 943
     },
     {
       "passage_id": "parent:363446",
@@ -7608,7 +7616,7 @@
       "passage_kind": "parent",
       "record_id": "363446",
       "text_sha256": "237b421b397ad58dba706938e9b8009cc5c0c3b8f13ffe2fb07d771c65cf58b0",
-      "vector_row": 943
+      "vector_row": 944
     },
     {
       "passage_id": "parent:363448",
@@ -7616,7 +7624,7 @@
       "passage_kind": "parent",
       "record_id": "363448",
       "text_sha256": "ee10665dbd441e4f789afe64d9430002a3e5cd586f0f567b57a5f42c8c1590b7",
-      "vector_row": 944
+      "vector_row": 945
     },
     {
       "passage_id": "parent:363450",
@@ -7624,7 +7632,7 @@
       "passage_kind": "parent",
       "record_id": "363450",
       "text_sha256": "64144b667eb468688418bdc614fcd4b2deb91ab93e4939ed8ca2ab9d771bba33",
-      "vector_row": 945
+      "vector_row": 946
     },
     {
       "passage_id": "parent:363454",
@@ -7632,7 +7640,7 @@
       "passage_kind": "parent",
       "record_id": "363454",
       "text_sha256": "d222beb1f7b901f202c48503edec961d3ab552716926450af5238a44b7564c7d",
-      "vector_row": 946
+      "vector_row": 947
     },
     {
       "passage_id": "parent:363473",
@@ -7640,7 +7648,7 @@
       "passage_kind": "parent",
       "record_id": "363473",
       "text_sha256": "dbc4df39f9a4514ce8723fa8b4d3e07278d78cf83a10a39fe927203bd3cd5cec",
-      "vector_row": 947
+      "vector_row": 948
     },
     {
       "passage_id": "parent:363474",
@@ -7648,7 +7656,7 @@
       "passage_kind": "parent",
       "record_id": "363474",
       "text_sha256": "5ae936b3a312f720d2f69b1351b331c825413969f2b936908c39fad3080885c4",
-      "vector_row": 948
+      "vector_row": 949
     },
     {
       "passage_id": "parent:363475",
@@ -7656,7 +7664,7 @@
       "passage_kind": "parent",
       "record_id": "363475",
       "text_sha256": "66af1650012fc61da7e2c2da617ff49307c71939520d2dfdfc434106ce642147",
-      "vector_row": 949
+      "vector_row": 950
     },
     {
       "passage_id": "parent:363476",
@@ -7664,7 +7672,7 @@
       "passage_kind": "parent",
       "record_id": "363476",
       "text_sha256": "99013145cf8453d20c170521f0779d2df67dd074b069019bd46232d5d5f99f10",
-      "vector_row": 950
+      "vector_row": 951
     },
     {
       "passage_id": "parent:363481",
@@ -7672,7 +7680,7 @@
       "passage_kind": "parent",
       "record_id": "363481",
       "text_sha256": "42a7772fedd1b24bc43f3d5f96422fe3543cea83109ae92410d6cdf057e67733",
-      "vector_row": 951
+      "vector_row": 952
     },
     {
       "passage_id": "parent:363488",
@@ -7680,7 +7688,7 @@
       "passage_kind": "parent",
       "record_id": "363488",
       "text_sha256": "89e6d3e2c86b592d9f37debb59d43fbdf2e6b8a0c7a596bdcec9ac32fa49006c",
-      "vector_row": 952
+      "vector_row": 953
     },
     {
       "passage_id": "parent:363491",
@@ -7688,7 +7696,7 @@
       "passage_kind": "parent",
       "record_id": "363491",
       "text_sha256": "6b2af3fcc69934172019879aef7da23696752b70c6d35093edd2e2adf68b99cb",
-      "vector_row": 953
+      "vector_row": 954
     },
     {
       "passage_id": "parent:363492",
@@ -7696,7 +7704,7 @@
       "passage_kind": "parent",
       "record_id": "363492",
       "text_sha256": "355d61ed34411e5fb303bef8851add2557dd4b9c3afebb51d3d448c19b1a97c7",
-      "vector_row": 954
+      "vector_row": 955
     },
     {
       "passage_id": "parent:363493",
@@ -7704,7 +7712,7 @@
       "passage_kind": "parent",
       "record_id": "363493",
       "text_sha256": "5447c41d6c1016d6848c57f4a016cdb05f6f62743f087b1a51f16dee98ee0953",
-      "vector_row": 955
+      "vector_row": 956
     },
     {
       "passage_id": "parent:363494",
@@ -7712,7 +7720,7 @@
       "passage_kind": "parent",
       "record_id": "363494",
       "text_sha256": "45a74b395b9116ecfabffab7a1297a2e1b8db1ee768d22f8d9eba04f3c70bfac",
-      "vector_row": 956
+      "vector_row": 957
     },
     {
       "passage_id": "parent:363495",
@@ -7720,7 +7728,7 @@
       "passage_kind": "parent",
       "record_id": "363495",
       "text_sha256": "4f1c995fd2229de74a828089fe02acb1c156cbb54a799ff227eca81fbe4d5609",
-      "vector_row": 957
+      "vector_row": 958
     },
     {
       "passage_id": "parent:363496",
@@ -7728,7 +7736,7 @@
       "passage_kind": "parent",
       "record_id": "363496",
       "text_sha256": "5aaddca81ddd269aa1c12cb2c39dd8b7fe39d62b0caa8c753d4c526e236d085a",
-      "vector_row": 958
+      "vector_row": 959
     },
     {
       "passage_id": "parent:363498",
@@ -7736,7 +7744,7 @@
       "passage_kind": "parent",
       "record_id": "363498",
       "text_sha256": "ffd7ebd4735cb96d5606c7a5bc477b06d6b93044fe799848224cb18d183aaa6d",
-      "vector_row": 959
+      "vector_row": 960
     },
     {
       "passage_id": "parent:363499",
@@ -7744,7 +7752,7 @@
       "passage_kind": "parent",
       "record_id": "363499",
       "text_sha256": "25df8b0a2d2be4c2a0fe37560c63eb84f21c0620966cf953fd232270fc1e959b",
-      "vector_row": 960
+      "vector_row": 961
     },
     {
       "passage_id": "parent:363501",
@@ -7752,7 +7760,7 @@
       "passage_kind": "parent",
       "record_id": "363501",
       "text_sha256": "13ad971abba947dff9146e614e74e5bf7eea30a50a85cada59e91fd4d84bf569",
-      "vector_row": 961
+      "vector_row": 962
     },
     {
       "passage_id": "parent:363502",
@@ -7760,7 +7768,7 @@
       "passage_kind": "parent",
       "record_id": "363502",
       "text_sha256": "2b86b9ff54e8dd255fadabef7f03b6b5101701e0a1efcd339787f9b153bc545a",
-      "vector_row": 962
+      "vector_row": 963
     },
     {
       "passage_id": "parent:363503",
@@ -7768,7 +7776,7 @@
       "passage_kind": "parent",
       "record_id": "363503",
       "text_sha256": "51b0e15c3a66e1dc0e3f2020c0f02792f3060112e9c62111975bc8c671d53ed8",
-      "vector_row": 963
+      "vector_row": 964
     },
     {
       "passage_id": "parent:363504",
@@ -7776,7 +7784,7 @@
       "passage_kind": "parent",
       "record_id": "363504",
       "text_sha256": "e535008b84d38b55ded731bc095a2fddc876d24fcbc4e2e103029073f1118a33",
-      "vector_row": 964
+      "vector_row": 965
     },
     {
       "passage_id": "parent:363508",
@@ -7784,7 +7792,7 @@
       "passage_kind": "parent",
       "record_id": "363508",
       "text_sha256": "cf8f4e510e89241e44c2bf65ce790f9633c1cccac0b577d641ef04bc705be3e3",
-      "vector_row": 965
+      "vector_row": 966
     },
     {
       "passage_id": "parent:363509",
@@ -7792,7 +7800,7 @@
       "passage_kind": "parent",
       "record_id": "363509",
       "text_sha256": "9c1d02362fdf7f04ea554e14ca952d640974a9b160e60432c638ee0281bb0fc3",
-      "vector_row": 966
+      "vector_row": 967
     },
     {
       "passage_id": "parent:363511",
@@ -7800,7 +7808,7 @@
       "passage_kind": "parent",
       "record_id": "363511",
       "text_sha256": "28c71b0e0aacf2cb8dc280eb03c5a006fda81580fbb14eccd2c4599310f15985",
-      "vector_row": 967
+      "vector_row": 968
     },
     {
       "passage_id": "parent:363512",
@@ -7808,7 +7816,7 @@
       "passage_kind": "parent",
       "record_id": "363512",
       "text_sha256": "65072e7ef574d24d2990c9e8cc80e0bc0d8e31fc9945dd70d5a8aae69d0af74c",
-      "vector_row": 968
+      "vector_row": 969
     },
     {
       "passage_id": "parent:363516",
@@ -7816,7 +7824,7 @@
       "passage_kind": "parent",
       "record_id": "363516",
       "text_sha256": "2a81118ae9470a3951fe16bda3ec60d0085d95fdd798a0e142bb32dce505ea5a",
-      "vector_row": 969
+      "vector_row": 970
     },
     {
       "passage_id": "parent:363519",
@@ -7824,7 +7832,7 @@
       "passage_kind": "parent",
       "record_id": "363519",
       "text_sha256": "12cb851f8e397485e6695c48dda758113cc564c5a2831f8758290497f907d7cb",
-      "vector_row": 970
+      "vector_row": 971
     },
     {
       "passage_id": "parent:363523",
@@ -7832,7 +7840,7 @@
       "passage_kind": "parent",
       "record_id": "363523",
       "text_sha256": "5676280a8112e0ed22bbfa12e2d673f1dcc33e3f3e979b0a062582c231233385",
-      "vector_row": 971
+      "vector_row": 972
     },
     {
       "passage_id": "parent:363526",
@@ -7840,7 +7848,7 @@
       "passage_kind": "parent",
       "record_id": "363526",
       "text_sha256": "3b7832c38528df180f5d814546f51cbc85b162667ce6e9a8ddab960dbe03ce45",
-      "vector_row": 972
+      "vector_row": 973
     },
     {
       "passage_id": "parent:363530",
@@ -7848,7 +7856,7 @@
       "passage_kind": "parent",
       "record_id": "363530",
       "text_sha256": "10359797bcdfcb4839f141080266fb690a0ac2aecddd41af465efc5211794f2a",
-      "vector_row": 973
+      "vector_row": 974
     },
     {
       "passage_id": "parent:363532",
@@ -7856,7 +7864,7 @@
       "passage_kind": "parent",
       "record_id": "363532",
       "text_sha256": "0e632fc3e7e0d6f75576b41770b42dbd76bbf3181af788ba4e8d868d01e8663b",
-      "vector_row": 974
+      "vector_row": 975
     },
     {
       "passage_id": "parent:363533",
@@ -7864,7 +7872,7 @@
       "passage_kind": "parent",
       "record_id": "363533",
       "text_sha256": "c65c9b76d02859a6e540b06b786cd6529cbca26544e78249c99bffbc081181a6",
-      "vector_row": 975
+      "vector_row": 976
     },
     {
       "passage_id": "parent:363546",
@@ -7872,7 +7880,7 @@
       "passage_kind": "parent",
       "record_id": "363546",
       "text_sha256": "0e2222f224503b69349ceabecc7f8b4c20584ec9aa743b5f5ae6912802d17562",
-      "vector_row": 976
+      "vector_row": 977
     },
     {
       "passage_id": "parent:363555",
@@ -7880,7 +7888,7 @@
       "passage_kind": "parent",
       "record_id": "363555",
       "text_sha256": "056f7462493493d9ed61847f9448c5eb3292c6de21a34d4514eddeb2b1d46903",
-      "vector_row": 977
+      "vector_row": 978
     },
     {
       "passage_id": "parent:363556",
@@ -7888,7 +7896,7 @@
       "passage_kind": "parent",
       "record_id": "363556",
       "text_sha256": "cf2f26766dc9df5f99f706ecde3f9d13c3d073ad4c37b6472dd6def52ae267be",
-      "vector_row": 978
+      "vector_row": 979
     },
     {
       "passage_id": "parent:363557",
@@ -7896,7 +7904,7 @@
       "passage_kind": "parent",
       "record_id": "363557",
       "text_sha256": "c0c874917b99f4650614a965cf0b840eca795bb6e03bb26f04e0f094e6bc1ca7",
-      "vector_row": 979
+      "vector_row": 980
     },
     {
       "passage_id": "parent:363569",
@@ -7904,7 +7912,7 @@
       "passage_kind": "parent",
       "record_id": "363569",
       "text_sha256": "fb21e4a0bd7effc5cbfce4e4786a73b7355008abd963c3faf955abd5a5fcee3a",
-      "vector_row": 980
+      "vector_row": 981
     },
     {
       "passage_id": "parent:363570",
@@ -7912,7 +7920,7 @@
       "passage_kind": "parent",
       "record_id": "363570",
       "text_sha256": "0e32a0538183a74b5d67350ab8a6deae311ebe4e9bbe7ac7674414b68de7d7c5",
-      "vector_row": 981
+      "vector_row": 982
     },
     {
       "passage_id": "parent:363571",
@@ -7920,7 +7928,7 @@
       "passage_kind": "parent",
       "record_id": "363571",
       "text_sha256": "5b36107d5984bf4b8a40cd22e78dc7a4d6812430174da69356542605d0aa4ec4",
-      "vector_row": 982
+      "vector_row": 983
     },
     {
       "passage_id": "parent:363572",
@@ -7928,7 +7936,7 @@
       "passage_kind": "parent",
       "record_id": "363572",
       "text_sha256": "e775f46a5e4798d169ee07a0e4528372677be587acfb25680f716c09ccd4306b",
-      "vector_row": 983
+      "vector_row": 984
     },
     {
       "passage_id": "parent:363577",
@@ -7936,7 +7944,7 @@
       "passage_kind": "parent",
       "record_id": "363577",
       "text_sha256": "73c43e21a7a56337df9deefa1bbaa9f13717a67614a4a604a9de7ea80838873d",
-      "vector_row": 984
+      "vector_row": 985
     },
     {
       "passage_id": "parent:363580",
@@ -7944,7 +7952,7 @@
       "passage_kind": "parent",
       "record_id": "363580",
       "text_sha256": "ba05532c5bd8dcb643bdb944ac274d275c4237e87863f78ad8731ccad4c88e5f",
-      "vector_row": 985
+      "vector_row": 986
     },
     {
       "passage_id": "parent:363581",
@@ -7952,7 +7960,7 @@
       "passage_kind": "parent",
       "record_id": "363581",
       "text_sha256": "a9546b9f9a48ea4edc1ebed81490c236586af53def45c28f3825bf901ac7cf10",
-      "vector_row": 986
+      "vector_row": 987
     },
     {
       "passage_id": "parent:363582",
@@ -7960,7 +7968,7 @@
       "passage_kind": "parent",
       "record_id": "363582",
       "text_sha256": "09696a74c629406f8b31da3803369832fdec40597b9c73a43ac443c4994bd503",
-      "vector_row": 987
+      "vector_row": 988
     },
     {
       "passage_id": "parent:363591",
@@ -7968,7 +7976,7 @@
       "passage_kind": "parent",
       "record_id": "363591",
       "text_sha256": "798b7724155c869f59946d8827b3dd831b0313eeccd474ccb0d079e6070620ad",
-      "vector_row": 988
+      "vector_row": 989
     },
     {
       "passage_id": "parent:363592",
@@ -7976,7 +7984,7 @@
       "passage_kind": "parent",
       "record_id": "363592",
       "text_sha256": "3ec8a82e96bfa37986cd1cd8b9ca53a10f7e360a73646216a1aa1351044ecc28",
-      "vector_row": 989
+      "vector_row": 990
     },
     {
       "passage_id": "parent:363600",
@@ -7984,7 +7992,7 @@
       "passage_kind": "parent",
       "record_id": "363600",
       "text_sha256": "bda07962bdaa6b70a32bb29ac9c9a04731fdbf83a51bfdbde56d8a97aadaa00a",
-      "vector_row": 990
+      "vector_row": 991
     },
     {
       "passage_id": "parent:363601",
@@ -7992,7 +8000,7 @@
       "passage_kind": "parent",
       "record_id": "363601",
       "text_sha256": "b71027c03eb4c0e9b8dcfb5ffdefd85aeee9ee90813283a64023eedddfec97da",
-      "vector_row": 991
+      "vector_row": 992
     },
     {
       "passage_id": "parent:363612",
@@ -8000,7 +8008,7 @@
       "passage_kind": "parent",
       "record_id": "363612",
       "text_sha256": "b0a325d5165b924b6a37b9fb6bd37dc7c0f3df9a87ec894663cb8f5a9b6de194",
-      "vector_row": 992
+      "vector_row": 993
     },
     {
       "passage_id": "parent:363613",
@@ -8008,7 +8016,7 @@
       "passage_kind": "parent",
       "record_id": "363613",
       "text_sha256": "0ec6d813e34f6fc404d06be74025c8d68cfba251a98a21f262af63909baf23b9",
-      "vector_row": 993
+      "vector_row": 994
     },
     {
       "passage_id": "parent:363614",
@@ -8016,7 +8024,7 @@
       "passage_kind": "parent",
       "record_id": "363614",
       "text_sha256": "92e12221df6470fffca7b56c13bc7bc75dbff9d859bbaeb2d8206bb4de5c7775",
-      "vector_row": 994
+      "vector_row": 995
     },
     {
       "passage_id": "parent:363615",
@@ -8024,7 +8032,7 @@
       "passage_kind": "parent",
       "record_id": "363615",
       "text_sha256": "f88f5d7c1ce24a20fe6f0e48087bc46a5eea7f60239f68c1d8f602202ee0f4ac",
-      "vector_row": 995
+      "vector_row": 996
     },
     {
       "passage_id": "parent:363616",
@@ -8032,7 +8040,7 @@
       "passage_kind": "parent",
       "record_id": "363616",
       "text_sha256": "e96a2821e0f303c71eb39ea37cecca63b42d9b5a701491201ca4f71fa1b6d667",
-      "vector_row": 996
+      "vector_row": 997
     },
     {
       "passage_id": "parent:363617",
@@ -8040,7 +8048,7 @@
       "passage_kind": "parent",
       "record_id": "363617",
       "text_sha256": "3e6118ab8762b9104c99c9ca1b4d6c77170754a314b5058d584b6276a578d757",
-      "vector_row": 997
+      "vector_row": 998
     },
     {
       "passage_id": "parent:363618",
@@ -8048,7 +8056,7 @@
       "passage_kind": "parent",
       "record_id": "363618",
       "text_sha256": "ddb544a197595bfb56ac87ebcb318be2df275e3b8736f7b61dc8389ecdcca4ce",
-      "vector_row": 998
+      "vector_row": 999
     },
     {
       "passage_id": "parent:363620",
@@ -8056,7 +8064,7 @@
       "passage_kind": "parent",
       "record_id": "363620",
       "text_sha256": "fab212a88749b4da21ea7d9967a63a9a3520f04c37ff66f009cd6e77c0b28ccf",
-      "vector_row": 999
+      "vector_row": 1000
     },
     {
       "passage_id": "parent:363621",
@@ -8064,7 +8072,7 @@
       "passage_kind": "parent",
       "record_id": "363621",
       "text_sha256": "f72edc4e51ed7d1524e93657372dc59e4020e1a8a5ae3f6a14bf746427e4412a",
-      "vector_row": 1000
+      "vector_row": 1001
     },
     {
       "passage_id": "parent:363622",
@@ -8072,7 +8080,7 @@
       "passage_kind": "parent",
       "record_id": "363622",
       "text_sha256": "6ec98bd6600174f124f163b2095c723165691336a029eded905e67a85001c580",
-      "vector_row": 1001
+      "vector_row": 1002
     },
     {
       "passage_id": "parent:363623",
@@ -8080,7 +8088,7 @@
       "passage_kind": "parent",
       "record_id": "363623",
       "text_sha256": "880a079aee00e15a46e3595eee32120079d09c5f7f4d0a3de3a365b29f20e509",
-      "vector_row": 1002
+      "vector_row": 1003
     },
     {
       "passage_id": "parent:363625",
@@ -8088,7 +8096,7 @@
       "passage_kind": "parent",
       "record_id": "363625",
       "text_sha256": "cf8844151db0180507f447576dd69265385ae14a688f5ed22fe1d6a24bec095f",
-      "vector_row": 1003
+      "vector_row": 1004
     },
     {
       "passage_id": "parent:363634",
@@ -8096,7 +8104,7 @@
       "passage_kind": "parent",
       "record_id": "363634",
       "text_sha256": "e07e481be24e0ca53b1cbec607895e38754820b4b89472e34d1cfe0dfb66fb45",
-      "vector_row": 1004
+      "vector_row": 1005
     },
     {
       "passage_id": "parent:363650",
@@ -8104,7 +8112,7 @@
       "passage_kind": "parent",
       "record_id": "363650",
       "text_sha256": "566ab0e56ec83f0997cd2159b17fe75fa4a9636675d0eb3ed1731f445f94dd29",
-      "vector_row": 1005
+      "vector_row": 1006
     },
     {
       "passage_id": "parent:363651",
@@ -8112,7 +8120,7 @@
       "passage_kind": "parent",
       "record_id": "363651",
       "text_sha256": "eb8925b4c55194f9060cf57fc313b141d7c99f3ade087f6b192c9490149fbda0",
-      "vector_row": 1006
+      "vector_row": 1007
     },
     {
       "passage_id": "parent:363652",
@@ -8120,7 +8128,7 @@
       "passage_kind": "parent",
       "record_id": "363652",
       "text_sha256": "7e6dbd5618bc305c0d3ddf96b812c5d22ed9857e8b88cc9658779edd6e85b210",
-      "vector_row": 1007
+      "vector_row": 1008
     },
     {
       "passage_id": "parent:363653",
@@ -8128,7 +8136,7 @@
       "passage_kind": "parent",
       "record_id": "363653",
       "text_sha256": "206a64790df0115bc782e3938bfa928fdd1655dcea0a46289db7ef585cbaea88",
-      "vector_row": 1008
+      "vector_row": 1009
     },
     {
       "passage_id": "parent:363677",
@@ -8136,7 +8144,7 @@
       "passage_kind": "parent",
       "record_id": "363677",
       "text_sha256": "33fc5a2c6fb37bba295e3ca8d08388634bb19f58a45cc4a4b9ba8ca8bf472337",
-      "vector_row": 1009
+      "vector_row": 1010
     },
     {
       "passage_id": "parent:363678",
@@ -8144,7 +8152,7 @@
       "passage_kind": "parent",
       "record_id": "363678",
       "text_sha256": "d87eef5f1f67ff224779f1f992620de581969d0351804dbb0fb8ffffa07c3283",
-      "vector_row": 1010
+      "vector_row": 1011
     },
     {
       "passage_id": "parent:363679",
@@ -8152,7 +8160,7 @@
       "passage_kind": "parent",
       "record_id": "363679",
       "text_sha256": "0d72ce3ad5d1428507be8657a744177e120e58cf635ef479cdaa768a43599dec",
-      "vector_row": 1011
+      "vector_row": 1012
     },
     {
       "passage_id": "parent:363680",
@@ -8160,7 +8168,7 @@
       "passage_kind": "parent",
       "record_id": "363680",
       "text_sha256": "c70263bad69c398696844c38893913bac415fc68361d5396d66133dc5d896baf",
-      "vector_row": 1012
+      "vector_row": 1013
     },
     {
       "passage_id": "parent:363681",
@@ -8168,7 +8176,7 @@
       "passage_kind": "parent",
       "record_id": "363681",
       "text_sha256": "b3e7c6dbe3d93b02ea3c0d1bb58a37844e35a56ee165972c9b73f68c295699ea",
-      "vector_row": 1013
+      "vector_row": 1014
     },
     {
       "passage_id": "parent:363683",
@@ -8176,7 +8184,7 @@
       "passage_kind": "parent",
       "record_id": "363683",
       "text_sha256": "51cd280d9dd64d12166d3ea2f4f46d02af9a7668394fa9d7e11147ebc41c3c0f",
-      "vector_row": 1014
+      "vector_row": 1015
     },
     {
       "passage_id": "parent:363684",
@@ -8184,7 +8192,7 @@
       "passage_kind": "parent",
       "record_id": "363684",
       "text_sha256": "63052c7c417a8aa86b8717913a38862575036e4c385c2045dba6335da7eec2d8",
-      "vector_row": 1015
+      "vector_row": 1016
     },
     {
       "passage_id": "parent:363686",
@@ -8192,7 +8200,7 @@
       "passage_kind": "parent",
       "record_id": "363686",
       "text_sha256": "913fd2db6bf36ba8ec0edf37f558439448aadc495fe9839847688ee8fe6740fc",
-      "vector_row": 1016
+      "vector_row": 1017
     },
     {
       "passage_id": "parent:363687",
@@ -8200,7 +8208,7 @@
       "passage_kind": "parent",
       "record_id": "363687",
       "text_sha256": "ca2bd58a8b315e5b71e8db4bc45b9098132baacdebec26de345cb9a1f324b648",
-      "vector_row": 1017
+      "vector_row": 1018
     },
     {
       "passage_id": "parent:363692",
@@ -8208,7 +8216,7 @@
       "passage_kind": "parent",
       "record_id": "363692",
       "text_sha256": "aed05cdc0d4eb106967f709665a7f7cb3026ee4f6b4b5bea7919661decd8f7ec",
-      "vector_row": 1018
+      "vector_row": 1019
     },
     {
       "passage_id": "parent:363693",
@@ -8216,7 +8224,7 @@
       "passage_kind": "parent",
       "record_id": "363693",
       "text_sha256": "026436893b66be91bf6b923fcca1a5b3f8420a661c0b5886d2652f4c94758bdf",
-      "vector_row": 1019
+      "vector_row": 1020
     },
     {
       "passage_id": "parent:363694",
@@ -8224,7 +8232,7 @@
       "passage_kind": "parent",
       "record_id": "363694",
       "text_sha256": "0f4e58bbb00c0b7ef29d4ecd0aa8a09425c46a53bed243939e03cc0a7082b94c",
-      "vector_row": 1020
+      "vector_row": 1021
     },
     {
       "passage_id": "parent:363695",
@@ -8232,7 +8240,7 @@
       "passage_kind": "parent",
       "record_id": "363695",
       "text_sha256": "5c0bf64592b45ea86eafaba11508348901679731f8f373e15de405cf864c20cf",
-      "vector_row": 1021
+      "vector_row": 1022
     },
     {
       "passage_id": "parent:363696",
@@ -8240,7 +8248,7 @@
       "passage_kind": "parent",
       "record_id": "363696",
       "text_sha256": "56e899264915d093e3bee8e7f3adfa57a9c271959e279bd9aa4c2a09a07bcfc3",
-      "vector_row": 1022
+      "vector_row": 1023
     },
     {
       "passage_id": "parent:363697",
@@ -8248,7 +8256,7 @@
       "passage_kind": "parent",
       "record_id": "363697",
       "text_sha256": "840fe135ed4fac3ffb182018d7f5625dc516a3938096b10b70786ba4e532f046",
-      "vector_row": 1023
+      "vector_row": 1024
     },
     {
       "passage_id": "parent:363699",
@@ -8256,7 +8264,7 @@
       "passage_kind": "parent",
       "record_id": "363699",
       "text_sha256": "d624f557f05527c655bbcb26ccc7d42954a58bd2a69600f6534b2b7e34ab1f91",
-      "vector_row": 1024
+      "vector_row": 1025
     },
     {
       "passage_id": "parent:363713",
@@ -8264,7 +8272,7 @@
       "passage_kind": "parent",
       "record_id": "363713",
       "text_sha256": "6f1a87b900521412343963b49c6a97d8d0d8f2abcde87fe5e803996771d990a7",
-      "vector_row": 1025
+      "vector_row": 1026
     },
     {
       "passage_id": "parent:363715",
@@ -8272,7 +8280,7 @@
       "passage_kind": "parent",
       "record_id": "363715",
       "text_sha256": "9bd0ea5d99c648a888044ef35f9c08635a90210b6fd85d411323ca0c3094d897",
-      "vector_row": 1026
+      "vector_row": 1027
     },
     {
       "passage_id": "parent:363729",
@@ -8280,7 +8288,15 @@
       "passage_kind": "parent",
       "record_id": "363729",
       "text_sha256": "c7300d5bc4a70a4f152172e530acab673b1528339acb37a2c76b8a409e04ea54",
-      "vector_row": 1027
+      "vector_row": 1028
+    },
+    {
+      "passage_id": "parent:363737",
+      "parent_id": "363737",
+      "passage_kind": "parent",
+      "record_id": "363737",
+      "text_sha256": "6fe25d3520842c25183d61aeaf34ba807c7cf3de81da6ad7afe696fbbbf122e5",
+      "vector_row": 1029
     },
     {
       "passage_id": "parent:363738",
@@ -8288,7 +8304,7 @@
       "passage_kind": "parent",
       "record_id": "363738",
       "text_sha256": "6a51d67e36ccfb9dcf33a63b894a991eacdec6c311345fee1752a3726a8b75a9",
-      "vector_row": 1028
+      "vector_row": 1030
     },
     {
       "passage_id": "parent:363745",
@@ -8296,7 +8312,7 @@
       "passage_kind": "parent",
       "record_id": "363745",
       "text_sha256": "05c0171c9942973f6f10e47605c4be3a96796554d5200aae82780a62558141ae",
-      "vector_row": 1029
+      "vector_row": 1031
     },
     {
       "passage_id": "parent:363748",
@@ -8304,7 +8320,7 @@
       "passage_kind": "parent",
       "record_id": "363748",
       "text_sha256": "4520bbc49dc6db4c44852c7850b9c4bbe326880428f3c1bc553c860fbaad0df5",
-      "vector_row": 1030
+      "vector_row": 1032
     },
     {
       "passage_id": "parent:363751",
@@ -8312,7 +8328,7 @@
       "passage_kind": "parent",
       "record_id": "363751",
       "text_sha256": "ee41b0a7999a44add1b1d3e959db7f3341c315bade2f7325792a275fa8b17e23",
-      "vector_row": 1031
+      "vector_row": 1033
     },
     {
       "passage_id": "parent:363752",
@@ -8320,7 +8336,15 @@
       "passage_kind": "parent",
       "record_id": "363752",
       "text_sha256": "c6d3e7b1e8ef83b68c00315dec67bdc2f015af1a7ec9832e1ab84593c6818737",
-      "vector_row": 1032
+      "vector_row": 1034
+    },
+    {
+      "passage_id": "parent:363753",
+      "parent_id": "363753",
+      "passage_kind": "parent",
+      "record_id": "363753",
+      "text_sha256": "6b5c03845de7198a2f19a454791f6cf727bfb24860694197c73cdf57cde3840c",
+      "vector_row": 1035
     },
     {
       "passage_id": "parent:363777",
@@ -8328,7 +8352,7 @@
       "passage_kind": "parent",
       "record_id": "363777",
       "text_sha256": "e8f6a7d90a9e9b3eaea82e363ad5a469b556176e847bd2a80823b721b7f1abae",
-      "vector_row": 1033
+      "vector_row": 1036
     },
     {
       "passage_id": "parent:363781",
@@ -8336,7 +8360,7 @@
       "passage_kind": "parent",
       "record_id": "363781",
       "text_sha256": "e2dcb60c0de1b252ff680bc954a9c17d5b379fe484bb5b2befcc28a8363fabbe",
-      "vector_row": 1034
+      "vector_row": 1037
     },
     {
       "passage_id": "parent:363782",
@@ -8344,7 +8368,7 @@
       "passage_kind": "parent",
       "record_id": "363782",
       "text_sha256": "3cef68f3832f0fa50647492e5447d3c7d2be6d68866714ffd4216256df606624",
-      "vector_row": 1035
+      "vector_row": 1038
     },
     {
       "passage_id": "parent:363783",
@@ -8352,7 +8376,7 @@
       "passage_kind": "parent",
       "record_id": "363783",
       "text_sha256": "0a1ce9bdefff7abe7e436de95dad7d31954d557eb82fc7c4623f8cd8b2a35c07",
-      "vector_row": 1036
+      "vector_row": 1039
     },
     {
       "passage_id": "parent:363786",
@@ -8360,7 +8384,7 @@
       "passage_kind": "parent",
       "record_id": "363786",
       "text_sha256": "c46da20f3e4273dcd143b46b4fe30076e220b72126200a9a8d64d2d8c78efa6d",
-      "vector_row": 1037
+      "vector_row": 1040
     },
     {
       "passage_id": "parent:363789",
@@ -8368,7 +8392,7 @@
       "passage_kind": "parent",
       "record_id": "363789",
       "text_sha256": "65cc13136c3a9e5eab20fa5fca2dc76ca2e6c1438a076d42a08446eee7caf341",
-      "vector_row": 1038
+      "vector_row": 1041
     },
     {
       "passage_id": "parent:363791",
@@ -8376,7 +8400,7 @@
       "passage_kind": "parent",
       "record_id": "363791",
       "text_sha256": "69ffe99a22d090d2f8bbed9d6ea7e62822745c06beeef52bf0caaf36075f53a0",
-      "vector_row": 1039
+      "vector_row": 1042
     },
     {
       "passage_id": "parent:363792",
@@ -8384,7 +8408,7 @@
       "passage_kind": "parent",
       "record_id": "363792",
       "text_sha256": "63ef09b248f1d8580146aef9280c791c461020a9adeb43a4d3b267be47da0130",
-      "vector_row": 1040
+      "vector_row": 1043
     },
     {
       "passage_id": "parent:363799",
@@ -8392,7 +8416,7 @@
       "passage_kind": "parent",
       "record_id": "363799",
       "text_sha256": "e3bd07b0d6849f79c5b28589391d6500bc071aca7d5f8351773810e2821c5425",
-      "vector_row": 1041
+      "vector_row": 1044
     },
     {
       "passage_id": "parent:363800",
@@ -8400,7 +8424,7 @@
       "passage_kind": "parent",
       "record_id": "363800",
       "text_sha256": "863faaaa374ea4582307eea0aeca218a54f375eba7cf01872c7688b90908dc3a",
-      "vector_row": 1042
+      "vector_row": 1045
     },
     {
       "passage_id": "parent:363801",
@@ -8408,7 +8432,7 @@
       "passage_kind": "parent",
       "record_id": "363801",
       "text_sha256": "c0dac482e53a6f8441eee7d190d11c604eae5d69638527cf057dae03812fb852",
-      "vector_row": 1043
+      "vector_row": 1046
     },
     {
       "passage_id": "parent:363802",
@@ -8416,7 +8440,7 @@
       "passage_kind": "parent",
       "record_id": "363802",
       "text_sha256": "99c3de6283a55ae7b81aab3935b67b51d7c9dea3c3f0b981ffd66837b992bb87",
-      "vector_row": 1044
+      "vector_row": 1047
     },
     {
       "passage_id": "parent:363806",
@@ -8424,7 +8448,7 @@
       "passage_kind": "parent",
       "record_id": "363806",
       "text_sha256": "06a88245c01a73b6de6eb32e8b303b4b6029a5c62f58484bd4592a1d82a09304",
-      "vector_row": 1045
+      "vector_row": 1048
     },
     {
       "passage_id": "parent:363807",
@@ -8432,7 +8456,7 @@
       "passage_kind": "parent",
       "record_id": "363807",
       "text_sha256": "726d9472f16c35d2a79dd80e8de687e9a7d9539737730b93c4db0aaae6de336e",
-      "vector_row": 1046
+      "vector_row": 1049
     },
     {
       "passage_id": "parent:363808",
@@ -8440,7 +8464,7 @@
       "passage_kind": "parent",
       "record_id": "363808",
       "text_sha256": "aa76f64a451a56ce6e0af6ee26b904b4de76d57b7913f7e17fa4e521210dcb66",
-      "vector_row": 1047
+      "vector_row": 1050
     },
     {
       "passage_id": "parent:363809",
@@ -8448,7 +8472,7 @@
       "passage_kind": "parent",
       "record_id": "363809",
       "text_sha256": "fba59e6ddcbcabef3261ee90b2e01418042f6150ddfa360fba2f0d9e4afbc7c1",
-      "vector_row": 1048
+      "vector_row": 1051
     },
     {
       "passage_id": "parent:363810",
@@ -8456,7 +8480,7 @@
       "passage_kind": "parent",
       "record_id": "363810",
       "text_sha256": "8bc0e521026c306bc2e6d044dfb428d271569b438ecdf403b46d451ad8fb3dec",
-      "vector_row": 1049
+      "vector_row": 1052
     },
     {
       "passage_id": "parent:363811",
@@ -8464,7 +8488,7 @@
       "passage_kind": "parent",
       "record_id": "363811",
       "text_sha256": "c5080d2f5141e74412b10afda1f2129b705e6e1779b51d03f3bca529d7f69ce4",
-      "vector_row": 1050
+      "vector_row": 1053
     },
     {
       "passage_id": "parent:363812",
@@ -8472,7 +8496,7 @@
       "passage_kind": "parent",
       "record_id": "363812",
       "text_sha256": "7ca2d598aba414deb88ce7cefe8f0cb685285f8cbdbdb08ed61becd674378f3b",
-      "vector_row": 1051
+      "vector_row": 1054
     },
     {
       "passage_id": "parent:363813",
@@ -8480,7 +8504,7 @@
       "passage_kind": "parent",
       "record_id": "363813",
       "text_sha256": "07f7be33b1076ca8e8ad93589f66ed3bdcaf839e2fd6267a15c3e06ba4d9bfa1",
-      "vector_row": 1052
+      "vector_row": 1055
     },
     {
       "passage_id": "parent:363826",
@@ -8488,7 +8512,7 @@
       "passage_kind": "parent",
       "record_id": "363826",
       "text_sha256": "b9bd6a6317767b4df43b162b367fa1c3d17412ac4d15a337b818765c29b8a03b",
-      "vector_row": 1053
+      "vector_row": 1056
     },
     {
       "passage_id": "parent:363833",
@@ -8496,7 +8520,7 @@
       "passage_kind": "parent",
       "record_id": "363833",
       "text_sha256": "ff8f7a6b9030ff11739a9f6fc01f6afc8d94c96dc883bb6dc28915ed00eec8cd",
-      "vector_row": 1054
+      "vector_row": 1057
     },
     {
       "passage_id": "parent:363834",
@@ -8504,7 +8528,7 @@
       "passage_kind": "parent",
       "record_id": "363834",
       "text_sha256": "a4062945c46e069f7fa98b5ab62a151936e18f6e0f1bd9a84519bb2de5412c7b",
-      "vector_row": 1055
+      "vector_row": 1058
     },
     {
       "passage_id": "parent:363835",
@@ -8512,7 +8536,7 @@
       "passage_kind": "parent",
       "record_id": "363835",
       "text_sha256": "8a8217f077a103654354cd4e682dac7cb1cad4001863a03108420685498ec88c",
-      "vector_row": 1056
+      "vector_row": 1059
     },
     {
       "passage_id": "parent:363836",
@@ -8520,7 +8544,7 @@
       "passage_kind": "parent",
       "record_id": "363836",
       "text_sha256": "dd696b892bc42a4aa7367e059b13e7225102dfeb098a24bfffc33bdb5ef24304",
-      "vector_row": 1057
+      "vector_row": 1060
     },
     {
       "passage_id": "parent:363837",
@@ -8528,7 +8552,7 @@
       "passage_kind": "parent",
       "record_id": "363837",
       "text_sha256": "51ba48b6f6264500dacb4ca74816c6d98905ec62c76211cc08be7b912b17b389",
-      "vector_row": 1058
+      "vector_row": 1061
     },
     {
       "passage_id": "parent:363838",
@@ -8536,7 +8560,7 @@
       "passage_kind": "parent",
       "record_id": "363838",
       "text_sha256": "a1d5b909c481a74d6462d1ff003f8857a3ed0e4f3c28d1a96a383dd703f68adb",
-      "vector_row": 1059
+      "vector_row": 1062
     },
     {
       "passage_id": "parent:363839",
@@ -8544,7 +8568,7 @@
       "passage_kind": "parent",
       "record_id": "363839",
       "text_sha256": "2dd4bcc36e8e3a1a1010dc1c82a8502c971e9379b6996666d9a19ce4ac675de9",
-      "vector_row": 1060
+      "vector_row": 1063
     },
     {
       "passage_id": "parent:363840",
@@ -8552,7 +8576,7 @@
       "passage_kind": "parent",
       "record_id": "363840",
       "text_sha256": "6927ac57f9b083a387309493befc867919948ea3638ce5fad3b9208542cf2780",
-      "vector_row": 1061
+      "vector_row": 1064
     },
     {
       "passage_id": "parent:363841",
@@ -8560,7 +8584,7 @@
       "passage_kind": "parent",
       "record_id": "363841",
       "text_sha256": "4977e9c0aa4e9f9fdeace849fb879b927ead5666a28ea3dc0e66e3e5f75f46ec",
-      "vector_row": 1062
+      "vector_row": 1065
     },
     {
       "passage_id": "parent:363842",
@@ -8568,7 +8592,7 @@
       "passage_kind": "parent",
       "record_id": "363842",
       "text_sha256": "13e6641c95ae251b45db016e560393f9601206b5f1a3dc89183a290b1d6ec9f9",
-      "vector_row": 1063
+      "vector_row": 1066
     },
     {
       "passage_id": "parent:363844",
@@ -8576,7 +8600,7 @@
       "passage_kind": "parent",
       "record_id": "363844",
       "text_sha256": "8b37ecab7bc68ff79fab291fed2b631d20371e32a0d6d3508ac2e54aa83e3514",
-      "vector_row": 1064
+      "vector_row": 1067
     },
     {
       "passage_id": "parent:363845",
@@ -8584,7 +8608,7 @@
       "passage_kind": "parent",
       "record_id": "363845",
       "text_sha256": "e53ea436a9d5d6fd275248350583043f8ca1789f4d2e00d8a46bc7298a5b69af",
-      "vector_row": 1065
+      "vector_row": 1068
     },
     {
       "passage_id": "parent:363848",
@@ -8592,7 +8616,7 @@
       "passage_kind": "parent",
       "record_id": "363848",
       "text_sha256": "df3ba90c7c364a72a3da12b976a3a7df6992c7e105084b4e97c6fc6dbe5d0274",
-      "vector_row": 1066
+      "vector_row": 1069
     },
     {
       "passage_id": "parent:363849",
@@ -8600,7 +8624,7 @@
       "passage_kind": "parent",
       "record_id": "363849",
       "text_sha256": "5d5c2d72b9f9dcbe8678c639a0450c32d9bb0d065738f5662d09f8ff13b3d542",
-      "vector_row": 1067
+      "vector_row": 1070
     },
     {
       "passage_id": "parent:363850",
@@ -8608,7 +8632,7 @@
       "passage_kind": "parent",
       "record_id": "363850",
       "text_sha256": "a867b140a539ffa417e4d58310e4ab2c6963b6eaae0bed5aa7247e5d19f7f4d3",
-      "vector_row": 1068
+      "vector_row": 1071
     },
     {
       "passage_id": "parent:363851",
@@ -8616,7 +8640,7 @@
       "passage_kind": "parent",
       "record_id": "363851",
       "text_sha256": "44aba2d097a2e6e273f74a32cb83dbf6711aa5d23d0e002e042a17ed5b23f380",
-      "vector_row": 1069
+      "vector_row": 1072
     },
     {
       "passage_id": "parent:363855",
@@ -8624,7 +8648,7 @@
       "passage_kind": "parent",
       "record_id": "363855",
       "text_sha256": "0d9e7b526bd6c4e99040159b810b7bb51ee12e962919cb71f8a34089ff4675e1",
-      "vector_row": 1070
+      "vector_row": 1073
     },
     {
       "passage_id": "parent:363857",
@@ -8632,7 +8656,7 @@
       "passage_kind": "parent",
       "record_id": "363857",
       "text_sha256": "242069705885cf76541205b3e5e87fc5f85c4f62eb232b1f649c181d015fbfee",
-      "vector_row": 1071
+      "vector_row": 1074
     },
     {
       "passage_id": "parent:363858",
@@ -8640,7 +8664,7 @@
       "passage_kind": "parent",
       "record_id": "363858",
       "text_sha256": "b686cec77d1d913ff361baeeb32bab6b39a40a990812916ae931ad7a0065e6d3",
-      "vector_row": 1072
+      "vector_row": 1075
     },
     {
       "passage_id": "parent:363859",
@@ -8648,7 +8672,7 @@
       "passage_kind": "parent",
       "record_id": "363859",
       "text_sha256": "89b7bcf85a1181b527c87a0a64bfedf0d9ceca6e0be4094584fadf6021506b4b",
-      "vector_row": 1073
+      "vector_row": 1076
     },
     {
       "passage_id": "parent:363860",
@@ -8656,7 +8680,7 @@
       "passage_kind": "parent",
       "record_id": "363860",
       "text_sha256": "3ccc7a40672d568b5ce1382453e7236945aa8d3a79a2ec98684f453b8a44caea",
-      "vector_row": 1074
+      "vector_row": 1077
     },
     {
       "passage_id": "parent:363861",
@@ -8664,7 +8688,7 @@
       "passage_kind": "parent",
       "record_id": "363861",
       "text_sha256": "9793ea52ffb6be836846b1041145b88eb60065a8a22e72dd1bf036a6fb3344b6",
-      "vector_row": 1075
+      "vector_row": 1078
     },
     {
       "passage_id": "parent:363862",
@@ -8672,7 +8696,7 @@
       "passage_kind": "parent",
       "record_id": "363862",
       "text_sha256": "0ce3a94c91fb45ec378ff6f1bf7e03090443ffc0519aea3d43d5b95a02953f56",
-      "vector_row": 1076
+      "vector_row": 1079
     },
     {
       "passage_id": "parent:363863",
@@ -8680,7 +8704,7 @@
       "passage_kind": "parent",
       "record_id": "363863",
       "text_sha256": "3633150540fe720a9c6c574f5b9be92a2ac2f361d1f9e469d7a5d21bc682d827",
-      "vector_row": 1077
+      "vector_row": 1080
     },
     {
       "passage_id": "parent:363872",
@@ -8688,7 +8712,7 @@
       "passage_kind": "parent",
       "record_id": "363872",
       "text_sha256": "3d6ed6039a87863cf36a79ed74780a81eac1f1a35b3affe63fc13f1a4b4045c9",
-      "vector_row": 1078
+      "vector_row": 1081
     },
     {
       "passage_id": "parent:363873",
@@ -8696,7 +8720,7 @@
       "passage_kind": "parent",
       "record_id": "363873",
       "text_sha256": "cbe0dc9b7b144bda203fcf213227d37c758c29fa441b1c5cd0bb871adb824bd4",
-      "vector_row": 1079
+      "vector_row": 1082
     },
     {
       "passage_id": "parent:363874",
@@ -8704,7 +8728,7 @@
       "passage_kind": "parent",
       "record_id": "363874",
       "text_sha256": "9f6e6c986a8eaa5e1a56de8033700de86d4bccb69cb622010857ce87a8257498",
-      "vector_row": 1080
+      "vector_row": 1083
     },
     {
       "passage_id": "parent:363875",
@@ -8712,7 +8736,7 @@
       "passage_kind": "parent",
       "record_id": "363875",
       "text_sha256": "bbc326b8318a2f5486826a4d347bf62c01ffa55fea919c4f8054446040e9f86b",
-      "vector_row": 1081
+      "vector_row": 1084
     },
     {
       "passage_id": "parent:363876",
@@ -8720,7 +8744,7 @@
       "passage_kind": "parent",
       "record_id": "363876",
       "text_sha256": "4fdc196d0751033625dcf05a632918ca59c1d269361320f0b7110ac721ab431f",
-      "vector_row": 1082
+      "vector_row": 1085
     },
     {
       "passage_id": "parent:363877",
@@ -8728,7 +8752,7 @@
       "passage_kind": "parent",
       "record_id": "363877",
       "text_sha256": "ea7cbd3347610cb3c41d4772efa85b708a1836c578186faf909747bf7f7a0ee2",
-      "vector_row": 1083
+      "vector_row": 1086
     },
     {
       "passage_id": "parent:363878",
@@ -8736,7 +8760,7 @@
       "passage_kind": "parent",
       "record_id": "363878",
       "text_sha256": "db454f8c2f81f1a02e89b2c5e78fd473477f66703828d92c2366420d429c03d4",
-      "vector_row": 1084
+      "vector_row": 1087
     },
     {
       "passage_id": "parent:363899",
@@ -8744,7 +8768,7 @@
       "passage_kind": "parent",
       "record_id": "363899",
       "text_sha256": "1a76bf9eabee3376ae9d1960531499051e0e9cd6265d6b02ee88b5ed1c79a96d",
-      "vector_row": 1085
+      "vector_row": 1088
     },
     {
       "passage_id": "parent:363905",
@@ -8752,7 +8776,7 @@
       "passage_kind": "parent",
       "record_id": "363905",
       "text_sha256": "4117bc7f6ad6952fe5c3d2048a9d4b426b59829c41766aab93fb720b97d7de59",
-      "vector_row": 1086
+      "vector_row": 1089
     },
     {
       "passage_id": "parent:363906",
@@ -8760,7 +8784,7 @@
       "passage_kind": "parent",
       "record_id": "363906",
       "text_sha256": "4ae20e4a4f6b45113870641654f19d1d7e618e3014b1e751328a0459ffafebff",
-      "vector_row": 1087
+      "vector_row": 1090
     },
     {
       "passage_id": "parent:363912",
@@ -8768,7 +8792,7 @@
       "passage_kind": "parent",
       "record_id": "363912",
       "text_sha256": "8562fc26cccebd8d770458fbdd4d684d650f0c33c21b626a3cb905e173cc2b37",
-      "vector_row": 1088
+      "vector_row": 1091
     },
     {
       "passage_id": "parent:363915",
@@ -8776,7 +8800,7 @@
       "passage_kind": "parent",
       "record_id": "363915",
       "text_sha256": "e531e2da1af5c2953f9aae95f8899dda7b446c9a5ce5fc36d86f3ab7a4dba51f",
-      "vector_row": 1089
+      "vector_row": 1092
     },
     {
       "passage_id": "parent:363917",
@@ -8784,7 +8808,7 @@
       "passage_kind": "parent",
       "record_id": "363917",
       "text_sha256": "3513b628bce938fb43bb28625a59bae9bb64ce7da9d24ce0d8a1c1684af6af33",
-      "vector_row": 1090
+      "vector_row": 1093
     },
     {
       "passage_id": "parent:363926",
@@ -8792,7 +8816,7 @@
       "passage_kind": "parent",
       "record_id": "363926",
       "text_sha256": "85c1b01ebeadd60b8c9741a8d6742e63da2db748380a6e948b119e8a75531275",
-      "vector_row": 1091
+      "vector_row": 1094
     },
     {
       "passage_id": "parent:363936",
@@ -8800,7 +8824,7 @@
       "passage_kind": "parent",
       "record_id": "363936",
       "text_sha256": "a51190f917cb9b755501db7a0414ae4900289bdb687a6e7d71371a71355a1582",
-      "vector_row": 1092
+      "vector_row": 1095
     },
     {
       "passage_id": "parent:363939",
@@ -8808,7 +8832,7 @@
       "passage_kind": "parent",
       "record_id": "363939",
       "text_sha256": "1b78619866589ae810fc774902a2b42c9e04dcdff921739e31b46892214e4cc4",
-      "vector_row": 1093
+      "vector_row": 1096
     },
     {
       "passage_id": "parent:363940",
@@ -8816,7 +8840,7 @@
       "passage_kind": "parent",
       "record_id": "363940",
       "text_sha256": "b7d3dda8304a220c1b1b454f9ad1e45b6be11237892b9640683a726fa35720f8",
-      "vector_row": 1094
+      "vector_row": 1097
     },
     {
       "passage_id": "parent:363942",
@@ -8824,7 +8848,7 @@
       "passage_kind": "parent",
       "record_id": "363942",
       "text_sha256": "a5db9a81fdd0211de623610be209b4d9c80749c8e83a8be94f6b2343b9d7fe4a",
-      "vector_row": 1095
+      "vector_row": 1098
     },
     {
       "passage_id": "parent:363943",
@@ -8832,7 +8856,7 @@
       "passage_kind": "parent",
       "record_id": "363943",
       "text_sha256": "ea0cb6c1ec0050c5d3edf6767fff828138cd1ae10ca30ed1589bfed184da58d7",
-      "vector_row": 1096
+      "vector_row": 1099
     },
     {
       "passage_id": "parent:363944",
@@ -8840,7 +8864,7 @@
       "passage_kind": "parent",
       "record_id": "363944",
       "text_sha256": "5f9eb10c0bac51246892736c426b5660c54f6af5fb4eeef6be23685cd35bd6c3",
-      "vector_row": 1097
+      "vector_row": 1100
     },
     {
       "passage_id": "parent:363945",
@@ -8848,7 +8872,7 @@
       "passage_kind": "parent",
       "record_id": "363945",
       "text_sha256": "221f2508df88a06a79714da088576b8655075f004323d4c0d854cbdc68660023",
-      "vector_row": 1098
+      "vector_row": 1101
     },
     {
       "passage_id": "parent:363946",
@@ -8856,7 +8880,7 @@
       "passage_kind": "parent",
       "record_id": "363946",
       "text_sha256": "6806ba88ef49d9e98ce07c90518988c398f3caee1f2e8cd7193a3798a46b1d20",
-      "vector_row": 1099
+      "vector_row": 1102
     },
     {
       "passage_id": "parent:363948",
@@ -8864,7 +8888,7 @@
       "passage_kind": "parent",
       "record_id": "363948",
       "text_sha256": "cfc2bb0a2c1af72b78e869e03b1b73083386ad019ae255e580c4468c12fae9a3",
-      "vector_row": 1100
+      "vector_row": 1103
     },
     {
       "passage_id": "parent:363956",
@@ -8872,7 +8896,7 @@
       "passage_kind": "parent",
       "record_id": "363956",
       "text_sha256": "f6be64c8476f6ea08f39c6e72d90b340b1da3405f644e4c1a8d4f54afef71be1",
-      "vector_row": 1101
+      "vector_row": 1104
     },
     {
       "passage_id": "parent:363958",
@@ -8880,7 +8904,15 @@
       "passage_kind": "parent",
       "record_id": "363958",
       "text_sha256": "2fcc3980e7511933b5a1157a3ff766467c63daa8265aca7e7432c5b2e5e9150e",
-      "vector_row": 1102
+      "vector_row": 1105
+    },
+    {
+      "passage_id": "parent:363961",
+      "parent_id": "363961",
+      "passage_kind": "parent",
+      "record_id": "363961",
+      "text_sha256": "02fb71dd85b6fd8fa1d8595ff31e7ed31c619cd9216004a99537aa59db0bfc84",
+      "vector_row": 1106
     },
     {
       "passage_id": "parent:363962",
@@ -8888,7 +8920,7 @@
       "passage_kind": "parent",
       "record_id": "363962",
       "text_sha256": "9f1e1226a55ecc5711cb5996bac46a48ea48c6878da9cffb545423f933a12789",
-      "vector_row": 1103
+      "vector_row": 1107
     },
     {
       "passage_id": "parent:363967",
@@ -8896,7 +8928,7 @@
       "passage_kind": "parent",
       "record_id": "363967",
       "text_sha256": "96a8b10904ff844a62ac887199eab04c38dcfd3def4168edf713ad3cf168a8dc",
-      "vector_row": 1104
+      "vector_row": 1108
     },
     {
       "passage_id": "parent:363968",
@@ -8904,7 +8936,7 @@
       "passage_kind": "parent",
       "record_id": "363968",
       "text_sha256": "efc198ec6067eb63f2427aa93650a5affaae7eefa04ee4148c931374601f78ed",
-      "vector_row": 1105
+      "vector_row": 1109
     },
     {
       "passage_id": "parent:363969",
@@ -8912,7 +8944,7 @@
       "passage_kind": "parent",
       "record_id": "363969",
       "text_sha256": "39aeb1c788454524ca7b3e3f1d6dcb5d21011a7e7db501b1d18eff91f323b58b",
-      "vector_row": 1106
+      "vector_row": 1110
     },
     {
       "passage_id": "parent:363970",
@@ -8920,7 +8952,7 @@
       "passage_kind": "parent",
       "record_id": "363970",
       "text_sha256": "92233d1d87483d3fc27b8eb8849715a125aee83d03d2952ff46d8ccf7377a799",
-      "vector_row": 1107
+      "vector_row": 1111
     },
     {
       "passage_id": "parent:363971",
@@ -8928,7 +8960,7 @@
       "passage_kind": "parent",
       "record_id": "363971",
       "text_sha256": "5bdce34fabe089bfd75057c8eb1f49a0db0ee37400bc7a5c7af75929f4ac649f",
-      "vector_row": 1108
+      "vector_row": 1112
     },
     {
       "passage_id": "parent:363972",
@@ -8936,7 +8968,7 @@
       "passage_kind": "parent",
       "record_id": "363972",
       "text_sha256": "5f65b76618614a834127c5b14189b42507e02095177e7f3939061ac78aa3486e",
-      "vector_row": 1109
+      "vector_row": 1113
     },
     {
       "passage_id": "parent:363973",
@@ -8944,7 +8976,7 @@
       "passage_kind": "parent",
       "record_id": "363973",
       "text_sha256": "311332dd646e7fa40e2a876f3cdc4ca69b2c0dc72219eb4f4266978deac96872",
-      "vector_row": 1110
+      "vector_row": 1114
     },
     {
       "passage_id": "parent:363974",
@@ -8952,7 +8984,7 @@
       "passage_kind": "parent",
       "record_id": "363974",
       "text_sha256": "963b9edb367cefadf94a03a41fc4259c3917c310d608ffc7cc4eb53c450fa171",
-      "vector_row": 1111
+      "vector_row": 1115
     },
     {
       "passage_id": "parent:363975",
@@ -8960,7 +8992,7 @@
       "passage_kind": "parent",
       "record_id": "363975",
       "text_sha256": "beb189d5df82dfe5e735740baa10e72ee8dc7cbccb2401a3032c799609758b96",
-      "vector_row": 1112
+      "vector_row": 1116
     },
     {
       "passage_id": "parent:363976",
@@ -8968,7 +9000,7 @@
       "passage_kind": "parent",
       "record_id": "363976",
       "text_sha256": "cbf6ef2f10340436972fb15b24d23413145c898d4cc58a1e8817c8d3057ebb61",
-      "vector_row": 1113
+      "vector_row": 1117
     },
     {
       "passage_id": "parent:363978",
@@ -8976,7 +9008,7 @@
       "passage_kind": "parent",
       "record_id": "363978",
       "text_sha256": "6fe869e8e6c86d88a62d528e049f17b1b191f3e79077dcebfeda20c0726521af",
-      "vector_row": 1114
+      "vector_row": 1118
     },
     {
       "passage_id": "parent:363985",
@@ -8984,7 +9016,7 @@
       "passage_kind": "parent",
       "record_id": "363985",
       "text_sha256": "21b02819b87b5dad4331dcf50c1ab22a234f1f94b3b7cc89c7ec5b2bf79b7632",
-      "vector_row": 1115
+      "vector_row": 1119
     },
     {
       "passage_id": "parent:363986",
@@ -8992,7 +9024,7 @@
       "passage_kind": "parent",
       "record_id": "363986",
       "text_sha256": "54141fee6ce43155160b1b33f9ad45f295b6e9190ab13dd4b9e3c9e6289fc7cc",
-      "vector_row": 1116
+      "vector_row": 1120
     },
     {
       "passage_id": "parent:363991",
@@ -9000,7 +9032,7 @@
       "passage_kind": "parent",
       "record_id": "363991",
       "text_sha256": "cbe09e7dfd32c1930f3db2717018436b2330be9553ba2b9d9f7ac7e478a73e2c",
-      "vector_row": 1117
+      "vector_row": 1121
     },
     {
       "passage_id": "parent:363993",
@@ -9008,7 +9040,7 @@
       "passage_kind": "parent",
       "record_id": "363993",
       "text_sha256": "4fd45bbbf507977ee3409fdc1373a5c57024d3507781b92ea05736ca267cfb94",
-      "vector_row": 1118
+      "vector_row": 1122
     },
     {
       "passage_id": "parent:364003",
@@ -9016,7 +9048,7 @@
       "passage_kind": "parent",
       "record_id": "364003",
       "text_sha256": "6200cc3293d680ce6fae90f882fb576f88243ee8338fc793438baa451a476d07",
-      "vector_row": 1119
+      "vector_row": 1123
     },
     {
       "passage_id": "parent:364006",
@@ -9024,7 +9056,7 @@
       "passage_kind": "parent",
       "record_id": "364006",
       "text_sha256": "604241656db473dcde89a6f3b19cef6dd530cd77ba3dbb0a1cdd6b7e5399f862",
-      "vector_row": 1120
+      "vector_row": 1124
     },
     {
       "passage_id": "parent:364013",
@@ -9032,7 +9064,7 @@
       "passage_kind": "parent",
       "record_id": "364013",
       "text_sha256": "91d401e86957a341527ee828940ca45e8b6d3a8c4c5ceb685a9bb98a0dd7f81e",
-      "vector_row": 1121
+      "vector_row": 1125
     },
     {
       "passage_id": "parent:364018",
@@ -9040,7 +9072,7 @@
       "passage_kind": "parent",
       "record_id": "364018",
       "text_sha256": "20affd2dce862ef39e2277d74e198874abc4f46397a5b03655f82ec1e65af9a2",
-      "vector_row": 1122
+      "vector_row": 1126
     },
     {
       "passage_id": "parent:364019",
@@ -9048,7 +9080,7 @@
       "passage_kind": "parent",
       "record_id": "364019",
       "text_sha256": "adb8fb9354a37546b9556ab5a3816a824f291be797ceb6300926bf0370b6e16f",
-      "vector_row": 1123
+      "vector_row": 1127
     },
     {
       "passage_id": "parent:364021",
@@ -9056,7 +9088,7 @@
       "passage_kind": "parent",
       "record_id": "364021",
       "text_sha256": "70ccc48a419b326ea76f55c739ddfbaf1b19f74a6a816b7f1a59d607e7c03191",
-      "vector_row": 1124
+      "vector_row": 1128
     },
     {
       "passage_id": "parent:364022",
@@ -9064,7 +9096,7 @@
       "passage_kind": "parent",
       "record_id": "364022",
       "text_sha256": "3bd9034b45285c676c7b0625395de26d3df51911da9ab5281575fa16c5672410",
-      "vector_row": 1125
+      "vector_row": 1129
     },
     {
       "passage_id": "parent:364027",
@@ -9072,7 +9104,7 @@
       "passage_kind": "parent",
       "record_id": "364027",
       "text_sha256": "742f1366106e3cd9ad067e879396f20b0367a85fedd05fa1e0acc37304a39629",
-      "vector_row": 1126
+      "vector_row": 1130
     },
     {
       "passage_id": "parent:364028",
@@ -9080,7 +9112,7 @@
       "passage_kind": "parent",
       "record_id": "364028",
       "text_sha256": "930cb06587b7d33c409012b6a7bc48caad25c0b29c9154eee13130841093a6a5",
-      "vector_row": 1127
+      "vector_row": 1131
     },
     {
       "passage_id": "parent:364030",
@@ -9088,7 +9120,7 @@
       "passage_kind": "parent",
       "record_id": "364030",
       "text_sha256": "f5eb698a79ff75a0add7125194696d719a894bdc993faf21d9731535881d364c",
-      "vector_row": 1128
+      "vector_row": 1132
     },
     {
       "passage_id": "parent:364031",
@@ -9096,7 +9128,7 @@
       "passage_kind": "parent",
       "record_id": "364031",
       "text_sha256": "bba23ffe00b15f8a14b735b68dbb456a384a0f5735c5c857d05ae3f321b5d8ea",
-      "vector_row": 1129
+      "vector_row": 1133
     },
     {
       "passage_id": "parent:364032",
@@ -9104,7 +9136,7 @@
       "passage_kind": "parent",
       "record_id": "364032",
       "text_sha256": "29ec3aff01843c080e3bde997bcf510b049e4d324bff94c66940f5bd61a406e8",
-      "vector_row": 1130
+      "vector_row": 1134
     },
     {
       "passage_id": "parent:364033",
@@ -9112,7 +9144,7 @@
       "passage_kind": "parent",
       "record_id": "364033",
       "text_sha256": "86a2dd5c532d305f9be0710439cbbd9f3406bf021feb1690830118e13c5dfb8c",
-      "vector_row": 1131
+      "vector_row": 1135
     },
     {
       "passage_id": "parent:364039",
@@ -9120,7 +9152,7 @@
       "passage_kind": "parent",
       "record_id": "364039",
       "text_sha256": "f8c177d66d7e406c3aa8760efbc1e6dbe78994f5173f29a5921d4c22515f21f6",
-      "vector_row": 1132
+      "vector_row": 1136
     },
     {
       "passage_id": "parent:364055",
@@ -9128,7 +9160,15 @@
       "passage_kind": "parent",
       "record_id": "364055",
       "text_sha256": "659d9f30caa7d5c23144d91e66d83f5f5dfb1e30d04c20c50c1321ac818bcc17",
-      "vector_row": 1133
+      "vector_row": 1137
+    },
+    {
+      "passage_id": "parent:364056",
+      "parent_id": "364056",
+      "passage_kind": "parent",
+      "record_id": "364056",
+      "text_sha256": "3f662340af767900b80e7a052d63426f250c3ce2ca5d9513d10ebca3b918d34b",
+      "vector_row": 1138
     },
     {
       "passage_id": "parent:364065",
@@ -9136,7 +9176,7 @@
       "passage_kind": "parent",
       "record_id": "364065",
       "text_sha256": "75d9f88580f35b186d88630e04724541b466f370ea7fbec74dc263e629542931",
-      "vector_row": 1134
+      "vector_row": 1139
     },
     {
       "passage_id": "parent:364066",
@@ -9144,7 +9184,7 @@
       "passage_kind": "parent",
       "record_id": "364066",
       "text_sha256": "1e15a491c36d707befce311daefad65af617debafe4e7ac5cedf600885bf13db",
-      "vector_row": 1135
+      "vector_row": 1140
     },
     {
       "passage_id": "parent:364069",
@@ -9152,7 +9192,7 @@
       "passage_kind": "parent",
       "record_id": "364069",
       "text_sha256": "2106fcd5012f429abcb04eac733106bdff82ae1db7070d8b1deb4cc419281997",
-      "vector_row": 1136
+      "vector_row": 1141
     },
     {
       "passage_id": "parent:364097",
@@ -9160,7 +9200,7 @@
       "passage_kind": "parent",
       "record_id": "364097",
       "text_sha256": "39f5761e7d90f2475ff5e835c21c8f921679759d02bab4f36d80fd0e491fe629",
-      "vector_row": 1137
+      "vector_row": 1142
     },
     {
       "passage_id": "parent:364099",
@@ -9168,7 +9208,7 @@
       "passage_kind": "parent",
       "record_id": "364099",
       "text_sha256": "fd4f68a357ca09d46b3768c11014fe7277283c29bd335e43ba1c3a7c96c0de55",
-      "vector_row": 1138
+      "vector_row": 1143
     },
     {
       "passage_id": "parent:364112",
@@ -9176,7 +9216,7 @@
       "passage_kind": "parent",
       "record_id": "364112",
       "text_sha256": "eebfc52231434b6ae9230d2f6d9121c0fa4fa316217587ded2f5ed9f4b5ce67e",
-      "vector_row": 1139
+      "vector_row": 1144
     },
     {
       "passage_id": "parent:364113",
@@ -9184,7 +9224,7 @@
       "passage_kind": "parent",
       "record_id": "364113",
       "text_sha256": "17ce323094f958de697f26c70f949404b1f903570d81c21c304e4cb676b144a7",
-      "vector_row": 1140
+      "vector_row": 1145
     },
     {
       "passage_id": "parent:364114",
@@ -9192,7 +9232,7 @@
       "passage_kind": "parent",
       "record_id": "364114",
       "text_sha256": "1e055628ae4301be091421be6c2e25c12e3d23c83c10150784aceda41509238a",
-      "vector_row": 1141
+      "vector_row": 1146
     },
     {
       "passage_id": "parent:364115",
@@ -9200,7 +9240,7 @@
       "passage_kind": "parent",
       "record_id": "364115",
       "text_sha256": "08ae2c4eac826d24204cda86ed3cedae163d11e41ac11ec7f156461c1c470cd2",
-      "vector_row": 1142
+      "vector_row": 1147
     },
     {
       "passage_id": "parent:364116",
@@ -9208,7 +9248,7 @@
       "passage_kind": "parent",
       "record_id": "364116",
       "text_sha256": "a0a26f29078a0c5878fc43d05ad3f7ef1ff7917b9e288d29819eb51aad14267f",
-      "vector_row": 1143
+      "vector_row": 1148
     },
     {
       "passage_id": "parent:364117",
@@ -9216,7 +9256,7 @@
       "passage_kind": "parent",
       "record_id": "364117",
       "text_sha256": "d9611fb0af0b4469e00196d2751503fa0ca716bacce6976049d45da523ef0ccb",
-      "vector_row": 1144
+      "vector_row": 1149
     },
     {
       "passage_id": "parent:364118",
@@ -9224,7 +9264,7 @@
       "passage_kind": "parent",
       "record_id": "364118",
       "text_sha256": "cee6874b9ac487a3fc8ac79f3492d04ae1e33b4c304ecd98edf283da705bdee4",
-      "vector_row": 1145
+      "vector_row": 1150
     },
     {
       "passage_id": "parent:364119",
@@ -9232,7 +9272,7 @@
       "passage_kind": "parent",
       "record_id": "364119",
       "text_sha256": "3096781dbeb9eacd5232f53c8d7a7bbc249361851a165661cd62a8d03e3dcce9",
-      "vector_row": 1146
+      "vector_row": 1151
     },
     {
       "passage_id": "parent:364120",
@@ -9240,7 +9280,7 @@
       "passage_kind": "parent",
       "record_id": "364120",
       "text_sha256": "107378e03b6d8ab65ef9042000652974e093ace487f49d96e21d3eec9def562a",
-      "vector_row": 1147
+      "vector_row": 1152
     },
     {
       "passage_id": "parent:364121",
@@ -9248,7 +9288,7 @@
       "passage_kind": "parent",
       "record_id": "364121",
       "text_sha256": "12a647092a3adc5aa2de58df1c86c51ddb0302d1c90affb983793ac08ea0976c",
-      "vector_row": 1148
+      "vector_row": 1153
     },
     {
       "passage_id": "parent:364123",
@@ -9256,7 +9296,7 @@
       "passage_kind": "parent",
       "record_id": "364123",
       "text_sha256": "0e317488c01a5aff56f50bccc529595f86d592566cf91164c7b9df9beea76bd5",
-      "vector_row": 1149
+      "vector_row": 1154
     },
     {
       "passage_id": "parent:364124",
@@ -9264,7 +9304,7 @@
       "passage_kind": "parent",
       "record_id": "364124",
       "text_sha256": "6d5fc1c9d3934f34a0cec66d95766e2b441d5fc41b51c1cde863c5ff9c200c9d",
-      "vector_row": 1150
+      "vector_row": 1155
     },
     {
       "passage_id": "parent:364126",
@@ -9272,7 +9312,7 @@
       "passage_kind": "parent",
       "record_id": "364126",
       "text_sha256": "8f06d2d25b330b78c7a8345e8f0ff5ddbef3f3107fa0b25a73dc9e70e088abd3",
-      "vector_row": 1151
+      "vector_row": 1156
     },
     {
       "passage_id": "parent:364127",
@@ -9280,7 +9320,7 @@
       "passage_kind": "parent",
       "record_id": "364127",
       "text_sha256": "be18a4f653a097ab549907d5a36b1d0521b6f6c1fded59a52c6ed7c98277b3b9",
-      "vector_row": 1152
+      "vector_row": 1157
     },
     {
       "passage_id": "parent:364128",
@@ -9288,7 +9328,7 @@
       "passage_kind": "parent",
       "record_id": "364128",
       "text_sha256": "e710bead8ba5652b6fadcad1845c4d00e05747288e890a99f801b152c8d0dce9",
-      "vector_row": 1153
+      "vector_row": 1158
     },
     {
       "passage_id": "parent:364129",
@@ -9296,7 +9336,7 @@
       "passage_kind": "parent",
       "record_id": "364129",
       "text_sha256": "17f7f8d71549915350c1de7afde1ae5be7e4fe6080111ba72d319fe247073dec",
-      "vector_row": 1154
+      "vector_row": 1159
     },
     {
       "passage_id": "parent:364130",
@@ -9304,7 +9344,7 @@
       "passage_kind": "parent",
       "record_id": "364130",
       "text_sha256": "f843f0c8ad7c4e47e166412886af4f30e7ce768ff7fbf9c34ba73e216a8ac90c",
-      "vector_row": 1155
+      "vector_row": 1160
     },
     {
       "passage_id": "parent:364133",
@@ -9312,7 +9352,7 @@
       "passage_kind": "parent",
       "record_id": "364133",
       "text_sha256": "eaeb0d00eba394e1994f698cc993760542c5e4e3972c959ab6fa43771e116b85",
-      "vector_row": 1156
+      "vector_row": 1161
     },
     {
       "passage_id": "parent:364134",
@@ -9320,7 +9360,7 @@
       "passage_kind": "parent",
       "record_id": "364134",
       "text_sha256": "d96e6fea19cf7acad3852875215b76e166fbb2734b8cafb6122f67499fde6cea",
-      "vector_row": 1157
+      "vector_row": 1162
     },
     {
       "passage_id": "parent:364142",
@@ -9328,7 +9368,7 @@
       "passage_kind": "parent",
       "record_id": "364142",
       "text_sha256": "15ee87a375d33b470dca848ff2f704971c8c1d9af9b4fce6765667795ce20d85",
-      "vector_row": 1158
+      "vector_row": 1163
     },
     {
       "passage_id": "parent:364144",
@@ -9336,7 +9376,7 @@
       "passage_kind": "parent",
       "record_id": "364144",
       "text_sha256": "98301a7cb4aa6385d2de75f66915a007baebb29cd36eab0c46458850d9475416",
-      "vector_row": 1159
+      "vector_row": 1164
     },
     {
       "passage_id": "parent:364145",
@@ -9344,7 +9384,7 @@
       "passage_kind": "parent",
       "record_id": "364145",
       "text_sha256": "181eb50d984270f491923c069c470b3b9c3335fce7cafbd6fde3cc8176fd984c",
-      "vector_row": 1160
+      "vector_row": 1165
     },
     {
       "passage_id": "parent:364147",
@@ -9352,7 +9392,7 @@
       "passage_kind": "parent",
       "record_id": "364147",
       "text_sha256": "26b5b686ebc08541817e71c82e081f7ee38405e63d5c6d1735b770b57aba93d1",
-      "vector_row": 1161
+      "vector_row": 1166
     },
     {
       "passage_id": "parent:364150",
@@ -9360,7 +9400,7 @@
       "passage_kind": "parent",
       "record_id": "364150",
       "text_sha256": "0c9a83351e7e700c203d7ee9b8f3f41b9047427f9e3b93f1f924a2ac134c86fb",
-      "vector_row": 1162
+      "vector_row": 1167
     },
     {
       "passage_id": "parent:364151",
@@ -9368,7 +9408,7 @@
       "passage_kind": "parent",
       "record_id": "364151",
       "text_sha256": "e0bfdbdd2351e558373cd00a7d26fc78ea71828927d2803ced07d4fe44bb566f",
-      "vector_row": 1163
+      "vector_row": 1168
     },
     {
       "passage_id": "parent:364152",
@@ -9376,7 +9416,7 @@
       "passage_kind": "parent",
       "record_id": "364152",
       "text_sha256": "8c7ae905ca33016e73936f6b7ac6a9bb7772ad602284541323e4ef4d1d65e0fb",
-      "vector_row": 1164
+      "vector_row": 1169
     },
     {
       "passage_id": "parent:364153",
@@ -9384,7 +9424,7 @@
       "passage_kind": "parent",
       "record_id": "364153",
       "text_sha256": "3d7a3e9f6d63ae6fb9f2bbd7368bb92573b786bc2bb685f73864e82b825a732b",
-      "vector_row": 1165
+      "vector_row": 1170
     },
     {
       "passage_id": "parent:364156",
@@ -9392,7 +9432,7 @@
       "passage_kind": "parent",
       "record_id": "364156",
       "text_sha256": "06685827d4721b228f736c65304f5e1a21c4f583cabd4c0eee81174c549bc4ef",
-      "vector_row": 1166
+      "vector_row": 1171
     },
     {
       "passage_id": "parent:364160",
@@ -9400,7 +9440,7 @@
       "passage_kind": "parent",
       "record_id": "364160",
       "text_sha256": "50b5b0a66ccf346be55bccbccf331f8c2aa167569a6d61cfa7035a3665668dac",
-      "vector_row": 1167
+      "vector_row": 1172
     },
     {
       "passage_id": "parent:364164",
@@ -9408,7 +9448,7 @@
       "passage_kind": "parent",
       "record_id": "364164",
       "text_sha256": "ec563fd845558776d405d46298f78809185ab703d5f5e73d1fee23e3b1891b6a",
-      "vector_row": 1168
+      "vector_row": 1173
     },
     {
       "passage_id": "parent:364165",
@@ -9416,7 +9456,7 @@
       "passage_kind": "parent",
       "record_id": "364165",
       "text_sha256": "672d3d08cee74c945a3baf21c19db65b3b296571dfcad3a6e3333000a89f02a2",
-      "vector_row": 1169
+      "vector_row": 1174
     },
     {
       "passage_id": "parent:364171",
@@ -9424,7 +9464,7 @@
       "passage_kind": "parent",
       "record_id": "364171",
       "text_sha256": "cea6a49f7c24e30128e352db0b4eb91a0b8e5421151b0e1b39e1e14c2069c865",
-      "vector_row": 1170
+      "vector_row": 1175
     },
     {
       "passage_id": "parent:364172",
@@ -9432,7 +9472,7 @@
       "passage_kind": "parent",
       "record_id": "364172",
       "text_sha256": "73ba14612b9a835fc5347ef092288ad8296dabea5e80d69a4283edef44726881",
-      "vector_row": 1171
+      "vector_row": 1176
     },
     {
       "passage_id": "parent:364173",
@@ -9440,7 +9480,7 @@
       "passage_kind": "parent",
       "record_id": "364173",
       "text_sha256": "9c0947449968f31333b0538fc0f38b4fe3c9a525b112f0d2db2fbf135c472ff8",
-      "vector_row": 1172
+      "vector_row": 1177
     },
     {
       "passage_id": "parent:364174",
@@ -9448,7 +9488,7 @@
       "passage_kind": "parent",
       "record_id": "364174",
       "text_sha256": "8f346c20eaf658eb20b92fd6d0b5340e99049fffeb60b0be4355ea17abf442dd",
-      "vector_row": 1173
+      "vector_row": 1178
     },
     {
       "passage_id": "parent:364187",
@@ -9456,7 +9496,7 @@
       "passage_kind": "parent",
       "record_id": "364187",
       "text_sha256": "ef52a4f6c541bdb97018540ecbb00f83ab5524c7485748896af9bc133dc1bc31",
-      "vector_row": 1174
+      "vector_row": 1179
     },
     {
       "passage_id": "parent:364188",
@@ -9464,7 +9504,7 @@
       "passage_kind": "parent",
       "record_id": "364188",
       "text_sha256": "b1ae78d591e8884f596a852e64069eb539b7109fe0e0acecf1342b2ca00e8bb4",
-      "vector_row": 1175
+      "vector_row": 1180
     },
     {
       "passage_id": "parent:364194",
@@ -9472,7 +9512,7 @@
       "passage_kind": "parent",
       "record_id": "364194",
       "text_sha256": "8b8467be692fe4d71c099a418cb1f2a9ac629db67931a6e2dff986b967f8ee6e",
-      "vector_row": 1176
+      "vector_row": 1181
     },
     {
       "passage_id": "parent:364195",
@@ -9480,7 +9520,7 @@
       "passage_kind": "parent",
       "record_id": "364195",
       "text_sha256": "c981011c95528b4694ef10cbebbaa4034bb2d1d8a9b64788dc57291f39528dae",
-      "vector_row": 1177
+      "vector_row": 1182
     },
     {
       "passage_id": "parent:364196",
@@ -9488,7 +9528,7 @@
       "passage_kind": "parent",
       "record_id": "364196",
       "text_sha256": "f718168d23b68ed9a0fac9cb3859833e7cca4acc90252dd7a05d38298956bafd",
-      "vector_row": 1178
+      "vector_row": 1183
     },
     {
       "passage_id": "parent:364198",
@@ -9496,7 +9536,7 @@
       "passage_kind": "parent",
       "record_id": "364198",
       "text_sha256": "f13537a5e61c5eb4afc9c8bfcce0511fdb23bf57c64af80cd33affd3c89d142c",
-      "vector_row": 1179
+      "vector_row": 1184
     },
     {
       "passage_id": "parent:364199",
@@ -9504,7 +9544,7 @@
       "passage_kind": "parent",
       "record_id": "364199",
       "text_sha256": "86292fefa86dbbf672d45d3d350a6f9867be911f880aa251764fe58c368d4d34",
-      "vector_row": 1180
+      "vector_row": 1185
     },
     {
       "passage_id": "parent:364200",
@@ -9512,7 +9552,7 @@
       "passage_kind": "parent",
       "record_id": "364200",
       "text_sha256": "db784486fda6db2872cec39ec8481c8bbe61deb47134ed9ed418cdf0f821888a",
-      "vector_row": 1181
+      "vector_row": 1186
     },
     {
       "passage_id": "parent:364201",
@@ -9520,7 +9560,7 @@
       "passage_kind": "parent",
       "record_id": "364201",
       "text_sha256": "1cc79a850035eb7a0e04412276275155548a92020bc39a82878ec48103f9cdc6",
-      "vector_row": 1182
+      "vector_row": 1187
     },
     {
       "passage_id": "parent:364202",
@@ -9528,7 +9568,7 @@
       "passage_kind": "parent",
       "record_id": "364202",
       "text_sha256": "f08ab289cab524ae21aca15c861f3b57ee723858749aae1e5a699764e6f45aba",
-      "vector_row": 1183
+      "vector_row": 1188
     },
     {
       "passage_id": "parent:364205",
@@ -9536,7 +9576,7 @@
       "passage_kind": "parent",
       "record_id": "364205",
       "text_sha256": "bd1bf07af74e91d9f150a9cab673d39ae01c7ae8ae9160371ff79b9be576a2eb",
-      "vector_row": 1184
+      "vector_row": 1189
     },
     {
       "passage_id": "parent:364206",
@@ -9544,7 +9584,7 @@
       "passage_kind": "parent",
       "record_id": "364206",
       "text_sha256": "4cf44e103a00ee0427251030ebb231e598e2a872384a514c296fd926c7943103",
-      "vector_row": 1185
+      "vector_row": 1190
     },
     {
       "passage_id": "parent:364212",
@@ -9552,7 +9592,7 @@
       "passage_kind": "parent",
       "record_id": "364212",
       "text_sha256": "4a353d1bd6537cfebfc958bfec84b1b1a6789c4346669a855996d12036023fed",
-      "vector_row": 1186
+      "vector_row": 1191
     },
     {
       "passage_id": "parent:364213",
@@ -9560,7 +9600,7 @@
       "passage_kind": "parent",
       "record_id": "364213",
       "text_sha256": "93292e2cdbe2c6e5860a883e10da22579ab07b05c3098e5c9b38e67aa9b1f08f",
-      "vector_row": 1187
+      "vector_row": 1192
     },
     {
       "passage_id": "parent:364214",
@@ -9568,7 +9608,7 @@
       "passage_kind": "parent",
       "record_id": "364214",
       "text_sha256": "1f752b1214fd23d66182833078eb2f59cb07882529b89e2cd784bfa7bcca7f2a",
-      "vector_row": 1188
+      "vector_row": 1193
     },
     {
       "passage_id": "parent:364215",
@@ -9576,7 +9616,7 @@
       "passage_kind": "parent",
       "record_id": "364215",
       "text_sha256": "6ced6eb5aa0e8d24a35b4e0d177839d9bd59f6a313aa67b009c4111e6706fddc",
-      "vector_row": 1189
+      "vector_row": 1194
     },
     {
       "passage_id": "parent:364217",
@@ -9584,7 +9624,7 @@
       "passage_kind": "parent",
       "record_id": "364217",
       "text_sha256": "a94e4d15bd6d863848c24e65f9395d57c17200ee6f64c0bdf369e07630a1374b",
-      "vector_row": 1190
+      "vector_row": 1195
     },
     {
       "passage_id": "parent:364218",
@@ -9592,7 +9632,7 @@
       "passage_kind": "parent",
       "record_id": "364218",
       "text_sha256": "13e504d07cdef9a13e45bec4d3943c47a798625cf6905b3033220023b5d905d8",
-      "vector_row": 1191
+      "vector_row": 1196
     },
     {
       "passage_id": "parent:364219",
@@ -9600,7 +9640,7 @@
       "passage_kind": "parent",
       "record_id": "364219",
       "text_sha256": "70517a85cfebf9214812ae3ab3a061bf7cf9f190f565f31fb5a9f401dd005613",
-      "vector_row": 1192
+      "vector_row": 1197
     },
     {
       "passage_id": "parent:364221",
@@ -9608,7 +9648,7 @@
       "passage_kind": "parent",
       "record_id": "364221",
       "text_sha256": "06c67bd9215bd50c1f8ca7c52edab15d56c485329816cfc032af39fa05afefd5",
-      "vector_row": 1193
+      "vector_row": 1198
     },
     {
       "passage_id": "parent:364223",
@@ -9616,7 +9656,7 @@
       "passage_kind": "parent",
       "record_id": "364223",
       "text_sha256": "387e1d71913402f5c02f3e955458f946c26f4f045aeee852028e19405e0f65fa",
-      "vector_row": 1194
+      "vector_row": 1199
     },
     {
       "passage_id": "parent:364231",
@@ -9624,7 +9664,7 @@
       "passage_kind": "parent",
       "record_id": "364231",
       "text_sha256": "9f448088ae2cc3cb2d0123a8e4b8b1aeb90a329e38e8ad02fc7c57cddb4ec989",
-      "vector_row": 1195
+      "vector_row": 1200
     },
     {
       "passage_id": "parent:364232",
@@ -9632,7 +9672,7 @@
       "passage_kind": "parent",
       "record_id": "364232",
       "text_sha256": "71be201f7235799676236cff636a4b156e1b7455381246d92ef2c64ee3b8b70d",
-      "vector_row": 1196
+      "vector_row": 1201
     },
     {
       "passage_id": "parent:364241",
@@ -9640,7 +9680,7 @@
       "passage_kind": "parent",
       "record_id": "364241",
       "text_sha256": "8bb63c417d04602f69bd41a32297284d1c18873d1e5cf8b81f301f8a7091e3eb",
-      "vector_row": 1197
+      "vector_row": 1202
     },
     {
       "passage_id": "parent:364243",
@@ -9648,7 +9688,7 @@
       "passage_kind": "parent",
       "record_id": "364243",
       "text_sha256": "9abea093facd9b73e50c4cb6b1f0b358e9e9226cfb61cdb81d8bd19c8c5eaf4f",
-      "vector_row": 1198
+      "vector_row": 1203
     },
     {
       "passage_id": "parent:364244",
@@ -9656,7 +9696,7 @@
       "passage_kind": "parent",
       "record_id": "364244",
       "text_sha256": "496853fae7413e41bbd5f719c4ef8649f8523ea3eaecdacf7ded7d1bf2e75204",
-      "vector_row": 1199
+      "vector_row": 1204
     },
     {
       "passage_id": "parent:364245",
@@ -9664,7 +9704,7 @@
       "passage_kind": "parent",
       "record_id": "364245",
       "text_sha256": "ed67c385c0a3de1b1b529df67e2259eee0fa6f2956f83e668cb88ebe32c0521a",
-      "vector_row": 1200
+      "vector_row": 1205
     },
     {
       "passage_id": "parent:364247",
@@ -9672,7 +9712,7 @@
       "passage_kind": "parent",
       "record_id": "364247",
       "text_sha256": "fabdb7585b7b38e869e2362b9f0fefba994ee9c60b848affcd92671149734fea",
-      "vector_row": 1201
+      "vector_row": 1206
     },
     {
       "passage_id": "parent:364251",
@@ -9680,7 +9720,7 @@
       "passage_kind": "parent",
       "record_id": "364251",
       "text_sha256": "48f4589db05e3fcededd967e873917b89c9321b09e02044d9f3762f4a4e32549",
-      "vector_row": 1202
+      "vector_row": 1207
     },
     {
       "passage_id": "parent:364252",
@@ -9688,7 +9728,7 @@
       "passage_kind": "parent",
       "record_id": "364252",
       "text_sha256": "9082b1de3b51745f65278362eab34af5269079c99bb808fe4fcd301aa7c60f94",
-      "vector_row": 1203
+      "vector_row": 1208
     },
     {
       "passage_id": "parent:364255",
@@ -9696,7 +9736,7 @@
       "passage_kind": "parent",
       "record_id": "364255",
       "text_sha256": "cf280604e02f3c6c2193bbdfbdffce871d159bd24bea5f58e7ffa00211303eb0",
-      "vector_row": 1204
+      "vector_row": 1209
     },
     {
       "passage_id": "parent:364263",
@@ -9704,7 +9744,7 @@
       "passage_kind": "parent",
       "record_id": "364263",
       "text_sha256": "32e02cee1e50a90f1b0fd5cf4ba2647811fe710c0694a2f7c22a3bb4915caa2a",
-      "vector_row": 1205
+      "vector_row": 1210
     },
     {
       "passage_id": "parent:364265",
@@ -9712,7 +9752,7 @@
       "passage_kind": "parent",
       "record_id": "364265",
       "text_sha256": "ae6a3c2b115e2e8e829f3d1a8e3316f833e65aea68391fe876dc39badcf26eb7",
-      "vector_row": 1206
+      "vector_row": 1211
     },
     {
       "passage_id": "parent:364268",
@@ -9720,7 +9760,7 @@
       "passage_kind": "parent",
       "record_id": "364268",
       "text_sha256": "d74bdf48a526f41767f43254c2d306ff402b91021a80e325ba729a59762b7075",
-      "vector_row": 1207
+      "vector_row": 1212
     },
     {
       "passage_id": "parent:364269",
@@ -9728,7 +9768,7 @@
       "passage_kind": "parent",
       "record_id": "364269",
       "text_sha256": "0ab1171922f29402eb89e1d966d1b6b9f8950a8a1d2f2b0da12b030ec5b3a553",
-      "vector_row": 1208
+      "vector_row": 1213
     },
     {
       "passage_id": "parent:364270",
@@ -9736,7 +9776,7 @@
       "passage_kind": "parent",
       "record_id": "364270",
       "text_sha256": "c07e36a0a4e70c88d37dffb5115e612f0053bdb59df899879720b3ed5b5e23e0",
-      "vector_row": 1209
+      "vector_row": 1214
     },
     {
       "passage_id": "parent:364271",
@@ -9744,7 +9784,7 @@
       "passage_kind": "parent",
       "record_id": "364271",
       "text_sha256": "68a3eb8e0b1de8395e05978289707ec1fc19037e48564eaa15318b297f322099",
-      "vector_row": 1210
+      "vector_row": 1215
     },
     {
       "passage_id": "parent:364277",
@@ -9752,7 +9792,7 @@
       "passage_kind": "parent",
       "record_id": "364277",
       "text_sha256": "047b08d4100a1f67e55ee24a87699cc9107d663452fb7f7db06e2c9d4007a73f",
-      "vector_row": 1211
+      "vector_row": 1216
     },
     {
       "passage_id": "parent:364278",
@@ -9760,7 +9800,7 @@
       "passage_kind": "parent",
       "record_id": "364278",
       "text_sha256": "4a14253e9fd238741984b7b4a7560b2bca6d1566550880db28ccbaa80c5066c5",
-      "vector_row": 1212
+      "vector_row": 1217
     },
     {
       "passage_id": "parent:364279",
@@ -9768,7 +9808,7 @@
       "passage_kind": "parent",
       "record_id": "364279",
       "text_sha256": "ee362673c7a98bc54ba9479564d7c8be7e2e0a7c76e2ee2f512cdc5f1fa96629",
-      "vector_row": 1213
+      "vector_row": 1218
     },
     {
       "passage_id": "parent:364280",
@@ -9776,7 +9816,7 @@
       "passage_kind": "parent",
       "record_id": "364280",
       "text_sha256": "c4294262c0929a131a66777e14f51b3113e5901ca0f62d6a12df03c656c3a6eb",
-      "vector_row": 1214
+      "vector_row": 1219
     },
     {
       "passage_id": "parent:364290",
@@ -9784,7 +9824,7 @@
       "passage_kind": "parent",
       "record_id": "364290",
       "text_sha256": "5b629a716c83b2c5afb38eafa6b3e5f7defc00351a5de0fefcf8cfb32b3ed911",
-      "vector_row": 1215
+      "vector_row": 1220
     },
     {
       "passage_id": "parent:364291",
@@ -9792,15 +9832,7 @@
       "passage_kind": "parent",
       "record_id": "364291",
       "text_sha256": "633d6a680ce711007dcaa2db15723786ec454c4486d805bdb472536de680144f",
-      "vector_row": 1216
-    },
-    {
-      "passage_id": "parent:364293",
-      "parent_id": "364293",
-      "passage_kind": "parent",
-      "record_id": "364293",
-      "text_sha256": "de9671ff3ea174980b7bd70b5fd1943377066d9031783fa92e99514c530cc251",
-      "vector_row": 1217
+      "vector_row": 1221
     },
     {
       "passage_id": "parent:364294",
@@ -9808,7 +9840,7 @@
       "passage_kind": "parent",
       "record_id": "364294",
       "text_sha256": "fa1bcb84e0d01ff2d2b0f1291249ff5bc5846716aa5d3e47fc5680c08041b437",
-      "vector_row": 1218
+      "vector_row": 1222
     },
     {
       "passage_id": "parent:364298",
@@ -9816,7 +9848,7 @@
       "passage_kind": "parent",
       "record_id": "364298",
       "text_sha256": "57ada7a40ce53cd3b5da0340626df91294bf8bd21af4a59a2a6c75d71fdddcdc",
-      "vector_row": 1219
+      "vector_row": 1223
     },
     {
       "passage_id": "parent:364299",
@@ -9824,7 +9856,7 @@
       "passage_kind": "parent",
       "record_id": "364299",
       "text_sha256": "e8f6a7d90a9e9b3eaea82e363ad5a469b556176e847bd2a80823b721b7f1abae",
-      "vector_row": 1220
+      "vector_row": 1224
     },
     {
       "passage_id": "parent:364301",
@@ -9832,7 +9864,7 @@
       "passage_kind": "parent",
       "record_id": "364301",
       "text_sha256": "d9126612870fbaf0468c47d198f9ee619b0eef2bcac83c236d091b9c3ed98c88",
-      "vector_row": 1221
+      "vector_row": 1225
     },
     {
       "passage_id": "parent:364302",
@@ -9840,7 +9872,7 @@
       "passage_kind": "parent",
       "record_id": "364302",
       "text_sha256": "f7b33755e11871d5a2e78ee47299da7ea2f64ca816dda3a359a930c3e4d44d36",
-      "vector_row": 1222
+      "vector_row": 1226
     },
     {
       "passage_id": "parent:364303",
@@ -9848,7 +9880,7 @@
       "passage_kind": "parent",
       "record_id": "364303",
       "text_sha256": "56ac7b34cc2382c9538ee5bab95cd8f852fe9aadc7fd4b07dcb60c9455ce6fee",
-      "vector_row": 1223
+      "vector_row": 1227
     },
     {
       "passage_id": "parent:364304",
@@ -9856,7 +9888,7 @@
       "passage_kind": "parent",
       "record_id": "364304",
       "text_sha256": "0d011a378fd78f7a90364c2581e8f01104435a83dca69b7e1476e60c55699260",
-      "vector_row": 1224
+      "vector_row": 1228
     },
     {
       "passage_id": "parent:364305",
@@ -9864,7 +9896,7 @@
       "passage_kind": "parent",
       "record_id": "364305",
       "text_sha256": "dc1b719e4d9df2861e80316729485427eeb231c27bc3eb422e588dd41161f9f5",
-      "vector_row": 1225
+      "vector_row": 1229
     },
     {
       "passage_id": "parent:364307",
@@ -9872,7 +9904,7 @@
       "passage_kind": "parent",
       "record_id": "364307",
       "text_sha256": "8a6e785768d4c44f280562256d244677bf53a0f540ec875dc435d9944f099acd",
-      "vector_row": 1226
+      "vector_row": 1230
     },
     {
       "passage_id": "parent:364308",
@@ -9880,7 +9912,7 @@
       "passage_kind": "parent",
       "record_id": "364308",
       "text_sha256": "b06dc0315abeadd0b0f9d037944cd726fd2f40c92284db2b844d91dcbf06e917",
-      "vector_row": 1227
+      "vector_row": 1231
     },
     {
       "passage_id": "parent:364309",
@@ -9888,7 +9920,7 @@
       "passage_kind": "parent",
       "record_id": "364309",
       "text_sha256": "657e3b1daae63c7464053fcbb27fa3103b5b8c97d7011a7146329ff462fe27b6",
-      "vector_row": 1228
+      "vector_row": 1232
     },
     {
       "passage_id": "parent:364310",
@@ -9896,7 +9928,7 @@
       "passage_kind": "parent",
       "record_id": "364310",
       "text_sha256": "7620ffca2e022bb68dcc01f25ca571000fd518011cc17c4ee4fce50786e4e7b7",
-      "vector_row": 1229
+      "vector_row": 1233
     },
     {
       "passage_id": "parent:364311",
@@ -9904,7 +9936,7 @@
       "passage_kind": "parent",
       "record_id": "364311",
       "text_sha256": "86c87ca3deeeec1a26947e84925335ffd60b3cec63eb0684b1315e6bf8ebdd39",
-      "vector_row": 1230
+      "vector_row": 1234
     },
     {
       "passage_id": "parent:364312",
@@ -9912,7 +9944,7 @@
       "passage_kind": "parent",
       "record_id": "364312",
       "text_sha256": "9156e7acad8201618d1babde98ab251d9de913793d8484c971434b88575fced6",
-      "vector_row": 1231
+      "vector_row": 1235
     },
     {
       "passage_id": "parent:364313",
@@ -9920,7 +9952,7 @@
       "passage_kind": "parent",
       "record_id": "364313",
       "text_sha256": "27733cabe48b95422e912f9e547cd65869aae822d22522919bf1b8905c488a95",
-      "vector_row": 1232
+      "vector_row": 1236
     },
     {
       "passage_id": "parent:364314",
@@ -9928,7 +9960,7 @@
       "passage_kind": "parent",
       "record_id": "364314",
       "text_sha256": "71ce2535ccf6be2dc59e82a20bae2b9d1a32d8471f6369672aa72e2a6cdd20ee",
-      "vector_row": 1233
+      "vector_row": 1237
     },
     {
       "passage_id": "parent:364322",
@@ -9936,7 +9968,7 @@
       "passage_kind": "parent",
       "record_id": "364322",
       "text_sha256": "7bb263a80fef75efd1391b7d130caf97b21ff581da067a110f0bcc36c8a21c21",
-      "vector_row": 1234
+      "vector_row": 1238
     },
     {
       "passage_id": "parent:364328",
@@ -9944,7 +9976,7 @@
       "passage_kind": "parent",
       "record_id": "364328",
       "text_sha256": "651f30b72805fbc050fa8a3ae6b29d89b16c286c7746535a37acca6e198fe19c",
-      "vector_row": 1235
+      "vector_row": 1239
     },
     {
       "passage_id": "parent:364329",
@@ -9952,7 +9984,7 @@
       "passage_kind": "parent",
       "record_id": "364329",
       "text_sha256": "3c0d8bff3e030806b84c8e4dfa031717dc003e2b8eead0fc67d8231976a26823",
-      "vector_row": 1236
+      "vector_row": 1240
     },
     {
       "passage_id": "parent:364330",
@@ -9960,7 +9992,7 @@
       "passage_kind": "parent",
       "record_id": "364330",
       "text_sha256": "d1842518cdea15fb412cc4436a7969c3495b3987bbd361292f5b2067df1ad1d1",
-      "vector_row": 1237
+      "vector_row": 1241
     },
     {
       "passage_id": "parent:364332",
@@ -9968,7 +10000,7 @@
       "passage_kind": "parent",
       "record_id": "364332",
       "text_sha256": "bbff1f619f4bc898aabaef8cd39e495d5f956d683ac9b0a38755423e8a2ce36e",
-      "vector_row": 1238
+      "vector_row": 1242
     },
     {
       "passage_id": "parent:364333",
@@ -9976,7 +10008,7 @@
       "passage_kind": "parent",
       "record_id": "364333",
       "text_sha256": "02d01e2e6de2bc4a7e44d1adcaed161d3a964c6e30890b5dcc893f65ea0d9480",
-      "vector_row": 1239
+      "vector_row": 1243
     },
     {
       "passage_id": "parent:364337",
@@ -9984,7 +10016,7 @@
       "passage_kind": "parent",
       "record_id": "364337",
       "text_sha256": "203f3ad2cc2d01ed69f303e4e7ec38ae4c00b4a4a5f6e672a239941f0748d51d",
-      "vector_row": 1240
+      "vector_row": 1244
     },
     {
       "passage_id": "parent:364338",
@@ -9992,7 +10024,7 @@
       "passage_kind": "parent",
       "record_id": "364338",
       "text_sha256": "20e8d50515e7d387de35a5c7d10abc9150bce71fdccd554c9ddd541d1f6ee33b",
-      "vector_row": 1241
+      "vector_row": 1245
     },
     {
       "passage_id": "parent:364339",
@@ -10000,7 +10032,7 @@
       "passage_kind": "parent",
       "record_id": "364339",
       "text_sha256": "60b427212364ebba608f7d03730d3f7640a23f697bfb883d969ab8367e443199",
-      "vector_row": 1242
+      "vector_row": 1246
     },
     {
       "passage_id": "parent:364340",
@@ -10008,7 +10040,7 @@
       "passage_kind": "parent",
       "record_id": "364340",
       "text_sha256": "555687b20ac52d59229d5f7e5afa928d264714b783d24cbd5c8860d5487df41d",
-      "vector_row": 1243
+      "vector_row": 1247
     },
     {
       "passage_id": "parent:364341",
@@ -10016,7 +10048,7 @@
       "passage_kind": "parent",
       "record_id": "364341",
       "text_sha256": "ae1412563c6a90caff92555b21856f17699c38dd384d984d788aeb300e12e9d3",
-      "vector_row": 1244
+      "vector_row": 1248
     },
     {
       "passage_id": "parent:364343",
@@ -10024,7 +10056,7 @@
       "passage_kind": "parent",
       "record_id": "364343",
       "text_sha256": "f492ad5185351e348f69296a6017939aaffff6aa4285977ab7783eede5b46094",
-      "vector_row": 1245
+      "vector_row": 1249
     },
     {
       "passage_id": "parent:364344",
@@ -10032,7 +10064,7 @@
       "passage_kind": "parent",
       "record_id": "364344",
       "text_sha256": "c9c5b90f1947f14e95613fc82e4f0665cd0bb1b4909cb56b24d818838030f871",
-      "vector_row": 1246
+      "vector_row": 1250
     },
     {
       "passage_id": "parent:364345",
@@ -10040,7 +10072,7 @@
       "passage_kind": "parent",
       "record_id": "364345",
       "text_sha256": "5a59fc2d71fa9dc4675baea3688689c770aeae87ecd434eccf039180c0ea5adf",
-      "vector_row": 1247
+      "vector_row": 1251
     },
     {
       "passage_id": "parent:364346",
@@ -10048,7 +10080,7 @@
       "passage_kind": "parent",
       "record_id": "364346",
       "text_sha256": "af9461dc18b2ad7cbd11d316c1290f9c12ec2092cb5f5555afab4f6011dc25b5",
-      "vector_row": 1248
+      "vector_row": 1252
     },
     {
       "passage_id": "parent:364347",
@@ -10056,7 +10088,7 @@
       "passage_kind": "parent",
       "record_id": "364347",
       "text_sha256": "5f8a8f70b271ca31048e3d07082fba3dc94c332fd651e2f3cf168f28f59e3535",
-      "vector_row": 1249
+      "vector_row": 1253
     },
     {
       "passage_id": "parent:364349",
@@ -10064,7 +10096,7 @@
       "passage_kind": "parent",
       "record_id": "364349",
       "text_sha256": "26ed3f81c4e77cebe3781808c5ecb028b51aa024ad171af7bd1b1fb96a9901b9",
-      "vector_row": 1250
+      "vector_row": 1254
     },
     {
       "passage_id": "parent:364350",
@@ -10072,7 +10104,7 @@
       "passage_kind": "parent",
       "record_id": "364350",
       "text_sha256": "61fff323e2b5fe42e92b330197557cb59939d7ecda5c6e22f3a8ca5bc69d8077",
-      "vector_row": 1251
+      "vector_row": 1255
     },
     {
       "passage_id": "parent:364351",
@@ -10080,7 +10112,7 @@
       "passage_kind": "parent",
       "record_id": "364351",
       "text_sha256": "fc7404b27078a04341d7c8b84c05dcce7237d0c0ed629278fb16bf2972f9ced0",
-      "vector_row": 1252
+      "vector_row": 1256
     },
     {
       "passage_id": "parent:364358",
@@ -10088,7 +10120,7 @@
       "passage_kind": "parent",
       "record_id": "364358",
       "text_sha256": "7381cc77d60f0bc7cd27ecb2c5df8386b62059f64f4683e6e1a9bc80079a833e",
-      "vector_row": 1253
+      "vector_row": 1257
     },
     {
       "passage_id": "parent:364359",
@@ -10096,7 +10128,7 @@
       "passage_kind": "parent",
       "record_id": "364359",
       "text_sha256": "32e7e76d3f9f6518d04b1b6b6ccee6dfdf58e86ac827539d9151045b1dd50406",
-      "vector_row": 1254
+      "vector_row": 1258
     },
     {
       "passage_id": "parent:364360",
@@ -10104,7 +10136,7 @@
       "passage_kind": "parent",
       "record_id": "364360",
       "text_sha256": "6469a0624c2bfe79b161ab5d12d73fcb1e2f3ffb038a0e831762c351234db606",
-      "vector_row": 1255
+      "vector_row": 1259
     },
     {
       "passage_id": "parent:364361",
@@ -10112,7 +10144,7 @@
       "passage_kind": "parent",
       "record_id": "364361",
       "text_sha256": "e97ca8c0953c0f4bc51deaf8245a90d93671cdebed42a77ee6578fc5a06c4eea",
-      "vector_row": 1256
+      "vector_row": 1260
     },
     {
       "passage_id": "parent:364363",
@@ -10120,7 +10152,7 @@
       "passage_kind": "parent",
       "record_id": "364363",
       "text_sha256": "97d96e3f3e3f8acdde9381e2fe58305db7e695d081205ad57db1c163c84714a6",
-      "vector_row": 1257
+      "vector_row": 1261
     },
     {
       "passage_id": "parent:364364",
@@ -10128,7 +10160,7 @@
       "passage_kind": "parent",
       "record_id": "364364",
       "text_sha256": "39e022a522578c00f56ba9f16e64b05962e2e7aae8f0c8a6ad9cca18eb601450",
-      "vector_row": 1258
+      "vector_row": 1262
     },
     {
       "passage_id": "parent:364365",
@@ -10136,7 +10168,7 @@
       "passage_kind": "parent",
       "record_id": "364365",
       "text_sha256": "8a86e20e84df4345e6576ee5f8ab55bd340949007ff54c33eba58bd2400cff0c",
-      "vector_row": 1259
+      "vector_row": 1263
     },
     {
       "passage_id": "parent:364366",
@@ -10144,7 +10176,7 @@
       "passage_kind": "parent",
       "record_id": "364366",
       "text_sha256": "ccac7e3384409c8a038586a7587367a855294aee67f58be672d538da015a0ff2",
-      "vector_row": 1260
+      "vector_row": 1264
     },
     {
       "passage_id": "parent:364367",
@@ -10152,7 +10184,7 @@
       "passage_kind": "parent",
       "record_id": "364367",
       "text_sha256": "61932ff0264b1509e11f885e1e0f01e4999756a06caf4b3bdd2f024e8f80a7f3",
-      "vector_row": 1261
+      "vector_row": 1265
     },
     {
       "passage_id": "parent:364369",
@@ -10160,7 +10192,7 @@
       "passage_kind": "parent",
       "record_id": "364369",
       "text_sha256": "3346ad493160163aebbf042a6b8b50955f0165d50f390c7888b89ac295e232f0",
-      "vector_row": 1262
+      "vector_row": 1266
     },
     {
       "passage_id": "parent:364371",
@@ -10168,7 +10200,7 @@
       "passage_kind": "parent",
       "record_id": "364371",
       "text_sha256": "081aa00b250f294df9d327b2bfa3ee15b6a46f111d9811c09f7747a8d71a3abe",
-      "vector_row": 1263
+      "vector_row": 1267
     },
     {
       "passage_id": "parent:364375",
@@ -10176,7 +10208,7 @@
       "passage_kind": "parent",
       "record_id": "364375",
       "text_sha256": "2d3c070284c9b0bf588cd9d3d8ef06c39a552349a488593c74f411192c96bfbc",
-      "vector_row": 1264
+      "vector_row": 1268
     },
     {
       "passage_id": "parent:364376",
@@ -10184,7 +10216,7 @@
       "passage_kind": "parent",
       "record_id": "364376",
       "text_sha256": "d4232fb8fb0db8af1c8bf2f9d1055971d958a3658a5722340792c87d51e8ce4e",
-      "vector_row": 1265
+      "vector_row": 1269
     },
     {
       "passage_id": "parent:364377",
@@ -10192,7 +10224,7 @@
       "passage_kind": "parent",
       "record_id": "364377",
       "text_sha256": "7e594d9fc1b8ca580a477f219a042c5714eec54c3b0387af784ea65428933726",
-      "vector_row": 1266
+      "vector_row": 1270
     },
     {
       "passage_id": "parent:364378",
@@ -10200,7 +10232,7 @@
       "passage_kind": "parent",
       "record_id": "364378",
       "text_sha256": "dc93b485411e58d534a2544b30b83f2962e421e0616fb1b245abd55114ef63e1",
-      "vector_row": 1267
+      "vector_row": 1271
     },
     {
       "passage_id": "parent:364380",
@@ -10208,7 +10240,7 @@
       "passage_kind": "parent",
       "record_id": "364380",
       "text_sha256": "98f7b07837bc46e3cd92dddb383d590c5a60f9ecd7733980f81f0229e9a6bd7f",
-      "vector_row": 1268
+      "vector_row": 1272
     },
     {
       "passage_id": "parent:364383",
@@ -10216,7 +10248,7 @@
       "passage_kind": "parent",
       "record_id": "364383",
       "text_sha256": "9e9a59c133c32291c2c9ae94542fbf32b2c73878e6847a0d44c1c1c183e37aed",
-      "vector_row": 1269
+      "vector_row": 1273
     },
     {
       "passage_id": "parent:364392",
@@ -10224,7 +10256,7 @@
       "passage_kind": "parent",
       "record_id": "364392",
       "text_sha256": "3d99bacadc630eac2e263bf4470ce6aba22610c0d642848e68d18eb9f9a5e35f",
-      "vector_row": 1270
+      "vector_row": 1274
     },
     {
       "passage_id": "parent:364393",
@@ -10232,7 +10264,15 @@
       "passage_kind": "parent",
       "record_id": "364393",
       "text_sha256": "98dd57c5064247c26937d75c391c26cdd554d5e8d47e872add7f665a6455a8cc",
-      "vector_row": 1271
+      "vector_row": 1275
+    },
+    {
+      "passage_id": "parent:364394",
+      "parent_id": "364394",
+      "passage_kind": "parent",
+      "record_id": "364394",
+      "text_sha256": "5fd54b7a0b3b3dec802254bc1e468ec42e1809a875345b0efa3b79e982d452c6",
+      "vector_row": 1276
     },
     {
       "passage_id": "parent:364395",
@@ -10240,7 +10280,7 @@
       "passage_kind": "parent",
       "record_id": "364395",
       "text_sha256": "54813eb4c2f490c1b17abf233985d94da0dc776798c92a4c43f07c4918bf0cc9",
-      "vector_row": 1272
+      "vector_row": 1277
     },
     {
       "passage_id": "parent:364407",
@@ -10248,7 +10288,7 @@
       "passage_kind": "parent",
       "record_id": "364407",
       "text_sha256": "62c9f86463e27f1c0ee40051edabcde00f82762df6690487c0263e8cfecde8db",
-      "vector_row": 1273
+      "vector_row": 1278
     },
     {
       "passage_id": "parent:364408",
@@ -10256,7 +10296,7 @@
       "passage_kind": "parent",
       "record_id": "364408",
       "text_sha256": "1a7f5aaa0450cbfb804ec3598151e3f783636ef6febbb16c7dc890b2b56672e6",
-      "vector_row": 1274
+      "vector_row": 1279
     },
     {
       "passage_id": "parent:364409",
@@ -10264,7 +10304,7 @@
       "passage_kind": "parent",
       "record_id": "364409",
       "text_sha256": "83de05951634b004e1d945e06fbbefb315200f3373ce7601f65fe478c8638ff6",
-      "vector_row": 1275
+      "vector_row": 1280
     },
     {
       "passage_id": "parent:364410",
@@ -10272,7 +10312,7 @@
       "passage_kind": "parent",
       "record_id": "364410",
       "text_sha256": "d21754c1729bb765c1370de4a479c9c6ce5a60c08e6c16163a9a21d5583d768d",
-      "vector_row": 1276
+      "vector_row": 1281
     },
     {
       "passage_id": "parent:364411",
@@ -10280,7 +10320,7 @@
       "passage_kind": "parent",
       "record_id": "364411",
       "text_sha256": "e57623146f108b0c94e85e7c19c372e102b80a0ecb223a660af3086ddb6d8c52",
-      "vector_row": 1277
+      "vector_row": 1282
     },
     {
       "passage_id": "parent:364422",
@@ -10288,7 +10328,7 @@
       "passage_kind": "parent",
       "record_id": "364422",
       "text_sha256": "c7b0160e98b4ca003853699f745ee8210570d4bf71b4d5f80cc28056d1226745",
-      "vector_row": 1278
+      "vector_row": 1283
     },
     {
       "passage_id": "parent:364424",
@@ -10296,7 +10336,7 @@
       "passage_kind": "parent",
       "record_id": "364424",
       "text_sha256": "34a13562a6d469a6574ff0fbfd61f4311e4a2caf0111184fdaf2c564763f1e7f",
-      "vector_row": 1279
+      "vector_row": 1284
     },
     {
       "passage_id": "parent:364425",
@@ -10304,7 +10344,7 @@
       "passage_kind": "parent",
       "record_id": "364425",
       "text_sha256": "072956b16a370780abbddbab7580d46ad7a9480306d8872a670969581de0ee20",
-      "vector_row": 1280
+      "vector_row": 1285
     },
     {
       "passage_id": "parent:364426",
@@ -10312,7 +10352,7 @@
       "passage_kind": "parent",
       "record_id": "364426",
       "text_sha256": "837f1ebe75e4f9922423d443d207520863ad2fc7b6812b690f520838b6864c61",
-      "vector_row": 1281
+      "vector_row": 1286
     },
     {
       "passage_id": "parent:364430",
@@ -10320,7 +10360,7 @@
       "passage_kind": "parent",
       "record_id": "364430",
       "text_sha256": "eb73daf9708f8ff551fdfa4b05309dd0da4d302ddf71a07357bf7816ddca9a75",
-      "vector_row": 1282
+      "vector_row": 1287
     },
     {
       "passage_id": "parent:364431",
@@ -10328,7 +10368,7 @@
       "passage_kind": "parent",
       "record_id": "364431",
       "text_sha256": "2dde344163d9652c456f8042c242f5393fb6c6d14c97404cf49dbcf19afe0acf",
-      "vector_row": 1283
+      "vector_row": 1288
     },
     {
       "passage_id": "parent:364432",
@@ -10336,7 +10376,7 @@
       "passage_kind": "parent",
       "record_id": "364432",
       "text_sha256": "ac28cb69be95c28664921a52d48a921d4faecd9ac1aec975320bfb88236b1a82",
-      "vector_row": 1284
+      "vector_row": 1289
     },
     {
       "passage_id": "parent:364433",
@@ -10344,7 +10384,7 @@
       "passage_kind": "parent",
       "record_id": "364433",
       "text_sha256": "46cdf70ca65481fbd4ee6bc0e42a971367dbc3e635c5c08f8acdf2dd42e70305",
-      "vector_row": 1285
+      "vector_row": 1290
     },
     {
       "passage_id": "parent:364434",
@@ -10352,7 +10392,7 @@
       "passage_kind": "parent",
       "record_id": "364434",
       "text_sha256": "051e85cc34213a067b63ac163ce2a559e8442fba14561d86c39126a44c177533",
-      "vector_row": 1286
+      "vector_row": 1291
     },
     {
       "passage_id": "parent:364435",
@@ -10360,7 +10400,7 @@
       "passage_kind": "parent",
       "record_id": "364435",
       "text_sha256": "518c28bf3aa464faabf8048535c045ff59f1cc94b5ce42226a7495c65b617a6c",
-      "vector_row": 1287
+      "vector_row": 1292
     },
     {
       "passage_id": "parent:364448",
@@ -10368,7 +10408,7 @@
       "passage_kind": "parent",
       "record_id": "364448",
       "text_sha256": "39ea1af46784ad17919c5c9849eaa35b3712d89ad3f69dc11a4f81021b5a3bbb",
-      "vector_row": 1288
+      "vector_row": 1293
     },
     {
       "passage_id": "parent:364449",
@@ -10376,7 +10416,7 @@
       "passage_kind": "parent",
       "record_id": "364449",
       "text_sha256": "74a5fd4693a4462b9330a7c168f85d038da8a2bf159d5f27fcb6b213f3dcf473",
-      "vector_row": 1289
+      "vector_row": 1294
     },
     {
       "passage_id": "parent:364450",
@@ -10384,7 +10424,7 @@
       "passage_kind": "parent",
       "record_id": "364450",
       "text_sha256": "91a52384351896ec3df4ef98d2d21c21c9de0b1b130e34bc0c1c49146baf15ed",
-      "vector_row": 1290
+      "vector_row": 1295
     },
     {
       "passage_id": "parent:364451",
@@ -10392,7 +10432,7 @@
       "passage_kind": "parent",
       "record_id": "364451",
       "text_sha256": "c0a8f99320f54eac8903bca7873d9e98632968e34e88b3db7d2e51e9f614d9c6",
-      "vector_row": 1291
+      "vector_row": 1296
     },
     {
       "passage_id": "parent:364452",
@@ -10400,7 +10440,7 @@
       "passage_kind": "parent",
       "record_id": "364452",
       "text_sha256": "30e85970dfc71484d079e5e609efdc2d2f9c2ebdccc965bb86b40ce0d2e79847",
-      "vector_row": 1292
+      "vector_row": 1297
     },
     {
       "passage_id": "parent:364453",
@@ -10408,7 +10448,7 @@
       "passage_kind": "parent",
       "record_id": "364453",
       "text_sha256": "9bf100a45e53ddd262fafc5bf1fe46a89d7e9180ae5576cf2ef7a6b20dbac3f2",
-      "vector_row": 1293
+      "vector_row": 1298
     },
     {
       "passage_id": "parent:364454",
@@ -10416,7 +10456,7 @@
       "passage_kind": "parent",
       "record_id": "364454",
       "text_sha256": "2d4f44989fbb9a5ebccc23372ae73739655366897e9f5f77e0bc669aa5f5e0b9",
-      "vector_row": 1294
+      "vector_row": 1299
     },
     {
       "passage_id": "parent:364455",
@@ -10424,7 +10464,7 @@
       "passage_kind": "parent",
       "record_id": "364455",
       "text_sha256": "d0054dc174ad93aed5e3a15b8995d510f2966165681d1915bab16b5fd3927cb4",
-      "vector_row": 1295
+      "vector_row": 1300
     },
     {
       "passage_id": "parent:364456",
@@ -10432,7 +10472,7 @@
       "passage_kind": "parent",
       "record_id": "364456",
       "text_sha256": "aedb6b73952dd1e341c777602f72e4fff16349be15cb0e2847c29e14d2562d4f",
-      "vector_row": 1296
+      "vector_row": 1301
     },
     {
       "passage_id": "parent:364458",
@@ -10440,7 +10480,7 @@
       "passage_kind": "parent",
       "record_id": "364458",
       "text_sha256": "805a9aee636944b713e1c11cfb74490ed8abebb971096a77236bc6bea16d75fe",
-      "vector_row": 1297
+      "vector_row": 1302
     },
     {
       "passage_id": "parent:364459",
@@ -10448,7 +10488,63 @@
       "passage_kind": "parent",
       "record_id": "364459",
       "text_sha256": "5676279255fbdc702b7fe64c7ec07c95cf60947a19c382f3c5d0b7c502b6e4ff",
-      "vector_row": 1298
+      "vector_row": 1303
+    },
+    {
+      "passage_id": "parent:364462",
+      "parent_id": "364462",
+      "passage_kind": "parent",
+      "record_id": "364462",
+      "text_sha256": "730504ca88d5e882b0d8a3eda5343e0463dde07b3347fbf1ada1292c79def088",
+      "vector_row": 1304
+    },
+    {
+      "passage_id": "parent:364463",
+      "parent_id": "364463",
+      "passage_kind": "parent",
+      "record_id": "364463",
+      "text_sha256": "a3f7d9c0bb5f87f043293f5b4645eda0bb67aa991423e5003b0a14127700eaf0",
+      "vector_row": 1305
+    },
+    {
+      "passage_id": "parent:364464",
+      "parent_id": "364464",
+      "passage_kind": "parent",
+      "record_id": "364464",
+      "text_sha256": "5ff874c435ea028b5b00a80d96e5af1173d08ee873baaa1a11654bba278a65ca",
+      "vector_row": 1306
+    },
+    {
+      "passage_id": "parent:364465",
+      "parent_id": "364465",
+      "passage_kind": "parent",
+      "record_id": "364465",
+      "text_sha256": "7f155a5b7f6629f57af1ea381d94e9b474cc58bd53a09b382da89b4783208a2c",
+      "vector_row": 1307
+    },
+    {
+      "passage_id": "parent:364468",
+      "parent_id": "364468",
+      "passage_kind": "parent",
+      "record_id": "364468",
+      "text_sha256": "38d613fd14338a249c92fed2e703a6efd8b5e13d006b20a73617d29ea3fa6d57",
+      "vector_row": 1308
+    },
+    {
+      "passage_id": "parent:364469",
+      "parent_id": "364469",
+      "passage_kind": "parent",
+      "record_id": "364469",
+      "text_sha256": "26d65dbd6504e7ace4ad5518d461372a83aba3d715e0df4c07d5370b8ab6ecb3",
+      "vector_row": 1309
+    },
+    {
+      "passage_id": "parent:364470",
+      "parent_id": "364470",
+      "passage_kind": "parent",
+      "record_id": "364470",
+      "text_sha256": "75a65362f7f588d46061dc8d927d55953287bbcb28259a3c5eaa88a5f6dfe1d4",
+      "vector_row": 1310
     },
     {
       "passage_id": "parent:39841",
@@ -10456,7 +10552,7 @@
       "passage_kind": "parent",
       "record_id": "39841",
       "text_sha256": "6bdfc3b50c0c68ee8b0526e8ec9837a6ba6b911013b77d5aea1c47394b3209d7",
-      "vector_row": 1299
+      "vector_row": 1311
     },
     {
       "passage_id": "parent:45810",
@@ -10464,7 +10560,7 @@
       "passage_kind": "parent",
       "record_id": "45810",
       "text_sha256": "0713a56816c5049f37fcb63f19c0f11cf9cfb727d09584a6d954be3c8b66d143",
-      "vector_row": 1300
+      "vector_row": 1312
     },
     {
       "passage_id": "parent:45812",
@@ -10472,7 +10568,7 @@
       "passage_kind": "parent",
       "record_id": "45812",
       "text_sha256": "ce0df04a736ca1edb0fa98025ec36a1af4661980f6dd07f39a3d0f95b87f4854",
-      "vector_row": 1301
+      "vector_row": 1313
     },
     {
       "passage_id": "parent:58617",
@@ -10480,7 +10576,7 @@
       "passage_kind": "parent",
       "record_id": "58617",
       "text_sha256": "e9f0e35cf939e708d529232f91c28cc0aa5f41f28e77f20f139c31a0e5a2c5aa",
-      "vector_row": 1302
+      "vector_row": 1314
     },
     {
       "passage_id": "parent:arpa-h:ARPA-H-SOL-24-103",
@@ -10488,7 +10584,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ARPA-H-SOL-24-103",
       "text_sha256": "30c78e8c55c932a72892a72c5003af152aab3f354101dd32f8450c42c24a7bfe",
-      "vector_row": 1303
+      "vector_row": 1315
     },
     {
       "passage_id": "parent:arpa-h:ARPA-H-SOL-24-104",
@@ -10496,7 +10592,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ARPA-H-SOL-24-104",
       "text_sha256": "b2cca6c7a327d693c6bfe972442a02c2a7ca443c354751be22ff19e7323f954e",
-      "vector_row": 1304
+      "vector_row": 1316
     },
     {
       "passage_id": "parent:arpa-h:ARPA-H-SOL-24-105",
@@ -10504,7 +10600,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ARPA-H-SOL-24-105",
       "text_sha256": "ebb6597a7fd86e0a97571ec3b623bc252b9d2eef9369b4603ddf35cbacd65389",
-      "vector_row": 1305
+      "vector_row": 1317
     },
     {
       "passage_id": "parent:arpa-h:ARPA-H-SOL-24-106",
@@ -10512,7 +10608,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ARPA-H-SOL-24-106",
       "text_sha256": "cc68ff4f63b9ec642c374a69709c770ddf0fc76fdfcd466d7bb00eec3e7a30dd",
-      "vector_row": 1306
+      "vector_row": 1318
     },
     {
       "passage_id": "parent:arpa-h:ascent",
@@ -10520,7 +10616,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ascent",
       "text_sha256": "3ce5eb58a0c8619c52403f193f9e452927c6c61256636db458657c671f456c7f",
-      "vector_row": 1307
+      "vector_row": 1319
     },
     {
       "passage_id": "parent:arpa-h:ascent-ibo",
@@ -10528,7 +10624,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ascent-ibo",
       "text_sha256": "1c320d960850a0f8a3122f81fbe2b84cdd5158516b800d1b828a1f2475bb32f5",
-      "vector_row": 1308
+      "vector_row": 1320
     },
     {
       "passage_id": "parent:arpa-h:ehi",
@@ -10536,7 +10632,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:ehi",
       "text_sha256": "8755afa9caae3e3aed040032aef067e258bf4a5386b7cca12a57eb65276a0281",
-      "vector_row": 1309
+      "vector_row": 1321
     },
     {
       "passage_id": "parent:arpa-h:spectra",
@@ -10544,7 +10640,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:spectra",
       "text_sha256": "044c7d138cbe64a82abf4eefd04bae640f3abe990202f7a2582adbba92f58b22",
-      "vector_row": 1310
+      "vector_row": 1322
     },
     {
       "passage_id": "parent:arpa-h:surpass",
@@ -10552,7 +10648,7 @@
       "passage_kind": "parent",
       "record_id": "arpa-h:surpass",
       "text_sha256": "140ba6a896fd7b87d80292041c5627ac7fc390b1617002f75bfc272e795c7559",
-      "vector_row": 1311
+      "vector_row": 1323
     },
     {
       "passage_id": "parent:nasa-roses:25-D.3F-a0947606d9",
@@ -10560,7 +10656,7 @@
       "passage_kind": "parent",
       "record_id": "nasa-roses:25-D.3F-a0947606d9",
       "text_sha256": "712c783a72976ff1fb2cee35dfa1da3e964a0c53d1919ba5ef933b1ce67d5caf",
-      "vector_row": 1312
+      "vector_row": 1324
     },
     {
       "passage_id": "parent:nsf-cbet:PD-26-370Y",
@@ -10568,7 +10664,7 @@
       "passage_kind": "parent",
       "record_id": "nsf-cbet:PD-26-370Y",
       "text_sha256": "b462ed929875368403254919d4d07a6a7a04a2fb03dd031ee0d31f100f0e1ed6",
-      "vector_row": 1313
+      "vector_row": 1325
     },
     {
       "passage_id": "parent:nyserda:NYT-VIP",
@@ -10576,7 +10672,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:NYT-VIP",
       "text_sha256": "ae39ac6df9a306f30457961b5807808ef483ee1bca4521fd4b4a4dec5385a99f",
-      "vector_row": 1314
+      "vector_row": 1326
     },
     {
       "passage_id": "parent:nyserda:OSWPON26-1",
@@ -10584,7 +10680,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:OSWPON26-1",
       "text_sha256": "f0243ab56ef6c23e1e0f48c7a8732d64b7255d98954f42980f993edf13b755fc",
-      "vector_row": 1315
+      "vector_row": 1327
     },
     {
       "passage_id": "parent:nyserda:PON2",
@@ -10592,7 +10688,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON2",
       "text_sha256": "f5c66c03c03db8f979c649577afb6a6483e2af04419abdbcfd9642efb7710b8d",
-      "vector_row": 1316
+      "vector_row": 1328
     },
     {
       "passage_id": "parent:nyserda:PON2112",
@@ -10600,7 +10696,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON2112",
       "text_sha256": "b6bd266dd13d8891f02271e4d01997bdfb1abda0bfd6f250288aa47afec2c240",
-      "vector_row": 1317
+      "vector_row": 1329
     },
     {
       "passage_id": "parent:nyserda:PON3082",
@@ -10608,7 +10704,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON3082",
       "text_sha256": "b156e657e1ad08154c1979eb9979e950bd9bdf94bd3ab0d2de9d04d18333466f",
-      "vector_row": 1318
+      "vector_row": 1330
     },
     {
       "passage_id": "parent:nyserda:PON3414",
@@ -10616,7 +10712,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON3414",
       "text_sha256": "8a46a3a644df89a1458b471b191747034466f0f8272e649e8e14c3c1f5bb2a7f",
-      "vector_row": 1319
+      "vector_row": 1331
     },
     {
       "passage_id": "parent:nyserda:PON3701",
@@ -10624,7 +10720,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON3701",
       "text_sha256": "b6a182de94ef0ce713e94a66b418b310708d5ec144cdf907fe02dcee7a70e942",
-      "vector_row": 1320
+      "vector_row": 1332
     },
     {
       "passage_id": "parent:nyserda:PON3982",
@@ -10632,7 +10728,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON3982",
       "text_sha256": "2a6e67bcc0a5b4a604924c52c490b24328b8d8ec328298c6106a5e20996697f3",
-      "vector_row": 1321
+      "vector_row": 1333
     },
     {
       "passage_id": "parent:nyserda:PON4192",
@@ -10640,7 +10736,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON4192",
       "text_sha256": "a4eca7fae0885257c95d5dbaa2bec7412cd46a92bc74b09f6e240c2d8200091d",
-      "vector_row": 1322
+      "vector_row": 1334
     },
     {
       "passage_id": "parent:nyserda:PON5367",
@@ -10648,7 +10744,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5367",
       "text_sha256": "77c46fd5a3a985b098c082bdd14f3119a3610870c36adfb1c06205643be14e65",
-      "vector_row": 1323
+      "vector_row": 1335
     },
     {
       "passage_id": "parent:nyserda:PON5437",
@@ -10656,7 +10752,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5437",
       "text_sha256": "944264cbd7d4ac039317eaac4f58d345eb3414974850c61bdd85ffd536a5feaa",
-      "vector_row": 1324
+      "vector_row": 1336
     },
     {
       "passage_id": "parent:nyserda:PON5552",
@@ -10664,7 +10760,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5552",
       "text_sha256": "ae0e5568f1140749fbfbca4ec68697c7e7a99592c598990668cfc238cb48fa1b",
-      "vector_row": 1325
+      "vector_row": 1337
     },
     {
       "passage_id": "parent:nyserda:PON5859",
@@ -10672,7 +10768,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5859",
       "text_sha256": "94465a6bb92fbfbda1b3247c5fd376246480b5d00e1ae89bd741824373d4277b",
-      "vector_row": 1326
+      "vector_row": 1338
     },
     {
       "passage_id": "parent:nyserda:PON5862",
@@ -10680,7 +10776,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5862",
       "text_sha256": "78a70564ae4065cc38841752d61e29675a2ebf4dbd38c8be4f040f42f16f5e8b",
-      "vector_row": 1327
+      "vector_row": 1339
     },
     {
       "passage_id": "parent:nyserda:PON5899",
@@ -10688,7 +10784,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON5899",
       "text_sha256": "49f7ad59f67555b3ab5ae229ee75505d1d617a6a465cf8cb9ca98d8ff92b98f0",
-      "vector_row": 1328
+      "vector_row": 1340
     },
     {
       "passage_id": "parent:nyserda:PON6004",
@@ -10696,7 +10792,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6004",
       "text_sha256": "5b68d3450569c6197fd9818c80ec4b3c50ebaac138c11d895784fd62d565e658",
-      "vector_row": 1329
+      "vector_row": 1341
     },
     {
       "passage_id": "parent:nyserda:PON6025",
@@ -10704,7 +10800,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6025",
       "text_sha256": "e1459dcaee56e0387ab07953616be1d04056dce9d42d2bec744f31e11b00f40b",
-      "vector_row": 1330
+      "vector_row": 1342
     },
     {
       "passage_id": "parent:nyserda:PON6037-PhaseI",
@@ -10712,7 +10808,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6037-PhaseI",
       "text_sha256": "cef076170bc2e922478f52cca030d0ba1e271560d045e7d1a7f5a55f3f9dd432",
-      "vector_row": 1331
+      "vector_row": 1343
     },
     {
       "passage_id": "parent:nyserda:PON6037-PhaseII",
@@ -10720,7 +10816,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6037-PhaseII",
       "text_sha256": "873d87cb896c103cc5b28cc3926b7872ceccf703ed5fb998cdcfb89c6b792744",
-      "vector_row": 1332
+      "vector_row": 1344
     },
     {
       "passage_id": "parent:nyserda:PON6088",
@@ -10728,7 +10824,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6088",
       "text_sha256": "ca2ea1808b571cc3f325b8b5b58e362db4580c7ce2fbff71be907b2122e186c3",
-      "vector_row": 1333
+      "vector_row": 1345
     },
     {
       "passage_id": "parent:nyserda:PON6121",
@@ -10736,7 +10832,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6121",
       "text_sha256": "e44922ae49179ba7855d4ec225a30ee50037dafe7433e97faf24894c1c730618",
-      "vector_row": 1334
+      "vector_row": 1346
     },
     {
       "passage_id": "parent:nyserda:PON6122",
@@ -10744,7 +10840,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6122",
       "text_sha256": "e209d9f001056c60e79e3b2036a2c05d6c33c2eaf05b9532ef5fc18fd0122b98",
-      "vector_row": 1335
+      "vector_row": 1347
     },
     {
       "passage_id": "parent:nyserda:PON6149",
@@ -10752,7 +10848,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6149",
       "text_sha256": "6771fb958e700d59f252f2e90a0b57f0536990056707077ceb25a4a056da8f42",
-      "vector_row": 1336
+      "vector_row": 1348
     },
     {
       "passage_id": "parent:nyserda:PON6171",
@@ -10760,7 +10856,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6171",
       "text_sha256": "a0511f9d085454af8d7de2a432c225bc80737d3bff3cd4ee4bfe562ddf1dd625",
-      "vector_row": 1337
+      "vector_row": 1349
     },
     {
       "passage_id": "parent:nyserda:PON6189",
@@ -10768,7 +10864,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6189",
       "text_sha256": "21296bd99738764eac2c40554caf3dccd5935558824bf79bee0ccb1808fdfb86",
-      "vector_row": 1338
+      "vector_row": 1350
     },
     {
       "passage_id": "parent:nyserda:PON6201",
@@ -10776,7 +10872,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6201",
       "text_sha256": "be8c674ff9f54b86c6ac737713d7a00b0d399bd34454a8680b81e7807eb24760",
-      "vector_row": 1339
+      "vector_row": 1351
     },
     {
       "passage_id": "parent:nyserda:PON6225",
@@ -10784,7 +10880,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6225",
       "text_sha256": "0a87afe44f049f11781a27a3a0c02065dd25266f5fe9849017fdf7064ee0c9d9",
-      "vector_row": 1340
+      "vector_row": 1352
     },
     {
       "passage_id": "parent:nyserda:PON6236",
@@ -10792,7 +10888,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6236",
       "text_sha256": "63e044e0cf6eb7469f471eabfc602f8776db653922f9501d009af967f12011ac",
-      "vector_row": 1341
+      "vector_row": 1353
     },
     {
       "passage_id": "parent:nyserda:PON6242",
@@ -10800,7 +10896,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6242",
       "text_sha256": "c0b9da55beca2bc0efcb34430b0711114e26bffc5f8477e8dcadb5c539a70f00",
-      "vector_row": 1342
+      "vector_row": 1354
     },
     {
       "passage_id": "parent:nyserda:PON6246",
@@ -10808,7 +10904,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6246",
       "text_sha256": "16e63f7f07adc0ca4ef268500a39d608d14ff7aaba2c5ff57c5b42e2db2559a4",
-      "vector_row": 1343
+      "vector_row": 1355
     },
     {
       "passage_id": "parent:nyserda:PON6256",
@@ -10816,7 +10912,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:PON6256",
       "text_sha256": "9a71c256abf452c5d2bd4bdf6100081372f177db9dc6ea89a65388380febf36f",
-      "vector_row": 1344
+      "vector_row": 1356
     },
     {
       "passage_id": "parent:nyserda:RFP1",
@@ -10824,7 +10920,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP1",
       "text_sha256": "550b4aedfb9dc9d0b796ce509c7145ff446fbda0878a0cf596e18b185b111b33",
-      "vector_row": 1345
+      "vector_row": 1357
     },
     {
       "passage_id": "parent:nyserda:RFP18",
@@ -10832,7 +10928,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP18",
       "text_sha256": "965a35daf6c256a69de34ab5e8392ec8affb7b3f0b6ec7792113597f99ec3c0d",
-      "vector_row": 1346
+      "vector_row": 1358
     },
     {
       "passage_id": "parent:nyserda:RFP23",
@@ -10840,7 +10936,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP23",
       "text_sha256": "10ae36709157cb501c36493b684c61c1daa6d0f96ee494db7294bce81733bda2",
-      "vector_row": 1347
+      "vector_row": 1359
     },
     {
       "passage_id": "parent:nyserda:RFP3928-Rd7",
@@ -10848,7 +10944,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP3928-Rd7",
       "text_sha256": "47ebec9d4ff2e6678cc63d2058fcdad49d90dadb20d39da4281777d5e051db5a",
-      "vector_row": 1348
+      "vector_row": 1360
     },
     {
       "passage_id": "parent:nyserda:RFP6041",
@@ -10856,7 +10952,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP6041",
       "text_sha256": "b20ef7e06227cda690904fdf4d48d347be532431b5dfb4bfa03679402148b8ff",
-      "vector_row": 1349
+      "vector_row": 1361
     },
     {
       "passage_id": "parent:nyserda:RFP6157",
@@ -10864,7 +10960,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP6157",
       "text_sha256": "e22aab8a9086a761d07350610e3845c2153365db938601ca22901728f699570d",
-      "vector_row": 1350
+      "vector_row": 1362
     },
     {
       "passage_id": "parent:nyserda:RFP6223",
@@ -10872,7 +10968,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFP6223",
       "text_sha256": "8da1ff1ca8eb227c3a50e31e5e14479cff7239ca00992dacf6aff2b7a7a0a1c8",
-      "vector_row": 1351
+      "vector_row": 1363
     },
     {
       "passage_id": "parent:nyserda:RFQL4922",
@@ -10880,7 +10976,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFQL4922",
       "text_sha256": "e7b8ba0688c1f05761d5aef90f35c77a452644e018ce5119387790f2b878faed",
-      "vector_row": 1352
+      "vector_row": 1364
     },
     {
       "passage_id": "parent:nyserda:RFQL5312",
@@ -10888,7 +10984,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFQL5312",
       "text_sha256": "68ea296a8b180b340d98e4a0c027b55696bd3c1710df226b7b6b1e9cbf189a03",
-      "vector_row": 1353
+      "vector_row": 1365
     },
     {
       "passage_id": "parent:nyserda:RFQL5548",
@@ -10896,7 +10992,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFQL5548",
       "text_sha256": "228b2e67a8f0c5c6d332cbf7b5cd6002290795494a64afa39396769f170e5f63",
-      "vector_row": 1354
+      "vector_row": 1366
     },
     {
       "passage_id": "parent:nyserda:RFQL5906",
@@ -10904,7 +11000,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFQL5906",
       "text_sha256": "5c08ac524f257be405bb4b62d37fe0f2c75c36b3ada3ccd626b001919daa9516",
-      "vector_row": 1355
+      "vector_row": 1367
     },
     {
       "passage_id": "parent:nyserda:RFQL6152",
@@ -10912,7 +11008,7 @@
       "passage_kind": "parent",
       "record_id": "nyserda:RFQL6152",
       "text_sha256": "d4b278b9dac98071cb8827ca28988fed9c5b609f58890e50ce4208909942b750",
-      "vector_row": 1356
+      "vector_row": 1368
     },
     {
       "passage_id": "parent:sam-gov:02d98fba28de4a70b82ebe638954f5d4",
@@ -10920,7 +11016,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:02d98fba28de4a70b82ebe638954f5d4",
       "text_sha256": "bee98121f8629e66d2eb2a8a826f281340fdd3cb9c0ac834b27f2956a09ac6de",
-      "vector_row": 1357
+      "vector_row": 1369
     },
     {
       "passage_id": "parent:sam-gov:34e8be6e2d784d3c80c45c26fc033072",
@@ -10928,7 +11024,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:34e8be6e2d784d3c80c45c26fc033072",
       "text_sha256": "34c22bc32efc0015219a64c990d619fd6f67175b88bd06888b51b651432468dd",
-      "vector_row": 1358
+      "vector_row": 1370
     },
     {
       "passage_id": "parent:sam-gov:3510fb2e9dbd4c89bd826b06dd2ea284",
@@ -10936,7 +11032,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:3510fb2e9dbd4c89bd826b06dd2ea284",
       "text_sha256": "61b324b0f80fad4db5659668bf1df505a3f333c70fb4f3321496639066b0ae01",
-      "vector_row": 1359
+      "vector_row": 1371
     },
     {
       "passage_id": "parent:sam-gov:38b71a2fd903432ca02100ea9177b738",
@@ -10944,7 +11040,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:38b71a2fd903432ca02100ea9177b738",
       "text_sha256": "1b98d997ce96f6357cd1e247ce38c4f9e3b2799176a101d1b7014c3226ae73d1",
-      "vector_row": 1360
+      "vector_row": 1372
     },
     {
       "passage_id": "parent:sam-gov:3918e78c2c93423594588999696598cb",
@@ -10952,7 +11048,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:3918e78c2c93423594588999696598cb",
       "text_sha256": "69f13a649bd2046003f63ad6d5ad5293624919fb184f0c46ffd6dae24e5d11be",
-      "vector_row": 1361
+      "vector_row": 1373
     },
     {
       "passage_id": "parent:sam-gov:3dc0d137a9404adab1b8623c4e279f31",
@@ -10960,7 +11056,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:3dc0d137a9404adab1b8623c4e279f31",
       "text_sha256": "5cc9fbaa1a8dd75538d2b631103b71773613c2cdc5188927eb4c87482582fb0a",
-      "vector_row": 1362
+      "vector_row": 1374
     },
     {
       "passage_id": "parent:sam-gov:4177337919ca4c9db8d9ddf1e58c24aa",
@@ -10968,7 +11064,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:4177337919ca4c9db8d9ddf1e58c24aa",
       "text_sha256": "d3b42aac36b321dc1e344c736782ac007355e7c0129450328a6efff5b18c1a2d",
-      "vector_row": 1363
+      "vector_row": 1375
     },
     {
       "passage_id": "parent:sam-gov:4180ee1405cc4aadbd14f5830c55e900",
@@ -10976,7 +11072,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:4180ee1405cc4aadbd14f5830c55e900",
       "text_sha256": "28de3448aa127c63b62cd73d5c65314454e01e2c60b4dae0ac24550e359c9298",
-      "vector_row": 1364
+      "vector_row": 1376
     },
     {
       "passage_id": "parent:sam-gov:53a81a363d9140b9b58207cae11e22ec",
@@ -10984,7 +11080,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:53a81a363d9140b9b58207cae11e22ec",
       "text_sha256": "ce87bc99d46aeb8817b827061bcfeff45e80508bcb6c638d57b81d15cc641aed",
-      "vector_row": 1365
+      "vector_row": 1377
     },
     {
       "passage_id": "parent:sam-gov:54e1bd529fd84e7db45fe5a236374ca0",
@@ -10992,7 +11088,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:54e1bd529fd84e7db45fe5a236374ca0",
       "text_sha256": "43ddba6954306cc7ac1b7f9fbf1eae94b4ac5bd0b993bf685acaf820947aa4ab",
-      "vector_row": 1366
+      "vector_row": 1378
     },
     {
       "passage_id": "parent:sam-gov:7e9ec160dbe64a47aa768c225bb9f9a6",
@@ -11000,7 +11096,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:7e9ec160dbe64a47aa768c225bb9f9a6",
       "text_sha256": "38f4347525d42b7661bc8a1ac2f302746952c5f935d837a328140835494c4937",
-      "vector_row": 1367
+      "vector_row": 1379
     },
     {
       "passage_id": "parent:sam-gov:8170c4735df64714adb2d1f8ce8671b1",
@@ -11008,7 +11104,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:8170c4735df64714adb2d1f8ce8671b1",
       "text_sha256": "57ec2e092c17ceeef27d4524df510c47012ded2ea22f356b6147313ed18a1430",
-      "vector_row": 1368
+      "vector_row": 1380
     },
     {
       "passage_id": "parent:sam-gov:88bd6e35ec6742b6b1e94fb4aadc706b",
@@ -11016,7 +11112,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:88bd6e35ec6742b6b1e94fb4aadc706b",
       "text_sha256": "92d0d6895bc08fc72b58567c3e6ca2b574dbb5f26692dcc2dc15963577980614",
-      "vector_row": 1369
+      "vector_row": 1381
     },
     {
       "passage_id": "parent:sam-gov:a0969993ee8542988595334947e39a7d",
@@ -11024,7 +11120,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:a0969993ee8542988595334947e39a7d",
       "text_sha256": "94295e14b7064ccb05bde86df9b088f0802378869f048bf7b26de4242c6249d4",
-      "vector_row": 1370
+      "vector_row": 1382
     },
     {
       "passage_id": "parent:sam-gov:aaef3e1141e74a12b1b75641f6c4cd7a",
@@ -11032,7 +11128,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:aaef3e1141e74a12b1b75641f6c4cd7a",
       "text_sha256": "00cf9028e732efd8d0c5bfc11a821ea32a83049ef0e9b542cd7010588b1a0297",
-      "vector_row": 1371
+      "vector_row": 1383
     },
     {
       "passage_id": "parent:sam-gov:b6b54d0c14004fd893f7d44a725dd206",
@@ -11040,7 +11136,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:b6b54d0c14004fd893f7d44a725dd206",
       "text_sha256": "17f86fd3471875746dc5c4fffcac1633496911959200135c049854d6294392b9",
-      "vector_row": 1372
+      "vector_row": 1384
     },
     {
       "passage_id": "parent:sam-gov:b9d86f57c8a348238b5322eda840c54e",
@@ -11048,7 +11144,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:b9d86f57c8a348238b5322eda840c54e",
       "text_sha256": "826c39c12850834101791d9e25a3206d1ffda00f4a21998f2394493958af9c3e",
-      "vector_row": 1373
+      "vector_row": 1385
     },
     {
       "passage_id": "parent:sam-gov:bd71f84068534e5680335d83e31fc9df",
@@ -11056,7 +11152,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:bd71f84068534e5680335d83e31fc9df",
       "text_sha256": "314143f41d82ef20f905a9861c847be9135d1c108a8d339c776d630ebfb527ff",
-      "vector_row": 1374
+      "vector_row": 1386
     },
     {
       "passage_id": "parent:sam-gov:c331e8db2d6746e9b0b9e8712a4679f7",
@@ -11064,7 +11160,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:c331e8db2d6746e9b0b9e8712a4679f7",
       "text_sha256": "4de697df08ef39d34fc52c59f0af57f3ee1f6d02cbfb910c2668e08608823890",
-      "vector_row": 1375
+      "vector_row": 1387
     },
     {
       "passage_id": "parent:sam-gov:c543f1934c4b495c838352fdc7087536",
@@ -11072,7 +11168,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:c543f1934c4b495c838352fdc7087536",
       "text_sha256": "3c62d6feeb2159962d22b1f94209229cad80944621c96966568b50b02f83d3f5",
-      "vector_row": 1376
+      "vector_row": 1388
     },
     {
       "passage_id": "parent:sam-gov:c7652cf54cb44eacb8de64f6f3f1fe1f",
@@ -11080,7 +11176,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:c7652cf54cb44eacb8de64f6f3f1fe1f",
       "text_sha256": "217a93dfc10172d4aac80fae7318a47dc0cf1516b729233866cca63850a61c1e",
-      "vector_row": 1377
+      "vector_row": 1389
     },
     {
       "passage_id": "parent:sam-gov:d24be7b2b899475b84850463d7edd6b4",
@@ -11088,7 +11184,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:d24be7b2b899475b84850463d7edd6b4",
       "text_sha256": "a0bad168e7a0ba81c02bdf72a20395f149eb2834bc438419f9ac225ea41c2d1c",
-      "vector_row": 1378
+      "vector_row": 1390
     },
     {
       "passage_id": "parent:sam-gov:d2bb23d781124b8690158100ce7d5f1e",
@@ -11096,7 +11192,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:d2bb23d781124b8690158100ce7d5f1e",
       "text_sha256": "e7112081f17435ec0c09f4e09bff5c4d4accee614cb28f2b42cf06110109491b",
-      "vector_row": 1379
+      "vector_row": 1391
     },
     {
       "passage_id": "parent:sam-gov:d76bdb7bdda443e3b42e4214118cc746",
@@ -11104,7 +11200,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:d76bdb7bdda443e3b42e4214118cc746",
       "text_sha256": "baea06bcab33fc4a7df32d4d6d5d01f7f2316babecc4cacf9fadcfcb924e6e00",
-      "vector_row": 1380
+      "vector_row": 1392
     },
     {
       "passage_id": "parent:sam-gov:e7c3faad3433434aaf41a5eb5ce11920",
@@ -11112,7 +11208,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:e7c3faad3433434aaf41a5eb5ce11920",
       "text_sha256": "1d2555eb802ec12e841d739544699b72cc96b96b7d0a1b17a23550268365f096",
-      "vector_row": 1381
+      "vector_row": 1393
     },
     {
       "passage_id": "parent:sam-gov:f0fbc0533b024e2fbfbdfe8b5bd2d81d",
@@ -11120,7 +11216,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:f0fbc0533b024e2fbfbdfe8b5bd2d81d",
       "text_sha256": "01451560cc9fa4b5091532984058dac3b7a7b52815fddee4620aabe384004371",
-      "vector_row": 1382
+      "vector_row": 1394
     },
     {
       "passage_id": "parent:sam-gov:fac0dcbe5eff43ab92e3dadb319daed1",
@@ -11128,7 +11224,7 @@
       "passage_kind": "parent",
       "record_id": "sam-gov:fac0dcbe5eff43ab92e3dadb319daed1",
       "text_sha256": "f772df5cb5c59a3dbff09a09b50ff38e6ed602e19d87b54b3e0897564d2a42fb",
-      "vector_row": 1383
+      "vector_row": 1395
     },
     {
       "passage_id": "parent:vpr-email:23-615",
@@ -11136,7 +11232,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:23-615",
       "text_sha256": "2c2566115f01ff16fc898d044b2081ff19ce880525444df055fd650aab599a44",
-      "vector_row": 1384
+      "vector_row": 1396
     },
     {
       "passage_id": "parent:vpr-email:26-123",
@@ -11144,7 +11240,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:26-123",
       "text_sha256": "a23c66a8c9da5781209aabe66292133b80b3a27aa070d85c695b07307614fd59",
-      "vector_row": 1385
+      "vector_row": 1397
     },
     {
       "passage_id": "parent:vpr-email:infoready-2024058",
@@ -11152,7 +11248,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:infoready-2024058",
       "text_sha256": "f4498a5efa184251abed79c4c27c95f9800a50677c9e33328bd8c88ec8a2ce8b",
-      "vector_row": 1386
+      "vector_row": 1398
     },
     {
       "passage_id": "parent:vpr-email:infoready-2028504",
@@ -11160,7 +11256,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:infoready-2028504",
       "text_sha256": "f473dfd71e4f0b9826b0c16b50170493b466d432f4867db30c1bcfab99070443",
-      "vector_row": 1387
+      "vector_row": 1399
     },
     {
       "passage_id": "parent:vpr-email:vpr-0f186b990288c021",
@@ -11168,7 +11264,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-0f186b990288c021",
       "text_sha256": "efeef96d708318497136332974d673d3f27b8c8bb23b98e4118ea71a33aea192",
-      "vector_row": 1388
+      "vector_row": 1400
     },
     {
       "passage_id": "parent:vpr-email:vpr-36e6aed03b0511a5",
@@ -11176,7 +11272,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-36e6aed03b0511a5",
       "text_sha256": "3b1a208fb9e07f45851d8ad086372d50cafef7008348691e1f7ec9a85d4c3f02",
-      "vector_row": 1389
+      "vector_row": 1401
     },
     {
       "passage_id": "parent:vpr-email:vpr-40c8bd8449be89b5",
@@ -11184,7 +11280,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-40c8bd8449be89b5",
       "text_sha256": "673d0c7a9c24deb1e14793819b6749825c4e72cd0dab248ed690d48b645fa9f9",
-      "vector_row": 1390
+      "vector_row": 1402
     },
     {
       "passage_id": "parent:vpr-email:vpr-63cc8866673bd1a1",
@@ -11192,7 +11288,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-63cc8866673bd1a1",
       "text_sha256": "6174febf76ff00b1cf9155e4ca0c05d03246336ddeda6adc12b84632cba1774b",
-      "vector_row": 1391
+      "vector_row": 1403
     },
     {
       "passage_id": "parent:vpr-email:vpr-aed7d81578b24028",
@@ -11200,7 +11296,7 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-aed7d81578b24028",
       "text_sha256": "41f1734d86f5e09f4f7b9b2a740c8c3a07ceb25c715d23ef2453a103426db918",
-      "vector_row": 1392
+      "vector_row": 1404
     },
     {
       "passage_id": "parent:vpr-email:vpr-e1612e2acba631d2",
@@ -11208,8 +11304,8 @@
       "passage_kind": "parent",
       "record_id": "vpr-email:vpr-e1612e2acba631d2",
       "text_sha256": "604860ccde5042c2f24ed3ea8cd3075ef1c6a2313917b700e3b9bb959093a830",
-      "vector_row": 1393
+      "vector_row": 1405
     }
   ],
-  "integrity_sha256": "333753811541a5cb5c3b2f9a42e5b18c89f603dd8c4ea5ad5fe07722d51cec30"
+  "integrity_sha256": "97250e1b424630b66ebd0ff262daaabb720e1fbe4c8a9a34787a1313f4dcd42b"
 }

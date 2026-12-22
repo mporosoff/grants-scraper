@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:58:57.258Z",
+  "generated_at": "2026-12-22T19:21:54.524Z",
   "canary_set_version": 1,
   "model_alias": "voyage-4-lite",
   "response_model": "voyage-4-lite",
@@ -15,31 +15,31 @@
   "batch_space_checks": [
     {
       "exact_match": false,
-      "minimum_cosine": 0.99997,
-      "mean_cosine": 0.99998,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
       "minimum_cosine": 0.999975,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999971,
       "mean_cosine": 0.99998,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.99998,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999972,
+      "minimum_cosine": 0.999977,
       "mean_cosine": 0.999981,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.99998,
+      "minimum_cosine": 0.999979,
       "mean_cosine": 0.999983,
       "gross_discontinuity": false
     }

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-21T19:56:18Z</updated>
+  <updated>2026-12-22T19:18:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -586,6 +586,14 @@
     <summary>National Institutes of Health | Estimated Application 2027-10-12 | This initiative will provide salary and research support to Low- and Middle-Income Country (LMIC) junior faculty and research scientists who are based at LMIC academic or research institutions for intensive mentored research and career development activities focused on biomedical, behavioral, and/or clinical research in LMICs. Proposals will leverage special opportunities not present in the U.S. a…</summary>
   </entry>
   <entry>
+    <title>Information and Planning: Understanding the Capacity of the Aging Network</title>
+    <link href="https://www.grants.gov/search-results-detail/364462"/>
+    <id>urn:funding-finder:grants-gov:364462</id>
+    <updated>2027-04-05T00:00:00Z</updated>
+    <author><name>Administration for Community Living</name></author>
+    <summary>Administration for Community Living | Estimated Application 2027-06-05 | The Administration for Community Living (ACL) intends to award one cooperative agreement designed to better understand and address the needs of the Aging Network by documenting and reporting on Area Agencies on Aging (AAAs), Tribal Organizations, and other organizations activities and expertise in health and the delivery of community-based services and supports. The Aging Network reaches into ever…</summary>
+  </entry>
+  <entry>
     <title>Advanced Development and Sustainment of Informatics Technologies for Cancer Research and Management (U24 Clinical Trial Optional)</title>
     <link href="https://www.grants.gov/search-results-detail/363350"/>
     <id>urn:funding-finder:grants-gov:363350</id>
@@ -947,14 +955,5 @@
     <category term="Education and workforce"/>
     <category term="Social and behavioral sciences"/>
     <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
-  </entry>
-  <entry>
-    <title>Alliance for Innovation on Maternal Health (AIM) Capacity Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363407"/>
-    <id>urn:funding-finder:grants-gov:363407</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Technology development"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the AIM Capacity program is to strengthen state, jurisdiction, and Tribal capacity to implement, expand, and sustain AIM PSBs and associated resources across the United States. AIM PSBs promote evidence-informed maternal safety practices to improve the quality and safety of maternity care and reduce preventable maternal mortality and severe maternal morbidity.</summary>
   </entry>
 </feed>
