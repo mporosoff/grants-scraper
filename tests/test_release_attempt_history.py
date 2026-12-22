@@ -155,31 +155,34 @@ class AttemptHistoryContracts(unittest.TestCase):
         with patch.object(history.candidate, 'git', return_value=raw), self.assertRaisesRegex(ValueError, 'missing declared'):
             self.prove()
 
-    def test_failed_restore_requires_exact_read_error_and_untouched_reservation_tail(self):
+    def test_failed_restore_requires_ordered_native_steps_and_untouched_reservation_tail(self):
         raw, steps = self.public_prefix_failure()
         restore = next(i for i, s in enumerate(steps) if s['name'] == 'Restore the logical spend checkpoint')
         steps[restore - 1]['conclusion'] = 'success'
         steps[restore]['conclusion'] = 'failure'
-        decl = yaml.safe_load(raw)['jobs']['generate']['steps'][restore - 1]
-        log = ('##[group]Run ' + decl['run'].strip() + '\n##[endgroup]\nTraceback (most recent call last):\n'
-               '  File "/tools/generation_spend_checkpoint.py", line 63, in prepare\n'
-               '  File "/tools/release_checkpoint_archive.py", line 134, in _repository_inventory_once\n'
-               'tools.release_checkpoint_archive._IncompleteRepositoryInventory: Incomplete checkpoint artifact inventory: page 14\n'
-               '##[error]Process completed with exit code 1.\n').encode()
-        def check(data):
-            with patch.object(history.candidate, 'git', return_value=raw):
-                return history.require_preflight_only_before_allocation(REPOSITORY, self.meta, 2, self.artifacts,
-                    api=self.api, log_reader=lambda _: data)
-        proof = check(log)['prior_attempts'][0]['generate_preallocation_stop']
-        self.assertEqual(proof['inventory_failure_log_sha256'], history.candidate.digest(log))
+        def check(workflow=raw):
+            with patch.object(history.candidate, 'git', return_value=workflow), \
+                    patch('tools.github_job_log_bytes.read_job_log', side_effect=AssertionError('No log transport')):
+                return self.prove()
+        proof = check()['prior_attempts'][0]['generate_preallocation_stop']
+        self.assertEqual(proof['restore_step_number'], steps[restore]['number'])
         self.assertEqual(proof['allocation_step_number'], steps[restore + 1]['number'])
-        for changed in (b'', log + log, log.replace(b'_IncompleteRepositoryInventory', b'ValueError')):
+        for changed in (raw.replace('generation-spend-reservation-', 'other-'),
+                        raw.replace('python -m tools.generation_spend_checkpoint', 'python -m tools.other'),
+                        raw.replace('TEAM_MODE: ${{ needs.plan.outputs.team_mode }}', 'TEAM_MODE: ${{ secrets.KEY }}')):
             with self.assertRaises(ValueError):
                 check(changed)
+        for i, field, value in ((1, 'name', 'Unexpected tool'), (restore - 1, 'conclusion', 'skipped'),
+                                (restore + 1, 'number', 600), (restore, 'conclusion', 'success')):
+            saved = steps[i][field]
+            steps[i][field] = value
+            with self.assertRaises(ValueError):
+                check()
+            steps[i][field] = saved
         for step in (steps[restore + 1], next(s for s in steps if s['name'] == 'Build compatible production document vectors')):
             step['conclusion'] = 'success'
             with self.assertRaises(ValueError):
-                check(log)
+                check()
             step['conclusion'] = 'skipped'
 
     def test_missing_ambiguous_or_started_allocation_and_source_steps_fail_closed(self):
