@@ -351,33 +351,42 @@ def require_empty_planning_history(repository, run_meta, *, api):
         _resolver_stop(attempt, _jobs(run_meta, attempt, api=api, full=True), [])
 
 
-def _inventory_read_failure(repository, prior, job, tail, by_name, log_reader):
-    """The restore command read history but never reached the reservation upload."""
-    from tools.github_job_log_bytes import read_job_log
-    restore, reserve = tail[:2]
+def _failed_restore(prior, job, declared, index, by_name):
+    """Prove the local preparation failed before the durable reservation.
+
+    Job logs can be unavailable to an active rerun. The protected workflow
+    and authenticated native steps identify the actual dispatch boundary.
+    The caller also verifies every later step and the full artifact history.
+    """
+    restore, reserve = declared[index:index + 2]
     require(prior['event'] == 'schedule' and prior['conclusion'] == job['conclusion'] == 'failure'
+            and index == 7 and declared[0].get('uses') == 'actions/checkout@v6'
+            and declared[1].get('uses') == './.github/actions/release-setup'
+            and [s.get('id') for s in declared[2:index]] == ['restore', 'download-sam-preflight',
+                'rerun-sam-preflight', 'retain-rerun-sam-preflight', 'verify-sam-preflight']
+            and 'secrets.' not in json.dumps(declared[:index + 2])
             and restore['name'] == 'Restore the logical spend checkpoint'
             and restore['run'].strip() == ('python -m tools.generation_spend_checkpoint --mode "$TEAM_MODE" '
                 '--state "$RUNNER_TEMP/offline-${GITHUB_RUN_ID}" --reservation "$RUNNER_TEMP/spend-reservation.json"')
             and reserve.get('uses') == 'actions/upload-artifact@v4'
             and reserve.get('with', {}).get('name') == 'generation-spend-reservation-${{ github.run_id }}-${{ github.run_attempt }}'
+            and reserve['with'].get('path') == '${{ runner.temp }}/spend-reservation.json'
+            and reserve['with'].get('if-no-files-found') == 'error'
             and by_name[reserve['name']]['number'] == by_name[restore['name']]['number'] + 1,
             'unrecognized restore or reservation boundary')
-    raw = log_reader(job['id']) if log_reader else read_job_log(repository, job['id'])
-    marker = b'##[group]Run ' + restore['run'].strip().encode()
-    require(raw.count(marker) == 1, 'missing or ambiguous restore log')
-    section = raw.split(marker)[1].split(b'##[group]', 1)[0]
-    require(section.count(b'Traceback (most recent call last):') == 1
-            and b'/tools/generation_spend_checkpoint.py"' in section
-            and b'/tools/release_checkpoint_archive.py"' in section
-            and b'in _repository_inventory_once' in section
-            and b'tools.release_checkpoint_archive._IncompleteRepositoryInventory: Incomplete checkpoint artifact inventory:' in section
-            and b'##[error]Process completed with exit code 1.' in section,
-            'unproved repository inventory read failure')
-    return hashlib.sha256(raw).hexdigest()
+    names = [s.get('name') or 'Run ' + s['uses'] for s in declared]
+    cleanup = {'Post Run ./.github/actions/release-setup', 'Post Run actions/checkout@v6', 'Complete job'}
+    ordered = [s['name'] for s in sorted(by_name.values(), key=lambda s: s['number']) if s['name'] not in cleanup]
+    require(ordered == ['Set up job', *names]
+            and all(by_name[name]['conclusion'] in ('success', 'skipped') for name in names[:index])
+            and all(by_name[names[i]]['conclusion'] == 'success' for i in (0, 1, 2, index - 1))
+            and by_name[reserve['name']]['conclusion'] == 'skipped',
+            'incomplete failed restore evidence or reservation started')
+    return {'restore_step_number': by_name[restore['name']]['number'],
+            'workflow_steps_sha256': hashlib.sha256(candidate.encoded(declared)).hexdigest()}
 
 
-def _generate_stopped_before_allocation(repository, prior, job, log_reader):
+def _generate_stopped_before_allocation(prior, job):
     """Authenticate a failed public/setup prefix, never an uncheckpointed dispatch."""
     require(job.get('conclusion') in ('failure', 'cancelled'), 'generate was not a pre-allocation stop')
     workflow = yaml.safe_load(candidate.git(candidate.ROOT, 'show', prior['head_sha'] + ':' + WORKFLOW))
@@ -411,8 +420,7 @@ def _generate_stopped_before_allocation(repository, prior, job, log_reader):
     require(all(step['name'] in by_name for step in tail), 'missing allocation or generation step evidence')
     evidence = {}
     if by_name[tail[0]['name']]['conclusion'] == 'failure':
-        evidence['inventory_failure_log_sha256'] = _inventory_read_failure(
-            repository, prior, job, tail, by_name, log_reader)
+        evidence = _failed_restore(prior, job, declared, allocation[0], by_name)
         tail = tail[1:]
     require(all(by_name[step['name']]['conclusion'] == 'skipped'
                 for step in tail if step['name'] not in diagnostics),
@@ -425,7 +433,7 @@ def _generate_stopped_before_allocation(repository, prior, job, log_reader):
             'native_steps_sha256': hashlib.sha256(candidate.encoded(steps)).hexdigest()}
 
 
-def require_preflight_only_before_allocation(repository, run_meta, current_attempt, artifacts, *, api, log_reader=None):
+def require_preflight_only_before_allocation(repository, run_meta, current_attempt, artifacts, *, api):
     """Prove the first reservation follows only planning or preflight stops."""
     _trusted_meta(run_meta)
     require(type(current_attempt) is int and 1 < current_attempt == run_meta['run_attempt'] <= MAX_ATTEMPTS
@@ -455,7 +463,7 @@ def require_preflight_only_before_allocation(repository, run_meta, current_attem
             continue
         preflight = inherited.get('sam-preflight', {}).get('conclusion')
         if 'generate' in jobs:
-            generate_stop = (_generate_stopped_before_allocation(repository, prior, jobs['generate'], log_reader)
+            generate_stop = (_generate_stopped_before_allocation(prior, jobs['generate'])
                              if preflight == 'success' and jobs['generate']['conclusion'] in ('failure', 'cancelled') else None)
         generate = inherited['generate']['conclusion']
         require(inherited['plan']['conclusion'] == 'success'
