@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:58:57.258Z",
+  "generated_at": "2026-12-22T19:21:54.524Z",
   "status": "written",
   "build_mode": "production_full_rebuild",
   "reuse_reason": "homogeneous_unstable_identity",
@@ -8,31 +8,31 @@
   "batch_space_checks": [
     {
       "exact_match": false,
-      "minimum_cosine": 0.99997,
-      "mean_cosine": 0.99998,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
       "minimum_cosine": 0.999975,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999971,
       "mean_cosine": 0.99998,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.99998,
-      "mean_cosine": 0.999983,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999972,
+      "minimum_cosine": 0.999977,
       "mean_cosine": 0.999981,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.99998,
+      "minimum_cosine": 0.999979,
       "mean_cosine": 0.999983,
       "gross_discontinuity": false
     }
@@ -46,15 +46,15 @@
   "response_model": "voyage-4-lite",
   "input_type": "document",
   "API_key_printed_or_persisted": false,
-  "passage_count": 1394,
+  "passage_count": 1406,
   "reused_passage_count": 0,
-  "embedded_passage_count": 1394,
-  "removed_prior_passage_count": 0,
-  "corpus_sha256": "28b0f74523c39b750df46079bb9c0040864b08c3c93ce2c7cdbc98ebba1f7406",
-  "vector_sha256": "5a01ce397198c93d1deeccf35ece029058f3242a5a1560fa12750b82a2d2110e",
+  "embedded_passage_count": 1406,
+  "removed_prior_passage_count": 1,
+  "corpus_sha256": "33b75d0618012c32d357db2a66945e1968397e0001d9219e393360bd36ab8219",
+  "vector_sha256": "bba5aa1f99226823247c4cc4a3560db881f37c42ae283f20c79033822489c109",
   "vector_format": "float16-le",
-  "vector_bytes": 2854912,
-  "build_timestamp": "2026-12-21T19:58:57.258Z",
+  "vector_bytes": 2879488,
+  "build_timestamp": "2026-12-22T19:21:54.524Z",
   "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
   "model_space": {
     "canary_set_version": 1,
@@ -81,20 +81,20 @@
   },
   "source_hashes": {
     "assets/search-hybrid.js": "ed418efea1ed6eaf68eda8476361e96a9adaf8d35c523c08b05f41bdb99ff229",
-    "data/opportunities.js": "5e348f0cd6c3a39fb074888e7fd47b0b9227774ee3e2ffc184135093f209487f",
-    "data/subtopics.js": "263595380918afece488176be6173b7c2c22c4359bf507ef6010748fe7f84a56"
+    "data/opportunities.js": "6c5d0d0373043bbad6adbb773bc47e7f21cd3d549236174c6eb9ca851415d3d9",
+    "data/subtopics.js": "e1dd294e288d513576feb0cab0fd8a895aefb7ef5ed95f600c5a67e4622cac04"
   },
   "API_requests": [
     {
       "batch_index": "model-space-canaries",
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "23bc799f40c96a12157583c943e61315",
+      "request_id": "4cb6e59866af712efd8cc6abdb5e418c",
       "model": "voyage-4-lite",
       "usage_total_tokens": 28419,
       "request_payload_bytes": 155702,
       "response_payload_bytes": 3257611,
-      "latency_ms": 1237.098317,
+      "latency_ms": 1316.209477,
       "request_kind": "model_space_canaries",
       "canary_input_count": 6,
       "corpus_passage_count": 250
@@ -103,12 +103,12 @@
       "batch_index": 1,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "946698c09a40dcac5a1ec88df04b274e",
+      "request_id": "660175cfb254f16c9b1ef8d19096fd0d",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 70116,
-      "request_payload_bytes": 385032,
-      "response_payload_bytes": 3257007,
-      "latency_ms": 1371.236713,
+      "usage_total_tokens": 70238,
+      "request_payload_bytes": 385621,
+      "response_payload_bytes": 3256918,
+      "latency_ms": 1287.467147,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -117,12 +117,12 @@
       "batch_index": 2,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "cfe58d2bdd2840a6157583c943e61bd0",
+      "request_id": "ccf7c48d6cf497e8b5615a699e629c4f",
       "model": "voyage-4-lite",
       "usage_total_tokens": 59099,
       "request_payload_bytes": 322539,
-      "response_payload_bytes": 3257444,
-      "latency_ms": 6625.348967,
+      "response_payload_bytes": 3257228,
+      "latency_ms": 1188.775013,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -131,12 +131,12 @@
       "batch_index": 3,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "f9f60bccb226473eae3b7feb363efaae",
+      "request_id": "6f620f516570c959a183a7cf4edf25ef",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 56693,
-      "request_payload_bytes": 310699,
-      "response_payload_bytes": 3257110,
-      "latency_ms": 1429.421005,
+      "usage_total_tokens": 56884,
+      "request_payload_bytes": 311526,
+      "response_payload_bytes": 3257334,
+      "latency_ms": 1096.041681,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -145,36 +145,36 @@
       "batch_index": 4,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "cfc4563d9412049d157583c943e61eba",
+      "request_id": "5bc62b325e436d3ab5615a699e629a50",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 65527,
-      "request_payload_bytes": 352049,
-      "response_payload_bytes": 3256935,
-      "latency_ms": 1219.371365,
+      "usage_total_tokens": 65019,
+      "request_payload_bytes": 349340,
+      "response_payload_bytes": 3257166,
+      "latency_ms": 964.730566,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
     },
     {
       "batch_index": 5,
-      "passage_count": 150,
+      "passage_count": 162,
       "http_status": 200,
-      "request_id": "a9131c80b581da3bae3b7feb363ef485",
+      "request_id": "6d12ad570e98c2f457f08d74acbb356f",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 25315,
-      "request_payload_bytes": 136495,
-      "response_payload_bytes": 1909591,
-      "latency_ms": 883.354748,
+      "usage_total_tokens": 29540,
+      "request_payload_bytes": 159682,
+      "response_payload_bytes": 2062398,
+      "latency_ms": 991.736378,
       "request_kind": "corpus_passages",
-      "corpus_passage_count": 144,
+      "corpus_passage_count": 156,
       "canary_input_count": 6
     }
   ],
   "API_request_count": 6,
-  "usage_total_tokens": 305169,
-  "estimated_cost_at_published_paid_pricing_usd": 0.006103,
+  "usage_total_tokens": 309199,
+  "estimated_cost_at_published_paid_pricing_usd": 0.006184,
   "float16_quantization": {
-    "vectors_checked": 1394,
+    "vectors_checked": 1406,
     "minimum_cosine_to_float32": 1,
     "mean_cosine_to_float32": 1,
     "spent_set_candidate_recall_validation_required": true

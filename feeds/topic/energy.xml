@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-21T19:56:18Z</updated>
+  <updated>2026-12-22T19:18:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Pay-for-Performance Incentive Payments Program Round 2</title>
@@ -17,6 +17,19 @@
     <category term="Manufacturing"/>
     <category term="Transportation"/>
     <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
+  </entry>
+  <entry>
+    <title>FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363242"/>
+    <id>urn:funding-finder:grants-gov:363242</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author><name>69A345 Office of the Under Secretary for Policy</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <category term="Transportation"/>
+    <category term="Energy"/>
+    <category term="Cybersecurity"/>
+    <summary>69A345 Office of the Under Secretary for Policy | Application 2027-02-19 | The Drone Infrastructure Inspection Grants (DIIG) Program will provide grants to eligible government entities to facilitate the use of small Unmanned Aircraft Systems (UAS), referred to herein as drones, in critical infrastructure inspection. The objective is to increase the widespread adoption of drones and relevant technologies in support of more efficient Inspection, Operation, Construction, Ma…</summary>
   </entry>
   <entry>
     <title>Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)</title>
@@ -675,15 +688,5 @@
     <category term="Climate change"/>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2030-12-31 | The New York State Energy Research and Development Authority (NYSERDA) requests applications from qualified contractors to utilize the Department of Energy - Energy Efficiency Revolving Loan Fund (DOE-EERLF) funds for projects financed by single family residential customers. NYSERDA has established a new revolving loan fund intended to spur investment in energy efficiency and decarbonization measu…</summary>
-  </entry>
-  <entry>
-    <title>NSF Division of Physics: Investigator-Initiated Research Projects (PHY) 23-615</title>
-    <link href="https://new.nsf.gov/funding/opportunities/division-physics-investigator-initiated-research"/>
-    <id>urn:funding-finder:vpr-funding-digest-limited-submissions-foundations:vpr-email%3A23-615</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>VPR funding digest (limited submissions &amp; foundations)</name></author>
-    <category term="Quantum science"/>
-    <category term="Energy"/>
-    <summary>VPR funding digest (limited submissions &amp; foundations) | Posted</summary>
   </entry>
 </feed>

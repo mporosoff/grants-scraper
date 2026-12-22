@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/community-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/community-development.xml</id>
-  <updated>2026-12-21T19:56:18Z</updated>
+  <updated>2026-12-22T19:18:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Advancing Gold Standard Science Notice of Funding Opportunity</title>
@@ -102,6 +102,19 @@
     <category term="Environmental science"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish the 9/11 Center for Research in Survivors with Early Life Exposure (RISE) through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research …</summary>
+  </entry>
+  <entry>
+    <title>FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363242"/>
+    <id>urn:funding-finder:grants-gov:363242</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author><name>69A345 Office of the Under Secretary for Policy</name></author>
+    <category term="Community development"/>
+    <category term="Education and workforce"/>
+    <category term="Transportation"/>
+    <category term="Energy"/>
+    <category term="Cybersecurity"/>
+    <summary>69A345 Office of the Under Secretary for Policy | Application 2027-02-19 | The Drone Infrastructure Inspection Grants (DIIG) Program will provide grants to eligible government entities to facilitate the use of small Unmanned Aircraft Systems (UAS), referred to herein as drones, in critical infrastructure inspection. The objective is to increase the widespread adoption of drones and relevant technologies in support of more efficient Inspection, Operation, Construction, Ma…</summary>
   </entry>
   <entry>
     <title>Celebrating 250 years of bilateral U.S. - Morocco relations</title>

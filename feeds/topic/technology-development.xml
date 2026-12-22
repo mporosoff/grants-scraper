@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-21T19:56:18Z</updated>
+  <updated>2026-12-22T19:18:39Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -240,6 +240,17 @@
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+  </entry>
+  <entry>
+    <title>Re-thinking Evidence-Based Practice Publications</title>
+    <link href="https://www.grants.gov/search-results-detail/364468"/>
+    <id>urn:funding-finder:grants-gov:364468</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <author><name>National Institute of Corrections</name></author>
+    <category term="Education and workforce"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <summary>National Institute of Corrections | Application 2027-02-19 | The mission of the National Institute of Corrections (NIC) is to advance public safety by shaping and enhancing correctional policies and practices through leadership, learning, and innovation (https://www.nicic.gov/). One way that NIC pursued its mission was through the publication of a series of documents on the implementation of evidence-based practices (EBPs) in the early 2000s. These document…</summary>
   </entry>
   <entry>
     <title>EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)</title>
@@ -655,16 +666,5 @@
     <category term="Energy"/>
     <category term="Technology development"/>
     <summary>NYSERDA | Application 2029-12-14 | Provides direct funding from the Regional Greenhouse Gas Initiative Operating Plan for the purchase and installation of cold-climate air source and ground source heat pumps in eligible new construction residential projects across New York State for projects that are less than 50,000 square feet in size. Supports the shift to high-performance, all-electric space conditioning to advance clean energy…</summary>
-  </entry>
-  <entry>
-    <title>ManTech special Broad Agency Announcement (sBAA): Accelerating Maritime Modernization: Innovation in Naval Manufacturing, Sustainment, and Industrial Base Capability</title>
-    <link href="https://sam.gov/opp/d2bb23d781124b8690158100ce7d5f1e/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Ad2bb23d781124b8690158100ce7d5f1e</id>
-    <updated>2026-09-17T00:00:00Z</updated>
-    <author><name>Office of Naval Research (ONR)</name></author>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>Office of Naval Research (ONR) | White Paper 2027-07-16 | Applied research and technology development in advanced manufacturing and sustainment. Applied research and advanced technology development for naval manufacturing and sustainment, with transition value. Phase II selections depend on funding and current technical focus. FFRDCs and military universities cannot be prime offerors; no mandatory industry partner invented.</summary>
   </entry>
 </feed>
