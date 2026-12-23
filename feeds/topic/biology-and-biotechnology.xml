@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/biology-and-biotechnology.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Development of Models, New Approach Methodologies, and Biological Materials for Studying Human Health and Diseases (R21 Clinical Trial Not Allowed)</title>
@@ -433,6 +433,22 @@
     <summary>National Institutes of Health | Estimated Application 2027-03-01 | The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that …</summary>
   </entry>
   <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
+  </entry>
+  <entry>
     <title>F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance</title>
     <link href="https://www.grants.gov/search-results-detail/364459"/>
     <id>urn:funding-finder:grants-gov:364459</id>
@@ -629,17 +645,5 @@
     <category term="Manufacturing"/>
     <category term="Neuroscience"/>
     <summary>National Institutes of Health | Estimated Application 2027-06-16 | The NIH Blueprint for Neuroscience Research is interested in continuing to support the BluePrint Neurotherapeutics Network for Small Molecules (BPN-SM)- a program designed to help investigators advance promising small-molecule therapeutics toward clinical testing. The BPN-SM program supports drug discovery and development activities in investigators’ own laboratories while also providing access to…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364231"/>
-    <id>urn:funding-finder:grants-gov:364231</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <category term="Infectious disease"/>
-    <summary>Geological Survey | Application 2027-01-05 | The Eastern Ecological Science Center of the U.S. Geological Survey (USGS) is soliciting applications from CESU partners for research focused on the bioinformatic analysis of existing and upcoming avian microbiome metatranscriptomic datasets. These datasets have already been generated or are in the process of being generated under ongoing projects conducted in collaboration with the U.S. Fish and …</summary>
   </entry>
 </feed>

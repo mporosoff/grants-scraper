@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -247,6 +247,22 @@
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-23 | The National Institute for Occupational Safety and Health (NIOSH), World Trade Center (WTC) Health Program, plans to establish the 9/11 Center for Research in Survivors with Early Life Exposure (RISE) through a U54 cooperative agreement. In December 2022, Congress amended the Public Health Service Act (42 U.S.C. § 300mm-51(c)) to direct the WTC Health Program Administrator to establish a research …</summary>
   </entry>
   <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
+  </entry>
+  <entry>
     <title>Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program</title>
     <link href="https://www.grants.gov/search-results-detail/363753"/>
     <id>urn:funding-finder:grants-gov:363753</id>
@@ -265,6 +281,17 @@
     <category term="Agriculture and food"/>
     <category term="Environmental science"/>
     <summary>Forest Service | Application 2027-04-05 | The interagency Great Lakes Restoration Initiative (GLRI) targets improvements to address the most significant environmental problems within the Great Lakes Basin. Through an agreement with the Environmental Protection Agency (EPA), the United States Department of Agriculture (USDA) Forest Service receives funds for competitive grant programs. This program supports projects that implement strategi…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364474"/>
+    <id>urn:funding-finder:grants-gov:364474</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Interior Business Center</name></author>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Water"/>
+    <summary>Interior Business Center | Application 2027-04-15 | The Abandoned Hardrock Mine Reclamation (AHMR) Grant Program will provide resources to Tribes impacted by abandoned non-coal mining. The grant program will provide funds to Tribes to inventory, assess, decommission, reclaim, respond to hazardous substance releases on, and remediate abandoned hardrock mine lands and will create jobs in these communities to help repair damage from these legacy activ…</summary>
   </entry>
   <entry>
     <title>Re-thinking Evidence-Based Practice Publications</title>
@@ -651,28 +678,5 @@
     <category term="Environmental science"/>
     <category term="Infectious disease"/>
     <summary>Geological Survey | Application 2027-01-05 | The Eastern Ecological Science Center of the U.S. Geological Survey (USGS) is soliciting applications from CESU partners for research focused on the bioinformatic analysis of existing and upcoming avian microbiome metatranscriptomic datasets. These datasets have already been generated or are in the process of being generated under ongoing projects conducted in collaboration with the U.S. Fish and …</summary>
-  </entry>
-  <entry>
-    <title>Development and Maintenance of Human and Animal Food Rapid Response Teams</title>
-    <link href="https://www.grants.gov/search-results-detail/364217"/>
-    <id>urn:funding-finder:grants-gov:364217</id>
-    <updated>2026-11-04T00:00:00Z</updated>
-    <author><name>Food and Drug Administration</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Education and workforce"/>
-    <category term="Environmental science"/>
-    <category term="Public health"/>
-    <category term="Technology development"/>
-    <summary>Food and Drug Administration | Application 2027-01-04 | The purpose of this Notice of Funding Opportunity (NOFO) is to develop and maintain Rapid Response Teams (RRTs) to facilitate long-term improvements and innovation within the national integrated food safety system by unifying and coordinating federal, state, and local human and animal food (HAF) emergency response efforts including:1) Strengthening the link among epidemiology, lab, and environment…</summary>
-  </entry>
-  <entry>
-    <title>Collaborative Centers in Children’s Environmental Health Research and Translation (P2C Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/363940"/>
-    <id>urn:funding-finder:grants-gov:363940</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Environmental science"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Estimated Application 2027-03-02 | The overall goal of this NOFO is to solicit applications to create a national network of Children's Environmental Health Research Translation Centers (CEHRT). Through external collaboration with the children's environmental health community, the Centers will protect and improve children's health by developing and testing new scientific questions and public health interventions/strategies with an e…</summary>
   </entry>
 </feed>

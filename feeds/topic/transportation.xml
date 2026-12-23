@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/transportation.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)</title>
@@ -133,6 +133,15 @@
     <category term="Education and workforce"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The National Institute for Occupational Safety and Health (NIOSH) K01 grant provides "protected time" for a supervised career development experience in occupational health and safety research. NIOSH supports the mentoring of junior investigators during the critical transition from postdoctoral training to securing independent R01 funding. We hope to foster investigators' careers, who are vital for…</summary>
+  </entry>
+  <entry>
+    <title>Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/359868"/>
+    <id>urn:funding-finder:grants-gov:359868</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Transportation"/>
+    <summary>National Institutes of Health | Estimated Application 2027-03-05 | This Notice of Funding Opportunity (NOFO) solicits mechanism-focused dementia care and/or caregiver support intervention research at Stages II through V of the NIH Stage Model. Awards made under this NOFO will support a milestone-driven planning phase (R61) for up to 2 years, with possible transition to a clinical trial phase (R33) of up to 4 years.</summary>
   </entry>
   <entry>
     <title>FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program</title>
@@ -420,15 +429,6 @@
     <category term="Biology and biotechnology"/>
     <category term="Transportation"/>
     <summary>National Institutes of Health | Estimated Application 2027-02-15 | The NIH Common Fund, in partnership with other NIH Institutes and Centers, plans to issue Notices of Funding Opportunity (NOFOs) for the RNomics program, which seeks to develop tools for studying the full set of RNA molecules (the RNome) in cells and tissues. The program will support technologies and resources that enable integrated analysis of RNA sequences, modifications, structures, locations, …</summary>
-  </entry>
-  <entry>
-    <title>OJJDP FY 2026 Second Chance Act Youth Reentry Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363961"/>
-    <id>urn:funding-finder:grants-gov:363961</id>
-    <updated>2026-09-25T00:00:00Z</updated>
-    <author><name>Office of Juvenile Justice Delinquency Prevention</name></author>
-    <category term="Transportation"/>
-    <summary>Office of Juvenile Justice Delinquency Prevention | Application 2026-12-22 | This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Second Chance Act Youth Reentry Program. This opportunity will support states, units of local government, federally recognized Native American Tribal governments, and community-based organizations to provide (1) comprehensive reentry services for moderate- to high-risk youth before, during, and after release from confinement, and…</summary>
   </entry>
   <entry>
     <title>2026 Diesel Emissions Reduction Act (DERA) National Program</title>
