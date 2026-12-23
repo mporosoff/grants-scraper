@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Pay-for-Performance Incentive Payments Program Round 2</title>
@@ -17,6 +17,33 @@
     <category term="Manufacturing"/>
     <category term="Transportation"/>
     <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
+  </entry>
+  <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364474"/>
+    <id>urn:funding-finder:grants-gov:364474</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Interior Business Center</name></author>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Water"/>
+    <summary>Interior Business Center | Application 2027-04-15 | The Abandoned Hardrock Mine Reclamation (AHMR) Grant Program will provide resources to Tribes impacted by abandoned non-coal mining. The grant program will provide funds to Tribes to inventory, assess, decommission, reclaim, respond to hazardous substance releases on, and remediate abandoned hardrock mine lands and will create jobs in these communities to help repair damage from these legacy activ…</summary>
   </entry>
   <entry>
     <title>FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program</title>
@@ -669,24 +696,5 @@
     <author><name>NYSERDA</name></author>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2030-12-31 | Offers a cost-share for industrial, commercial, and multifamily facilities or buildings to hire a dedicated, full-time or part-time on-site energy manager. Energy managers are responsible for creating efficient processes that decrease cost and waste-helping organizations lower operational costs, reduce maintenance time, and create comfortable, safe facilities.</summary>
-  </entry>
-  <entry>
-    <title>Residential and Retail Energy Storage Market Acceleration Incentives Programs</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000NEwgbAAD"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON6004</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | The Residential and Retail Energy Storage Market Acceleration Incentives Program provides financial incentives for the installation of new grid-connected distributed energy storage systems by participating contractors. Incentives are structured as fixed-rate incentives per kWh of system energy capacity and are available on a standard offer first-come, first-served basis. The Program includes marke…</summary>
-  </entry>
-  <entry>
-    <title>Revolving Loan Fund</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000R29hoAAB"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON6025</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Climate change"/>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | The New York State Energy Research and Development Authority (NYSERDA) requests applications from qualified contractors to utilize the Department of Energy - Energy Efficiency Revolving Loan Fund (DOE-EERLF) funds for projects financed by single family residential customers. NYSERDA has established a new revolving loan fund intended to spur investment in energy efficiency and decarbonization measu…</summary>
   </entry>
 </feed>

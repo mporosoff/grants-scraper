@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -361,6 +361,15 @@
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-30 | The purpose of the Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) is to improve access to coordinated evidence-based comprehensive care for individuals with hemophilia and other related bleeding and clotting disorders. This program will expand access to comprehensive care, conduct quality improvement projects, train the workforce, provide ongoing educ…</summary>
   </entry>
   <entry>
+    <title>Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers</title>
+    <link href="https://www.grants.gov/search-results-detail/364472"/>
+    <id>urn:funding-finder:grants-gov:364472</id>
+    <updated>2027-03-01T00:00:00Z</updated>
+    <author><name>Administration for Community Living</name></author>
+    <category term="Education and workforce"/>
+    <summary>Administration for Community Living | Estimated Application 2027-05-01 | Using the 2026 National Strategy to Support Family Caregivers Update (the Strategy Update) as a roadmap, ACL will fund up to six new cooperative agreements to eligible entities to work on a national level to further advance the development of state, community and tribal family caregiver support programs funded under the National Family Caregiver Support Program (NFCSP), Title III-E and VI-C of the…</summary>
+  </entry>
+  <entry>
     <title>Alheimer's Disease Programs Initiative (ADPI) - State Programs for Dementia Specific Respite</title>
     <link href="https://www.grants.gov/search-results-detail/364114"/>
     <id>urn:funding-finder:grants-gov:364114</id>
@@ -602,14 +611,5 @@
     <author><name>Health Resources and Services Administration</name></author>
     <category term="Education and workforce"/>
     <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
-  </entry>
-  <entry>
-    <title>Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements</title>
-    <link href="https://www.grants.gov/search-results-detail/363450"/>
-    <id>urn:funding-finder:grants-gov:363450</id>
-    <updated>2027-01-18T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-03-18 | The purpose of the Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) program is to develop and deliver technical assistance (TA) that supports existing and potential Health Center Program award recipients and look-alikes (LALs), hereafter referred to as health centers, both directly and collaboratively with other HRSA-funded TA programs. PCAs will improve the health of medica…</summary>
   </entry>
 </feed>

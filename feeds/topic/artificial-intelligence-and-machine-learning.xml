@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Consortium for Advancing Healthy Aging Interventions - Coordination Center</title>
@@ -107,6 +107,22 @@
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+  </entry>
+  <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
   </entry>
   <entry>
     <title>NSWCDD NEEC NOFO N00178-27-0001</title>
@@ -216,7 +232,7 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
     <category term="Cybersecurity"/>
-    <summary>National Highway Traffic Safety Administration | Application 2027-01-07 | Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high inci…</summary>
+    <summary>National Highway Traffic Safety Administration | Application 2027-02-05 | Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high inci…</summary>
   </entry>
   <entry>
     <title>Rigorously Evaluating Approaches to Prevent Child Sexual Abuse and Problematic Sexual Behavior among Youth</title>
@@ -758,21 +774,5 @@
     <category term="Materials science"/>
     <category term="Quantum science"/>
     <summary>U.S. National Science Foundation | Posted | Society relies on chemical processes to turn raw materials into useful products. The Chemical Process Systems (CPS) program invests in fundamental research on chemical and biochemical processes to make them more efficient, sustainable, and resilient. New CPS technologies for manufacturing, biotechnology, critical minerals, energy, food, and other national priorities will help make the U.S. more co…</summary>
-  </entry>
-  <entry>
-    <title>Transport Phenomena (TP)</title>
-    <link href="https://www.grants.gov/search-results-detail/362063"/>
-    <id>urn:funding-finder:grants-gov:362063</id>
-    <updated>2026-04-24T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Quantum science"/>
-    <category term="Separations and membranes"/>
-    <category term="Technology development"/>
-    <category term="Transportation"/>
-    <summary>U.S. National Science Foundation | Posted | The Transport Phenomena (TP) program supports fundamental research to understand, model, and control the transport of mass, momentum, energy, and species across multiple scales. Innovative TP research supports advances in artificial intelligence; manufacturing; biotechnology; microelectronics; energy generation, extraction, and utilization; nuclear energy; quantum science and engineering; and othe…</summary>
   </entry>
 </feed>

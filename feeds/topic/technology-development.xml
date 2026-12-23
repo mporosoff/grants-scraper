@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -240,6 +240,22 @@
     <category term="Technology development"/>
     <category term="Transportation"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | PURPOSENIOSH intends to support the Centers of Excellence in Total Worker Health® (TWH). These Centers will conduct rigorous research and translation activities to prevent harmful exposures, improve working conditions, and advance worker well-being. The Centers will develop practical, scalable solutions for employers and workers. All projects must use the NIOSH Worker Well-Being Questionnaire (Wel…</summary>
+  </entry>
+  <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
   </entry>
   <entry>
     <title>Re-thinking Evidence-Based Practice Publications</title>
@@ -655,16 +671,5 @@
     <category term="Infectious disease"/>
     <category term="Technology development"/>
     <summary>ACC-APG-Detrick | Application 2027-03-17 | The DWFP Program’s mission is to protect deployed military personnel from arthropod vectors of medically relevant disease pathogens, including (but not limited to) arthropod disease vectors of tick-borne pathogens and mosquito-borne arboviruses, as well as nuisance biting arthropods and emerging arthropod threats such as the New World Screwworm fly. The DWFP Program seeks to fund original and inno…</summary>
-  </entry>
-  <entry>
-    <title>New Efficient Homes New York: Heat Pump Incentive Program</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001MxixgAAB"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON6242</id>
-    <updated>2026-09-23T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Climate change"/>
-    <category term="Energy"/>
-    <category term="Technology development"/>
-    <summary>NYSERDA | Application 2029-12-14 | Provides direct funding from the Regional Greenhouse Gas Initiative Operating Plan for the purchase and installation of cold-climate air source and ground source heat pumps in eligible new construction residential projects across New York State for projects that are less than 50,000 square feet in size. Supports the shift to high-performance, all-electric space conditioning to advance clean energy…</summary>
   </entry>
 </feed>

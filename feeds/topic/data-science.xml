@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -159,6 +159,22 @@
     <summary>Centers for Disease Control-PHIC | Estimated Application 2027-03-11 | Across the United States, state, tribal, local, and territorial public health agencies continue to face long-standing gaps and emerging challenges in public health infrastructure. Strengthening this infrastructure requires not only direct investment in jurisdictional capacity, but also robust technical assistance, training, and coordination support from national and regional partner organizations.…</summary>
   </entry>
   <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
+  </entry>
+  <entry>
     <title>NSWCDD NEEC NOFO N00178-27-0001</title>
     <link href="https://www.grants.gov/search-results-detail/364422"/>
     <id>urn:funding-finder:grants-gov:364422</id>
@@ -277,7 +293,7 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
     <category term="Cybersecurity"/>
-    <summary>National Highway Traffic Safety Administration | Application 2027-01-07 | Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high inci…</summary>
+    <summary>National Highway Traffic Safety Administration | Application 2027-02-05 | Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high inci…</summary>
   </entry>
   <entry>
     <title>ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)</title>
@@ -755,21 +771,5 @@
     <category term="Data science"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2029-02-09 | The goal of this notice of funding opportunity (NOFO) is to address the opioid crisis and/or overdose events by supporting action-oriented research, accelerating the translation of addiction epidemiology, prevention, treatment services, and recovery research to practice. Proposed studies may target the individual, provider, organizational, community, or system level. This initiative prioritizes re…</summary>
-  </entry>
-  <entry>
-    <title>Research Interests of the Air Force Office of Scientific Research</title>
-    <link href="https://www.grants.gov/search-results-detail/362681"/>
-    <id>urn:funding-finder:grants-gov:362681</id>
-    <updated>2026-06-04T00:00:00Z</updated>
-    <author><name>Air Force Office of Scientific Research</name></author>
-    <category term="Biology and biotechnology"/>
-    <category term="Transportation"/>
-    <category term="Catalysis and reaction engineering"/>
-    <category term="Materials science"/>
-    <category term="Quantum science"/>
-    <category term="Energy"/>
-    <category term="Data science"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <summary>Air Force Office of Scientific Research | Posted | AFOSR plans, coordinates, and executes the Air Force Research Laboratory’s (AFRL) basic research program in response to technical guidance from AFRL and requirements of the Air Force. Additionally, the office fosters, supports, and conducts research within Air Force, university, and industry laboratories; and ensures transition of research results to support U.S. Air Force needs. The focus of AFOS…</summary>
   </entry>
 </feed>

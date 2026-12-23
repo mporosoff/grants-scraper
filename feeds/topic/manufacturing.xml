@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/manufacturing.xml</id>
-  <updated>2026-12-22T19:18:39Z</updated>
+  <updated>2026-12-23T17:30:38Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Pay-for-Performance Incentive Payments Program Round 2</title>
@@ -17,6 +17,22 @@
     <category term="Manufacturing"/>
     <category term="Transportation"/>
     <summary>Employment and Training Administration | Estimated Application 2027-04-01 | The Pay-for-Performance Incentive Payments Program (PfP Round 2) provides direct, outcome-based payments to eligible Registered Apprenticeship sponsors to rapidly expand Registered Apprenticeship opportunities nationwide and advance the Trump Administration's goal of reaching and surpassing one million active apprentices. The program ties federal discretionary funding to measurable apprenticeship …</summary>
+  </entry>
+  <entry>
+    <title>Early Career Research Program (ECRP)</title>
+    <link href="https://www.grants.gov/search-results-detail/364471"/>
+    <id>urn:funding-finder:grants-gov:364471</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author><name>Office of Science</name></author>
+    <category term="Arts and culture"/>
+    <category term="Biology and biotechnology"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <category term="Technology development"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Separations and membranes"/>
+    <summary>Office of Science | Preapplication 2027-01-28 | DOE SC hereby invites applications for support under the ECRP in the following program areas: Advanced Scientific Computing Research (ASCR), Basic Energy Sciences (BES), Biological and Environmental Research (BER), Fusion Energy Sciences (FES), High Energy and Nuclear Physics (HENP), and Isotope Research and Development and Production (IRP). The purpose of this program is to support the developmen…</summary>
   </entry>
   <entry>
     <title>INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)</title>
@@ -663,16 +679,6 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Transportation"/>
     <category term="Manufacturing"/>
     <summary>U.S. National Science Foundation | Application 2027-05-18 | The U.S. NSF Directorate for Technology, Innovation and Partnerships (NSF TIP) partners across sectors to advance three primary focus areas - accelerating technology translation and development, fostering regional innovation and economic growth, and preparing the American workforce for future high-wage jobs in STEM fields. The translation of research to practice ensures that the insights and innov…</summary>
-  </entry>
-  <entry>
-    <title>TTO Office Wide (OW) BAA 2025</title>
-    <link href="https://www.grants.gov/search-results-detail/359782"/>
-    <id>urn:funding-finder:grants-gov:359782</id>
-    <updated>2025-06-23T00:00:00Z</updated>
-    <author><name>DARPA - Tactical Technology Office</name></author>
-    <category term="Manufacturing"/>
-    <category term="Technology development"/>
-    <summary>DARPA - Tactical Technology Office | Application 2026-12-22 | The DARPA Tactical Technology Office (TTO) creates technological surprise and provides new options for national security, by demonstrating revolutionary platforms and systems with cutting-edge technology. TTO demonstrates compelling hardware at scales that demonstrate disruptive capability, with designs that reduce risk and cost by managing complexity, and which can be manufactured responsively an…</summary>
   </entry>
   <entry>
     <title>Blueprint MedTech Translator (UG3/UH3 - Clinical Trial Optional)</title>
