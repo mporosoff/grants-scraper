@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/artificial-intelligence-and-machine-learning.xml</id>
-  <updated>2026-12-23T17:30:38Z</updated>
+  <updated>2026-12-24T17:23:14Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Consortium for Advancing Healthy Aging Interventions - Coordination Center</title>
@@ -318,6 +318,86 @@
     <category term="Biology and biotechnology"/>
     <category term="Infectious disease"/>
     <summary>National Institutes of Health | Application 2027-02-18 | The purpose of this notice of funding opportunity (NOFO) is to support the advancement of systems-level understanding of the link between infectious pathogens and inflammatory pathways that result in predisposition, onset and progression of chronic diseases. The NOFO will stimulate integration of clinical and patient data, large-scale omics datasets, advanced Artificial Intelligence (AI) and compu…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364199"/>
+    <id>urn:funding-finder:grants-gov:364199</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)</title>
+    <link href="https://www.grants.gov/search-results-detail/364200"/>
+    <id>urn:funding-finder:grants-gov:364200</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Transportation"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities for Community-wide Assessment Grants for States and Tribes include:• States (i.e., State agencies that are subject to the direct control of the governor or other elected executive officials such as …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364198"/>
+    <id>urn:funding-finder:grants-gov:364198</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Cleanup Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364202"/>
+    <id>urn:funding-finder:grants-gov:364202</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all threshold eligibility…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364201"/>
+    <id>urn:funding-finder:grants-gov:364201</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
   </entry>
   <entry>
     <title>USGS Cooperative Landslide Hazard Mapping and Assessment Program Announcement for Fiscal Year 2027</title>
@@ -712,67 +792,5 @@
     <category term="Data science"/>
     <category term="Artificial intelligence and machine learning"/>
     <summary>Air Force Office of Scientific Research | Posted | AFOSR plans, coordinates, and executes the Air Force Research Laboratory’s (AFRL) basic research program in response to technical guidance from AFRL and requirements of the Air Force. Additionally, the office fosters, supports, and conducts research within Air Force, university, and industry laboratories; and ensures transition of research results to support U.S. Air Force needs. The focus of AFOS…</summary>
-  </entry>
-  <entry>
-    <title>Title XVI Water Reclamation and Reuse Projects</title>
-    <link href="https://www.grants.gov/search-results-detail/362396"/>
-    <id>urn:funding-finder:grants-gov:362396</id>
-    <updated>2026-05-14T00:00:00Z</updated>
-    <author><name>Bureau of Reclamation</name></author>
-    <category term="Energy"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Water"/>
-    <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non- Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (J…</summary>
-  </entry>
-  <entry>
-    <title>WaterSMART: Desalination Construction Projects</title>
-    <link href="https://www.grants.gov/search-results-detail/362395"/>
-    <id>urn:funding-finder:grants-gov:362395</id>
-    <updated>2026-05-14T00:00:00Z</updated>
-    <author><name>Bureau of Reclamation</name></author>
-    <category term="Energy"/>
-    <category term="Water"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Bureau of Reclamation | Application 2027-08-26 | Through WaterSMART, the Bureau of Reclamation (Reclamation) leverages Federal and non-Federal funding to work cooperatively with States, Tribes, and other entities as they plan for and implement actions to increase water supply and hydropower reliability. The WaterSMART Program demonstrably advances Trump administration priorities, such as those identified in Presidential Executive Order 14154 (Ja…</summary>
-  </entry>
-  <entry>
-    <title>Directed Energy Technology Experimentation Research (DETER) Advanced Research Announcement (ARA) Open Announcement</title>
-    <link href="https://sam.gov/opp/aaef3e1141e74a12b1b75641f6c4cd7a/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Aaaef3e1141e74a12b1b75641f6c4cd7a</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <author><name>Air Force Research Laboratory</name></author>
-    <category term="Energy"/>
-    <category term="Technology development"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Air Force Research Laboratory | White Paper 2031-03-12 | Directed-energy research and experimentation, including modeling and simulation, novel sources, source components, prototype integration, laboratory and field testing, power systems and thermal management. Open, normally unclassified white papers only; separately issued calls have their own eligibility and security requirements. Submit through the ValidEval route linked by the official notice. Ful…</summary>
-  </entry>
-  <entry>
-    <title>Community-Based Participatory Research to Advance Data and Practice Transformation (ADAPT) for Optimizing Oral Health for All (UG3/UH3 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/358864"/>
-    <id>urn:funding-finder:grants-gov:358864</id>
-    <updated>2026-04-27T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Community development"/>
-    <summary>National Institutes of Health | Application 2028-11-16 | The purpose of this Notice of Funding Opportunity (NOFO) is to solicit UG3/UH3 phased, cooperative agreement research applications to evaluate, implement, and/or test population-based interventions to policies, programs, and/or practices for promoting integration of services, systems, and/or values by leveraging cross-sector partnerships in communities. Such interventions must address social and c…</summary>
-  </entry>
-  <entry>
-    <title>Chemical Process Systems (CPS)</title>
-    <link href="https://www.grants.gov/search-results-detail/362061"/>
-    <id>urn:funding-finder:grants-gov:362061</id>
-    <updated>2026-04-24T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Catalysis and reaction engineering"/>
-    <category term="Energy"/>
-    <category term="Manufacturing"/>
-    <category term="Materials science"/>
-    <category term="Quantum science"/>
-    <summary>U.S. National Science Foundation | Posted | Society relies on chemical processes to turn raw materials into useful products. The Chemical Process Systems (CPS) program invests in fundamental research on chemical and biochemical processes to make them more efficient, sustainable, and resilient. New CPS technologies for manufacturing, biotechnology, critical minerals, energy, food, and other national priorities will help make the U.S. more co…</summary>
   </entry>
 </feed>

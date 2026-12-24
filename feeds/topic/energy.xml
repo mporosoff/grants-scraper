@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-23T17:30:38Z</updated>
+  <updated>2026-12-24T17:23:14Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Pay-for-Performance Incentive Payments Program Round 2</title>
@@ -295,17 +295,84 @@
     <summary>NASA Headquarters | Application 2027-02-03 | NOTICE: Amended November 5, 2026. This amendment presents a new program element in ROSES-2025. Neither NOIs nor Step-1 Proposals are requested. Proposals are due February 3, 2027. Proposals submitted to this program will be evaluated using dual-anonymous peer review (DAPR). Proposals must be prepared according to the guidelines in Section 5 and in the associated "Guidelines for Anonymous Proposals…</summary>
   </entry>
   <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364194"/>
-    <id>urn:funding-finder:grants-gov:364194</id>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364199"/>
+    <id>urn:funding-finder:grants-gov:364199</id>
     <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
     <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)</title>
+    <link href="https://www.grants.gov/search-results-detail/364200"/>
+    <id>urn:funding-finder:grants-gov:364200</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
     <category term="Environmental science"/>
     <category term="Transportation"/>
-    <summary>Geological Survey | Application 2026-12-23 | The USGS is offering a funding opportunity to a CESU partner for research in carbon cycling in seabed mineral environments. Seabed minerals may contain economically significant concentrations of valuable metals and rare earth elements which are essential to transportation, technological products, and defense and national security applications (i.e., critical minerals; Energy Act, 2020; U.S. Geolog…</summary>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities for Community-wide Assessment Grants for States and Tribes include:• States (i.e., State agencies that are subject to the direct control of the governor or other elected executive officials such as …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364198"/>
+    <id>urn:funding-finder:grants-gov:364198</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Cleanup Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364202"/>
+    <id>urn:funding-finder:grants-gov:364202</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all threshold eligibility…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364201"/>
+    <id>urn:funding-finder:grants-gov:364201</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
   </entry>
   <entry>
     <title>Energy Economy Planning and Growth Program</title>
@@ -660,41 +727,5 @@
     <author><name>NYSERDA</name></author>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2030-12-31 | The Flexible Technical Assistance (FlexTech) Program supports New York State commercial, industrial, institutional, and multifamily customers who pay into the Systems Benefit Charge by providing a cost-share for credible, objective technical assistance services, such as energy audits, that help businesses make more informed energy decisions.</summary>
-  </entry>
-  <entry>
-    <title>Multifamily Contractor Network</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr000004RjWbAAK"/>
-    <id>urn:funding-finder:nyserda:nyserda%3ARFQL5906</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | Establishes a network of highly qualified firms who work directly with developers, building owners, and their representatives to plan and implement energy efficiency and beneficial electrification projects for Multifamily Residential programs.</summary>
-  </entry>
-  <entry>
-    <title>NY-Sun Commercial / Industrial Incentive Program</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rt0000000QnDbAAK"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON3082</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | The NY-Sun Program provides cash incentives for the installation by Contractors of new grid-connected electric photovoltaic (PV) systems that range from 750kW to 7.5MW in the Upstate region. Incentives are granted on a first-come, first-served basis and PV project applications will be accepted through December 31, 2030, or until funds are fully committed, whichever comes first. Total incentives av…</summary>
-  </entry>
-  <entry>
-    <title>NY-Sun Residential/Nonresidential Incentive Program</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rt0000000QnxFAAS"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON2112</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | The NY-Sun Program provides cash incentives for the installation of new grid-connected electric photovoltaic (PV) systems for residential and nonresidential sites completed by Contractors and Builders. Incentives are granted on a first-come, first-served basis, and PV project applications will be accepted through December 31, 2030, or until funds are fully committed, whichever comes first. Total i…</summary>
-  </entry>
-  <entry>
-    <title>On-site Energy Manager Program</title>
-    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rt000000Bn1EnAAJ"/>
-    <id>urn:funding-finder:nyserda:nyserda%3APON3701</id>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <author><name>NYSERDA</name></author>
-    <category term="Energy"/>
-    <summary>NYSERDA | Application 2030-12-31 | Offers a cost-share for industrial, commercial, and multifamily facilities or buildings to hire a dedicated, full-time or part-time on-site energy manager. Energy managers are responsible for creating efficient processes that decrease cost and waste-helping organizations lower operational costs, reduce maintenance time, and create comfortable, safe facilities.</summary>
   </entry>
 </feed>
