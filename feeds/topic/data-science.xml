@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-12-23T17:30:38Z</updated>
+  <updated>2026-12-24T17:23:14Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -371,6 +371,86 @@
     <summary>U.S. National Science Foundation | Application 2027-01-29 | The Major Research Instrumentation (MRI) Program (MRI Website) increases access to multi-user scientific and engineering instrumentation for research and training in the operation of the proposed equipment. An MRI award supports the acquisition of a multi-user research instrument through direct purchase from a vendor, or for the personnel and components required to develop an instrument with new c…</summary>
   </entry>
   <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364199"/>
+    <id>urn:funding-finder:grants-gov:364199</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)</title>
+    <link href="https://www.grants.gov/search-results-detail/364200"/>
+    <id>urn:funding-finder:grants-gov:364200</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Transportation"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities for Community-wide Assessment Grants for States and Tribes include:• States (i.e., State agencies that are subject to the direct control of the governor or other elected executive officials such as …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
+    <link href="https://www.grants.gov/search-results-detail/364198"/>
+    <id>urn:funding-finder:grants-gov:364198</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to prevent, inventory, assess, and plan for the cleanup and reuse of brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all …</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Cleanup Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364202"/>
+    <id>urn:funding-finder:grants-gov:364202</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations. Please see Section 2. A. for the complete list of eligible entities. Applications must meet all threshold eligibility…</summary>
+  </entry>
+  <entry>
+    <title>FY27 Guidelines for Brownfield Revolving Loan Fund Grants</title>
+    <link href="https://www.grants.gov/search-results-detail/364201"/>
+    <id>urn:funding-finder:grants-gov:364201</id>
+    <updated>2026-11-02T00:00:00Z</updated>
+    <author><name>Environmental Protection Agency</name></author>
+    <category term="Environmental science"/>
+    <category term="Quantum science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <category term="Data science"/>
+    <category term="Carbon management"/>
+    <category term="Climate change"/>
+    <category term="Energy"/>
+    <category term="Materials science"/>
+    <summary>Environmental Protection Agency | Application 2027-01-28 | This notice announces the availability of funds and solicits applications from eligible entities to capitalize a revolving loan fund (RLF) to provide loans and subgrants to carry out cleanup activities at brownfield sites. Eligible entities include government organizations, Federally recognized Tribes, and 501(c)(3) nonprofit organizations. Please see Section 2. A. for the complete list of eligibl…</summary>
+  </entry>
+  <entry>
     <title>USGS Cooperative Landslide Hazard Mapping and Assessment Program Announcement for Fiscal Year 2027</title>
     <link href="https://www.grants.gov/search-results-detail/364196"/>
     <id>urn:funding-finder:grants-gov:364196</id>
@@ -716,60 +796,5 @@
     <category term="Data science"/>
     <category term="Cybersecurity"/>
     <summary>U.S. National Science Foundation | Application 2027-11-03 | The NSF State and Regional AI Infrastructure Hubs program aims to expand access to the compute required for AI-enabled scientific discovery and to transform the research, education, and training opportunities offered by institutions of higher education. AI Infrastructure Hubs will connect researchers to new compute infrastructure that leverages contributions from state governments, research instit…</summary>
-  </entry>
-  <entry>
-    <title>RESEARCH AND DEVELOPMENT OF NAVAL POWER AND ENERGY SYSTEMS (N00024-19-R-4145 Broad Agency Announcement (BAA))</title>
-    <link href="https://sam.gov/opp/fac0dcbe5eff43ab92e3dadb319daed1/view"/>
-    <id>urn:funding-finder:sam-gov:sam-gov%3Afac0dcbe5eff43ab92e3dadb319daed1</id>
-    <updated>2026-08-05T00:00:00Z</updated>
-    <author><name>Naval Sea Systems Command (NAVSEA)</name></author>
-    <category term="Energy"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>Naval Sea Systems Command (NAVSEA) | White Paper 2028-02-06 | Naval power and energy system research: power generation, storage, distribution, controls, advanced conductors, thermal management and modeling. Required white paper before invited full proposal. The current description extends receipt to February 6, 2033, while current SAM deadline metadata remains February 6, 2028. This entry deliberately uses the earlier 2028 deadline conservatively and retains…</summary>
-  </entry>
-  <entry>
-    <title>Innovative Traffic Safety Enforcement (ITSE) Grant Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363446"/>
-    <id>urn:funding-finder:grants-gov:363446</id>
-    <updated>2026-08-03T00:00:00Z</updated>
-    <author><name>National Highway Traffic Safety Administration</name></author>
-    <category term="Transportation"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <summary>National Highway Traffic Safety Administration | Application 2027-03-01 | While the agency will consider innovative enhancements to existing countermeasures, the goal is to develop evidence-based projects that are scalable and transferable for use by State and local law enforcement agencies. The primary intent of this of the ITSE Grant Program is to 1) develop innovative traffic safety enforcement programs that demonstrate effectiveness by reducing the number of motor v…</summary>
-  </entry>
-  <entry>
-    <title>Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)</title>
-    <link href="https://www.grants.gov/search-results-detail/363268"/>
-    <id>urn:funding-finder:grants-gov:363268</id>
-    <updated>2026-07-21T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Technology development"/>
-    <category term="Data science"/>
-    <summary>U.S. National Science Foundation | Application 2027-11-03 | This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI). This will unlock new AI-driven insights. It can enable interdisciplinary research. It also ena…</summary>
-  </entry>
-  <entry>
-    <title>WaterSMART Cooperative Watershed Management Program</title>
-    <link href="https://www.grants.gov/search-results-detail/362755"/>
-    <id>urn:funding-finder:grants-gov:362755</id>
-    <updated>2026-06-10T00:00:00Z</updated>
-    <author><name>Bureau of Reclamation</name></author>
-    <category term="Energy"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Water"/>
-    <summary>Bureau of Reclamation | Application 2027-02-24 | The WaterSMART Cooperative Watershed Management Program funding opportunity invites eligible entities to apply for funding to develop local solutions to address their water management needs. This opportunity provides funding for watershed group development, restoration planning, and watershed management project planning and design. By providing this funding, Reclamation promotes water reliability …</summary>
-  </entry>
-  <entry>
-    <title>HEAL Initiative: Translating Addiction Epidemiology, Prevention, Treatment, and Recovery Research into Practice (R61/R33 - Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/362672"/>
-    <id>urn:funding-finder:grants-gov:362672</id>
-    <updated>2026-06-04T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Data science"/>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Application 2029-02-09 | The goal of this notice of funding opportunity (NOFO) is to address the opioid crisis and/or overdose events by supporting action-oriented research, accelerating the translation of addiction epidemiology, prevention, treatment services, and recovery research to practice. Proposed studies may target the individual, provider, organizational, community, or system level. This initiative prioritizes re…</summary>
   </entry>
 </feed>
