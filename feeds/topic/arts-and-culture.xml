@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml</id>
-  <updated>2026-12-24T17:23:14Z</updated>
+  <updated>2026-12-28T16:08:02Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -194,6 +194,16 @@
     <category term="Neuroscience"/>
     <category term="Public health"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-03-27 | The CDC announces the availability of FY 2027 funds for a cooperative agreement to continue enhanced national surveillance for human prion diseases, also known as transmissible spongiform encephalopathies (TSEs), in the United States. The purpose is to continue an active surveillance program to help confirm suspected and clinically diagnosed cases of human prion disease and to monitor the occurren…</summary>
+  </entry>
+  <entry>
+    <title>Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028</title>
+    <link href="https://www.grants.gov/search-results-detail/364480"/>
+    <id>urn:funding-finder:grants-gov:364480</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author><name>U.S. Mission to the Philippines</name></author>
+    <category term="Arts and culture"/>
+    <category term="Education and workforce"/>
+    <summary>U.S. Mission to the Philippines | Application 2027-02-01 | The Regional English Language Office (RELO) in the Public Diplomacy Section of the U.S. Embassy in the Philippines announces an open competition for organizations to implement the English Access Scholarship Program (Access), a nine-month academic English program preparing Grade 12 students for university study, in five Philippine regions. The program will deliver 120 hours of academic English inst…</summary>
   </entry>
   <entry>
     <title>Early Career Research Program (ECRP)</title>
@@ -633,15 +643,5 @@
     <category term="Environmental science"/>
     <category term="Social and behavioral sciences"/>
     <summary>National Institutes of Health | Application 2027-05-28 | The SuRE program supports research capacity building at eligible higher education institutions through funding investigator-initiated biomedical research inbasic, social, clinical, behavioral, or translational science that falls in the mission areas of the NIH. The purpose of SuRE-First awards is to provide support for investigator-initiated research at resource-limited institutions by full-time f…</summary>
-  </entry>
-  <entry>
-    <title>NIGMS National and Regional Resources (R24 - Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/358934"/>
-    <id>urn:funding-finder:grants-gov:358934</id>
-    <updated>2025-06-11T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Arts and culture"/>
-    <category term="Education and workforce"/>
-    <summary>National Institutes of Health | Application 2027-06-14 | This Notice of Funding Opportunity (NOFO) encourages applications for support of resources that will provide access to state-of-the-art equipment, technologies, research tools, materials, organisms, software, and/or services to a substantial regional (multi-state) or national user base. Only those resources with technical capabilities that fall within the NIGMS-supported program areas are eligible…</summary>
   </entry>
 </feed>

@@ -4,8 +4,72 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-24T17:27:43Z</updated>
+  <updated>2026-12-28T16:09:34Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closing soon: Biomedical Research Environment and Sponsored Programs Administration Development (BRE-SPAD) Program (UC2- Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/356902"/>
+    <id>urn:funding-finder:change:a40dc151d7881f7c2807</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-27</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Specialized Alcohol Research Centers (P50 Clinical trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/361216"/>
+    <id>urn:funding-finder:change:59a30d241420381f29b8</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-27</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Bioengineering Partnerships with Industry (U01 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/357019"/>
+    <id>urn:funding-finder:change:3fbca26f0353ceb94322</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-27</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028</title>
+    <link href="https://www.grants.gov/search-results-detail/364480"/>
+    <id>urn:funding-finder:change:38da9852272bf82bc357</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>New opportunity: QBI Topic: Independent Verification and Validation</title>
+    <link href="https://sam.gov/workspace/contract/opp/e557c456c20243a5a0af2a3aa9fa5c59/view"/>
+    <id>urn:funding-finder:change:32a6f27834719bb3120a</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="new"/>
+    <summary>First appeared in the public catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: QBI Topic: Independent Verification and Validation</title>
+    <link href="https://sam.gov/workspace/contract/opp/e557c456c20243a5a0af2a3aa9fa5c59/view"/>
+    <id>urn:funding-finder:change:1e8be336bde356bdd2f2</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-15</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Diabetes Research Centers (P30 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/359145"/>
+    <id>urn:funding-finder:change:1b410265d7ed167c7e2e</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-27</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Tribal Institutional Review Board Establishment and Enhancement (TIRBEE) (R24 - Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/355987"/>
+    <id>urn:funding-finder:change:0f2a5727d3aaf2b058c8</id>
+    <updated>2026-12-28T16:06:33.899453Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-27</summary>
+  </entry>
   <entry>
     <title>Opportunity amended: Neuromodulation/Neurostimulation Device Development for Mental Health Applications (R01 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/357309"/>
@@ -1541,69 +1605,5 @@
     <updated>2026-12-19T15:32:25.976511Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Special Education Evidence Hubs, Assistance Listing Number (ALN) 84.324E</title>
-    <link href="https://www.grants.gov/search-results-detail/364435"/>
-    <id>urn:funding-finder:change:77ff1c32ea6f5bed0d55</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Strategic Prevention Framework - Partnerships for Success for Communities/Tribes</title>
-    <link href="https://www.grants.gov/search-results-detail/364451"/>
-    <id>urn:funding-finder:change:71b3c8f92a31d34feca5</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Basic Research in Cancer Health Disparities (R21 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/357193"/>
-    <id>urn:funding-finder:change:71ab6b764d53bf6f33a5</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-11-16 → 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364288"/>
-    <id>urn:funding-finder:change:7028fa25c3ce8d82f647</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Opportunity amended: Assisted Outpatient Treatment</title>
-    <link href="https://www.grants.gov/search-results-detail/363811"/>
-    <id>urn:funding-finder:change:6cb15f3879db693619d2</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="amended"/>
-    <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Dissemination and Implementation Research in Health (R03 Clinical Trial Not Allowed)</title>
-    <link href="https://www.grants.gov/search-results-detail/356907"/>
-    <id>urn:funding-finder:change:6aa0ed2d12fb940eb4a8</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2028-01-07 → 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: Preventing Drug Overdoses: Community Prevention and Response</title>
-    <link href="https://www.grants.gov/search-results-detail/364456"/>
-    <id>urn:funding-finder:change:637548cf781fff9a71d2</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Innovative Screening Approaches and Therapies for Screenable Disorders in Newborns (R01 - Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/357485"/>
-    <id>urn:funding-finder:change:61822ae98c8780fa1428</id>
-    <updated>2026-12-19T15:32:25.976511Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2027-11-16 → 2027-02-05</summary>
   </entry>
 </feed>
