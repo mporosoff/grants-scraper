@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T17:23:14Z",
+  "generated_at": "2026-12-28T16:08:02Z",
   "excluded_noncurrent": 0,
   "feeds": [
     {
       "title": "All new opportunities",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/all.xml",
-      "count": 1199
+      "count": 1201
     },
     {
       "title": "Funding Finder | Federal",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/source-type/federal.xml",
-      "count": 1146
+      "count": 1148
     },
     {
       "title": "Funding Finder | Internal",
@@ -35,7 +35,7 @@
     {
       "title": "Funding Finder | Arts and culture",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/arts-and-culture.xml",
-      "count": 95
+      "count": 96
     },
     {
       "title": "Funding Finder | Biology and biotechnology",
@@ -80,7 +80,7 @@
     {
       "title": "Funding Finder | Education and workforce",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml",
-      "count": 446
+      "count": 447
     },
     {
       "title": "Funding Finder | Energy",
@@ -125,7 +125,7 @@
     {
       "title": "Funding Finder | Quantum science",
       "url": "https://mporosoff.github.io/grants-scraper/feeds/topic/quantum-science.xml",
-      "count": 34
+      "count": 35
     },
     {
       "title": "Funding Finder | Separations and membranes",
