@@ -21,7 +21,7 @@ import requests
 
 from scripts.build_catalog import USER_AGENT, safe_http_url, write_catalog
 from scripts.build_feeds import load_catalog
-from scripts.source_http import grants_session
+from scripts.source_http import EXCHANGE_HOST, configure_exchange_session, grants_session
 
 
 SCHEMA_VERSION = 1
@@ -123,6 +123,8 @@ def _check_url(url: str, timeout: float, session) -> dict:
                 raise requests.RequestException(
                     f"unsafe or unreachable target: {reason}"
                 )
+            if urlparse(target).hostname == EXCHANGE_HOST:
+                configure_exchange_session(session)
             method = "GET" if used_get else "HEAD"
             request_headers = (
                 {**headers, "Range": "bytes=0-1023"}
