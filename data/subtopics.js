@@ -38813,13 +38813,6 @@ globalThis.SUBTOPIC_CATALOG={
    "subtopic_reason": "no_layer_accepted",
    "subtopics": []
   },
-  "364194": {
-   "segmentation_method": null,
-   "subtopic_count": 0,
-   "subtopic_extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
-   "subtopic_reason": "no_layer_accepted",
-   "subtopics": []
-  },
   "364195": {
    "segmentation_method": null,
    "subtopic_count": 0,
@@ -39146,8 +39139,8 @@ globalThis.SUBTOPIC_CATALOG={
      "evidence_anchor": null,
      "extractor_version": "1.0.0+pdfplumber0.11.10+pypdf6.16.1",
      "first_seen": "2026-11-23",
-     "last_verified": "2026-11-23",
-     "native_deadline_text": "12/18/2026 (Mandatory NOI) | 02/18/2027",
+     "last_verified": "2026-12-24",
+     "native_deadline_text": "01/04/2027 (Mandatory NOI) | 02/18/2027",
      "native_status": "dated",
      "opportunity_id": "364280:d-11",
      "ordinal_label": "D.11",
@@ -39163,11 +39156,11 @@ globalThis.SUBTOPIC_CATALOG={
      "publication_state": "publishable",
      "record_type": "subtopic",
      "segmentation_method": null,
-     "source_document_hash": "a7c052e89b4ea5a7741873211ef3dedf5fd268c61b08248cd034ba85c25cecee",
-     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 83.html",
+     "source_document_hash": "2bab0acd4721095c49f27ebc9d9b61d86140bb0fb2605643cf0260ec9a5fa529",
+     "source_document_url": "https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041498/solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D/viewSolicitationDocument=1/Table 3 ROSES-2025_Amend 84.html",
      "source_role": "authoritative_announcement",
      "source_version": {
-      "amendment": 83,
+      "amendment": 84,
       "year": 2025
      },
      "status": "posted",
@@ -39178,10 +39171,10 @@ globalThis.SUBTOPIC_CATALOG={
      "subtopic_source": "native",
      "summary": "NASA ROSES program element D.11: U.S. Contributions to Ariel Preparatory Science.",
      "term_display": {
+      "01": "01",
       "02": "02",
-      "12": "12",
+      "04": "04",
       "18": "18",
-      "2026": "2026",
       "2027": "2027",
       "ariel": "Ariel",
       "contribution": "Contributions",
@@ -46867,6 +46860,8 @@ globalThis.SUBTOPIC_CATALOG={
    "01": [
     217,
     1,
+    221,
+    1,
     222,
     1,
     223,
@@ -46886,6 +46881,10 @@ globalThis.SUBTOPIC_CATALOG={
     220,
     1,
     223,
+    1
+   ],
+   "04": [
+    221,
     1
    ],
    "05": [
@@ -47356,9 +47355,7 @@ globalThis.SUBTOPIC_CATALOG={
     80,
     2,
     81,
-    2,
-    221,
-    1
+    2
    ],
    "120": [
     77,
@@ -47420,7 +47417,7 @@ globalThis.SUBTOPIC_CATALOG={
     6,
     2,
     221,
-    2
+    1
    ],
    "19": [
     6,
@@ -47628,8 +47625,6 @@ globalThis.SUBTOPIC_CATALOG={
     218,
     1,
     219,
-    1,
-    221,
     1
    ],
    "2027": [
@@ -47644,7 +47639,7 @@ globalThis.SUBTOPIC_CATALOG={
     220,
     1,
     221,
-    1,
+    2,
     222,
     2,
     223,

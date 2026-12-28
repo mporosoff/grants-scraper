@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/agriculture-and-food.xml</id>
-  <updated>2026-12-23T17:30:38Z</updated>
+  <updated>2026-12-24T17:23:14Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Healthy Lifestyles in Youth</title>
@@ -312,19 +312,6 @@
     <author><name>Food and Drug Administration</name></author>
     <category term="Agriculture and food"/>
     <summary>Food and Drug Administration | Application 2027-01-19 | This funding opportunity aims to improve the safety of fresh produce and prevent produce-related illnesses.</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364194"/>
-    <id>urn:funding-finder:grants-gov:364194</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Transportation"/>
-    <summary>Geological Survey | Application 2026-12-23 | The USGS is offering a funding opportunity to a CESU partner for research in carbon cycling in seabed mineral environments. Seabed minerals may contain economically significant concentrations of valuable metals and rare earth elements which are essential to transportation, technological products, and defense and national security applications (i.e., critical minerals; Energy Act, 2020; U.S. Geolog…</summary>
   </entry>
   <entry>
     <title>Harvest to Hallways: National School Lunch Program, Equipment Assistance Grants</title>
@@ -684,5 +671,15 @@ EWRE supports research that creates domestic sources of energy, advances water m
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>National Institutes of Health | Application 2027-01-07 | Not available</summary>
+  </entry>
+  <entry>
+    <title>Limited Competition: Small Grant Program for NIDDK K01/K08/K23/K25 Recipients (R03 Clinical Trial Optional)</title>
+    <link href="https://www.grants.gov/search-results-detail/358116"/>
+    <id>urn:funding-finder:grants-gov:358116</id>
+    <updated>2025-01-10T00:00:00Z</updated>
+    <author><name>National Institutes of Health</name></author>
+    <category term="Agriculture and food"/>
+    <category term="Transportation"/>
+    <summary>National Institutes of Health | Application 2027-02-16 | The National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) announces a program that provides NIDDK-supported K01, K08, K23, and K25 recipients the opportunity to apply for Small Grant (R03) support at some point during the latter years of their award period of their K award. Through the use of this mechanism, the NIDDK is seeking to enhance the capability of its K01, K08, K23, an…</summary>
   </entry>
 </feed>
