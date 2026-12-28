@@ -132,7 +132,7 @@ class ProjectionContracts(unittest.TestCase):
         for name, raw in self.historical.items():
             (self.root/name).write_bytes(raw)
 
-    def project(self, transform=None, gate=True):
+    def project(self, transform=None, gate=True, *, modern=False):
         after, updated = deepcopy(self.after), deepcopy(self.updated)
         if transform:
             transform(after, updated)
@@ -140,7 +140,38 @@ class ProjectionContracts(unittest.TestCase):
              patch('scripts.subtopic_records.read_cache', return_value={}), \
              patch('scripts.extract_document_evidence.revalidate_program_areas_only', return_value=(after, updated, ['359655'])), \
              patch('tools.verify_notice_publication.verify', return_value={'publication_ready': gate}):
+            if modern:
+                return p.modern_projection(self.root, '2026-09-29T01:00:00+00:00', 'b' * 64, 'program_area')
             return p.projection(self.root, '2026-09-29T01:00:00+00:00')
+
+    def test_typed_program_area_pins_feed_dependencies_without_changing_untyped_contract(self):
+        with patch.object(p, 'hashes', side_effect=lambda root, names: names):
+            self.assertEqual(p.modern_contract(self.root), p.MODERN_OPERATION_FILES)
+            self.assertEqual(p.modern_contract(self.root, 'program_area'), p.MODERN_OPERATION_FILES +
+                ('scripts/build_changes.py', 'tools/catalog_publication_evidence.py'))
+
+    def test_modern_correction_updates_only_active_generation_topics_and_uses_audit_day(self):
+        from scripts.build_changes import _snapshot, render_change_feed
+        stamp = self.before['generated_at']
+        for catalog in (self.before, self.after):
+            catalog['opportunities'][0].update(close_date='2026-09-28',
+                next_submission={'date': '2026-09-28', 'as_of': '2026-09-28'})
+        event = {'id': 'current', 'type': 'amended', 'label': 'Amended', 'changed_at': stamp,
+            'opportunity_id': '359655', 'detail': 'Original detail', 'record': _snapshot(self.before['opportunities'][0])}
+        events = [event, dict(event, id='old', changed_at='2026-09-27T01:00:00Z'),
+                  dict(event, id='closed', type='closed_or_removed')]
+        feed = {'schema_version': 1, 'generated_at': stamp, 'retention_days': 90, 'events': events}
+        for name, raw in render_change_feed(feed).items():
+            (self.root/'feeds'/name).write_bytes(raw)
+        outputs, report = self.project(modern=True)
+        expected = deepcopy(feed)
+        expected['events'][0]['record'] = _snapshot(self.after['opportunities'][0])
+        self.assertEqual(json.loads(outputs['feeds/changes.json']), expected)
+        self.assertEqual(outputs['feeds/changes.xml'], render_change_feed(expected)['changes.xml'])
+        self.assertEqual(report['refreshed_change_event_ids'], ['current'])
+        self.assertNotIn(b'urn:funding-finder:grants-gov:359655', outputs['feeds/all.xml'])
+        self.assertNotIn('feeds/topic/cybersecurity.xml', outputs)
+        p.verify_feed_index(outputs, outputs, changes_present=True)
 
     def test_deterministic_affected_only_projection_preserves_original_clocks(self):
         first, details = self.project(); second, _ = self.project()

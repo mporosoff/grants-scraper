@@ -52,6 +52,60 @@ def entry_for(text, page=7):
     }, hits
 
 
+class InfrastructureSectorTests(unittest.TestCase):
+    # EPA 364199 p. 25 has the full statutory list. In 364202 the two
+    # fragments occur on pp. 39 and 40, in separate citation windows.
+    first = (
+        "electricity transmission, surface transportation, aviation, ports and waterways, "
+        "water resource projects, broadband, pipelines, manufacturing, semiconductors, "
+        "artificial intelligence and machine learning, high-performance"
+    )
+    second = (
+        "computing and advanced computer hardware and software, quantum information science "
+        "and technology, data storage and data management, cybersecurity, carbon capture, "
+        "energy storage, or any other sector"
+    )
+
+    def test_statutory_list_on_one_page_or_split_across_pages(self):
+        for text in (self.first, self.second, self.first + " " + self.second,
+                     self.first + "\n" + self.second.upper()):
+            with self.subTest(text=text):
+                self.assertEqual(entry_for(text)[1], [])
+
+    def test_cached_fragments_drop_only_inferred_topics_and_preserve_source_topics(self):
+        entry, _ = entry_for(UNRELATED_TEXT)
+        labels = ["artificial intelligence", "microelectronics", "quantum science",
+                  "cybersecurity", "carbon management", "energy storage"]
+        entry["program_areas"] = [
+            {"label": label, "topics": program_areas.topics_for([label]),
+             "citation": {"quote": self.first if index < 2 else self.second}}
+            for index, label in enumerate(labels)
+        ]
+        source = ["Environmental science", "Transportation"]
+        record = {"opportunity_id": "364200", "topic_areas": source + program_areas.topics_for(labels),
+                  "document_program_areas": labels, "document_search_text": " ".join(labels),
+                  "document_evidence": {"source_fields": {"topic_areas": {"present": True, "value": source}}}}
+        catalog, cache, changed = revalidate_program_areas_only(
+            {"opportunities": [record]}, {"records": {"364200": entry}})
+        row = catalog["opportunities"][0]
+        self.assertEqual(changed, ["364200"])
+        self.assertEqual(cache["records"]["364200"]["program_areas"], [])
+        self.assertEqual(row["topic_areas"], source)
+        self.assertFalse(row.get("document_program_areas"))
+        self.assertFalse(row.get("document_search_text"))
+
+    def test_later_funded_science_survives_policy_in_same_notice(self):
+        research = ("We fund research in semiconductors, artificial intelligence and machine learning, "
+                    "quantum information science, cybersecurity, carbon capture and energy storage.")
+        blocks = [{"text": text, "page": n} for n, text in enumerate(
+            (self.first, self.second, research), start=39)]
+        hits = extract_program_areas(blocks, DOCUMENT, "2026-12-24T17:23:14Z")
+        self.assertEqual({hit["label"] for hit in hits}, {"microelectronics", "artificial intelligence",
+            "quantum science", "cybersecurity", "carbon management", "energy storage"})
+        self.assertTrue(all(hit["citation"]["page"] == 41 for hit in hits))
+        self.assertEqual(validated_program_area_hits({"program_areas": hits}), hits)
+
+
 class VocabularyTests(unittest.TestCase):
     def test_topics_for_maps_labels_to_facet_tags(self):
         self.assertIn("Catalysis and reaction engineering", program_areas.topics_for(["catalysis"]))

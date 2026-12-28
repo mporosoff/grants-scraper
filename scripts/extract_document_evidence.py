@@ -1364,6 +1364,16 @@ _PROGRAM_AREA_ADMIN_SECTION = re.compile(
     r"\b(?:award administration|administrative and national policy requirements)\b", re.I)
 _PROGRAM_AREA_NON_SCOPE_CONTEXT = [
     ("site_navigation", re.compile(r"\bExplore All Focus Areas\b", re.I)),
+    # The statutory infrastructure definition spans more than a citation
+    # window and can break across pages after "high-performance". Recognize
+    # each distinctive run independently, without excluding sector names.
+    ("statutory_infrastructure_sectors", re.compile(
+        r"\bbroadband,\s*pipelines,\s*manufacturing,\s*semiconductors,\s*"
+        r"artificial intelligence and machine learning\b|"
+        r"\bhigh[- ]performance computing and advanced computer hardware and software,\s*"
+        r"quantum information science and technology,\s*data storage\b|"
+        r"\bdata storage and data management,\s*cybersecurity,\s*carbon capture,\s*"
+        r"energy storage,\s*or any other sector\b", re.I)),
     ("recipient_security_policy", re.compile(
         r"\bPursuant to the Cybersecurity Act\b|"
         r"\b(?:Recipients (?:shall|must)|If awarded,? you must).{0,180}\bNIST cybersecurity framework\b|"

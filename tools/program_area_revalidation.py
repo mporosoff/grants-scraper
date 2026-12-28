@@ -110,7 +110,7 @@ def modern_projection(parent_root, audit_at, identifier, kind, *, checkpoint_dir
     if kind == 'topic_area':
         from tools.topic_area_revalidation import projection as topic_projection
         return topic_projection(parent_root, audit_at, identifier)
-    return projection(parent_root, audit_at, identifier)
+    return projection(parent_root, audit_at, identifier, refresh_feeds=True)
 
 
 def retained_requests(ledger):
@@ -340,7 +340,31 @@ def history(*, api=auth.existing.api):
     return reservation, files
 
 
-def projection(parent_root, audit_at, candidate_id=PARENT_CANDIDATE):
+def topic_feed_projection(parent_root, after, changed, audit_at):
+    """Apply corrected topics to current event snapshots and active feeds only."""
+    from scripts.build_catalog import compact_catalog_payload
+    from scripts.build_changes import refresh_current_generation_snapshots, render_change_feed
+    from tools.catalog_publication_evidence import change_snapshot_findings
+
+    original = read(parent_root/'feeds/changes.json')
+    canonical = compact_catalog_payload(after)
+    refreshed = refresh_current_generation_snapshots(original, canonical, affected_ids=changed)
+    updated_ids = []
+    for old, new in zip(original['events'], refreshed['events'], strict=True):
+        if old.get('type') == 'closed_or_removed':
+            new.clear()
+            new.update(deepcopy(old))
+        elif old != new:
+            updated_ids.append(new['id'])
+    outputs = {'feeds/' + name: raw for name, raw in render_change_feed(refreshed).items()}
+    require(not change_snapshot_findings(canonical, json.loads(outputs['feeds/changes.json'])),
+        'serialized_change_snapshot_gate')
+    outputs.update(feed_projection(after, outputs['feeds/changes.xml'], as_of=timestamp(audit_at).date()))
+    verify_feed_index(outputs, outputs, changes_present=True)
+    return outputs, updated_ids
+
+
+def projection(parent_root, audit_at, candidate_id=PARENT_CANDIDATE, *, refresh_feeds=False):
     """Pure replay plus an explicit firewall around all non-program-area facts."""
     from scripts import extract_document_evidence as evidence
     from scripts.build_catalog import facet_counts, catalog_javascript_bytes, catalog_metadata_javascript_bytes
@@ -384,12 +408,18 @@ def projection(parent_root, audit_at, candidate_id=PARENT_CANDIDATE):
     cache_bytes = (json.dumps(updated, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
     outputs = {PROJECTION[0]: catalog_javascript_bytes(after), PROJECTION[1]: catalog_metadata_javascript_bytes(after),
         PROJECTION[2]: cache_bytes}
-    changes_path = parent_root/'feeds/changes.xml'
-    outputs.update(feed_projection(after, changes_path.read_bytes() if changes_path.is_file() else None))
-    verify_feed_index(outputs, outputs, changes_present=changes_path.is_file())
-    return outputs, {'affected_evidence_ids': identifiers, 'affected_catalog_ids': changed,
+    report = {'affected_evidence_ids': identifiers, 'affected_catalog_ids': changed,
         'original_source_at': before['generated_at'], 'original_evidence_at': stamp,
         'source_requests': 0, 'document_ai_requests': 0, 'team_requests': 0}
+    if refresh_feeds:
+        feeds, report['refreshed_change_event_ids'] = topic_feed_projection(parent_root, after, changed, audit_at)
+        outputs.update(feeds)
+    else:
+        # The historical checkpoint has an immutable, source-day feed inventory.
+        changes_path = parent_root/'feeds/changes.xml'
+        outputs.update(feed_projection(after, changes_path.read_bytes() if changes_path.is_file() else None))
+        verify_feed_index(outputs, outputs, changes_present=changes_path.is_file())
+    return outputs, report
 
 
 def receipt_for(original, spending, outputs, changes, audit_at):
@@ -581,9 +611,15 @@ def modern_prefix(identifier):
     return 'offline-ai-program-area-' + identifier
 
 
-def modern_contract(root, kind='program_area'):
+def modern_contract(root, kind=None):
+    # Untyped historical callers pin only the original common inputs.
+    # Preparation and checkpoint verification pass the selected kind explicitly.
+    if kind is None:
+        return hashes(root, MODERN_OPERATION_FILES)
     names = MODERN_OPERATION_FILES
-    if projection_kind(kind) == 'administrative_submission':
+    if projection_kind(kind) == 'program_area':
+        names += ('scripts/build_changes.py', 'tools/catalog_publication_evidence.py')
+    elif projection_kind(kind) == 'administrative_submission':
         names += ADMINISTRATIVE_INPUTS
     elif projection_kind(kind) == 'document_facts':
         names += DOCUMENT_FACT_INPUTS
