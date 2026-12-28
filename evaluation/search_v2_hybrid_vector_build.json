@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:36:34.578Z",
+  "generated_at": "2026-12-28T15:33:22.605Z",
   "status": "written",
   "build_mode": "production_full_rebuild",
   "reuse_reason": "homogeneous_unstable_identity",
@@ -8,32 +8,32 @@
   "batch_space_checks": [
     {
       "exact_match": false,
-      "minimum_cosine": 0.999975,
+      "minimum_cosine": 0.999973,
+      "mean_cosine": 0.999981,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999981,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999976,
       "mean_cosine": 0.999982,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
       "minimum_cosine": 0.999974,
-      "mean_cosine": 0.999982,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999971,
-      "mean_cosine": 0.99998,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999977,
-      "mean_cosine": 0.999981,
-      "gross_discontinuity": false
-    },
-    {
-      "exact_match": false,
-      "minimum_cosine": 0.999971,
       "mean_cosine": 0.999979,
+      "gross_discontinuity": false
+    },
+    {
+      "exact_match": false,
+      "minimum_cosine": 0.999979,
+      "mean_cosine": 0.999983,
       "gross_discontinuity": false
     }
   ],
@@ -46,32 +46,32 @@
   "response_model": "voyage-4-lite",
   "input_type": "document",
   "API_key_printed_or_persisted": false,
-  "passage_count": 1408,
+  "passage_count": 1407,
   "reused_passage_count": 0,
-  "embedded_passage_count": 1408,
-  "removed_prior_passage_count": 4,
-  "corpus_sha256": "11181ffe185fa2862633fe7c3e05476850359031bcd265590950d6c8f958c8f4",
-  "vector_sha256": "3bcf07f16c42080ac187f5400a786947a07dee0a73c7cd0b3150a685bae82f94",
+  "embedded_passage_count": 1407,
+  "removed_prior_passage_count": 0,
+  "corpus_sha256": "aa691eada5ad057a1a6c4ff5cd2c371bcb0820303487019c9735b7c62e5b5f5b",
+  "vector_sha256": "2fbca1686a3b1ac63c37d5e8faa6946c52bd64cc1ab8985fbabdccb99d9f6ff6",
   "vector_format": "float16-le",
-  "vector_bytes": 2883584,
-  "build_timestamp": "2026-12-23T17:36:34.578Z",
-  "model_space_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
+  "vector_bytes": 2881536,
+  "build_timestamp": "2026-12-28T15:33:22.605Z",
+  "model_space_fingerprint": "c2191ff3724a2cbc350733c14457def8324dede59cef75212cf0b4f66ceae6eb",
   "model_space": {
     "canary_set_version": 1,
     "canary_count": 6,
     "fingerprint_method": "sha256 of exact unrounded canaries and complete embedding configuration",
     "comparison_to_prior_generation": {
       "prior_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
-      "drift_detected": false,
-      "minimum_cosine": 1,
-      "mean_cosine": 1,
+      "drift_detected": true,
+      "minimum_cosine": 0.999975,
+      "mean_cosine": 0.99998,
       "per_canary_cosine": {
-        "carbon-catalysis": 1,
-        "critical-minerals": 1,
-        "rural-health": 1,
-        "quantum-sensing": 1,
-        "maritime-autonomy": 1,
-        "ecosystem-resilience": 1
+        "carbon-catalysis": 0.999976,
+        "critical-minerals": 0.999975,
+        "rural-health": 0.999983,
+        "quantum-sensing": 0.999982,
+        "maritime-autonomy": 0.999981,
+        "ecosystem-resilience": 0.999985
       },
       "minimum_cosine_gate": 0.95,
       "mean_cosine_gate": 0.98,
@@ -81,20 +81,20 @@
   },
   "source_hashes": {
     "assets/search-hybrid.js": "ed418efea1ed6eaf68eda8476361e96a9adaf8d35c523c08b05f41bdb99ff229",
-    "data/opportunities.js": "82aa3b99781c7ada6941ab5b7647e9f0c5b772f3540cc7dc718e59bb32c3f346",
-    "data/subtopics.js": "622c4f4577d88826d172eaa3824eb83ea9a5b9dc7bc3d5c700d4555fb1db17b4"
+    "data/opportunities.js": "141518836b5e2108941583aa270eabe9b9fdfed8f9e56c2011ac25a0066be20a",
+    "data/subtopics.js": "5e275c91d112b5b7ea17aaf3fd9b9b7de6b104555680e22cc11e9ae7c07517ef"
   },
   "API_requests": [
     {
       "batch_index": "model-space-canaries",
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "0fa017beaf4d52b10bf4bbff498e540b",
+      "request_id": "88a1aec7794e1289efc789570c0fd74f",
       "model": "voyage-4-lite",
       "usage_total_tokens": 28419,
       "request_payload_bytes": 155702,
-      "response_payload_bytes": 3257611,
-      "latency_ms": 1106.932969,
+      "response_payload_bytes": 3257911,
+      "latency_ms": 1057.128337,
       "request_kind": "model_space_canaries",
       "canary_input_count": 6,
       "corpus_passage_count": 250
@@ -103,12 +103,12 @@
       "batch_index": 1,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "9eb16cbe587836f7914f2481247b9aff",
+      "request_id": "29e7e3901ba0385581ede3a94e761a62",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 70483,
-      "request_payload_bytes": 386977,
-      "response_payload_bytes": 3256899,
-      "latency_ms": 1044.762558,
+      "usage_total_tokens": 72768,
+      "request_payload_bytes": 398132,
+      "response_payload_bytes": 3256736,
+      "latency_ms": 1446.629823,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -117,12 +117,12 @@
       "batch_index": 2,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "7e2f7158c0f990aa0bf4bbff498e5556",
+      "request_id": "b40f296326ce8969efc789570c0fdec4",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 59210,
-      "request_payload_bytes": 322849,
-      "response_payload_bytes": 3257396,
-      "latency_ms": 1025.524985,
+      "usage_total_tokens": 60188,
+      "request_payload_bytes": 327572,
+      "response_payload_bytes": 3256997,
+      "latency_ms": 1218.005167,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -131,12 +131,12 @@
       "batch_index": 3,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "055fe0759c6480eb914f2481247b925b",
+      "request_id": "216677281b5c5c69f9bf6a1a58efd926",
       "model": "voyage-4-lite",
       "usage_total_tokens": 56893,
       "request_payload_bytes": 311774,
       "response_payload_bytes": 3257513,
-      "latency_ms": 995.336888,
+      "latency_ms": 1237.114543,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
@@ -145,36 +145,36 @@
       "batch_index": 4,
       "passage_count": 256,
       "http_status": 200,
-      "request_id": "7424c79bc3d8c5bf0bf4bbff498e5811",
+      "request_id": "86e8c68461b013f3efc789570c0fdd8b",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 65270,
-      "request_payload_bytes": 350547,
-      "response_payload_bytes": 3257337,
-      "latency_ms": 918.804239,
+      "usage_total_tokens": 65388,
+      "request_payload_bytes": 351344,
+      "response_payload_bytes": 3257148,
+      "latency_ms": 1468.427945,
       "request_kind": "corpus_passages",
       "corpus_passage_count": 250,
       "canary_input_count": 6
     },
     {
       "batch_index": 5,
-      "passage_count": 164,
+      "passage_count": 163,
       "http_status": 200,
-      "request_id": "0fe646768815d17c914f2481247b91fe",
+      "request_id": "7150d91c1696a1caf9bf6a1a58efd61f",
       "model": "voyage-4-lite",
-      "usage_total_tokens": 30242,
-      "request_payload_bytes": 163330,
-      "response_payload_bytes": 2087739,
-      "latency_ms": 711.997102,
+      "usage_total_tokens": 29773,
+      "request_payload_bytes": 160743,
+      "response_payload_bytes": 2075034,
+      "latency_ms": 979.842693,
       "request_kind": "corpus_passages",
-      "corpus_passage_count": 158,
+      "corpus_passage_count": 157,
       "canary_input_count": 6
     }
   ],
   "API_request_count": 6,
-  "usage_total_tokens": 310517,
-  "estimated_cost_at_published_paid_pricing_usd": 0.00621,
+  "usage_total_tokens": 313429,
+  "estimated_cost_at_published_paid_pricing_usd": 0.006269,
   "float16_quantization": {
-    "vectors_checked": 1408,
+    "vectors_checked": 1407,
     "minimum_cosine_to_float32": 1,
     "mean_cosine_to_float32": 1,
     "spent_set_candidate_recall_validation_required": true

@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/energy.xml</id>
-  <updated>2026-12-23T17:30:38Z</updated>
+  <updated>2026-12-24T17:23:14Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Pay-for-Performance Incentive Payments Program Round 2</title>
@@ -293,19 +293,6 @@
     <category term="Energy"/>
     <category term="Space and aeronautics"/>
     <summary>NASA Headquarters | Application 2027-02-03 | NOTICE: Amended November 5, 2026. This amendment presents a new program element in ROSES-2025. Neither NOIs nor Step-1 Proposals are requested. Proposals are due February 3, 2027. Proposals submitted to this program will be evaluated using dual-anonymous peer review (DAPR). Proposals must be prepared according to the guidelines in Section 5 and in the associated "Guidelines for Anonymous Proposals…</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364194"/>
-    <id>urn:funding-finder:grants-gov:364194</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Energy"/>
-    <category term="Environmental science"/>
-    <category term="Transportation"/>
-    <summary>Geological Survey | Application 2026-12-23 | The USGS is offering a funding opportunity to a CESU partner for research in carbon cycling in seabed mineral environments. Seabed minerals may contain economically significant concentrations of valuable metals and rare earth elements which are essential to transportation, technological products, and defense and national security applications (i.e., critical minerals; Energy Act, 2020; U.S. Geolog…</summary>
   </entry>
   <entry>
     <title>Energy Economy Planning and Growth Program</title>
@@ -696,5 +683,14 @@
     <author><name>NYSERDA</name></author>
     <category term="Energy"/>
     <summary>NYSERDA | Application 2030-12-31 | Offers a cost-share for industrial, commercial, and multifamily facilities or buildings to hire a dedicated, full-time or part-time on-site energy manager. Energy managers are responsible for creating efficient processes that decrease cost and waste-helping organizations lower operational costs, reduce maintenance time, and create comfortable, safe facilities.</summary>
+  </entry>
+  <entry>
+    <title>Residential and Retail Energy Storage Market Acceleration Incentives Programs</title>
+    <link href="https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00000NEwgbAAD"/>
+    <id>urn:funding-finder:nyserda:nyserda%3APON6004</id>
+    <updated>2026-09-07T00:00:00Z</updated>
+    <author><name>NYSERDA</name></author>
+    <category term="Energy"/>
+    <summary>NYSERDA | Application 2030-12-31 | The Residential and Retail Energy Storage Market Acceleration Incentives Program provides financial incentives for the installation of new grid-connected distributed energy storage systems by participating contractors. Incentives are structured as fixed-rate incentives per kWh of system energy capacity and are available on a standard offer first-come, first-served basis. The Program includes marke…</summary>
   </entry>
 </feed>
