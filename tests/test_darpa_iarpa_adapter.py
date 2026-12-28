@@ -93,6 +93,31 @@ class InventoryTests(unittest.TestCase):
         self.assertFalse(stage_a["status_verification_required"])
         self.assertIn("sam.gov/opp/", stage_a["detail_page"])
 
+    def test_qbi_special_notice_is_a_boundary_without_becoming_a_research_call(self):
+        # The Dec 28 program page puts the workshop directly after IV&V in
+        # the same div. Both notices have independent dates and SAM actions.
+        data = payload()
+        number = "DARPA-PA-26-02-01"
+        action = "https://sam.gov/workspace/contract/opp/e557c456c20243a5a0af2a3aa9fa5c59/view"
+        data["darpa"] = [dict(row, field_close_date="2027-01-15", field_external_url=action)
+                         for row in data["darpa"] if row["field_opportunity_number"] == number]
+        topic = (f"<p>{number}</p><p>QBI Topic Independent Verification and Validation (IV&amp;V)</p>"
+                 "<ul><li><strong>Published:</strong> Nov. 17, 2025</li>"
+                 "<li><strong>Deadline:</strong> Jan. 15, 2027</li></ul>"
+                 f'<p><a href="{action}"><span>Solicitation | IV&amp;V</span></a></p>')
+        workshop = ("<ul><li>Published: Oct. 28, 2026</li><li>Deadline: Dec. 30, 2026</li></ul>"
+                    '<p><a href="https://sam.gov/opp/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/view">Future workshops</a></p>')
+        for header in ("<p>DARPA-SN-27-14</p>", "<p><strong>darpa sn 27 14</strong></p>"):
+            data["pages"][QBI] = "<div>" + topic + header + workshop + "</div>"
+            with self.subTest(header=header):
+                calls = records(data)
+                self.assertEqual([(r["opportunity_number"], r["posted_date"], r["close_date"], r["detail_page"])
+                                  for r in calls], [(number, "2025-11-17", "2027-01-15", action)])
+        # Prose mentioning a special notice cannot hide conflicting dates inside this child.
+        data["pages"][QBI] = topic + "<p>See DARPA-SN-27-14 for details.</p>" + workshop
+        with self.assertRaisesRegex(ValueError, "submission deadline.*conflicting"):
+            adapter().parse(data)
+
     def test_join_duplicates_and_repeat_collection_keep_stable_ids(self):
         data = payload()
         data["darpa"] *= 2

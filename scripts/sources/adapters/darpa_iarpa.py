@@ -26,6 +26,7 @@ DARPA = "Defense Advanced Research Projects Agency (DARPA)"
 IARPA = "Intelligence Advanced Research Projects Activity (IARPA)"
 _CHILD = re.compile(r"darpapa(\d{2})(\d{2})(\d{2})")
 _PARENT = re.compile(r"darpapa\d{4}")
+_SPECIAL_NOTICE = re.compile(r"darpasn\d{4}")
 _DARPA_SCOPE = re.compile(r"Disruption Opportunit(?:y|ies)|Quantum Benchmarking Initiative|\bQBIT?\b", re.I)
 _NUMBER = re.compile(r"[A-Z][A-Z0-9]*(?:[-\s]+[A-Z0-9]+)*\d", re.I)
 _LINK = re.compile(r'<a\b[^>]*href=[\"\']([^\"\']+)[\"\'][^>]*>(.*?)</a>', re.I | re.S)
@@ -134,7 +135,7 @@ def darpa_inventory(rows):
         if not child:
             # QBI workshop Special Notices include summaryless join duplicates.
             # Exclude this observed event form without hiding other unknown calls.
-            if re.fullmatch(r"darpasn\d{4}", key) and re.fullmatch(r"QBI workshops?", plain(row["title"]), re.I):
+            if _SPECIAL_NOTICE.fullmatch(key) and re.fullmatch(r"QBI workshops?", plain(row["title"]), re.I):
                 continue
             if _PARENT.fullmatch(key):
                 continue  # Recognized umbrellas are a legitimate non-child population.
@@ -175,10 +176,12 @@ def darpa_program_url(row):
 
 def darpa_opportunity_block(html, number):
     # Scope dates and action links to the exact child, never its PA umbrella
-    # or another topic on the same program page (QBI has three blocks).
-    blocks = [match for match in re.finditer(r"<p\b[^>]*>(.*?)</p>", html, re.I | re.S)
-              if _CHILD.fullmatch(normalized_number(plain(match.group(1))))
-              or _PARENT.fullmatch(normalized_number(plain(match.group(1))))]
+    # or a neighboring special notice. Only standalone numbers start blocks.
+    blocks = []
+    for match in re.finditer(r"<p\b[^>]*>(.*?)</p>", html, re.I | re.S):
+        key = normalized_number(plain(match.group(1)))
+        if _CHILD.fullmatch(key) or _PARENT.fullmatch(key) or _SPECIAL_NOTICE.fullmatch(key):
+            blocks.append(match)
     selected = [(index, match) for index, match in enumerate(blocks)
                 if normalized_number(plain(match.group(1))) == normalized_number(number)]
     if len(selected) != 1:

@@ -1,8 +1,8 @@
-"""Strict, bounded transport for the official Grants.gov extract.
+"""Strict, bounded transport for Grants.gov and DOE Exchange.
 
-The measured November 2026 server chain omits HydrantID Server CA O1. Supply
-that public intermediate only for the two measured origins, while requiring a
-complete chain to the ordinary certifi roots and normal hostname verification.
+Supply the missing public intermediate only for the measured origins. Both
+profiles require a complete chain to ordinary certifi roots and normal
+hostname verification.
 """
 
 import hashlib
@@ -25,6 +25,12 @@ GRANTS_HOSTS = frozenset({"grants.gov", "www.grants.gov"})
 ARCHIVE_CDN_HOST = "prod-grants-gov-chatbot.s3.amazonaws.com"
 INTERMEDIATE = Path(__file__).with_name("certificates") / "hydrantid-server-ca-o1.pem"
 INTERMEDIATE_SHA256 = "8bb2f6883fed289a521ba27c478482950874e143caccec6fc025990c0c46813e"
+EXCHANGE_HOST = "exchange.energy.gov"
+# The DOE listing and detail pages omit their issuer as of 2026-12-28.
+# Sectigo publishes Entrust OV TLS Issuing RSA CA 2 at
+# https://www.sectigo.com/knowledge-base/detail/Sectigo-Intermediate-Certificates
+EXCHANGE_INTERMEDIATE = INTERMEDIATE.with_name("entrust-ov-tls-issuing-rsa-ca-2.pem")
+EXCHANGE_INTERMEDIATE_SHA256 = "1f927f37470306afc3018ab049e6be1d3c0a3a45ca207f64f532512ba969eb94"
 MAX_ATTEMPTS = 3
 MAX_INDEX_BYTES = 2 * 1024 * 1024
 MAX_ARCHIVE_BYTES = 512 * 1024 * 1024
@@ -45,17 +51,44 @@ def grants_origin(url):
     return parsed.hostname
 
 
-def grants_ssl_context():
-    pem = INTERMEDIATE.read_text(encoding="ascii")
+def _intermediate_context(path, expected_digest, source):
+    pem = path.read_text(encoding="ascii")
     der = ssl.PEM_cert_to_DER_cert(pem)
-    if hashlib.sha256(der).hexdigest() != INTERMEDIATE_SHA256:
-        raise ValueError("Unexpected Grants.gov intermediate certificate.")
+    if hashlib.sha256(der).hexdigest() != expected_digest:
+        raise ValueError(f"Unexpected {source} intermediate certificate.")
     context = ssl.create_default_context(cafile=certifi.where())
-    context.load_verify_locations(cadata=pem)
+    context.load_verify_locations(cadata=der)
     # Python 3.13 enables PARTIAL_CHAIN by default. The supplied intermediate
     # must never become a new trust anchor: the existing root remains required.
     context.verify_flags &= ~ssl.VERIFY_X509_PARTIAL_CHAIN
     return context
+
+
+def grants_ssl_context():
+    return _intermediate_context(INTERMEDIATE, INTERMEDIATE_SHA256, "Grants.gov")
+
+
+class ExchangeIntermediateAdapter(HTTPAdapter):
+    def init_poolmanager(self, connections, maxsize, block=False, **kwargs):
+        kwargs["ssl_context"] = _intermediate_context(
+            EXCHANGE_INTERMEDIATE, EXCHANGE_INTERMEDIATE_SHA256, "DOE Exchange")
+        super().init_poolmanager(connections, maxsize, block=block, **kwargs)
+
+    def send(self, request, **kwargs):
+        parsed = urlsplit(request.url)
+        if parsed.scheme != "https" or parsed.netloc.lower() not in (EXCHANGE_HOST, EXCHANGE_HOST + ":443"):
+            raise ValueError("Unsupported DOE Exchange source origin.")
+        if kwargs.get("verify", True) is not True or kwargs.get("cert"):
+            raise ValueError("DOE Exchange requires ordinary certificate verification.")
+        return super().send(request, **kwargs)
+
+
+def configure_exchange_session(session):
+    if isinstance(session.get_adapter("https://" + EXCHANGE_HOST + "/"), ExchangeIntermediateAdapter):
+        return
+    adapter = ExchangeIntermediateAdapter()
+    for port in ("", ":443"):
+        session.mount("https://" + EXCHANGE_HOST + port + "/", adapter)
 
 
 def archive_origin(url):

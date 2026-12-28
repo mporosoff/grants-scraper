@@ -39,6 +39,65 @@ def response(body=b"", *, status=200, chunks=None, location=None):
     return result
 
 
+class ExchangeSourceTransport(unittest.TestCase):
+    listing = "https://exchange.energy.gov/Default.aspx"
+
+    def test_exchange_only_uses_pinned_intermediate_with_full_trust_and_hostname_checks(self):
+        with requests.Session() as session:
+            default = session.get_adapter(self.listing)
+            document_acquisition.configure_session(session)
+            adapter = session.get_adapter(self.listing)
+            self.assertIsInstance(adapter, http.ExchangeIntermediateAdapter)
+            self.assertIs(session.get_adapter("https://exchange.energy.gov:443/FoaDetails.aspx"), adapter)
+            request = requests.Request("GET", self.listing).prepare()
+            pool = adapter.get_connection_with_tls_context(request, True, proxies={})
+            context = pool.conn_kw["ssl_context"]
+            self.assertIs(context, adapter.poolmanager.connection_pool_kw["ssl_context"])
+            self.assertEqual(context.verify_mode, ssl.CERT_REQUIRED)
+            self.assertTrue(context.check_hostname)
+            self.assertEqual(context.verify_flags & ssl.VERIFY_X509_PARTIAL_CHAIN, 0)
+            certs = {hashlib.sha256(cert).hexdigest() for cert in context.get_ca_certs(binary_form=True)}
+            self.assertIn(http.EXCHANGE_INTERMEDIATE_SHA256, certs)
+            self.assertNotIn(http.INTERMEDIATE_SHA256, certs)
+            self.assertIn("7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06", certs)
+            for url in ("http://exchange.energy.gov/", "https://exchange.energy.gov.example/",
+                        "https://exchange.energy.gov:8443/", "https://user@exchange.energy.gov/"):
+                self.assertIs(session.get_adapter(url), default if url.startswith("https:") else session.adapters["http://"])
+                with self.assertRaises(ValueError):
+                    adapter.send(requests.Request("GET", url).prepare())
+            for options in ({"verify": False}, {"verify": "custom.pem"}, {"cert": "client.pem"}):
+                with self.assertRaises(ValueError):
+                    adapter.send(request, **options)
+        with patch.object(http, "EXCHANGE_INTERMEDIATE_SHA256", "0" * 64), self.assertRaises(ValueError):
+            http.ExchangeIntermediateAdapter()
+
+    def test_listing_download_and_redirected_link_check_select_the_exchange_profile(self):
+        from scripts import check_links, extract_document_evidence as documents
+        from scripts.sources.adapters.doe_exchange import ArpaEAdapter
+        visited = []
+
+        def send(session, request, **kwargs):
+            visited.append((request.url, session.get_adapter(request.url), kwargs["verify"]))
+            result = requests.Response()
+            result.url = request.url
+            result._content = b"official listing"
+            result._content_consumed = True
+            result.status_code = 200 if request.url == self.listing else 302
+            result.headers["content-type"] = "text/html"
+            if result.status_code == 302:
+                result.headers["location"] = self.listing
+            return result
+
+        with patch.object(requests.Session, "send", send), patch.object(documents, "validate_public_url"), \
+                patch.object(check_links, "public_target", return_value=(True, None)):
+            self.assertEqual(ArpaEAdapter().fetch(), "official listing")
+            self.assertTrue(check_links.check_url("https://agency.example/notice")["ok"])
+        self.assertEqual(len(visited), 3)
+        for url, adapter, verify in visited:
+            self.assertEqual(isinstance(adapter, http.ExchangeIntermediateAdapter), url == self.listing)
+            self.assertIs(verify, True)
+
+
 class GrantsSourceTransport(unittest.TestCase):
     def test_intermediate_profile_keeps_full_root_and_hostname_verification(self):
         context = http.grants_ssl_context()
@@ -200,12 +259,13 @@ class GrantsSourceTransport(unittest.TestCase):
     def test_certificate_bytes_are_a_source_generation_dependency(self):
         root = Path(__file__).resolve().parents[1]
         policy = json.loads((root / "config/release_dependencies.json").read_text(encoding="utf-8"))
-        name = "scripts/certificates/hydrantid-server-ca-o1.pem"
-        self.assertIn(name, policy["generation"])
-        self.assertIn(name, policy["dependency_groups"]["source"]["patterns"])
-        first = release_dependencies.semantic_bytes(name, (root / name).read_bytes())
-        second = release_dependencies.semantic_bytes(name, (root / name).read_bytes() + b"changed")
-        self.assertNotEqual(first, second)
+        for path in (http.INTERMEDIATE, http.EXCHANGE_INTERMEDIATE):
+            name = path.relative_to(root).as_posix()
+            self.assertIn(name, policy["generation"])
+            self.assertIn(name, policy["dependency_groups"]["source"]["patterns"])
+            first = release_dependencies.semantic_bytes(name, path.read_bytes())
+            second = release_dependencies.semantic_bytes(name, path.read_bytes() + b"changed")
+            self.assertNotEqual(first, second)
 
 
 if __name__ == "__main__":

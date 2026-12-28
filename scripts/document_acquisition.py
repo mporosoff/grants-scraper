@@ -55,9 +55,9 @@ def acquisition_identity(url):
 
 
 def requires_session_profile(url):
-    from scripts.source_http import GRANTS_HOSTS
+    from scripts.source_http import EXCHANGE_HOST, GRANTS_HOSTS
     parsed = _public_https(url)
-    return bool(parsed and parsed.hostname in NASA_HOSTS | GRANTS_HOSTS)
+    return bool(parsed and parsed.hostname in NASA_HOSTS | GRANTS_HOSTS | {EXCHANGE_HOST})
 
 
 def configure_session(session):
@@ -68,8 +68,9 @@ def configure_session(session):
     unchanged in the existing compatibility adapter.
     """
     from scripts.sources.http import _LegacyCipherAdapter
-    from scripts.source_http import configure_grants_session
+    from scripts.source_http import configure_exchange_session, configure_grants_session
     configure_grants_session(session)
+    configure_exchange_session(session)
     adapter = _LegacyCipherAdapter()
     for host in NASA_HOSTS:
         session.mount('https://' + host + '/', adapter)
