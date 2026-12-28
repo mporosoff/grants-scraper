@@ -144,6 +144,12 @@ class ProjectionContracts(unittest.TestCase):
                 return p.modern_projection(self.root, '2026-09-29T01:00:00+00:00', 'b' * 64, 'program_area')
             return p.projection(self.root, '2026-09-29T01:00:00+00:00')
 
+    def test_typed_program_area_pins_feed_dependencies_without_changing_untyped_contract(self):
+        with patch.object(p, 'hashes', side_effect=lambda root, names: names):
+            self.assertEqual(p.modern_contract(self.root), p.MODERN_OPERATION_FILES)
+            self.assertEqual(p.modern_contract(self.root, 'program_area'), p.MODERN_OPERATION_FILES +
+                ('scripts/build_changes.py', 'tools/catalog_publication_evidence.py'))
+
     def test_modern_correction_updates_only_active_generation_topics_and_uses_audit_day(self):
         from scripts.build_changes import _snapshot, render_change_feed
         stamp = self.before['generated_at']

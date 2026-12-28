@@ -611,7 +611,11 @@ def modern_prefix(identifier):
     return 'offline-ai-program-area-' + identifier
 
 
-def modern_contract(root, kind='program_area'):
+def modern_contract(root, kind=None):
+    # Untyped historical callers pin only the original common inputs.
+    # Preparation and checkpoint verification pass the selected kind explicitly.
+    if kind is None:
+        return hashes(root, MODERN_OPERATION_FILES)
     names = MODERN_OPERATION_FILES
     if projection_kind(kind) == 'program_area':
         names += ('scripts/build_changes.py', 'tools/catalog_publication_evidence.py')
