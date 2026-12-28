@@ -105,10 +105,8 @@ def verify_serialized_catalog(before, raw, original_rules):
 
 
 def projection(parent_root, audit_at, candidate_id):
-    from scripts.build_changes import refresh_current_generation_snapshots, render_change_feed
     from scripts.enrich_catalog import read_catalog
     from scripts.subtopic_records import read_cache
-    from tools.catalog_publication_evidence import change_snapshot_findings
     from tools.verify_notice_publication import verify
 
     parent_root = Path(parent_root)
@@ -127,22 +125,10 @@ def projection(parent_root, audit_at, candidate_id):
         common.PROJECTION[1]: build_catalog.catalog_metadata_javascript_bytes(after),
         common.PROJECTION[2]: cache_raw}
     verify_serialized_catalog(before, outputs[common.PROJECTION[0]], original_rules)
-    original_changes = json.loads((parent_root / 'feeds/changes.json').read_bytes())
-    canonical = build_catalog.compact_catalog_payload(after)
-    refreshed = refresh_current_generation_snapshots(original_changes, canonical, affected_ids=changed)
-    for old, new in zip(original_changes['events'], refreshed['events'], strict=True):
-        if old.get('type') == 'closed_or_removed':
-            new.clear(); new.update(deepcopy(old))
-    rendered = {'feeds/' + name: raw for name, raw in render_change_feed(refreshed).items()}
-    require(not change_snapshot_findings(canonical, json.loads(rendered['feeds/changes.json'])),
-        'serialized_change_snapshot_gate')
+    rendered, updated_ids = common.topic_feed_projection(parent_root, after, changed, audit_at)
     outputs.update(rendered)
-    outputs.update(common.feed_projection(after, rendered['feeds/changes.xml'],
-        as_of=common.timestamp(audit_at).date()))
-    common.verify_feed_index(outputs, outputs, changes_present=True)
     return outputs, {'projection_kind': 'topic_area', 'affected_catalog_ids': changed,
         'affected_evidence_ids': [], 'updated_source_topic_receipt_ids': receipts,
         'original_source_at': before['generated_at'], 'original_evidence_at': stamp,
         'source_requests': 0, 'document_ai_requests': 0, 'team_requests': 0,
-        'refreshed_change_event_ids': [new['id'] for old, new in
-            zip(original_changes['events'], refreshed['events'], strict=True) if old != new]}
+        'refreshed_change_event_ids': updated_ids}
