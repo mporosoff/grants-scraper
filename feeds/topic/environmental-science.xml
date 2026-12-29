@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-28T16:08:02Z</updated>
+  <updated>2026-12-29T18:11:30Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -233,6 +233,15 @@
     <category term="Education and workforce"/>
     <category term="Environmental science"/>
     <summary>Centers for Disease Control and Prevention - ERA | Estimated Application 2027-03-08 | The National Institute for Occupational Safety and Health (NIOSH) is committed to addressing a wide range of occupational health and safety hazards affecting those who work in the agriculture, forestry, and fishing (AgFF) sector. Children and adolescents ("youth") are consistently more likely to be fatally injured working in agriculture compared to other industries. While many steps have been take…</summary>
+  </entry>
+  <entry>
+    <title>Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida</title>
+    <link href="https://www.grants.gov/search-results-detail/364482"/>
+    <id>urn:funding-finder:grants-gov:364482</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author><name>Fort Worth District</name></author>
+    <category term="Environmental science"/>
+    <summary>Fort Worth District | Application 2027-01-28 | Note: A full study proposal and proposed budget are NOT requested at this time. Project Title: Aquatic Fauna Response to Ecosystem Restoration in Southwest FloridaBrief Description of Anticipated Work: See attached SOO for this information. Period of Performance: The base period of the agreement will extend 12 months from date of award. There may be up to four 12-month Follow-On Periods based on a…</summary>
   </entry>
   <entry>
     <title>9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)</title>
@@ -666,17 +675,5 @@
     <category term="Data science"/>
     <category term="Materials science"/>
     <summary>U.S. National Science Foundation | Posted | Advances in robotics directly contribute to the nation's long-term reindustrialization, competitiveness and security, as robotics is increasingly a major driver of productivity across a range of economic sectors such as manufacturing, logistics, transportation, defense, and healthcare. These general-purpose autonomous systems are capable of dexterous manipulation, mobility, and reliable operation …</summary>
-  </entry>
-  <entry>
-    <title>Cooperative Agreement for affiliated Partner with Gulf Coast Cooperative Ecosystem Studies Unit</title>
-    <link href="https://www.grants.gov/search-results-detail/364231"/>
-    <id>urn:funding-finder:grants-gov:364231</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Agriculture and food"/>
-    <category term="Biology and biotechnology"/>
-    <category term="Environmental science"/>
-    <category term="Infectious disease"/>
-    <summary>Geological Survey | Application 2027-01-05 | The Eastern Ecological Science Center of the U.S. Geological Survey (USGS) is soliciting applications from CESU partners for research focused on the bioinformatic analysis of existing and upcoming avian microbiome metatranscriptomic datasets. These datasets have already been generated or are in the process of being generated under ongoing projects conducted in collaboration with the U.S. Fish and …</summary>
   </entry>
 </feed>

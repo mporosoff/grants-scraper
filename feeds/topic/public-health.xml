@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/public-health.xml</id>
-  <updated>2026-12-28T16:08:02Z</updated>
+  <updated>2026-12-29T18:11:30Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Public Health Nursing</title>
@@ -409,6 +409,15 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-21 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the support of the Translational Transplantation Tolerance Cooperative Study Group (TTTCSG) program. The overarching goal of this program is to facilitate clinical translation of safe and effective transplant tolerance regimens that achieve long-term graft survival without the need for life-long …</summary>
   </entry>
   <entry>
+    <title>Preventive Medicine Residency (PMR)</title>
+    <link href="https://www.grants.gov/search-results-detail/364481"/>
+    <id>urn:funding-finder:grants-gov:364481</id>
+    <updated>2027-01-15T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Public health"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-03-19 | The purpose of this program is to increase the number and quality of preventive medicine residents and physicians to support access to preventive medicine, and to integrate population health with primary care to improve the health of medically underserved communities.</summary>
+  </entry>
+  <entry>
     <title>Advanced Development and Validation of Emerging Technologies for Basic and Clinical Cancer Research (R33 Clinical Trial Not Allowed)</title>
     <link href="https://www.grants.gov/search-results-detail/363168"/>
     <id>urn:funding-finder:grants-gov:363168</id>
@@ -630,14 +639,5 @@
     <category term="Artificial intelligence and machine learning"/>
     <category term="Data science"/>
     <summary>Environmental Protection Agency | Application 2027-02-03 | The U.S. Environmental Protection Agency (EPA) is announcing this Innovative Water Technology Notice of Funding Opportunity (NOFO) to fund research that uses Super Intelligence (SI) to enhance realtime control and optimization in drinking water, wastewater treatment processes, or both-emphasizing solutions that are practical for small- and medium-size utilities and drawing on transferable lessons …</summary>
-  </entry>
-  <entry>
-    <title>Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)</title>
-    <link href="https://www.grants.gov/search-results-detail/362108"/>
-    <id>urn:funding-finder:grants-gov:362108</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author><name>National Institutes of Health</name></author>
-    <category term="Public health"/>
-    <summary>National Institutes of Health | Application 2029-11-09 | The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world …</summary>
   </entry>
 </feed>

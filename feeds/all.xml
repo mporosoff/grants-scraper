@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-28T16:08:02Z</updated>
+  <updated>2026-12-29T18:11:30Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -922,6 +922,15 @@
     <summary>Veterans Legacy Grants Program | Estimated Application 2027-04-09 | VLGP will provide grants to eligible entities for the purpose of conducting cemetery research related to national, State, or Tribal Veterans’ cemeteries; producing educational materials that teach about the history of Veterans interred in national, State, or Tribal Veterans’ cemeteries; and promoting community engagement with the histories of Veterans interred in national, State, or Tribal Veteran…</summary>
   </entry>
   <entry>
+    <title>Rural Residency Planning and Development Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363508"/>
+    <id>urn:funding-finder:grants-gov:363508</id>
+    <updated>2027-03-08T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-05-17 | The Rural Residency Planning and Development (RRPD) program improves and expands rural health care access. It does this by developing new, accredited, sustainable rural residency programs, including rural track programs (RTPs). Newly created rural physician residency programs increase training and ultimately practice in rural areas to address physician shortages. The RRPD program provides start-up…</summary>
+  </entry>
+  <entry>
     <title>Alzheimer's Disease Programs Initiative (ADPI) - Developing Dementia-Capable Community Health Worker Programs in the National Aging Network</title>
     <link href="https://www.grants.gov/search-results-detail/363962"/>
     <id>urn:funding-finder:grants-gov:363962</id>
@@ -945,15 +954,5 @@
     <author><name>Centers for Disease Control - NCIPC</name></author>
     <category term="Education and workforce"/>
     <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-05-03 | The purpose of this NOFO is to provide multiyear funding to state, territorial, tribal, and local health departments to implement and evaluate comprehensive primary prevention strategies that prevent multiple forms of violence and promote healthy development among adolescents and young adults. Building on the prior PREVAYL cooperative agreement, this NOFO emphasizes: Improving data-driven decision…</summary>
-  </entry>
-  <entry>
-    <title>Alzheimer's Disease Programs Initiative (ADPI) - States and Community Grants</title>
-    <link href="https://www.grants.gov/search-results-detail/364113"/>
-    <id>urn:funding-finder:grants-gov:364113</id>
-    <updated>2027-03-01T00:00:00Z</updated>
-    <author><name>Administration for Community Living</name></author>
-    <category term="Education and workforce"/>
-    <category term="Social and behavioral sciences"/>
-    <summary>Administration for Community Living | Estimated Application 2027-03-03 | Cooperative agreements under the Alzheimer's Disease Programs Initiative (ADPI): State and Community Grants Notice of Funding Opportunity (NOFO), are intended to support and promote the development and expansion of dementia-capable home and community-based service (HCBS) systems in States and Communities. There are two application options contained in this single NOFO: Grants to States (Option A) …</summary>
   </entry>
 </feed>

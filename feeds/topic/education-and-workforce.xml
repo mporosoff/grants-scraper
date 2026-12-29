@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-28T16:08:02Z</updated>
+  <updated>2026-12-29T18:11:30Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -292,6 +292,15 @@
     <category term="Community development"/>
     <category term="Education and workforce"/>
     <summary>Veterans Legacy Grants Program | Estimated Application 2027-04-09 | VLGP will provide grants to eligible entities for the purpose of conducting cemetery research related to national, State, or Tribal Veterans’ cemeteries; producing educational materials that teach about the history of Veterans interred in national, State, or Tribal Veterans’ cemeteries; and promoting community engagement with the histories of Veterans interred in national, State, or Tribal Veteran…</summary>
+  </entry>
+  <entry>
+    <title>Rural Residency Planning and Development Program</title>
+    <link href="https://www.grants.gov/search-results-detail/363508"/>
+    <id>urn:funding-finder:grants-gov:363508</id>
+    <updated>2027-03-08T00:00:00Z</updated>
+    <author><name>Health Resources and Services Administration</name></author>
+    <category term="Education and workforce"/>
+    <summary>Health Resources and Services Administration | Estimated Application 2027-05-17 | The Rural Residency Planning and Development (RRPD) program improves and expands rural health care access. It does this by developing new, accredited, sustainable rural residency programs, including rural track programs (RTPs). Newly created rural physician residency programs increase training and ultimately practice in rural areas to address physician shortages. The RRPD program provides start-up…</summary>
   </entry>
   <entry>
     <title>Preventing Violence Affecting Young Lives (PREVAYL 2.0)</title>
@@ -602,14 +611,5 @@
     <author><name>Centers for Disease Control - NCCDPHP</name></author>
     <category term="Education and workforce"/>
     <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-26 | The NOFO will support three complementary components to (1) engage national, state, and community partners; (2) provide training and technical assistance to funded recipients and healthcare organizations to use data, conduct quality improvement, and support healthcare referral networks; and (3) support U.S. and territorial maternity hospitals to safely implement and sustain evidence-based breastfe…</summary>
-  </entry>
-  <entry>
-    <title>Infant-Toddler Court Program-State Awards</title>
-    <link href="https://www.grants.gov/search-results-detail/363512"/>
-    <id>urn:funding-finder:grants-gov:363512</id>
-    <updated>2027-01-21T00:00:00Z</updated>
-    <author><name>Health Resources and Services Administration</name></author>
-    <category term="Education and workforce"/>
-    <summary>Health Resources and Services Administration | Estimated Application 2027-04-21 | The Infant-Toddler Court Program (ITCP) State Awards allow states and communities to support and expand use of enhanced child welfare practices in communities across the country that bring together courts, social services, and families to improve the safety, healthy development, and nurturing relationships of families with young children involved with child welfare. The ITCP State Awards support i…</summary>
   </entry>
 </feed>

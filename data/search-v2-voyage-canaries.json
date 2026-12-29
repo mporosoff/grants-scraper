@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:09:52.264Z",
+  "generated_at": "2026-12-29T18:14:12.239Z",
   "canary_set_version": 1,
   "model_alias": "voyage-4-lite",
   "response_model": "voyage-4-lite",
@@ -21,7 +21,7 @@
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.999976,
+      "minimum_cosine": 0.99998,
       "mean_cosine": 0.999983,
       "gross_discontinuity": false
     },
@@ -33,29 +33,29 @@
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.999977,
-      "mean_cosine": 0.999981,
+      "minimum_cosine": 0.999974,
+      "mean_cosine": 0.999982,
       "gross_discontinuity": false
     },
     {
       "exact_match": false,
-      "minimum_cosine": 0.999979,
-      "mean_cosine": 0.999983,
+      "minimum_cosine": 0.999971,
+      "mean_cosine": 0.99998,
       "gross_discontinuity": false
     }
   ],
   "comparison_to_prior_generation": {
-    "prior_fingerprint": "c2191ff3724a2cbc350733c14457def8324dede59cef75212cf0b4f66ceae6eb",
-    "drift_detected": true,
-    "minimum_cosine": 0.999975,
-    "mean_cosine": 0.99998,
+    "prior_fingerprint": "ec2f53b600ed4610582b2db6758b2cf7a04f87bdf87e0a8281bea4c2e34f670a",
+    "drift_detected": false,
+    "minimum_cosine": 1,
+    "mean_cosine": 1,
     "per_canary_cosine": {
-      "carbon-catalysis": 0.999976,
-      "critical-minerals": 0.999975,
-      "rural-health": 0.999983,
-      "quantum-sensing": 0.999982,
-      "maritime-autonomy": 0.999981,
-      "ecosystem-resilience": 0.999985
+      "carbon-catalysis": 1,
+      "critical-minerals": 1,
+      "rural-health": 1,
+      "quantum-sensing": 1,
+      "maritime-autonomy": 1,
+      "ecosystem-resilience": 1
     },
     "minimum_cosine_gate": 0.95,
     "mean_cosine_gate": 0.98,
