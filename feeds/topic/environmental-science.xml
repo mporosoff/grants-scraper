@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/environmental-science.xml</id>
-  <updated>2026-12-29T18:11:30Z</updated>
+  <updated>2026-12-30T17:51:53Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Limited Competition: Biomedical Research Environment &amp; Sponsored Programs Administration Development (BRE-SPAD) Program</title>
@@ -103,6 +103,17 @@
     <category term="Environmental science"/>
     <category term="Infectious disease"/>
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-05-20 | The proposed international hybrid Notice of Funding Opportunity (NOFO) will link non-research implementation with targeted research that advances CDC's mission to address antimicrobial resistance (AR) across multiple bacterial and fungal pathogens, healthcare-associated infections (HAIs), and emerging infectious disease threats including viral pathogens across healthcare, community, and environmen…</summary>
+  </entry>
+  <entry>
+    <title>Healthy Homes Production Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364484"/>
+    <id>urn:funding-finder:grants-gov:364484</id>
+    <updated>2027-03-19T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-06-01 | The Healthy Homes Production Program (HHP) is part of HUD’s overall Healthy Homes Initiative launched in 1999. The program takes a comprehensive approach to addressing multiple childhood diseases and injuries in the home by focusing on housing-related hazards in a coordinated fashion, rather than addressing a single hazard at a time. The program builds upon HUD’s successful Lead Hazard Control pro…</summary>
   </entry>
   <entry>
     <title>Maternal and Child Health Encounters Networks (MCHEK)</title>
@@ -661,19 +672,5 @@
     <category term="Separations and membranes"/>
     <category term="Materials science"/>
     <summary>Environmental Protection Agency | Application 2027-01-20 | The U.S. Environmental Protection Agency (EPA) is announcing this Science to Achieve Results (STAR) Notice of Funding Opportunity (NOFO) to support applied research that improves, tests, and implements technologies, methods, and approaches for destroying per- and polyfluoroalkyl substances (PFAS) in environmental media. Research should focus on solutions with strong potential for real-world PFAS d…</summary>
-  </entry>
-  <entry>
-    <title>Foundational Research in Robotics (FRR)</title>
-    <link href="https://www.grants.gov/search-results-detail/364294"/>
-    <id>urn:funding-finder:grants-gov:364294</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <author><name>U.S. National Science Foundation</name></author>
-    <category term="Environmental science"/>
-    <category term="Manufacturing"/>
-    <category term="Transportation"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Materials science"/>
-    <summary>U.S. National Science Foundation | Posted | Advances in robotics directly contribute to the nation's long-term reindustrialization, competitiveness and security, as robotics is increasingly a major driver of productivity across a range of economic sectors such as manufacturing, logistics, transportation, defense, and healthcare. These general-purpose autonomous systems are capable of dexterous manipulation, mobility, and reliable operation …</summary>
   </entry>
 </feed>

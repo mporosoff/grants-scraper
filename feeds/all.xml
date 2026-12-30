@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/all.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/all.xml</id>
-  <updated>2026-12-29T18:11:30Z</updated>
+  <updated>2026-12-30T17:51:53Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -792,6 +792,25 @@
     <summary>Centers for Disease Control - NCEZID | Estimated Application 2027-05-20 | The proposed international hybrid Notice of Funding Opportunity (NOFO) will link non-research implementation with targeted research that advances CDC's mission to address antimicrobial resistance (AR) across multiple bacterial and fungal pathogens, healthcare-associated infections (HAIs), and emerging infectious disease threats including viral pathogens across healthcare, community, and environmen…</summary>
   </entry>
   <entry>
+    <title>Lead Hazard Reduction Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364483"/>
+    <id>urn:funding-finder:grants-gov:364483</id>
+    <updated>2027-03-19T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-05-03 | The purpose of the Lead Hazard Reduction (LHR) Grant Program is to maximize the number of children under the age of six protected from lead poisoning by assisting states, Native American Tribes, cities, counties/parishes, or other units of local government in undertaking comprehensive programs to identify and control lead-based paint hazards in eligible privately-owned rental or owner-occupied hou…</summary>
+  </entry>
+  <entry>
+    <title>Healthy Homes Production Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364484"/>
+    <id>urn:funding-finder:grants-gov:364484</id>
+    <updated>2027-03-19T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-06-01 | The Healthy Homes Production Program (HHP) is part of HUD’s overall Healthy Homes Initiative launched in 1999. The program takes a comprehensive approach to addressing multiple childhood diseases and injuries in the home by focusing on housing-related hazards in a coordinated fashion, rather than addressing a single hazard at a time. The program builds upon HUD’s successful Lead Hazard Control pro…</summary>
+  </entry>
+  <entry>
     <title>Medical Scientist Training Program (MSTP)</title>
     <link href="https://www.grants.gov/search-results-detail/361271"/>
     <id>urn:funding-finder:grants-gov:361271</id>
@@ -937,22 +956,5 @@
     <updated>2027-03-04T00:00:00Z</updated>
     <author><name>Administration for Community Living</name></author>
     <summary>Administration for Community Living | Estimated Application 2027-05-03 | ACL plans to award cooperative agreements to develop and expand dementia-capable community health worker (CHW) programs within the National Aging Network. Projects will integrate CHWs into community-based aging services to improve dementia screening and referral, deliver dementia-specific evidence-based or evidence-informed interventions, reduce barriers to care, and improve access to supportive s…</summary>
-  </entry>
-  <entry>
-    <title>Statewide Perinatal Quality Collaboratives: Improving Perinatal Care and Outcomes</title>
-    <link href="https://www.grants.gov/search-results-detail/363330"/>
-    <id>urn:funding-finder:grants-gov:363330</id>
-    <updated>2027-03-04T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCCDPHP</name></author>
-    <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-05-03 | The purpose of this multi-component NOFO is to improve the health of pregnant and postpartum women and their newborns through quality improvement. CDC will fund two components. Component A will support state Perinatal Quality Collaboratives (PQCs). PQCs are state-based organizations that support quality improvement (QI) efforts in health facilities and whose approach has been successful in improvi…</summary>
-  </entry>
-  <entry>
-    <title>Preventing Violence Affecting Young Lives (PREVAYL 2.0)</title>
-    <link href="https://www.grants.gov/search-results-detail/363634"/>
-    <id>urn:funding-finder:grants-gov:363634</id>
-    <updated>2027-03-03T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCIPC</name></author>
-    <category term="Education and workforce"/>
-    <summary>Centers for Disease Control - NCIPC | Estimated Application 2027-05-03 | The purpose of this NOFO is to provide multiyear funding to state, territorial, tribal, and local health departments to implement and evaluate comprehensive primary prevention strategies that prevent multiple forms of violence and promote healthy development among adolescents and young adults. Building on the prior PREVAYL cooperative agreement, this NOFO emphasizes: Improving data-driven decision…</summary>
   </entry>
 </feed>
