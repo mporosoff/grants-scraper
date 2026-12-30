@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/technology-development.xml</id>
-  <updated>2026-12-29T18:11:30Z</updated>
+  <updated>2026-12-30T17:51:53Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>Technology Development Program</title>
@@ -230,6 +230,15 @@
     <summary>National Institutes of Health | Estimated Application 2027-05-25 | The NIH Office of Strategic Coordination (Common Fund) has generated many valuable and widely available datasets. The Common Fund Data Ecosystem is helping to ensure that all Common Fund (CF) data are Findable, Accessible, Interoperable, and Reusable (FAIR). The purpose of this Notice of Funding Opportunity (NOFO) is to announce the availability of funds for projects that involve collaboration bet…</summary>
   </entry>
   <entry>
+    <title>Controlling and Preventing STIs in US Health Departments (CAP-STIs)</title>
+    <link href="https://www.grants.gov/search-results-detail/362349"/>
+    <id>urn:funding-finder:grants-gov:362349</id>
+    <updated>2027-01-05T00:00:00Z</updated>
+    <author><name>Centers for Disease Control - NCHHSTP</name></author>
+    <category term="Technology development"/>
+    <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-03-08 | CDC is funding programs that track, prevent, and control sexually transmitted infections (STI) in state, district, territorial, and city or county health departments. The purpose of this NOFO is to track, prevent, and control three common STIs: primary &amp; secondary syphilis, gonorrhea, and chlamydia. The NOFO supports the goals of the Sexually Transmitted Infections National Strategic Plan 2021-202…</summary>
+  </entry>
+  <entry>
     <title>NIOSH Centers of Excellence for Total Worker Health® (U19)</title>
     <link href="https://www.grants.gov/search-results-detail/363369"/>
     <id>urn:funding-finder:grants-gov:363369</id>
@@ -343,16 +352,7 @@
     <category term="Education and workforce"/>
     <category term="Energy"/>
     <category term="Technology development"/>
-    <summary>NYSERDA | Application 2027-02-09 | NYSERDA’s Communities and Local Government (CLG) team is seeking support for program outreach and administration, clean energy technical assistance, and research and education. This contract will assist the CLG team to provide tools and resources to communities across New York as they advance clean energy innovation and investments.</summary>
-  </entry>
-  <entry>
-    <title>Controlling and Preventing STIs in US Health Departments (CAP-STIs)</title>
-    <link href="https://www.grants.gov/search-results-detail/362349"/>
-    <id>urn:funding-finder:grants-gov:362349</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCHHSTP</name></author>
-    <category term="Technology development"/>
-    <summary>Centers for Disease Control - NCHHSTP | Estimated Application 2027-02-10 | CDC is funding programs that track, prevent, and control sexually transmitted infections (STI) in state, district, territorial, and city or county health departments. The purpose of this NOFO is to track, prevent, and control three common STIs: primary &amp; secondary syphilis, gonorrhea, and chlamydia. The NOFO supports the goals of the Sexually Transmitted Infections National Strategic Plan 2021-202…</summary>
+    <summary>NYSERDA | Application 2027-02-09 | NYSERDA’s Communities and Local Government (CLG) team is seeking support for program outreach and administration, clean energy technical assistance, and research and education through Request for Proposals (RFP) 6223. This contract will assist the CLG team in providing tools and resources to communities across New York State as they advance clean energy innovation and investments.</summary>
   </entry>
   <entry>
     <title>Electric Mobility Battery Safety Innovation Program</title>

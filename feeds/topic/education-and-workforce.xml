@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/education-and-workforce.xml</id>
-  <updated>2026-12-29T18:11:30Z</updated>
+  <updated>2026-12-30T17:51:53Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>NIDCD Research Fellowship for Audiologists</title>
@@ -234,6 +234,17 @@
     <category term="Infectious disease"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Estimated Application 2027-06-15 | The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission by supporting multidisciplinary research through the Centers for Research on Neglected Infectious Diseases (CReNIDs). Neglected infectious diseases (NIDs) comprise a diverse and understudied group of communicable viral, bacterial, parasitic, and fungal infections that cause substantial morbidity, mortali…</summary>
+  </entry>
+  <entry>
+    <title>Healthy Homes Production Grant Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364484"/>
+    <id>urn:funding-finder:grants-gov:364484</id>
+    <updated>2027-03-19T00:00:00Z</updated>
+    <author><name>Department of Housing and Urban Development</name></author>
+    <category term="Education and workforce"/>
+    <category term="Energy"/>
+    <category term="Environmental science"/>
+    <summary>Department of Housing and Urban Development | Estimated Application 2027-06-01 | The Healthy Homes Production Program (HHP) is part of HUD’s overall Healthy Homes Initiative launched in 1999. The program takes a comprehensive approach to addressing multiple childhood diseases and injuries in the home by focusing on housing-related hazards in a coordinated fashion, rather than addressing a single hazard at a time. The program builds upon HUD’s successful Lead Hazard Control pro…</summary>
   </entry>
   <entry>
     <title>Medical Scientist Training Program (MSTP)</title>
@@ -602,14 +613,5 @@
     <category term="Community development"/>
     <category term="Education and workforce"/>
     <summary>Department of Housing and Urban Development | Estimated Application 2027-03-29 | The Community Compass Technical Assistance (CCTA) program awards competitive grants to eligible applicants. With these grants, you will provide technical assistance (TA) to the people and organizations HUD serves. Under this Notice of Funding Opportunity (NOFO), HUD will award up to $86,000,000 in 2026 funding for TA. We invite applications from organizations with deep experience and a commitment …</summary>
-  </entry>
-  <entry>
-    <title>National Breastfeeding Support, Implementation, and Hospital Quality Improvement Initiative</title>
-    <link href="https://www.grants.gov/search-results-detail/363978"/>
-    <id>urn:funding-finder:grants-gov:363978</id>
-    <updated>2027-01-25T00:00:00Z</updated>
-    <author><name>Centers for Disease Control - NCCDPHP</name></author>
-    <category term="Education and workforce"/>
-    <summary>Centers for Disease Control - NCCDPHP | Estimated Application 2027-03-26 | The NOFO will support three complementary components to (1) engage national, state, and community partners; (2) provide training and technical assistance to funded recipients and healthcare organizations to use data, conduct quality improvement, and support healthcare referral networks; and (3) support U.S. and territorial maternity hospitals to safely implement and sustain evidence-based breastfe…</summary>
   </entry>
 </feed>
