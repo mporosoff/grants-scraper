@@ -4,8 +4,80 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/changes.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/changes.xml</id>
-  <updated>2026-12-30T17:54:17Z</updated>
+  <updated>2026-12-31T18:04:05Z</updated>
   <generator>Funding Finder</generator>
+  <entry>
+    <title>Closed or removed: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
+    <link href="https://www.grants.gov/search-results-detail/364299"/>
+    <id>urn:funding-finder:change:eeaf4d13f90031dca066</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Fiscal Year 2024 Flood Mitigation Assistance Swift Current</title>
+    <link href="https://www.grants.gov/search-results-detail/354620"/>
+    <id>urn:funding-finder:change:c17dca2f85297ce5b416</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS</title>
+    <link href="https://www.grants.gov/search-results-detail/364278"/>
+    <id>urn:funding-finder:change:b808af2dccdb1b71b8af</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: KUH P30 Resource Core Center (P30 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/363036"/>
+    <id>urn:funding-finder:change:b4cbe52be485b6a7ca73</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-30</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
+    <link href="https://www.grants.gov/search-results-detail/363420"/>
+    <id>urn:funding-finder:change:8fc2db4e85cd8cc8fdfc</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: Animal Food Regulatory Program Standards Implementation Development and Maintenance, with Mutual Reliance Initiatives Clinical Trials Not Allowed</title>
+    <link href="https://www.grants.gov/search-results-detail/359816"/>
+    <id>urn:funding-finder:change:72de647e188d33f1f1bb</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-30</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: NSWCDD NEEC NOFO N00178-27-0001</title>
+    <link href="https://www.grants.gov/search-results-detail/364422"/>
+    <id>urn:funding-finder:change:410566e17dd6fb2e3951</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-30</summary>
+  </entry>
+  <entry>
+    <title>Closed or removed: Fiscal Year (FY) 2027 Service Area Competition (SAC)</title>
+    <link href="https://www.grants.gov/search-results-detail/363419"/>
+    <id>urn:funding-finder:change:0b753f3f34cb5bad4997</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closed_or_removed"/>
+    <summary>No longer in the current catalog</summary>
+  </entry>
+  <entry>
+    <title>Closing soon: KUH U24 Center Coordinating Hub (U24 Clinical Trial Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/363039"/>
+    <id>urn:funding-finder:change:044776e6eb4f3e70bd35</id>
+    <updated>2026-12-31T18:00:10.993618Z</updated>
+    <category term="closing_soon"/>
+    <summary>Deadline 2027-01-30</summary>
+  </entry>
   <entry>
     <title>Opportunity amended: Ruth L. Kirschstein National Research Service Award (NRSA) Individual Fellowship for Students at Institutions with NIH-Funded Institutional Predoctoral Dual-Degree Training Programs (Parent F30)</title>
     <link href="https://www.grants.gov/search-results-detail/358832"/>
@@ -1533,77 +1605,5 @@
     <updated>2026-12-22T19:17:35.579158Z</updated>
     <category term="amended"/>
     <summary>Official source record changed</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: OJJDP FY 2026 Second Chance Act Youth Reentry Program</title>
-    <link href="https://www.grants.gov/search-results-detail/363961"/>
-    <id>urn:funding-finder:change:cd8e1bb465ce6e342f07</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closed or removed: Facilitator Training for Victim Offender Dialogue</title>
-    <link href="https://www.grants.gov/search-results-detail/364293"/>
-    <id>urn:funding-finder:change:cca37f05b34d3b9bcb5a</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closed_or_removed"/>
-    <summary>No longer in the current catalog</summary>
-  </entry>
-  <entry>
-    <title>Deadline changed: Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)</title>
-    <link href="https://www.grants.gov/search-results-detail/356920"/>
-    <id>urn:funding-finder:change:c839b3c61d0b6a42bdf1</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="deadline_changed"/>
-    <summary>2028-01-07 → 2027-02-16</summary>
-  </entry>
-  <entry>
-    <title>New opportunity: BJA FY 2026 Invited to Apply - Second Chance Act Training and Technical Assistance Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364463"/>
-    <id>urn:funding-finder:change:c5500d285b35aecc1560</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="new"/>
-    <summary>First appeared in the public catalog</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Organic Certification Cost Share Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364470"/>
-    <id>urn:funding-finder:change:bfa6c6e7000394f6d0bf</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-20</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)</title>
-    <link href="https://www.grants.gov/search-results-detail/364200"/>
-    <id>urn:funding-finder:change:b9347e2cef1188ef7cec</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-21</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)</title>
-    <link href="https://www.grants.gov/search-results-detail/364199"/>
-    <id>urn:funding-finder:change:b9176adc3d92b18e222a</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-21</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: Organic Certification Cost Share Program</title>
-    <link href="https://www.grants.gov/search-results-detail/364469"/>
-    <id>urn:funding-finder:change:b685b4e800f591fc7115</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-20</summary>
-  </entry>
-  <entry>
-    <title>Closing soon: FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)</title>
-    <link href="https://www.grants.gov/search-results-detail/364198"/>
-    <id>urn:funding-finder:change:b114a248ebcf37d7aed8</id>
-    <updated>2026-12-22T19:17:35.579158Z</updated>
-    <category term="closing_soon"/>
-    <summary>Deadline 2027-01-21</summary>
   </entry>
 </feed>
