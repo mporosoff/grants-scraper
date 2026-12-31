@@ -76,11 +76,11 @@ verified. Degradation exits visibly and opens or updates an owner-facing GitHub
 issue. UR InfoReady is a disabled shell pending a stable permissioned route.
 
 <!-- catalog-summary:start -->
-The December 30, 2026 build contains 1,206 open or current forecasted funding
-opportunities (888 posted and 318 forecasted) rather than the former 48-record
+The December 31, 2026 build contains 1,201 open or current forecasted funding
+opportunities (883 posted and 318 forecasted) rather than the former 48-record
 engineering shortlist. It contains no record with a deadline before the catalog date.
 Current published sources are ARPA-H (9), DARPA / IARPA research solicitations (1),
-Grants.gov (1,114), NASA ROSES (1), NYSERDA (43), SAM.gov (27), U.S. National Science
+Grants.gov (1,109), NASA ROSES (1), NYSERDA (43), SAM.gov (27), U.S. National Science
 Foundation (1), VPR funding digest (limited submissions & foundations) (10); additional
 sources are enabled only after a sustainable public ingestion path and health bounds are
 verified.
@@ -603,18 +603,18 @@ presented as the FOA.
 ### Current evidence baseline
 
 <!-- catalog-evidence:start -->
-The December 30, 2026 catalog contains 1,206 current posted or forecasted opportunities:
+The December 31, 2026 catalog contains 1,201 current posted or forecasted opportunities:
 
-- 188 have a defensible direct announcement attachment (154 high confidence, 34 medium
+- 183 have a defensible direct announcement attachment (149 high confidence, 34 medium
   confidence);
 - another 526 use an official source page as their primary route;
 - the remaining 492 use the official Grants.gov record as their primary route;
 - 604 contain an agency notice URL across all route types;
-- 433 preserve an official deadline time or timezone;
+- 428 preserve an official deadline time or timezone;
 - 80 carry a preliminary-stage signal, including 2 narrative dates visibly marked for
   verification;
-- 553 (45.9%) have an official per-award floor or ceiling;
-- 736 (61.0%) have at least one structured funding amount; and
+- 549 (45.7%) have an official per-award floor or ceiling;
+- 731 (60.9%) have at least one structured funding amount; and
 - zero have a past structured close date and 1 have a detected XML/detail-API deadline
   conflict in this build.
 <!-- catalog-evidence:end -->

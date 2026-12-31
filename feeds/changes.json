@@ -1,8 +1,1201 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:54:17Z",
+  "generated_at": "2026-12-31T18:04:05Z",
   "retention_days": 90,
   "events": [
+    {
+      "id": "eeaf4d13f90031dca066",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "364299",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364299",
+        "opportunity_number": "HRSA-27-113",
+        "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+        "agency": "Health Resources and Services Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-30",
+        "close_date": "2026-12-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364299",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-10T15:11:35.822260Z",
+            "document_evidence_id": "evidence-364299-7b6e8ba1a9ff",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-30",
+          "application_class": "new",
+          "date": "2026-12-30",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364299",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-10T15:11:35.822260Z",
+            "document_evidence_id": "evidence-364299-7b6e8ba1a9ff",
+            "citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355760",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355760#page=1",
+              "document_name": "HRSA-27-113 NOFO.pdf",
+              "sha256": "283e92ab0a6775c94b647b301b3c42af3ab221caab084c0de0ee641563841c72",
+              "page": 1,
+              "section": null,
+              "location": "page 1",
+              "quote": "Notice of Funding Opportunity Application due 12/30/2026 BUREAU OF PRIMARY HEALTHCARE Ongoing Investments Fiscal Year (FY) 2027 Service Area Competition (SAC) Opportunity number: HRSA-27-113",
+              "extracted_at": "2026-12-10T15:13:01.535548Z",
+              "structural_reference": {
+                "block_id": "pdf-1-2",
+                "kind": "line",
+                "field_label": "Application due dates",
+                "field_id": "pdf-submission-list:1:31"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-08",
+        "version": "Synopsis 1",
+        "topic_areas": [],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 6676000,
+        "award_ceiling": 6676000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364299",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355760"
+      }
+    },
+    {
+      "id": "c17dca2f85297ce5b416",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "354620",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "354620",
+        "opportunity_number": "DHS-24-MT-144-000-99",
+        "title": "Fiscal Year 2024 Flood Mitigation Assistance Swift Current",
+        "agency": "Department of Homeland Security - FEMA",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2024-05-30",
+        "close_date": "2026-12-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "03:00:00 PM",
+            "timezone": "Eastern",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/354620",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z",
+            "document_evidence_id": "evidence-354620-8cb4079d4f62",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              }
+            }
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-30",
+          "application_class": "new",
+          "date": "2026-12-30",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "03:00:00 PM",
+            "timezone": "Eastern",
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/354620",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z",
+            "document_evidence_id": "evidence-354620-8cb4079d4f62",
+            "citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351590#page=29",
+              "document_name": "FY_2024_FMA Swift Current_NOFO_Amendment_4-22-2026_CLEAN508.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/351590",
+              "extracted_at": "2026-10-25T14:30:20.090060Z",
+              "location": "page 29",
+              "page": 29,
+              "quote": "…inal application, FEMA GO will provide either an error message, or an email to the submitting AOR confirming the transmission was successfully received. B. Application Deadline 12/30/2026 at 03:00:00 PM Eastern Time FEMA will solicit applications for the FY 2024 FMA Swift Current program from June 1, 2024, until December 30, 2026, based on applicants who h…",
+              "section": null,
+              "sha256": "a016675360743e2f8c78d379cccbcf713c9f7958b608ac5bce891e3f6b8bae7f",
+              "structural_reference": {
+                "block_id": "pdf-29-28",
+                "kind": "line"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "time": {
+                "present": true,
+                "value": null
+              },
+              "timezone": {
+                "present": true,
+                "value": null
+              }
+            }
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-04-30",
+        "version": "Synopsis 5",
+        "topic_areas": [
+          "Cybersecurity"
+        ],
+        "disciplines": [],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Federally recognized Native American tribal governments",
+          "Other Native American tribal organizations",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://www.grants.gov/search-results-detail/354620",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/351590"
+      }
+    },
+    {
+      "id": "b808af2dccdb1b71b8af",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "364278",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "364278",
+        "opportunity_number": "G27AS00170",
+        "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
+        "agency": "Geological Survey",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-17",
+        "close_date": "2026-12-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "5:00 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 5:00 p.m., ET, on the listed application due date. OMB Control Number: 1028-0097",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364278",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-18T18:57:06.919628Z",
+            "document_evidence_id": "evidence-364278-0fe0f1412341",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-30",
+          "application_class": "new",
+          "date": "2026-12-30",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "5:00 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 5:00 p.m., ET, on the listed application due date. OMB Control Number: 1028-0097",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364278",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-11-18T18:57:06.919628Z",
+            "document_evidence_id": "evidence-364278-0fe0f1412341",
+            "citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355684#page=28",
+              "document_name": "Foa_Content_of_G27AS00170.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355684",
+              "extracted_at": "2026-11-18T18:58:27.135615Z",
+              "location": "page 28",
+              "page": 28,
+              "quote": "…to the PDF immediately before that component's budget justification narrative. Files must not be zipped or compressed. Submission Dates and Times Closing Date for Applications: 12/30/2026 Closing Date Explanation Electronically submitted applications must be submitted no later than 5:00 p.m., ET, on the listed application due date. OMB Control Number: 1028…",
+              "section": null,
+              "sha256": "e4655eed974a5aaf2e6370e0ee6186118f05a296800f061560bc7dfe7aa688f3",
+              "structural_reference": {
+                "block_id": "pdf-28-16",
+                "field_id": "cover:28:986",
+                "field_label": "Closing Date for Applications",
+                "kind": "line"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-17",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Education and workforce",
+          "Artificial intelligence and machine learning",
+          "Data science",
+          "Water"
+        ],
+        "disciplines": [
+          "Environmental and Life Sciences"
+        ],
+        "applicant_types": [
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 202850,
+        "award_ceiling": 608550,
+        "detail_page": "https://www.grants.gov/search-results-detail/364278",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355684"
+      }
+    },
+    {
+      "id": "b4cbe52be485b6a7ca73",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "363036",
+      "detail": "Deadline 2027-01-30",
+      "record": {
+        "opportunity_id": "363036",
+        "opportunity_number": "RFA-DK-28-312",
+        "title": "KUH P30 Resource Core Center (P30 Clinical Trial Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "forecasted",
+        "posted_date": "2026-12-01",
+        "close_date": "2027-01-30",
+        "deadlines": [
+          {
+            "kind": "estimated_application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": true,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363036",
+            "source_field": "EstimatedSynopsisCloseDate",
+            "confidence": "official_estimate",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-31",
+          "application_class": "new",
+          "date": "2027-01-30",
+          "event": {
+            "kind": "estimated_application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": true,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363036",
+            "source_field": "EstimatedSynopsisCloseDate",
+            "confidence": "official_estimate",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-07-01",
+        "version": "Forecast 1",
+        "topic_areas": [],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://www.grants.gov/search-results-detail/363036",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-30"
+    },
+    {
+      "id": "8fc2db4e85cd8cc8fdfc",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "363420",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "363420",
+        "opportunity_number": "HRSA-27-007",
+        "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+        "agency": "Health Resources and Services Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-30",
+        "close_date": "2026-12-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363420",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-10T15:11:35.822260Z",
+            "document_evidence_id": "evidence-363420-02c4af814ebf",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-30",
+          "application_class": "new",
+          "date": "2026-12-30",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363420",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-10T15:11:35.822260Z",
+            "document_evidence_id": "evidence-363420-02c4af814ebf",
+            "citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355759",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355759#page=1",
+              "document_name": "HRSA-27-007 NOFO.pdf",
+              "sha256": "94d582ca04de8f78249f25ced2f52cd868417f5ce496861aca0f616dc32d531b",
+              "page": 1,
+              "section": null,
+              "location": "page 1",
+              "quote": "Notice of Funding Opportunity Application due 12/30/2026 BUREAU OF PRIMARY HEALTHCARE Ongoing Investments Fiscal Year (FY) 2027 Service Area Competition (SAC) Opportunity number: HRSA-27-007",
+              "extracted_at": "2026-12-10T15:13:01.535548Z",
+              "structural_reference": {
+                "block_id": "pdf-1-2",
+                "kind": "line",
+                "field_label": "Application due dates",
+                "field_id": "pdf-submission-list:1:31"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-08",
+        "version": "Synopsis 2",
+        "topic_areas": [],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 398400,
+        "award_ceiling": 22024900,
+        "detail_page": "https://www.grants.gov/search-results-detail/363420",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355759"
+      }
+    },
+    {
+      "id": "72de647e188d33f1f1bb",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "359816",
+      "detail": "Deadline 2027-01-30",
+      "record": {
+        "opportunity_id": "359816",
+        "opportunity_number": "PAR-25-003",
+        "title": "Animal Food Regulatory Program Standards Implementation Development and Maintenance, with Mutual Reliance Initiatives Clinical Trials Not Allowed",
+        "agency": "Food and Drug Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2025-06-25",
+        "close_date": "2027-04-01",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-04-01",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/359816",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-29T18:10:19.987237Z"
+          },
+          {
+            "kind": "letter_of_intent",
+            "date": "2026-01-30",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-cd389578a6ab",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "citation_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "document_name": null,
+              "sha256": "74b27fbbeebb16b4de89cd0727e5ce4b5227c5b5880e21f3a5ca561aef0b71ef",
+              "page": null,
+              "section": "Letter of Intent",
+              "location": "section “Letter of Intent”",
+              "quote": "Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the potential review workload and pl…",
+              "extracted_at": "2026-12-29T18:11:30.205161Z",
+              "structural_reference": {
+                "block_id": "html-235",
+                "kind": "paragraph",
+                "heading_path": [
+                  "Part 2. Full Text of Announcement",
+                  "Section IV. Application and Submission Information",
+                  "1. Requesting an Application Package",
+                  "Letter of Intent"
+                ],
+                "source_position": [
+                  992,
+                  93
+                ]
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "letter_of_intent",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-16d59e5780b8",
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "citation_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "document_name": null,
+              "sha256": "74b27fbbeebb16b4de89cd0727e5ce4b5227c5b5880e21f3a5ca561aef0b71ef",
+              "page": null,
+              "section": "Letter of Intent",
+              "location": "section “Letter of Intent”",
+              "quote": "Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the potential review workload and pl…",
+              "extracted_at": "2026-12-29T18:11:30.205161Z",
+              "structural_reference": {
+                "block_id": "html-235",
+                "kind": "paragraph",
+                "heading_path": [
+                  "Part 2. Full Text of Announcement",
+                  "Section IV. Application and Submission Information",
+                  "1. Requesting an Application Package",
+                  "Letter of Intent"
+                ],
+                "source_position": [
+                  992,
+                  93
+                ]
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2025-07-25",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-3afa85bca981",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2026-03-01",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-cd3b0d34754d",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          {
+            "kind": "application",
+            "date": "2027-03-01",
+            "time": null,
+            "timezone": null,
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-2908504ee04f",
+            "required": null,
+            "subject": "submission",
+            "stage": "application",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "unknown",
+            "invitation_required": null,
+            "prerequisite": null,
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-31",
+          "application_class": "new",
+          "date": "2027-01-30",
+          "event": {
+            "kind": "letter_of_intent",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": "…(Earliest Submission Date) June 25, 2025 Letter of Intent Due Date(s) Not applicable for application due date July 25, 2025 January 30, 2026 for application due date March 1, 2026 January 30, 2027 for application due date March 1, 2027 Application Due Date(s) July 25, 2025 March 1, 2026 March 1, 2027 All applications are due by 11:59 PM local time of appli…",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-359816-16d59e5780b8",
+            "citation": {
+              "document_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "citation_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "document_name": null,
+              "sha256": "74b27fbbeebb16b4de89cd0727e5ce4b5227c5b5880e21f3a5ca561aef0b71ef",
+              "page": null,
+              "section": "Key Dates",
+              "location": "section “Key Dates”",
+              "quote": "…(Earliest Submission Date) June 25, 2025 Letter of Intent Due Date(s) Not applicable for application due date July 25, 2025 January 30, 2026 for application due date March 1, 2026 January 30, 2027 for application due date March 1, 2027 Application Due Date(s) July 25, 2025 March 1, 2026 March 1, 2027 All applications are due by 11:59 PM local time of appli…",
+              "extracted_at": "2026-12-29T18:11:30.205161Z",
+              "structural_reference": {
+                "block_id": "html-45",
+                "kind": "paragraph",
+                "heading_path": [
+                  "Part 1. Overview Information",
+                  "Key Dates"
+                ],
+                "source_position": [
+                  318,
+                  141
+                ],
+                "field_label": "Letter of Intent Due Date(s)",
+                "field_id": "218249"
+              }
+            },
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "cycle": null,
+            "track": null,
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "citation_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+              "document_name": null,
+              "sha256": "74b27fbbeebb16b4de89cd0727e5ce4b5227c5b5880e21f3a5ca561aef0b71ef",
+              "page": null,
+              "section": "Letter of Intent",
+              "location": "section “Letter of Intent”",
+              "quote": "Letter of Intent Although a letter of intent is not required, is not binding, and does not enter into the review of a subsequent application, the information that it contains allows FDA staff to estimate the potential review workload and pl…",
+              "extracted_at": "2026-12-29T18:11:30.205161Z",
+              "structural_reference": {
+                "block_id": "html-235",
+                "kind": "paragraph",
+                "heading_path": [
+                  "Part 2. Full Text of Announcement",
+                  "Section IV. Application and Submission Information",
+                  "1. Requesting an Application Package",
+                  "Letter of Intent"
+                ],
+                "source_position": [
+                  992,
+                  93
+                ]
+              }
+            },
+            "field_authority": "official_notice_field",
+            "parser_version": "submission-fields-21"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-28",
+        "version": "Synopsis 3",
+        "topic_areas": [
+          "Agriculture and food",
+          "Public health"
+        ],
+        "disciplines": [
+          "Environmental and Life Sciences",
+          "Community and Social Sciences"
+        ],
+        "applicant_types": [
+          "State governments"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": 300000,
+        "detail_page": "https://www.grants.gov/search-results-detail/359816",
+        "funding_opportunity_url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-003.html",
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-30"
+    },
+    {
+      "id": "410566e17dd6fb2e3951",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "364422",
+      "detail": "Deadline 2027-01-30",
+      "record": {
+        "opportunity_id": "364422",
+        "opportunity_number": "N00178-27-0001",
+        "title": "NSWCDD NEEC NOFO N00178-27-0001",
+        "agency": "NSWC Dahlgren",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-12-17",
+        "close_date": "2027-01-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364422",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-18T16:36:19.907231Z"
+          }
+        ],
+        "submission_requirements": [
+          {
+            "kind": "letter_of_intent",
+            "date": null,
+            "time": null,
+            "timezone": null,
+            "note": "…w.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/523009p.pdf?ver=nuEwU LZ-197fNysiam2Mnw%3d%3d) Pre-applications and white papers are discouraged and will not be evaluated. Letters of intent are not required or encouraged. All submissions will be treated as sensitive competitive information and will be protected from unauthorized disclosure. A. Applica…",
+            "estimated": false,
+            "source": "Official notice (machine extracted)",
+            "source_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355909",
+            "confidence": "machine_extracted_needs_verification",
+            "evidence_id": "evidence-364422-1ea75c310330",
+            "citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355909",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355909#page=23",
+              "document_name": "NSWCDD NEEC NOFO N00178-27-0001.pdf",
+              "sha256": "63120fc88fdd85f261ed08f49feae53c78fe2ad4ed1ff8dfd87b4fb95aa9fd04",
+              "page": 23,
+              "section": null,
+              "location": "page 23",
+              "quote": "…w.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/523009p.pdf?ver=nuEwU LZ-197fNysiam2Mnw%3d%3d) Pre-applications and white papers are discouraged and will not be evaluated. Letters of intent are not required or encouraged. All submissions will be treated as sensitive competitive information and will be protected from unauthorized disclosure. A. Applica…",
+              "extracted_at": "2026-12-18T16:25:42.981246Z",
+              "structural_reference": {
+                "block_id": "pdf-23-36",
+                "kind": "line"
+              }
+            },
+            "required": false,
+            "subject": "submission",
+            "stage": "letter_of_intent",
+            "application_class": "unspecified",
+            "obligation": "optional",
+            "invitation_required": null,
+            "prerequisite": null,
+            "requirement_citation": {
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355909",
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355909#page=23",
+              "document_name": "NSWCDD NEEC NOFO N00178-27-0001.pdf",
+              "sha256": "63120fc88fdd85f261ed08f49feae53c78fe2ad4ed1ff8dfd87b4fb95aa9fd04",
+              "page": 23,
+              "section": null,
+              "location": "page 23",
+              "quote": "…w.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/523009p.pdf?ver=nuEwU LZ-197fNysiam2Mnw%3d%3d) Pre-applications and white papers are discouraged and will not be evaluated. Letters of intent are not required or encouraged. All submissions will be treated as sensitive competitive information and will be protected from unauthorized disclosure. A. Applica…",
+              "extracted_at": "2026-12-18T16:25:42.981246Z",
+              "structural_reference": {
+                "block_id": "pdf-23-36",
+                "kind": "line"
+              }
+            },
+            "parser_version": "submission-fields-21"
+          }
+        ],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-31",
+          "application_class": "new",
+          "date": "2027-01-30",
+          "event": {
+            "kind": "application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/364422",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-18T16:36:19.907231Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-12-17",
+        "version": "Synopsis 1",
+        "topic_areas": [
+          "Catalysis and reaction engineering",
+          "Separations and membranes",
+          "Artificial intelligence and machine learning",
+          "Data science",
+          "Cybersecurity"
+        ],
+        "disciplines": [
+          "Engineering and Physical Sciences"
+        ],
+        "applicant_types": [
+          "Public and state institutions of higher education",
+          "Private institutions of higher education"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 300000,
+        "award_ceiling": 450000,
+        "detail_page": "https://www.grants.gov/search-results-detail/364422",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355909"
+      },
+      "deadline": "2027-01-30"
+    },
+    {
+      "id": "0b753f3f34cb5bad4997",
+      "type": "closed_or_removed",
+      "label": "Closed or removed",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "363419",
+      "detail": "No longer in the current catalog",
+      "record": {
+        "opportunity_id": "363419",
+        "opportunity_number": "HRSA-27-006",
+        "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+        "agency": "Health Resources and Services Administration",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "posted",
+        "posted_date": "2026-11-30",
+        "close_date": "2026-12-30",
+        "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363419",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-02T08:07:14.649531Z",
+            "document_evidence_id": "evidence-363419-53258a6122d0",
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          }
+        ],
+        "submission_requirements": [],
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-30",
+          "application_class": "new",
+          "date": "2026-12-30",
+          "event": {
+            "kind": "application",
+            "date": "2026-12-30",
+            "time": "11:59 p.m.",
+            "timezone": "ET",
+            "note": "Electronically submitted applications must be submitted no later than 11:59 p.m., ET, on the listed application due date.",
+            "estimated": false,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363419",
+            "source_field": "CloseDate",
+            "confidence": "official_structured",
+            "detail_checked_at": "2026-12-02T08:07:14.649531Z",
+            "document_evidence_id": "evidence-363419-53258a6122d0",
+            "citation": {
+              "citation_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355758#page=1",
+              "document_name": "HRSA-27-006 NOFO.pdf",
+              "document_url": "https://apply07.grants.gov:443/grantsws/rest/opportunity/att/download/355758",
+              "extracted_at": "2026-12-02T08:11:44.438961Z",
+              "location": "page 1",
+              "page": 1,
+              "quote": "Notice of Funding Opportunity Application due 12/30/2026 BUREAU OF PRIMARY HEALTHCARE Ongoing Investments Fiscal Year (FY) 2027 Service Area Competition (SAC) Opportunity number: HRSA-27-006",
+              "section": null,
+              "sha256": "1138b6313160c9c020c3bf3676b4829f0c2554ea5f6f21994bc33a700f27aefc",
+              "structural_reference": {
+                "block_id": "pdf-1-2",
+                "field_id": "pdf-submission-list:1:31",
+                "field_label": "Application due dates",
+                "kind": "line"
+              }
+            },
+            "document_confidence": "machine_extracted_needs_verification",
+            "document_source_fields": {
+              "stage": {
+                "present": false,
+                "value": null
+              }
+            },
+            "stage": "application"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-11-30",
+        "version": "Synopsis 1",
+        "topic_areas": [],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status"
+        ],
+        "funding_instruments": [
+          "Grant"
+        ],
+        "award_floor": 1215700,
+        "award_ceiling": 19182000,
+        "detail_page": "https://www.grants.gov/search-results-detail/363419",
+        "funding_opportunity_url": null,
+        "primary_document_url": "https://grants.gov/grantsws/rest/opportunity/att/download/355758"
+      }
+    },
+    {
+      "id": "044776e6eb4f3e70bd35",
+      "type": "closing_soon",
+      "label": "Closing soon",
+      "changed_at": "2026-12-31T18:00:10.993618Z",
+      "opportunity_id": "363039",
+      "detail": "Deadline 2027-01-30",
+      "record": {
+        "opportunity_id": "363039",
+        "opportunity_number": "RFA-DK-28-313",
+        "title": "KUH U24 Center Coordinating Hub (U24 Clinical Trial Not Allowed)",
+        "agency": "National Institutes of Health",
+        "source": "Grants.gov",
+        "source_type": "Federal",
+        "status": "forecasted",
+        "posted_date": "2026-12-01",
+        "close_date": "2027-01-30",
+        "deadlines": [
+          {
+            "kind": "estimated_application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": true,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363039",
+            "source_field": "EstimatedSynopsisCloseDate",
+            "confidence": "official_estimate",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z"
+          }
+        ],
+        "submission_requirements": null,
+        "next_submission": {
+          "version": 2,
+          "as_of": "2026-12-31",
+          "application_class": "new",
+          "date": "2027-01-30",
+          "event": {
+            "kind": "estimated_application",
+            "date": "2027-01-30",
+            "time": null,
+            "timezone": null,
+            "note": null,
+            "estimated": true,
+            "source": "Grants.gov XML extract",
+            "source_url": "https://www.grants.gov/search-results-detail/363039",
+            "source_field": "EstimatedSynopsisCloseDate",
+            "confidence": "official_estimate",
+            "detail_checked_at": "2026-07-31T12:17:15.975581Z"
+          },
+          "access": "open",
+          "prerequisites": []
+        },
+        "source_aliases": null,
+        "last_updated": "2026-07-01",
+        "version": "Forecast 1",
+        "topic_areas": [],
+        "disciplines": [
+          "Medical and Health"
+        ],
+        "applicant_types": [
+          "State governments",
+          "County governments",
+          "City or township governments",
+          "Special district governments",
+          "Independent school districts",
+          "Public and state institutions of higher education",
+          "Federally recognized Native American tribal governments",
+          "Public and Indian housing authorities",
+          "Other Native American tribal organizations",
+          "Nonprofits with 501(c)(3) status",
+          "Nonprofits without 501(c)(3) status",
+          "Private institutions of higher education",
+          "For-profit organizations other than small businesses",
+          "Small businesses",
+          "Other"
+        ],
+        "funding_instruments": [
+          "Cooperative Agreement"
+        ],
+        "award_floor": null,
+        "award_ceiling": null,
+        "detail_page": "https://www.grants.gov/search-results-detail/363039",
+        "funding_opportunity_url": null,
+        "primary_document_url": null
+      },
+      "deadline": "2027-01-30"
+    },
     {
       "id": "ff89e32e9173eec3d936",
       "type": "amended",

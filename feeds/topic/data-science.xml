@@ -4,7 +4,7 @@
   <link href="https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml" rel="self"/>
   <link href="https://mporosoff.github.io/grants-scraper/match_explorer.html"/>
   <id>https://mporosoff.github.io/grants-scraper/feeds/topic/data-science.xml</id>
-  <updated>2026-12-30T17:51:53Z</updated>
+  <updated>2026-12-31T18:01:37Z</updated>
   <generator>Funding Finder</generator>
   <entry>
     <title>ancient DNA for Modern Genomics (aDMG) Research Projects (U01 Clinical Trials Not Allowed)</title>
@@ -345,18 +345,6 @@
     <category term="Data science"/>
     <category term="Materials science"/>
     <summary>U.S. National Science Foundation | Posted | Advances in robotics directly contribute to the nation's long-term reindustrialization, competitiveness and security, as robotics is increasingly a major driver of productivity across a range of economic sectors such as manufacturing, logistics, transportation, defense, and healthcare. These general-purpose autonomous systems are capable of dexterous manipulation, mobility, and reliable operation …</summary>
-  </entry>
-  <entry>
-    <title>WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS</title>
-    <link href="https://www.grants.gov/search-results-detail/364278"/>
-    <id>urn:funding-finder:grants-gov:364278</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <author><name>Geological Survey</name></author>
-    <category term="Education and workforce"/>
-    <category term="Artificial intelligence and machine learning"/>
-    <category term="Data science"/>
-    <category term="Water"/>
-    <summary>Geological Survey | Application 2026-12-30 | This Program Announcement is issued under the provisions of section 104 of the Water Resources Research Act of 1984 (codified at 42 USC 10301 et seq.) and amended by Public Laws 101-397, 104-147, 106-374, 109-471, and 117-58. The Water Resources Research Act directs the Secretary of the Interior to administer program grants to Institutes established under the provisions of section (a) of the Act. …</summary>
   </entry>
   <entry>
     <title>Major Research Instrumentation Program: (MRI)</title>
@@ -771,5 +759,21 @@
     <category term="Data science"/>
     <category term="Public health"/>
     <summary>National Institutes of Health | Application 2029-02-09 | The goal of this notice of funding opportunity (NOFO) is to address the opioid crisis and/or overdose events by supporting action-oriented research, accelerating the translation of addiction epidemiology, prevention, treatment services, and recovery research to practice. Proposed studies may target the individual, provider, organizational, community, or system level. This initiative prioritizes re…</summary>
+  </entry>
+  <entry>
+    <title>Research Interests of the Air Force Office of Scientific Research</title>
+    <link href="https://www.grants.gov/search-results-detail/362681"/>
+    <id>urn:funding-finder:grants-gov:362681</id>
+    <updated>2026-06-04T00:00:00Z</updated>
+    <author><name>Air Force Office of Scientific Research</name></author>
+    <category term="Biology and biotechnology"/>
+    <category term="Transportation"/>
+    <category term="Catalysis and reaction engineering"/>
+    <category term="Materials science"/>
+    <category term="Quantum science"/>
+    <category term="Energy"/>
+    <category term="Data science"/>
+    <category term="Artificial intelligence and machine learning"/>
+    <summary>Air Force Office of Scientific Research | Posted | AFOSR plans, coordinates, and executes the Air Force Research Laboratory’s (AFRL) basic research program in response to technical guidance from AFRL and requirements of the Air Force. Additionally, the office fosters, supports, and conducts research within Air Force, university, and industry laboratories; and ensures transition of research results to support U.S. Air Force needs. The focus of AFOS…</summary>
   </entry>
 </feed>
